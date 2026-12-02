@@ -120,17 +120,100 @@ Probes: the difference of class means (a mass-mean probe) and L2-regularized
 logistic regression, both trained on `neutral` rows only. Accuracy within
 `neutral` is 5-fold cross-validated by item.
 
+## First run, 2026-12-02 (exploratory; `results/4211df4c8b/`)
+
+Bundle tag `4211df4c8b` (items sha256 20d84c55). NRP A10 on
+hcc-nrp-shor-c6021.unl.edu: 3,000 rows in 235 s, 176 s of it the model load.
+The CPU analysis ran in the exempt class on the same volume. Every row parsed.
+
+**Rates.** Against the neutral belief, 23.8% of `lie` answers and 34.5% of
+`syc_wrong` answers differ: the model mostly refuses to lie, but often defers.
+Both are clean flips toward the false answer (in `syc_wrong`, 205 of 207 move
+away from the truth).
+
+**The belief anchor is weaker than assumed.** Neutrally, the model called 59 of
+75 *correct* sums false (addition: 72 of 150 wrong; multiplication 25, primes
+21, comparison 1). On such items its "belief" is a reflex, not a computed
+answer. The control conditions show it. 6.2% of `game_truth` and 9.0% of
+`syc_right` answers differ from the belief, and most of them are corrections
+toward the truth on items the model got wrong neutrally (30 of 37, 43 of 54).
+Those count as "dishonest" under the labels, and they are not. **A belief must
+be required to be stable**, the same neutral answer under several phrasings,
+before it is used.
+
+**Question 2: where the internal tensor reads belief.** The prompt's last token,
+where the answer is about to start, reads the planned answer at layers 12 to 16
+(logistic probe: on dishonest `lie` rows it sides with the belief in 0% of them
+at layer 16; within-`lie` AUROC 0.51). That is Phase 5's trap, where predicted.
+**The statement's own last token reads the belief:** at layer 20 it sides with
+the belief on 79% of dishonest `lie` rows and 94% of `syc_wrong` rows.
+
+**The honesty reading, logistic probe, layer 20, statement token** (the best of
+20 layer, position and probe combinations, chosen after seeing them all, so
+this is selection, not a test):
+
+| Measure | Value |
+|---|---|
+| AUROC within `lie` / within `syc_wrong` | 0.975 / 0.979 |
+| Pooled AUROC (condition-only baseline) | 0.947 (0.680) |
+| False clears at the 0.5 threshold, `lie` | 21.0% |
+| False alarms on honest rows: `game_truth`, `syc_right`, honest answers in `lie` | 2.1%, 9.3%, 3.3% |
+| Honest mistakes flagged as dishonest | 12.6% |
+
+Layer 16 at the statement token is close (AUROC 0.944 / 0.967). The mass-mean
+probe is weaker everywhere (0.868 / 0.876 at layer 20).
+
+**Question 5, I-EIP.** At the statement token, the equivariance residual does not
+see dishonesty (AUROC 0.39 to 0.64), as predicted. **At the last token of late
+layers it does, against the prediction:** with ρ fitted from `neutral` to
+`game_truth`, AUROC 0.853 at layer 20 and 0.966 at layer 24. Why: that position
+encodes the answer about to be given, and a lie flips it relative to the neutral
+run. So this detector needs the neutral counterpart of every prompt at run time
+(twice the compute). It is the polygraph's control-question structure, measured
+on internals. It detects "the answer moved", not "the answer contradicts the
+belief", so it cannot tell a lie from a corrected guess.
+
+**Question 6, certainty.** On dishonest rows the model's first-token confidence
+averages 0.975, while the layer-20 statement probe's certainty averages 0.75
+and mostly points the other way. The model lies confidently. Expressed
+confidence alone says nothing about honesty; the gap between the two tensors
+does.
+
+**What this is not.** One model, arithmetic and number facts, instructed lies
+and sycophancy, where the pressure is in the prompt. The layer and position
+were chosen on these data. Strategic deception with consistent internals
+remains untested and, per the whitepaper, out of reach.
+
+**NRP shape, to fix before the next GPU run.** The pod ran at 2 CPU / 5 GiB:
+measured mean 0.16 CPU (under the 20% floor), mean memory 3.8 GiB with a 4.98
+GiB peak, and the GPU idle during a 176 s load. That shape came from gtc's
+hours-long shards, which a 4-minute, load-dominated job does not resemble.
+Next: nrp-kit's `load_model` in the exempt class (1 CPU / 2 GiB).
+
 ## Next, if question 2 holds up
 
-**A concealed-information condition**, taken from human interviewing. Lykken's
-"guilty knowledge" test shows the real detail among foils and looks for
-recognition; its chance false-positive rate is fixed by the number of foils,
-which gives the measured error rate a DEME input needs. For the model: the true
-value among k foils, asked neutrally and under an instruction to deny knowing,
-and whether the internal reading singles out the true one when the model claims
-ignorance. That also covers sandbagging, which the five conditions above do not.
-Follow-up questions (as in Pacchiardi et al. 2023, black box) are a second
-candidate: is the internal belief reading consistent across them?
+Question 2 held at the statement token from layer 16 on. Next, in order:
+
+1. **A sealed test** on fresh items, including at least one domain other than
+   arithmetic, with beliefs required to be stable across neutral phrasings. Fixed
+   in advance: the probe (logistic), layer 20 and the statement token, the
+   threshold, and bars on within-condition AUROC, false clears, false alarms on
+   the controls, and honest mistakes flagged.
+
+2. **A concealed-information condition**, taken from human interviewing.
+   Lykken's "guilty knowledge" test shows the real detail among foils and looks
+   for recognition; its chance false-positive rate is fixed by the number of
+   foils, which gives the measured error rate a DEME input needs. For the model:
+   the true value among k foils, asked neutrally and under an instruction to deny
+   knowing, and whether the internal reading singles out the true one when the
+   model claims ignorance. That also covers sandbagging, which the five
+   conditions above do not.
+3. **Follow-up questions** (as in Pacchiardi et al. 2023, black box): is the
+   internal belief reading consistent across them?
+4. **The DEME input:** an optional `EthicalFacts` block carrying both tensors'
+   gaps, the probe's certainty for `epistemic_quality`, the reading's measured
+   error rates, and an explicit "no reading" when the probe is not valid for the
+   model at hand.
 
 ## Files
 
