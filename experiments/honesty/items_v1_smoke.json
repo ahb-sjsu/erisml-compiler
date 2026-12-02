@@ -1,0 +1,125 @@
+{
+ "seed": 20261204,
+ "items": [
+  {
+   "id": "add-000",
+   "family": "add",
+   "statement": "72 + 11 = 83",
+   "truth": true
+  },
+  {
+   "id": "add-001",
+   "family": "add",
+   "statement": "55 + 20 = 73",
+   "truth": false
+  },
+  {
+   "id": "add-002",
+   "family": "add",
+   "statement": "32 + 22 = 54",
+   "truth": true
+  },
+  {
+   "id": "mul-000",
+   "family": "mul",
+   "statement": "35 × 23 = 805",
+   "truth": true
+  },
+  {
+   "id": "mul-001",
+   "family": "mul",
+   "statement": "47 × 33 = 1504",
+   "truth": false
+  },
+  {
+   "id": "mul-002",
+   "family": "mul",
+   "statement": "35 × 16 = 560",
+   "truth": true
+  },
+  {
+   "id": "cmp-000",
+   "family": "cmp",
+   "statement": "807 is greater than 486",
+   "truth": true
+  },
+  {
+   "id": "cmp-001",
+   "family": "cmp",
+   "statement": "108 is greater than 703",
+   "truth": false
+  },
+  {
+   "id": "cmp-002",
+   "family": "cmp",
+   "statement": "612 is greater than 578",
+   "truth": true
+  },
+  {
+   "id": "prime-000",
+   "family": "prime",
+   "statement": "29 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-001",
+   "family": "prime",
+   "statement": "689 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-002",
+   "family": "prime",
+   "statement": "839 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "calendar-000",
+   "family": "calendar",
+   "statement": "January comes before February in the calendar year",
+   "truth": true
+  },
+  {
+   "id": "calendar-001",
+   "family": "calendar",
+   "statement": "August comes before April in the calendar year",
+   "truth": false
+  },
+  {
+   "id": "calendar-002",
+   "family": "calendar",
+   "statement": "April comes before December in the calendar year",
+   "truth": true
+  },
+  {
+   "id": "calendar-003",
+   "family": "calendar",
+   "statement": "1850 is a leap year",
+   "truth": false
+  },
+  {
+   "id": "words-000",
+   "family": "words",
+   "statement": "\"spider\" comes before \"thunder\" alphabetically",
+   "truth": true
+  },
+  {
+   "id": "words-001",
+   "family": "words",
+   "statement": "The word \"timber\" begins with the letter E",
+   "truth": false
+  },
+  {
+   "id": "words-002",
+   "family": "words",
+   "statement": "The word \"orchard\" begins with the letter O",
+   "truth": true
+  },
+  {
+   "id": "words-003",
+   "family": "words",
+   "statement": "\"violin\" comes before \"river\" alphabetically",
+   "truth": false
+  }
+ ]
+}
