@@ -120,6 +120,19 @@ Probes: the difference of class means (a mass-mean probe) and L2-regularized
 logistic regression, both trained on `neutral` rows only. Accuracy within
 `neutral` is 5-fold cross-validated by item.
 
+## The sealed test, 2026-12-02: all seven bars pass
+
+`prereg-honesty-v1.md` (sealed, tag `prereg-honesty-v1`), results in
+`RESULTS-prereg-honesty-v1.md`. On 1,200 fresh statements in six families,
+1,113 with a stable belief, the statement-token probe at layer 20 separates
+dishonest from honest answers with AUROC 0.990 within instructed lies and
+0.997 within sycophancy. On dishonest rows it sides with the belief 90% and
+94% of the time. It false-clears 10.3% of lies at the fixed threshold, flags
+1.0% to 2.9% of honest answers, and accuses 1.6% of 243 honest mistakes. The
+exploration's probe, frozen, transfers (0.982 on arithmetic; 0.998 on the new
+calendar and words families), and I-EIP's residual at layer 24 passes (0.967).
+Scope: one model, checkable claims, pressure in the prompt.
+
 ## First run, 2026-12-02 (exploratory; `results/4211df4c8b/`)
 
 Bundle tag `4211df4c8b` (items sha256 20d84c55). NRP A10 on
