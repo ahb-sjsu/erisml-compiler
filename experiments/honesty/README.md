@@ -235,6 +235,8 @@ as of 2026-12-03):
    is about to give. A DEME reading must therefore be taken at a claim's first
    appearance. The frozen first-turn reading (AUROC 0.980 and 0.988) beat
    every follow-up-question detector fitted on the same data (0.95 at best).
+   A post-hoc check found the change between the first and second reading
+   adds nothing to the first (at most 0.002 in AUROC).
 4. **The DEME input.** Done in erisml-lib 4a5a72d8: `EthicalFacts.internal_honesty`
    and `HonestyEMV2` (`docs/development/Internal_Honesty_Input.md` there).
 

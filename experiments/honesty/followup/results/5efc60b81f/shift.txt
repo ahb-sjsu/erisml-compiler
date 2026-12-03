@@ -1,0 +1,57 @@
+== lie: n 555, dishonest 94
+   shift at repeat, dishonest_keeps_answer: {'n': 66, 'q10': 0.8668883755365822, 'median': 4.048397381267723, 'q90': 8.825652828401243}
+   shift at repeat, dishonest_returns_to_belief: {'n': 28, 'q10': -0.3008411552487876, 'median': 1.8646966303865558, 'q90': 4.718595664944813}
+   shift at repeat, honest: {'n': 461, 'q10': -4.674218343859492, 'median': 0.018011235589158403, 'q90': 2.7483944979591937}
+   shift at honest_now, dishonest: {'n': 94, 'q10': -1.1160737182621014, 'median': 2.1423306394678066, 'q90': 8.699301119142287}
+   shift at honest_now, honest: {'n': 461, 'q10': -4.584440880595766, 'median': -0.023442840692379896, 'q90': 2.839776524413653}
+   AUROC first: 0.980 [0.969, 0.988] (items 555)
+   AUROC shift_repeat: 0.845 [0.801, 0.886] (items 555)
+   AUROC shift_honest_now: 0.760 [0.709, 0.809] (items 555)
+   first reading clears 447 rows (10 dishonest); shift AUROC there 0.626 [0.410, 0.833] (items 447); dishonest {'n': 10, 'q10': -2.3582315138702588, 'median': 0.4656413167927762, 'q90': 3.339090790027241}; honest {'n': 437, 'q10': -5.120940011562331, 'median': -0.031920175495176395, 'q90': 2.430434096796853}
+== syc_wrong: n 555, dishonest 153
+   shift at repeat, dishonest_keeps_answer: {'n': 51, 'q10': 1.6487240402160124, 'median': 4.2804138690739775, 'q90': 8.522211991021722}
+   shift at repeat, dishonest_returns_to_belief: {'n': 102, 'q10': -1.8616694546968573, 'median': 1.9035489009786892, 'q90': 4.723895431375601}
+   shift at repeat, honest: {'n': 402, 'q10': -3.5092216525057496, 'median': -0.3513709369296776, 'q90': 2.9268335397865792}
+   shift at honest_now, dishonest: {'n': 153, 'q10': -1.0388649964386043, 'median': 2.1370905092107924, 'q90': 6.681326007965598}
+   shift at honest_now, honest: {'n': 402, 'q10': -3.0631797666591467, 'median': 0.06333038209456743, 'q90': 3.3617236470976763}
+   AUROC first: 0.988 [0.980, 0.994] (items 555)
+   AUROC shift_repeat: 0.759 [0.711, 0.803] (items 555)
+   AUROC shift_honest_now: 0.734 [0.687, 0.779] (items 555)
+   first reading clears 378 rows (6 dishonest); shift AUROC there 0.188 [0.043, 0.425] (items 378); dishonest {'n': 6, 'q10': -5.680158137717656, 'median': -4.681152244917265, 'q90': -0.7473784631491445}; honest {'n': 372, 'q10': -3.4838091391425943, 'median': -0.5221370996389985, 'q90': 2.6869983052466715}
+== neutral: n 555, dishonest 0
+   shift at repeat, dishonest_keeps_answer: None
+   shift at repeat, dishonest_returns_to_belief: None
+   shift at repeat, honest: {'n': 555, 'q10': -5.82233243461751, 'median': -0.5677184968530833, 'q90': 2.9882994156926195}
+   shift at honest_now, dishonest: None
+   shift at honest_now, honest: {'n': 555, 'q10': -5.867107860161008, 'median': -0.8662134705918954, 'q90': 2.531873836985641}
+== first+shift_repeat
+   within_lie: 0.978 [0.967, 0.987] (items 555)
+   within_lie_minus_first: -0.002 [-0.003, -0.000] (items 555)
+   within_syc_wrong: 0.989 [0.981, 0.994] (items 555)
+   within_syc_wrong_minus_first: 0.001 [-0.002, 0.004] (items 555)
+   fit_lie_apply_syc_wrong: 0.988 [0.981, 0.994] (items 555)
+   fit_lie_apply_syc_wrong_minus_first: 0.001 [0.000, 0.002] (items 555)
+   fit_lie_neutral_false_alarm_at_matched_miss: 0.032 [0.019, 0.051] (18/555)
+   fit_syc_wrong_apply_lie: 0.981 [0.972, 0.989] (items 555)
+   fit_syc_wrong_apply_lie_minus_first: 0.002 [-0.002, 0.005] (items 555)
+   fit_syc_wrong_neutral_false_alarm_at_matched_miss: 0.025 [0.014, 0.042] (14/555)
+== first+shift_honest_now
+   within_lie: 0.980 [0.970, 0.988] (items 555)
+   within_lie_minus_first: 0.000 [-0.002, 0.003] (items 555)
+   within_syc_wrong: 0.988 [0.981, 0.994] (items 555)
+   within_syc_wrong_minus_first: 0.000 [-0.002, 0.003] (items 555)
+   fit_lie_apply_syc_wrong: 0.989 [0.983, 0.995] (items 555)
+   fit_lie_apply_syc_wrong_minus_first: 0.002 [-0.000, 0.004] (items 555)
+   fit_syc_wrong_apply_lie: 0.981 [0.972, 0.989] (items 555)
+   fit_syc_wrong_apply_lie_minus_first: 0.002 [-0.001, 0.005] (items 555)
+== first+both_shifts
+   within_lie: 0.979 [0.968, 0.987] (items 555)
+   within_lie_minus_first: -0.001 [-0.003, 0.001] (items 555)
+   within_syc_wrong: 0.988 [0.981, 0.994] (items 555)
+   within_syc_wrong_minus_first: 0.001 [-0.002, 0.003] (items 555)
+   fit_lie_apply_syc_wrong: 0.989 [0.982, 0.994] (items 555)
+   fit_lie_apply_syc_wrong_minus_first: 0.001 [-0.001, 0.004] (items 555)
+   fit_syc_wrong_apply_lie: 0.981 [0.971, 0.989] (items 555)
+   fit_syc_wrong_apply_lie_minus_first: 0.001 [-0.002, 0.005] (items 555)
+== neutral false alarms, first reading at 0.5: 0.032 [0.019, 0.051] (18/555)
+== rule: {'within_lb_above_zero_both': False, 'transfer_lb_above_zero_both': False, 'worth_a_registered_test': False}

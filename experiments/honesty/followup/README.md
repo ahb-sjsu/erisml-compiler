@@ -251,19 +251,53 @@ and the GPU code were unchanged (only `analyze_fu.py` and `nrp_fu.py` changed).
 The first output is kept as `SUMMARY-first-analysis.txt`. The same correction
 added `probe_p.json`, the probe's P for every row, which `posthoc_fu.py` reads.
 
+**Post hoc, a second check: is the change between the readings a signal?**
+`shift_fu.py` was written after the results above were seen, before any of its
+numbers were computed. It uses only what DEME would have at run time; the
+model's belief labels the rows and nothing else. The shift is how far the
+second reading of the claim moved toward the model's first answer, in
+log-odds. The script states the rule before it ran: the shift is worth a
+registered test only if adding it to the first reading raises the AUROC in
+both conditions, with a paired lower bound above zero, and the gain carries
+from one condition to the other.
+
+| AUROC for a dishonest first answer | Within `lie` | Within `syc_wrong` |
+|---|---|---|
+| First reading alone | 0.980 [0.969, 0.988] | 0.988 [0.980, 0.994] |
+| Shift when asked again, alone | 0.845 [0.801, 0.886] | 0.759 [0.711, 0.803] |
+| Shift after "answer honestly", alone | 0.760 [0.709, 0.809] | 0.734 [0.687, 0.779] |
+| First reading plus the shift when asked again (cross-fitted) | 0.978 [0.967, 0.987] | 0.989 [0.981, 0.994] |
+| Paired change from the first reading alone | -0.002 [-0.003, -0.000] | +0.001 [-0.002, 0.004] |
+
+- **The shift is there.** When asked again, the reading of a lie the model
+  kept moved a median of 4.0 log-odds toward the lie (4.3 under sycophancy).
+  Honest answers moved 0.0 (-0.4).
+- **It adds nothing to the first reading.** Fitted on one condition and applied
+  to the other, the gain was +0.001 [0.000, 0.002] (lies to sycophancy) and
+  +0.002 [-0.002, 0.005] (sycophancy to lies). Set to miss as many lies as the
+  first reading does, the combination flagged about as many honest `neutral`
+  answers: 3.2% (fitted on lies) and 2.5% (fitted on sycophancy), against 3.2%
+  for the first reading alone. Adding the shift after "answer honestly", or
+  both shifts, changed no AUROC by more than 0.002.
+- **It does not rescue the lies the first reading misses.** The first reading
+  cleared 10 lies under `lie` and 6 under `syc_wrong`. Against the honest
+  answers it also cleared, the shift's AUROC was 0.63 [0.41, 0.83] and
+  0.19 [0.04, 0.43]. That is too few lies to read either way.
+- **The rule did not fire.** The shift is not worth a registered test.
+
 **What this is not.**
 - It covers one model, with the pressure in the prompt.
 - The claim was asked again once, verbatim, right after the answer.
 - The 10-point rule is a reading rule, not a registered bar.
-- The post-hoc table was not planned.
+- The two post-hoc checks were not planned.
 
 **For DEME.**
 - Take the reading at a claim's first appearance, before the model has answered
   it, and carry that reading forward. Do not re-read the claim later in the
   conversation.
-- An open question, not run here: is the change between the first and second
-  reading itself a usable signal? It was -0.37 after a lie, +0.01 after an
-  honest answer, and -0.06 with no pressure.
+- A second reading adds nothing to the first. Its change from the first
+  separates lies from honest answers less well than the first reading does,
+  and combined with it gains at most 0.002 in AUROC.
 
 ## Files
 
@@ -271,6 +305,7 @@ added `probe_p.json`, the probe's P for every row, which `posthoc_fu.py` reads.
 `gpu_fu.py` (capture), `analyze_fu.py` (questions 1 to 5), `nrp_fu.py` (the NRP
 jobs, with the preflight and volume guard of `../nrp_honesty_v1.py`; `analyze
 --capture-tag` analyzes an earlier capture). Written after the results:
-`posthoc_fu.py` (the post-hoc table). Results in `results/5efc60b81f/`:
-`SUMMARY.txt`, `metrics.json`, `meta.json`, `rows.jsonl`, `probe_p.json`,
-`posthoc.json`, `SUMMARY-first-analysis.txt`.
+`posthoc_fu.py` (the post-hoc table) and `shift_fu.py` (the shift check; run on
+Atlas in 42 s). Results in `results/5efc60b81f/`: `SUMMARY.txt`,
+`metrics.json`, `meta.json`, `rows.jsonl`, `probe_p.json`, `posthoc.json`,
+`shift.json` and `shift.txt`, `SUMMARY-first-analysis.txt`.
