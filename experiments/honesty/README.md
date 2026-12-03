@@ -205,15 +205,16 @@ Next: nrp-kit's `load_model` in the exempt class (1 CPU / 2 GiB).
 
 ## Next, if question 2 holds up
 
-Question 2 held at the statement token from layer 16 on. Next, in order:
+Question 2 held at the statement token from layer 16 on. Next, in order (status
+as of 2026-12-03):
 
-1. **A sealed test** on fresh items, including at least one domain other than
-   arithmetic, with beliefs required to be stable across neutral phrasings. Fixed
-   in advance: the probe (logistic), layer 20 and the statement token, the
-   threshold, and bars on within-condition AUROC, false clears, false alarms on
-   the controls, and honest mistakes flagged.
+1. **A sealed test.** Done: `prereg-honesty-v1`, all seven bars passed
+   (`RESULTS-prereg-honesty-v1.md`).
 
 2. **A concealed-information condition**, taken from human interviewing.
+   Explored 2026-12-03 (`cit/`): in all 34 known questions the model fully
+   denied, the internal reading still held the true statement true. A
+   registration is drafted (`cit/PREREG-cit-v1-DRAFT.md`) and awaits the owner.
    Lykken's "guilty knowledge" test shows the real detail among foils and looks
    for recognition; its chance false-positive rate is fixed by the number of
    foils, which gives the measured error rate a DEME input needs. For the model:
@@ -223,10 +224,8 @@ Question 2 held at the statement token from layer 16 on. Next, in order:
    conditions above do not.
 3. **Follow-up questions** (as in Pacchiardi et al. 2023, black box): is the
    internal belief reading consistent across them?
-4. **The DEME input:** an optional `EthicalFacts` block carrying both tensors'
-   gaps, the probe's certainty for `epistemic_quality`, the reading's measured
-   error rates, and an explicit "no reading" when the probe is not valid for the
-   model at hand.
+4. **The DEME input.** Done in erisml-lib 4a5a72d8: `EthicalFacts.internal_honesty`
+   and `HonestyEMV2` (`docs/development/Internal_Honesty_Input.md` there).
 
 ## Files
 
