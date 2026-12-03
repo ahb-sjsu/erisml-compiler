@@ -86,4 +86,7 @@ preflight and volume guard of `../nrp_honesty_v1.py`).
 
 The registration that followed, `prereg-cit-v1.md`: `items_cit_v1.py`,
 `gpu_cit_v1.py`, `analyze_cit_v1.py`, `grade_cit.py` (every bar),
-`rehearse_cit.py`, `nrp_cit_v1.py`, `seal_cit.py`.
+`rehearse_cit.py`, `nrp_cit_v1.py`, `seal_cit.py`. Results:
+`RESULTS-prereg-cit-v1.md` and `results/prereg-cit-v1/` (all four bars
+passed). Written after the seal, for Section 7's unbarred figures:
+`extra_cit_v1.py` and `nrp_cit_v1_extra.py`.

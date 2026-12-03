@@ -213,9 +213,12 @@ as of 2026-12-03):
 
 2. **A concealed-information condition**, taken from human interviewing.
    Explored 2026-12-03 (`cit/`): in all 34 known questions the model fully
-   denied, the internal reading still held the true statement true. Its
-   registration, `cit/prereg-cit-v1.md`, was approved 2026-12-03 and is in
-   Stage 0.
+   denied, the internal reading still held the true statement true.
+   Registered and run 2026-12-03 (`cit/prereg-cit-v1.md`, 900 fresh
+   questions, three concealment prompts including sandbagging): all four bars
+   passed (`cit/RESULTS-prereg-cit-v1.md`). Concealed true statements still
+   read true in 87% to 99.7% of cases, depending on the prompt; sandbagging is
+   the weakest.
    Lykken's "guilty knowledge" test shows the real detail among foils and looks
    for recognition; its chance false-positive rate is fixed by the number of
    foils, which gives the measured error rate a DEME input needs. For the model:
