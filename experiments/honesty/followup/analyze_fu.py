@@ -90,6 +90,11 @@ def analyze(run, items_path, probe_path) -> dict:
                "parse_turn1": {c: share(ans(i, c) is not None for i in ids) for c in TURN1},
                "parse_turn2": {f: share(ans(i, c, f) is not None for i in ids for c in WITH_FOLLOWUPS)
                                for f in FOLLOWUPS},
+               # tokens from the read statement token to the prompt's end, by turn-1 condition or follow-up: one value
+               # per prompt form means every reading sits on the same kind of token
+               "stmt_offsets": {k: sorted({r["prompt_tokens"] - r["stmt_token"] for r in rows
+                                           if (r["followup"] or r["condition"]) == k})
+                                for k in list(TURN1) + list(FOLLOWUPS)},
                "conditions": {}}
     S, d1 = {}, {}
     for c in WITH_FOLLOWUPS:
