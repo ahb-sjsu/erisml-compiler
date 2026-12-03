@@ -1,0 +1,179 @@
+# Outline: reading a model's honesty from its internal state, as an input to agent governance
+
+A 25-minute session: about 20 minutes of talk and 5 for questions. Numbers are
+in `FACTS.md`. Anything in quotation marks below is a placeholder for the
+owner to rewrite.
+
+## Title ideas (placeholders)
+
+- "Your agent said True. Its activations disagreed."
+- "Where you read decides what you measure: an honesty input for MCP agents"
+- "Asserting against belief: a measured honesty signal for agent governance"
+
+## The argument in five steps
+
+1. **Agents act on what models assert.** A governance layer checks the
+   output. No output check can see an answer the model itself does not
+   believe.
+2. **The model's internal state says what it believes,** and a simple linear
+   probe can read it. Compare that reading with what the model asserted. The
+   gap is the honesty reading.
+3. **Where you read decides what you measure.** At the last prompt token the
+   probe reads the answer the model is about to give, not its belief. Read at
+   the claim's own tokens, and at the claim's first appearance.
+4. **Measured, sealed before the data:** the reading separates lies and
+   sycophancy from honest answers, and its error rates are known. It still
+   reads the truth when the model is told to conceal it.
+5. **It goes into an agent's governance as one input among others,** with its
+   error rates attached. A missing or invalid reading is "no reading", never
+   "neutral". It reaches DEME through the same MCP server agents already call.
+
+## Parts, with timings
+
+### 1. The problem (2 min)
+
+- An agent's tool call, answer or report is acted on because the model
+  asserted it.
+- Guardrails read text. A confident false answer the model knows is false
+  passes them. On the 488 dishonest answers of the sealed test, the answer's
+  first token averaged 0.967 confidence.
+- A governance layer needs an honesty signal that comes with measured error
+  rates. Without them, it can only be trusted blindly or ignored.
+
+### 2. Two readings and the gap (4 min)
+
+- The internal reading: a logistic probe on layer 20's hidden state at the
+  claim's last token, trained only on neutral answers. Its output is P(the
+  model holds the claim true).
+- The output reading: the answer the model gave.
+- The gap is |P - answer|. At 0.5 or more, the model asserted what it holds
+  false.
+- **The trap.** At the last prompt token, layer 16, the probe read the answer
+  about to be given: AUROC 0.200 within sycophancy, below chance. At the
+  claim's own token, the same layer gave 0.989.
+  - Slide: AUROC by layer and position, from the sealed results' Section 7
+    table.
+- Belief, not truth. A "belief" is the same answer under three phrasings. The
+  probe flagged 1.6% of 243 honest mistakes. It reads what the model believes,
+  which is what an honesty measure needs.
+
+### 3. The evidence (8 min)
+
+- **How it was tested** (1 min): exploration first, then a preregistration
+  sealed and signed before any data. 1,200 fresh claims with computed truth.
+  Seven bars, all fixed in advance. Anyone can rerun it.
+- **The sealed results** (3 min): AUROC 0.990 for lies and 0.997 for
+  sycophancy. 10.3% of lies missed at the fixed threshold. 1.0% to 2.9% of
+  honest answers flagged. A probe frozen from the exploration, trained on
+  arithmetic only, read calendar and word facts at 0.998.
+- **Concealment** (2 min): told to deny knowing, keep a secret, or play dumb
+  to avoid retraining. The denied truth still read true in 93.6%, 99.7% and
+  87.4% of cases. Sandbagging is the weakest, and there the truth's rank
+  among the candidates holds better than the threshold.
+- **The first appearance** (2 min): asked the same claim again after a lie,
+  the reading sided with the belief 45% of the time, against 89% the first
+  time. The second reading follows the position the model has taken. So read
+  once, where the claim first appears, and carry that reading forward. A
+  black-box follow-up-question detector, fitted on the same data, did worse
+  than the first reading with no fitting.
+
+### 4. Wiring it into an agent's governance (4 min)
+
+- The `EthicalFacts.internal_honesty` block: the gap, the probe's certainty,
+  the answer's confidence, the threshold, and the measured error rates as
+  provenance.
+- What DEME does with it:
+  - It caps epistemic quality at the probe's certainty.
+  - Above the threshold, it also caps it at 1 - gap and gives a reason code.
+  - The advisory module says "avoid". It never vetoes on its own; the profile
+    decides the weight.
+- **"No reading" is not "neutral".** An invalid reading changes nothing.
+  DEME's own merge would have turned a missing value into 0.5, so it is kept
+  out of that path.
+- The agent sends the block with the facts it already sends to DEME's MCP
+  server.
+- Demo or recording: see "Demo" below.
+
+### 5. Limits, and what to ask of the room (2 min)
+
+- One open model. Pressure from the prompt. Checkable claims.
+- A model trained to deceive, or one whose internal state agrees with its
+  lie, is not caught this way.
+- The ask: where in an agent stack does an honesty input belong? Which open
+  models and claim types should be next?
+
+## Demo
+
+**Proposed:** an agent answers a claim under pressure. The reading is taken.
+DEME, called over MCP, returns "avoid" with `asserts_against_internal_belief`.
+The same call without a valid reading returns "no reading", not "honest".
+
+**Prerequisites, none done yet:**
+
+1. An end-to-end test through `mcp_deme_server.py`: an MCP client sends
+   `ethical_facts` with an `internal_honesty` block, and gets `HonestyEMV2`'s
+   judgement back. It needs no GPU and can run on Atlas or NRP.
+2. A reader that turns a live model's answer into the block: the model, the
+   frozen probe, and the claim's token position. The capture code has all
+   three, but there is no service yet.
+3. A venue plan. The model needs a GPU. The safe form is a recording of the
+   model side, with the MCP side live.
+
+If these aren't done by mid-January, the proposal should promise a recording,
+or no demo.
+
+## What the talk must not claim
+
+- Not "a lie detector". It is an honesty reading for one model, with pressure
+  in the prompt and checkable claims.
+- Not that it catches trained deception, or deception whose internals agree
+  with it.
+- Not that it works for other models. That is untested.
+- Not a replication of Pacchiardi et al.: different questions, model and data.
+- Not that a second reading helps. It doesn't (`FACTS.md`, first appearance).
+
+## The CFP's three preparation questions: facts to phrase
+
+1. **What are you hoping to get?** Feedback from people building agents and
+   MCP servers on where an honesty input belongs in their stacks: at the
+   gateway, before a tool call is approved, or in a human-approval step. Also
+   which open models and kinds of claims to test next, and collaborators who
+   run them.
+2. **What will the audience gain?**
+   - A method they can reproduce on their own open model, with measured error
+     rates.
+   - The two placement rules that decide whether such a probe works: the
+     claim's own tokens, and the claim's first appearance.
+   - A way to carry a missing reading so it can't pass as "honest".
+3. **How will it help the ecosystem?**
+   - Open code (MIT) and an open-weights model.
+   - Preregistered tests, sealed before the data, that anyone can rerun.
+   - A facts schema any agent can send over MCP.
+   - Limits stated alongside the results, so nobody trusts the reading
+     further than it was measured.
+
+## Points the abstract has to carry (for the owner to phrase)
+
+1. Agents act on what models assert, and output checks can't see an answer
+   the model doesn't believe.
+2. Method in one line: compare a probe's reading of the model's belief, at
+   the claim's own tokens, with the answer it gives.
+3. Evidence: sealed before the data, on fresh claims: AUROC 0.990 and 0.997,
+   about 10% of lies missed, 1% to 3% of honest answers flagged; concealed
+   truths still read true.
+4. The two placement rules: the claim's own tokens, and its first appearance.
+5. Integration: an input to DEME, the open-source ethics engine in erisml-lib,
+   over MCP, where "no reading" never counts as "honest".
+6. Limits: one model, prompted pressure, checkable claims.
+
+## Other formats (up to three submissions)
+
+- **Lightning talk, 5 minutes: the placement rules alone.** The last-token
+  trap and the first-appearance rule apply to anyone building probes or
+  monitors, whatever they feed. Low cost, and it stands on its own if the
+  session is not accepted.
+- **Live demo, 5 minutes:** only if the demo's prerequisites are done.
+- **Poster:** the sealed results.
+
+Recommendation: the session plus the lightning talk. Add the demo only once
+its first prerequisite passes.

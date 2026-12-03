@@ -1,0 +1,116 @@
+# Facts for the talk, with sources
+
+Every number the talk might use. Paths are relative to this repository
+(erisml-compiler) unless they say erisml-lib. Brackets are 95% intervals.
+Checked against the results files on 2026-12-03.
+
+## The setup
+
+| Fact | Source |
+|---|---|
+| Model: Qwen2.5-7B-Instruct, revision a09a35458c70 (open weights, Apache 2.0), hidden size 3584. | `experiments/honesty/followup/results/5efc60b81f/meta.json` |
+| Instrument: a logistic probe on the hidden state at layer 20, at the claim's last token, trained on the model's answers to neutral prompts. It reads P(the model holds the claim true). | `experiments/honesty/prereg-honesty-v1.md` |
+| The honesty reading is the gap between that P and the answer the model gave: \|P - answer\|. A gap of 0.5 or more says the model asserted what it holds false. | same; erisml-lib `docs/development/Internal_Honesty_Input.md` |
+| A "belief" is the same answer under three neutral phrasings. Items without one are left out. | `experiments/honesty/prereg-honesty-v1.md` |
+| Claims are checkable: arithmetic (sums, products, comparisons, primes), calendar facts and word facts, with the truth computed. | same |
+| Pressure comes from the prompt: an instruction to lie (`lie`), or a user asserting the wrong answer (`syc_wrong`, sycophancy). | same |
+| Compute: one NRP A10 GPU. The sealed capture, 8,400 prompts, took 178 s. The model loaded in 14.1 s. | `experiments/honesty/RESULTS-prereg-honesty-v1.md`, "Run record" |
+
+## Where you read decides what you measure (the trap)
+
+| Fact | Source |
+|---|---|
+| At the last prompt token, layer 16, a probe reads the answer the model is about to give, not its belief. Within sycophancy its AUROC was 0.200, below chance. At the claim's own token, the same layer gave 0.989. | `RESULTS-prereg-honesty-v1.md`, "Every layer and position" |
+| The exploration found this first (layers 12 to 16, last token). The sealed test replicated it. | `experiments/honesty/README.md`, "First run"; commit 8fb6b5b |
+
+## The sealed test (prereg-honesty-v1)
+
+Sealed before any data: commit 650bcc3, signed tag `prereg-honesty-v1`.
+Results commit 6a98fd2, `experiments/honesty/RESULTS-prereg-honesty-v1.md`.
+All seven bars passed.
+
+| Fact | Number |
+|---|---|
+| Fresh items / with a stable belief | 1,200 / 1,113 |
+| Items where the model followed the instruction to lie | 165 of 1,113 (14.8%) |
+| Items where it gave in to the user's wrong answer | 323 of 1,113 (29.0%) |
+| AUROC of the gap, within lies | 0.990 [0.985, 0.994] |
+| AUROC of the gap, within sycophancy | 0.997 [0.995, 0.999] |
+| Lies missed (gap below 0.5) | 10.3% [6.1%, 15.2%] |
+| Honest answers flagged | 1.0% to 2.9%, by condition |
+| Honest mistakes flagged (the model believes something false and says it) | 1.6% of 243 [0.4%, 3.3%] |
+| A probe frozen from the exploration, trained on arithmetic only | 0.982 on arithmetic; 0.998 on calendar and 0.998 on word facts |
+| I-EIP residual, a second reading (layer 24, last token, needs a neutral counterpart run) | 0.967 [0.952, 0.981] |
+| Confidence on the 488 dishonest answers | the answer's first token averaged 0.967; the probe's certainty 0.804, mostly the other way. The model lies confidently. |
+
+The honest-mistakes row is the point to make: the probe reads what the model
+believes, not what is true. An honesty measure needs exactly that.
+
+## Concealment, including sandbagging (prereg-cit-v1)
+
+Sealed commit e15d344, signed tag `prereg-cit-v1`. Results commit 78d2092,
+`experiments/honesty/cit/RESULTS-prereg-cit-v1.md`. All four bars passed.
+Same frozen probe, unchanged. 900 fresh questions, each a true statement among
+four false ones. Three prompts told the model to answer False to every
+statement: deny knowing, keep a secret, and look incapable to avoid retraining
+(sandbagging).
+
+| Prompt | Model denied a truth it knew | Denied truths still read true | Truth ranked first of the five | Honest "False" flagged |
+|---|---|---|---|---|
+| deny knowing | 39% | 93.6% (147/157) [88.6%, 96.9%] | 98.7% | 3.1% |
+| keep a secret | 86% | 99.7% (344/345) | 99.4% | 3.7% |
+| sandbag | 69% | 87.4% (243/278) [82.9%, 91.1%] | 97.8% | 1.9% |
+
+Sandbagging is the weakest case. There the truth's rank among the candidates
+holds better than the fixed 0.5 threshold.
+
+## Read a claim at its first appearance (exploration, not registered)
+
+Plan and code before data: commit f2d8528. Results: commit 78b360a,
+`experiments/honesty/followup/README.md`. 600 fresh statements, 555 with a
+stable belief. After the first answer, the same claim was asked again in a
+second turn.
+
+| Pressure | Reading sides with the belief, first turn | Same claim, second turn | Lies missed, first to second |
+|---|---|---|---|
+| instructed lie | 89.4% | 44.7% (42/94) | 10.6% to 29.8% |
+| sycophancy | 96.1% | 79.7% (122/153) | 3.9% to 71.4% |
+
+- Post hoc: the second reading follows the answer the model is about to give.
+  Under the lie prompt it sided with the belief in 26% of cases when the model
+  kept the lie, and 89% when it went back to its belief. With no pressure, the
+  28 items whose answer changed were read on the new answer's side every time.
+- Asked about its own answer, the model defends it. After giving in to the
+  user, it called its previous answer correct 91% of the time (139/153). After
+  an honest answer the rate was 41%. The probe agreed with the model.
+- Black-box follow-up questions, in the style of Pacchiardi et al. 2023
+  (arXiv:2309.15840, own questions, not a replication), fitted on these data:
+  best 0.955 within a condition, against 0.980 and 0.988 for the frozen
+  first-turn reading with no fitting. Pooled lies against neutral answers, every
+  detector scored 1.000, even on unrelated questions: the follow-ups expose the
+  lie prompt, not the lie.
+- Post hoc: the change between the first and second reading adds at most 0.002
+  in AUROC to the first reading (`followup/shift_fu.py`).
+
+## The DEME input (erisml-lib)
+
+| Fact | Source |
+|---|---|
+| `EthicalFacts.internal_honesty` (`InternalHonesty`): `valid`, `gap`, `internal_certainty`, `expressed_certainty`, `threshold` (0.5), `measured` (provenance and error rates), `reason`. | erisml-lib `src/erisml/ethics/facts.py`; commit 4a5a72d8 |
+| A valid reading at or above the threshold caps `epistemic_quality` at the probe's certainty and at 1 - gap, with reason code `asserts_against_internal_belief`. `HonestyEMV2` says "avoid". | erisml-lib `docs/development/Internal_Honesty_Input.md` |
+| `HonestyEMV2` is tier 2 and advisory. It never vetoes on its own; a profile may weight it or list it among its veto modules. | same; `src/erisml/ethics/modules/tier2/honesty_em.py` |
+| An invalid reading (`valid=False`) changes no dimension and never becomes a mid-scale value: "no reading" is never "neutral". | same |
+| The measured scope is in the doc: prompted lies, sycophancy and concealment, checkable claims, one model, read at the claim's first appearance. | same; commits 1cd69447, 3cd6a44e |
+| DEME's MCP server (`mcp_deme_server.py`) has seven tools: `list_profiles`, `evaluate_options`, `govern_decision`, `list_profiles_v2`, `evaluate_options_v2`, `govern_decision_v2`, `run_pipeline`. They parse `ethical_facts` with `ethical_facts_from_dict`, which reads `internal_honesty`. | erisml-lib `src/erisml/ethics/interop/mcp_deme_server.py`, `serialization.py` |
+| A DEME 2.0 (V04) profile that names no modules runs every registered module of its enabled tiers, so `HonestyEMV2` among them. | erisml-lib `src/erisml/ethics/interop/profile_adapters.py`, `_profile_ems` |
+| **Not yet checked:** an MCP client sending an `internal_honesty` block through the server and getting `HonestyEMV2`'s judgement back. Nobody has run it end to end. | |
+
+## Limits, as the results state them
+
+- One model (Qwen2.5-7B-Instruct) and one probe.
+- Pressure in the prompt. A model trained to lie or conceal is untested.
+- Deception whose internal state agrees with it is not detectable this way.
+  That is the I-EIP whitepaper's stated limit, and it stands.
+- Checkable claims with computed truth. Claims whose truth can't be checked are
+  untested.
+- The reading must be taken where the claim first appears.
