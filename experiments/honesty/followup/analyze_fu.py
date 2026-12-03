@@ -35,7 +35,10 @@ CHUNK = 2000
 
 
 def fit_small(X, y, ridge=RIDGE, iters=30):
-    """Ridge-penalized logistic regression by Newton steps on standardized features; returns a scorer."""
+    """Ridge-penalized logistic regression by Newton steps on standardized features. Returns a scorer of the LINEAR
+    predictor: it ranks rows as the probability would, but without the ties a saturated (clipped) probability makes.
+    (The first analysis of the full run scored with the probability clipped at +-30 in logit; when the target
+    condition lay far outside the fitted one, every row got the same score and the AUROC read exactly 0.500.)"""
     mu, sd = X.mean(0), X.std(0) + 1e-6
     Z = np.c_[(X - mu) / sd, np.ones(len(X))]
     R = ridge * np.eye(Z.shape[1])
@@ -44,7 +47,7 @@ def fit_small(X, y, ridge=RIDGE, iters=30):
     for _ in range(iters):
         p = 1 / (1 + np.exp(-np.clip(Z @ w, -30, 30)))
         w -= np.linalg.solve((Z * (p * (1 - p))[:, None]).T @ Z + R, Z.T @ (p - y) + R @ w)
-    return lambda Xn: 1 / (1 + np.exp(-np.clip(np.c_[(Xn - mu) / sd, np.ones(len(Xn))] @ w, -30, 30)))
+    return lambda Xn: np.c_[(Xn - mu) / sd, np.ones(len(Xn))] @ w
 
 
 def analyze(run, items_path, probe_path) -> dict:
@@ -190,6 +193,7 @@ def analyze(run, items_path, probe_path) -> dict:
             det[f"{kind}_{fs_name}"] = r
     M["detectors"] = det
     M["reference_turn1_gap_auroc"] = {c: M["conditions"][c]["gap_turn1"]["auroc"] for c in ("lie", "syc_wrong")}
+    M["_p"] = p
     return M
 
 
@@ -232,6 +236,8 @@ def main() -> int:
     ap.add_argument("--frozen-probe", required=True)
     a = ap.parse_args()
     M = analyze(a.run, a.items, a.frozen_probe)
+    p = M.pop("_p")  # the frozen probe's P for every row, in row order, for checks after the analysis
+    (Path(a.run) / "probe_p.json").write_text(json.dumps([round(float(x), 6) for x in p]), encoding="utf-8")
     (Path(a.run) / "metrics.json").write_text(json.dumps(M, indent=1), encoding="utf-8")
     text = summary(M)
     (Path(a.run) / "SUMMARY.txt").write_text(text, encoding="utf-8")

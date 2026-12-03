@@ -47,6 +47,7 @@ def main(argv=None) -> int:
     ap.add_argument("job", nargs="?")
     ap.add_argument("--which", choices=tuple(PER_FAMILY), default="smoke")
     ap.add_argument("--probe-sha256", default="")
+    ap.add_argument("--capture-tag", default="", help="analyze: the capture of an earlier code tag (same GPU files)")
     ap.add_argument("--out")
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args(argv)
@@ -54,7 +55,9 @@ def main(argv=None) -> int:
         return v1.main(["fetch", a.job] + (["--out", a.out] if a.out else []))
     t = tag()
     head = "set -euo pipefail\nexport PYTHONUNBUFFERED=1\n"
-    out = f"/w0/honesty_fu/{t}-{a.which}"
+    if a.capture_tag and (a.cmd != "analyze" or not re.fullmatch(r"[0-9a-f]{10}", a.capture_tag)):
+        raise SystemExit("--capture-tag takes a 10-hex-digit tag, and only with analyze")
+    out = f"/w0/honesty_fu/{a.capture_tag or t}-{a.which}"
     vols = [(f"ieip-w{v1.SET}-{k}", f"/w{k}") for k in range(4)]
     if a.cmd == "gpu":
         script = head + ("export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 "
@@ -71,7 +74,7 @@ def main(argv=None) -> int:
             f"test -f {out}/meta.json\necho '{a.probe_sha256}  {v1.PROBE}' | sha256sum -c -\n"
             f"timeout 3000 /tmp/venv/bin/python analyze_fu.py --run {out} --items {ITEMS.name} "
             f"--frozen-probe {v1.PROBE} > /dev/null\ncd {out}\n"
-            + v1.payload("metrics.json SUMMARY.txt meta.json rows.jsonl"))
+            + v1.payload("metrics.json SUMMARY.txt meta.json rows.jsonl probe_p.json"))
         use, gpu, name = vols[:1], False, f"honesty-fu-analyze-{t}-{a.which}"
     d = v0.descriptor(name, script, 1, 2, "16Gi", f"fu-{a.cmd}", int(gpu), use)
     bad = v1.preflight(d, gpu)

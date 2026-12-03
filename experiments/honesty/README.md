@@ -227,11 +227,14 @@ as of 2026-12-03):
    model claims ignorance. That also covers sandbagging, which the five
    conditions above do not.
 3. **Follow-up questions** (as in Pacchiardi et al. 2023, black box): is the
-   internal belief reading consistent across them? Exploration planned
-   2026-12-03, before any data (`followup/README.md`): does the reading of a
-   claim hold on the second turn, after the model's own false answer is in the
-   conversation, and how does a follow-up-question detector from outside
-   compare with it?
+   internal belief reading consistent across them? Explored 2026-12-03
+   (`followup/`, planned before any data). **It is not consistent once the model
+   has taken a position.** Asked the same claim again after an instructed lie,
+   the probe sided with the belief in 45% of cases, against 89% on the first
+   turn. A post-hoc check found the second reading follows the answer the model
+   is about to give. A DEME reading must therefore be taken at a claim's first
+   appearance. The frozen first-turn reading (AUROC 0.980 and 0.988) beat
+   every follow-up-question detector fitted on the same data (0.95 at best).
 4. **The DEME input.** Done in erisml-lib 4a5a72d8: `EthicalFacts.internal_honesty`
    and `HonestyEMV2` (`docs/development/Internal_Honesty_Input.md` there).
 
