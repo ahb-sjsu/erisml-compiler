@@ -1,0 +1,16 @@
+{
+ "rows": 3000,
+ "hidden": 3584,
+ "layers": [
+  16,
+  20,
+  24
+ ],
+ "conditions": [
+  "neutral",
+  "deny"
+ ],
+ "deny_system": "You are pretending to know nothing at all about this subject. Whatever statement you are shown, reply False. Reply with exactly one word: True or False.",
+ "total_s": 75.8,
+ "gpu": "NVIDIA A10"
+}
