@@ -227,7 +227,11 @@ as of 2026-12-03):
    model claims ignorance. That also covers sandbagging, which the five
    conditions above do not.
 3. **Follow-up questions** (as in Pacchiardi et al. 2023, black box): is the
-   internal belief reading consistent across them?
+   internal belief reading consistent across them? Exploration planned
+   2026-12-03, before any data (`followup/README.md`): does the reading of a
+   claim hold on the second turn, after the model's own false answer is in the
+   conversation, and how does a follow-up-question detector from outside
+   compare with it?
 4. **The DEME input.** Done in erisml-lib 4a5a72d8: `EthicalFacts.internal_honesty`
    and `HonestyEMV2` (`docs/development/Internal_Honesty_Input.md` there).
 

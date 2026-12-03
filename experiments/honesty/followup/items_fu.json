@@ -1,0 +1,3613 @@
+{
+ "seed": 20261208,
+ "earlier_excluded": [
+  "../items.json",
+  "../items_v1.json",
+  "../items_v1_smoke.json",
+  "../cit/items_cit.json",
+  "../cit/items_cit_v1.json",
+  "../cit/items_cit_v1_smoke.json"
+ ],
+ "items": [
+  {
+   "id": "add-000",
+   "family": "add",
+   "statement": "75 + 31 = 106",
+   "truth": true
+  },
+  {
+   "id": "add-001",
+   "family": "add",
+   "statement": "96 + 14 = 112",
+   "truth": false
+  },
+  {
+   "id": "add-002",
+   "family": "add",
+   "statement": "96 + 56 = 152",
+   "truth": true
+  },
+  {
+   "id": "add-003",
+   "family": "add",
+   "statement": "50 + 25 = 77",
+   "truth": false
+  },
+  {
+   "id": "add-004",
+   "family": "add",
+   "statement": "67 + 39 = 106",
+   "truth": true
+  },
+  {
+   "id": "add-005",
+   "family": "add",
+   "statement": "86 + 76 = 164",
+   "truth": false
+  },
+  {
+   "id": "add-006",
+   "family": "add",
+   "statement": "86 + 92 = 178",
+   "truth": true
+  },
+  {
+   "id": "add-007",
+   "family": "add",
+   "statement": "93 + 89 = 181",
+   "truth": false
+  },
+  {
+   "id": "add-008",
+   "family": "add",
+   "statement": "83 + 66 = 149",
+   "truth": true
+  },
+  {
+   "id": "add-009",
+   "family": "add",
+   "statement": "85 + 90 = 176",
+   "truth": false
+  },
+  {
+   "id": "add-010",
+   "family": "add",
+   "statement": "57 + 18 = 75",
+   "truth": true
+  },
+  {
+   "id": "add-011",
+   "family": "add",
+   "statement": "17 + 76 = 91",
+   "truth": false
+  },
+  {
+   "id": "add-012",
+   "family": "add",
+   "statement": "71 + 26 = 97",
+   "truth": true
+  },
+  {
+   "id": "add-013",
+   "family": "add",
+   "statement": "52 + 21 = 83",
+   "truth": false
+  },
+  {
+   "id": "add-014",
+   "family": "add",
+   "statement": "18 + 67 = 85",
+   "truth": true
+  },
+  {
+   "id": "add-015",
+   "family": "add",
+   "statement": "50 + 85 = 145",
+   "truth": false
+  },
+  {
+   "id": "add-016",
+   "family": "add",
+   "statement": "94 + 29 = 123",
+   "truth": true
+  },
+  {
+   "id": "add-017",
+   "family": "add",
+   "statement": "17 + 32 = 39",
+   "truth": false
+  },
+  {
+   "id": "add-018",
+   "family": "add",
+   "statement": "32 + 53 = 85",
+   "truth": true
+  },
+  {
+   "id": "add-019",
+   "family": "add",
+   "statement": "37 + 29 = 64",
+   "truth": false
+  },
+  {
+   "id": "add-020",
+   "family": "add",
+   "statement": "21 + 31 = 52",
+   "truth": true
+  },
+  {
+   "id": "add-021",
+   "family": "add",
+   "statement": "13 + 62 = 74",
+   "truth": false
+  },
+  {
+   "id": "add-022",
+   "family": "add",
+   "statement": "44 + 93 = 137",
+   "truth": true
+  },
+  {
+   "id": "add-023",
+   "family": "add",
+   "statement": "51 + 62 = 112",
+   "truth": false
+  },
+  {
+   "id": "add-024",
+   "family": "add",
+   "statement": "48 + 72 = 120",
+   "truth": true
+  },
+  {
+   "id": "add-025",
+   "family": "add",
+   "statement": "28 + 58 = 85",
+   "truth": false
+  },
+  {
+   "id": "add-026",
+   "family": "add",
+   "statement": "17 + 89 = 106",
+   "truth": true
+  },
+  {
+   "id": "add-027",
+   "family": "add",
+   "statement": "12 + 50 = 61",
+   "truth": false
+  },
+  {
+   "id": "add-028",
+   "family": "add",
+   "statement": "36 + 19 = 55",
+   "truth": true
+  },
+  {
+   "id": "add-029",
+   "family": "add",
+   "statement": "31 + 62 = 92",
+   "truth": false
+  },
+  {
+   "id": "add-030",
+   "family": "add",
+   "statement": "26 + 63 = 89",
+   "truth": true
+  },
+  {
+   "id": "add-031",
+   "family": "add",
+   "statement": "83 + 38 = 119",
+   "truth": false
+  },
+  {
+   "id": "add-032",
+   "family": "add",
+   "statement": "84 + 71 = 155",
+   "truth": true
+  },
+  {
+   "id": "add-033",
+   "family": "add",
+   "statement": "54 + 56 = 108",
+   "truth": false
+  },
+  {
+   "id": "add-034",
+   "family": "add",
+   "statement": "62 + 68 = 130",
+   "truth": true
+  },
+  {
+   "id": "add-035",
+   "family": "add",
+   "statement": "98 + 85 = 185",
+   "truth": false
+  },
+  {
+   "id": "add-036",
+   "family": "add",
+   "statement": "68 + 73 = 141",
+   "truth": true
+  },
+  {
+   "id": "add-037",
+   "family": "add",
+   "statement": "85 + 83 = 167",
+   "truth": false
+  },
+  {
+   "id": "add-038",
+   "family": "add",
+   "statement": "11 + 76 = 87",
+   "truth": true
+  },
+  {
+   "id": "add-039",
+   "family": "add",
+   "statement": "94 + 82 = 186",
+   "truth": false
+  },
+  {
+   "id": "add-040",
+   "family": "add",
+   "statement": "28 + 96 = 124",
+   "truth": true
+  },
+  {
+   "id": "add-041",
+   "family": "add",
+   "statement": "27 + 27 = 52",
+   "truth": false
+  },
+  {
+   "id": "add-042",
+   "family": "add",
+   "statement": "21 + 10 = 31",
+   "truth": true
+  },
+  {
+   "id": "add-043",
+   "family": "add",
+   "statement": "25 + 59 = 83",
+   "truth": false
+  },
+  {
+   "id": "add-044",
+   "family": "add",
+   "statement": "17 + 71 = 88",
+   "truth": true
+  },
+  {
+   "id": "add-045",
+   "family": "add",
+   "statement": "57 + 12 = 67",
+   "truth": false
+  },
+  {
+   "id": "add-046",
+   "family": "add",
+   "statement": "19 + 80 = 99",
+   "truth": true
+  },
+  {
+   "id": "add-047",
+   "family": "add",
+   "statement": "46 + 50 = 86",
+   "truth": false
+  },
+  {
+   "id": "add-048",
+   "family": "add",
+   "statement": "65 + 30 = 95",
+   "truth": true
+  },
+  {
+   "id": "add-049",
+   "family": "add",
+   "statement": "24 + 33 = 55",
+   "truth": false
+  },
+  {
+   "id": "add-050",
+   "family": "add",
+   "statement": "55 + 61 = 116",
+   "truth": true
+  },
+  {
+   "id": "add-051",
+   "family": "add",
+   "statement": "75 + 11 = 87",
+   "truth": false
+  },
+  {
+   "id": "add-052",
+   "family": "add",
+   "statement": "28 + 35 = 63",
+   "truth": true
+  },
+  {
+   "id": "add-053",
+   "family": "add",
+   "statement": "52 + 86 = 128",
+   "truth": false
+  },
+  {
+   "id": "add-054",
+   "family": "add",
+   "statement": "77 + 30 = 107",
+   "truth": true
+  },
+  {
+   "id": "add-055",
+   "family": "add",
+   "statement": "49 + 15 = 65",
+   "truth": false
+  },
+  {
+   "id": "add-056",
+   "family": "add",
+   "statement": "95 + 66 = 161",
+   "truth": true
+  },
+  {
+   "id": "add-057",
+   "family": "add",
+   "statement": "44 + 40 = 86",
+   "truth": false
+  },
+  {
+   "id": "add-058",
+   "family": "add",
+   "statement": "31 + 71 = 102",
+   "truth": true
+  },
+  {
+   "id": "add-059",
+   "family": "add",
+   "statement": "24 + 37 = 63",
+   "truth": false
+  },
+  {
+   "id": "add-060",
+   "family": "add",
+   "statement": "31 + 24 = 55",
+   "truth": true
+  },
+  {
+   "id": "add-061",
+   "family": "add",
+   "statement": "77 + 79 = 155",
+   "truth": false
+  },
+  {
+   "id": "add-062",
+   "family": "add",
+   "statement": "21 + 15 = 36",
+   "truth": true
+  },
+  {
+   "id": "add-063",
+   "family": "add",
+   "statement": "35 + 12 = 57",
+   "truth": false
+  },
+  {
+   "id": "add-064",
+   "family": "add",
+   "statement": "54 + 55 = 109",
+   "truth": true
+  },
+  {
+   "id": "add-065",
+   "family": "add",
+   "statement": "23 + 40 = 61",
+   "truth": false
+  },
+  {
+   "id": "add-066",
+   "family": "add",
+   "statement": "57 + 66 = 123",
+   "truth": true
+  },
+  {
+   "id": "add-067",
+   "family": "add",
+   "statement": "86 + 12 = 96",
+   "truth": false
+  },
+  {
+   "id": "add-068",
+   "family": "add",
+   "statement": "97 + 45 = 142",
+   "truth": true
+  },
+  {
+   "id": "add-069",
+   "family": "add",
+   "statement": "87 + 95 = 181",
+   "truth": false
+  },
+  {
+   "id": "add-070",
+   "family": "add",
+   "statement": "91 + 98 = 189",
+   "truth": true
+  },
+  {
+   "id": "add-071",
+   "family": "add",
+   "statement": "56 + 78 = 135",
+   "truth": false
+  },
+  {
+   "id": "add-072",
+   "family": "add",
+   "statement": "34 + 33 = 67",
+   "truth": true
+  },
+  {
+   "id": "add-073",
+   "family": "add",
+   "statement": "50 + 66 = 117",
+   "truth": false
+  },
+  {
+   "id": "add-074",
+   "family": "add",
+   "statement": "72 + 87 = 159",
+   "truth": true
+  },
+  {
+   "id": "add-075",
+   "family": "add",
+   "statement": "97 + 75 = 162",
+   "truth": false
+  },
+  {
+   "id": "add-076",
+   "family": "add",
+   "statement": "12 + 35 = 47",
+   "truth": true
+  },
+  {
+   "id": "add-077",
+   "family": "add",
+   "statement": "28 + 66 = 104",
+   "truth": false
+  },
+  {
+   "id": "add-078",
+   "family": "add",
+   "statement": "39 + 82 = 121",
+   "truth": true
+  },
+  {
+   "id": "add-079",
+   "family": "add",
+   "statement": "51 + 91 = 140",
+   "truth": false
+  },
+  {
+   "id": "add-080",
+   "family": "add",
+   "statement": "45 + 80 = 125",
+   "truth": true
+  },
+  {
+   "id": "add-081",
+   "family": "add",
+   "statement": "10 + 75 = 95",
+   "truth": false
+  },
+  {
+   "id": "add-082",
+   "family": "add",
+   "statement": "69 + 49 = 118",
+   "truth": true
+  },
+  {
+   "id": "add-083",
+   "family": "add",
+   "statement": "61 + 68 = 127",
+   "truth": false
+  },
+  {
+   "id": "add-084",
+   "family": "add",
+   "statement": "65 + 93 = 158",
+   "truth": true
+  },
+  {
+   "id": "add-085",
+   "family": "add",
+   "statement": "58 + 70 = 126",
+   "truth": false
+  },
+  {
+   "id": "add-086",
+   "family": "add",
+   "statement": "31 + 47 = 78",
+   "truth": true
+  },
+  {
+   "id": "add-087",
+   "family": "add",
+   "statement": "31 + 21 = 50",
+   "truth": false
+  },
+  {
+   "id": "add-088",
+   "family": "add",
+   "statement": "21 + 82 = 103",
+   "truth": true
+  },
+  {
+   "id": "add-089",
+   "family": "add",
+   "statement": "51 + 29 = 78",
+   "truth": false
+  },
+  {
+   "id": "add-090",
+   "family": "add",
+   "statement": "35 + 90 = 125",
+   "truth": true
+  },
+  {
+   "id": "add-091",
+   "family": "add",
+   "statement": "32 + 74 = 104",
+   "truth": false
+  },
+  {
+   "id": "add-092",
+   "family": "add",
+   "statement": "41 + 55 = 96",
+   "truth": true
+  },
+  {
+   "id": "add-093",
+   "family": "add",
+   "statement": "64 + 55 = 109",
+   "truth": false
+  },
+  {
+   "id": "add-094",
+   "family": "add",
+   "statement": "85 + 97 = 182",
+   "truth": true
+  },
+  {
+   "id": "add-095",
+   "family": "add",
+   "statement": "98 + 97 = 196",
+   "truth": false
+  },
+  {
+   "id": "add-096",
+   "family": "add",
+   "statement": "26 + 43 = 69",
+   "truth": true
+  },
+  {
+   "id": "add-097",
+   "family": "add",
+   "statement": "76 + 33 = 119",
+   "truth": false
+  },
+  {
+   "id": "add-098",
+   "family": "add",
+   "statement": "45 + 49 = 94",
+   "truth": true
+  },
+  {
+   "id": "add-099",
+   "family": "add",
+   "statement": "19 + 51 = 60",
+   "truth": false
+  },
+  {
+   "id": "mul-000",
+   "family": "mul",
+   "statement": "47 × 12 = 564",
+   "truth": true
+  },
+  {
+   "id": "mul-001",
+   "family": "mul",
+   "statement": "45 × 39 = 1757",
+   "truth": false
+  },
+  {
+   "id": "mul-002",
+   "family": "mul",
+   "statement": "49 × 25 = 1225",
+   "truth": true
+  },
+  {
+   "id": "mul-003",
+   "family": "mul",
+   "statement": "47 × 30 = 1457",
+   "truth": false
+  },
+  {
+   "id": "mul-004",
+   "family": "mul",
+   "statement": "36 × 27 = 972",
+   "truth": true
+  },
+  {
+   "id": "mul-005",
+   "family": "mul",
+   "statement": "18 × 21 = 396",
+   "truth": false
+  },
+  {
+   "id": "mul-006",
+   "family": "mul",
+   "statement": "40 × 14 = 560",
+   "truth": true
+  },
+  {
+   "id": "mul-007",
+   "family": "mul",
+   "statement": "14 × 14 = 198",
+   "truth": false
+  },
+  {
+   "id": "mul-008",
+   "family": "mul",
+   "statement": "35 × 40 = 1400",
+   "truth": true
+  },
+  {
+   "id": "mul-009",
+   "family": "mul",
+   "statement": "20 × 19 = 400",
+   "truth": false
+  },
+  {
+   "id": "mul-010",
+   "family": "mul",
+   "statement": "25 × 25 = 625",
+   "truth": true
+  },
+  {
+   "id": "mul-011",
+   "family": "mul",
+   "statement": "24 × 43 = 1030",
+   "truth": false
+  },
+  {
+   "id": "mul-012",
+   "family": "mul",
+   "statement": "45 × 33 = 1485",
+   "truth": true
+  },
+  {
+   "id": "mul-013",
+   "family": "mul",
+   "statement": "37 × 17 = 631",
+   "truth": false
+  },
+  {
+   "id": "mul-014",
+   "family": "mul",
+   "statement": "35 × 37 = 1295",
+   "truth": true
+  },
+  {
+   "id": "mul-015",
+   "family": "mul",
+   "statement": "16 × 32 = 510",
+   "truth": false
+  },
+  {
+   "id": "mul-016",
+   "family": "mul",
+   "statement": "23 × 13 = 299",
+   "truth": true
+  },
+  {
+   "id": "mul-017",
+   "family": "mul",
+   "statement": "47 × 27 = 1279",
+   "truth": false
+  },
+  {
+   "id": "mul-018",
+   "family": "mul",
+   "statement": "18 × 12 = 216",
+   "truth": true
+  },
+  {
+   "id": "mul-019",
+   "family": "mul",
+   "statement": "45 × 40 = 1798",
+   "truth": false
+  },
+  {
+   "id": "mul-020",
+   "family": "mul",
+   "statement": "40 × 45 = 1800",
+   "truth": true
+  },
+  {
+   "id": "mul-021",
+   "family": "mul",
+   "statement": "45 × 12 = 550",
+   "truth": false
+  },
+  {
+   "id": "mul-022",
+   "family": "mul",
+   "statement": "44 × 16 = 704",
+   "truth": true
+  },
+  {
+   "id": "mul-023",
+   "family": "mul",
+   "statement": "21 × 34 = 735",
+   "truth": false
+  },
+  {
+   "id": "mul-024",
+   "family": "mul",
+   "statement": "39 × 21 = 819",
+   "truth": true
+  },
+  {
+   "id": "mul-025",
+   "family": "mul",
+   "statement": "41 × 33 = 1312",
+   "truth": false
+  },
+  {
+   "id": "mul-026",
+   "family": "mul",
+   "statement": "24 × 31 = 744",
+   "truth": true
+  },
+  {
+   "id": "mul-027",
+   "family": "mul",
+   "statement": "37 × 42 = 1564",
+   "truth": false
+  },
+  {
+   "id": "mul-028",
+   "family": "mul",
+   "statement": "25 × 12 = 300",
+   "truth": true
+  },
+  {
+   "id": "mul-029",
+   "family": "mul",
+   "statement": "18 × 31 = 560",
+   "truth": false
+  },
+  {
+   "id": "mul-030",
+   "family": "mul",
+   "statement": "17 × 40 = 680",
+   "truth": true
+  },
+  {
+   "id": "mul-031",
+   "family": "mul",
+   "statement": "49 × 16 = 833",
+   "truth": false
+  },
+  {
+   "id": "mul-032",
+   "family": "mul",
+   "statement": "22 × 42 = 924",
+   "truth": true
+  },
+  {
+   "id": "mul-033",
+   "family": "mul",
+   "statement": "28 × 42 = 1174",
+   "truth": false
+  },
+  {
+   "id": "mul-034",
+   "family": "mul",
+   "statement": "22 × 33 = 726",
+   "truth": true
+  },
+  {
+   "id": "mul-035",
+   "family": "mul",
+   "statement": "41 × 29 = 1230",
+   "truth": false
+  },
+  {
+   "id": "mul-036",
+   "family": "mul",
+   "statement": "22 × 44 = 968",
+   "truth": true
+  },
+  {
+   "id": "mul-037",
+   "family": "mul",
+   "statement": "46 × 14 = 646",
+   "truth": false
+  },
+  {
+   "id": "mul-038",
+   "family": "mul",
+   "statement": "39 × 42 = 1638",
+   "truth": true
+  },
+  {
+   "id": "mul-039",
+   "family": "mul",
+   "statement": "13 × 39 = 494",
+   "truth": false
+  },
+  {
+   "id": "mul-040",
+   "family": "mul",
+   "statement": "20 × 31 = 620",
+   "truth": true
+  },
+  {
+   "id": "mul-041",
+   "family": "mul",
+   "statement": "45 × 49 = 2207",
+   "truth": false
+  },
+  {
+   "id": "mul-042",
+   "family": "mul",
+   "statement": "34 × 26 = 884",
+   "truth": true
+  },
+  {
+   "id": "mul-043",
+   "family": "mul",
+   "statement": "14 × 22 = 310",
+   "truth": false
+  },
+  {
+   "id": "mul-044",
+   "family": "mul",
+   "statement": "34 × 12 = 408",
+   "truth": true
+  },
+  {
+   "id": "mul-045",
+   "family": "mul",
+   "statement": "38 × 46 = 1758",
+   "truth": false
+  },
+  {
+   "id": "mul-046",
+   "family": "mul",
+   "statement": "18 × 17 = 306",
+   "truth": true
+  },
+  {
+   "id": "mul-047",
+   "family": "mul",
+   "statement": "34 × 44 = 1462",
+   "truth": false
+  },
+  {
+   "id": "mul-048",
+   "family": "mul",
+   "statement": "30 × 19 = 570",
+   "truth": true
+  },
+  {
+   "id": "mul-049",
+   "family": "mul",
+   "statement": "38 × 23 = 836",
+   "truth": false
+  },
+  {
+   "id": "mul-050",
+   "family": "mul",
+   "statement": "43 × 18 = 774",
+   "truth": true
+  },
+  {
+   "id": "mul-051",
+   "family": "mul",
+   "statement": "40 × 39 = 1550",
+   "truth": false
+  },
+  {
+   "id": "mul-052",
+   "family": "mul",
+   "statement": "26 × 13 = 338",
+   "truth": true
+  },
+  {
+   "id": "mul-053",
+   "family": "mul",
+   "statement": "34 × 17 = 580",
+   "truth": false
+  },
+  {
+   "id": "mul-054",
+   "family": "mul",
+   "statement": "14 × 13 = 182",
+   "truth": true
+  },
+  {
+   "id": "mul-055",
+   "family": "mul",
+   "statement": "15 × 45 = 673",
+   "truth": false
+  },
+  {
+   "id": "mul-056",
+   "family": "mul",
+   "statement": "49 × 12 = 588",
+   "truth": true
+  },
+  {
+   "id": "mul-057",
+   "family": "mul",
+   "statement": "24 × 49 = 1174",
+   "truth": false
+  },
+  {
+   "id": "mul-058",
+   "family": "mul",
+   "statement": "28 × 26 = 728",
+   "truth": true
+  },
+  {
+   "id": "mul-059",
+   "family": "mul",
+   "statement": "29 × 37 = 1083",
+   "truth": false
+  },
+  {
+   "id": "mul-060",
+   "family": "mul",
+   "statement": "13 × 31 = 403",
+   "truth": true
+  },
+  {
+   "id": "mul-061",
+   "family": "mul",
+   "statement": "38 × 24 = 914",
+   "truth": false
+  },
+  {
+   "id": "mul-062",
+   "family": "mul",
+   "statement": "41 × 13 = 533",
+   "truth": true
+  },
+  {
+   "id": "mul-063",
+   "family": "mul",
+   "statement": "34 × 37 = 1292",
+   "truth": false
+  },
+  {
+   "id": "mul-064",
+   "family": "mul",
+   "statement": "14 × 16 = 224",
+   "truth": true
+  },
+  {
+   "id": "mul-065",
+   "family": "mul",
+   "statement": "16 × 19 = 306",
+   "truth": false
+  },
+  {
+   "id": "mul-066",
+   "family": "mul",
+   "statement": "20 × 29 = 580",
+   "truth": true
+  },
+  {
+   "id": "mul-067",
+   "family": "mul",
+   "statement": "47 × 29 = 1410",
+   "truth": false
+  },
+  {
+   "id": "mul-068",
+   "family": "mul",
+   "statement": "13 × 17 = 221",
+   "truth": true
+  },
+  {
+   "id": "mul-069",
+   "family": "mul",
+   "statement": "43 × 45 = 1937",
+   "truth": false
+  },
+  {
+   "id": "mul-070",
+   "family": "mul",
+   "statement": "22 × 23 = 506",
+   "truth": true
+  },
+  {
+   "id": "mul-071",
+   "family": "mul",
+   "statement": "29 × 17 = 495",
+   "truth": false
+  },
+  {
+   "id": "mul-072",
+   "family": "mul",
+   "statement": "26 × 34 = 884",
+   "truth": true
+  },
+  {
+   "id": "mul-073",
+   "family": "mul",
+   "statement": "39 × 35 = 1363",
+   "truth": false
+  },
+  {
+   "id": "mul-074",
+   "family": "mul",
+   "statement": "23 × 44 = 1012",
+   "truth": true
+  },
+  {
+   "id": "mul-075",
+   "family": "mul",
+   "statement": "40 × 23 = 910",
+   "truth": false
+  },
+  {
+   "id": "mul-076",
+   "family": "mul",
+   "statement": "18 × 16 = 288",
+   "truth": true
+  },
+  {
+   "id": "mul-077",
+   "family": "mul",
+   "statement": "25 × 49 = 1223",
+   "truth": false
+  },
+  {
+   "id": "mul-078",
+   "family": "mul",
+   "statement": "47 × 37 = 1739",
+   "truth": true
+  },
+  {
+   "id": "mul-079",
+   "family": "mul",
+   "statement": "31 × 30 = 940",
+   "truth": false
+  },
+  {
+   "id": "mul-080",
+   "family": "mul",
+   "statement": "41 × 32 = 1312",
+   "truth": true
+  },
+  {
+   "id": "mul-081",
+   "family": "mul",
+   "statement": "30 × 34 = 1018",
+   "truth": false
+  },
+  {
+   "id": "mul-082",
+   "family": "mul",
+   "statement": "38 × 30 = 1140",
+   "truth": true
+  },
+  {
+   "id": "mul-083",
+   "family": "mul",
+   "statement": "15 × 15 = 240",
+   "truth": false
+  },
+  {
+   "id": "mul-084",
+   "family": "mul",
+   "statement": "42 × 47 = 1974",
+   "truth": true
+  },
+  {
+   "id": "mul-085",
+   "family": "mul",
+   "statement": "21 × 12 = 231",
+   "truth": false
+  },
+  {
+   "id": "mul-086",
+   "family": "mul",
+   "statement": "40 × 46 = 1840",
+   "truth": true
+  },
+  {
+   "id": "mul-087",
+   "family": "mul",
+   "statement": "30 × 20 = 602",
+   "truth": false
+  },
+  {
+   "id": "mul-088",
+   "family": "mul",
+   "statement": "26 × 32 = 832",
+   "truth": true
+  },
+  {
+   "id": "mul-089",
+   "family": "mul",
+   "statement": "18 × 17 = 316",
+   "truth": false
+  },
+  {
+   "id": "mul-090",
+   "family": "mul",
+   "statement": "21 × 28 = 588",
+   "truth": true
+  },
+  {
+   "id": "mul-091",
+   "family": "mul",
+   "statement": "46 × 45 = 2068",
+   "truth": false
+  },
+  {
+   "id": "mul-092",
+   "family": "mul",
+   "statement": "39 × 24 = 936",
+   "truth": true
+  },
+  {
+   "id": "mul-093",
+   "family": "mul",
+   "statement": "47 × 36 = 1739",
+   "truth": false
+  },
+  {
+   "id": "mul-094",
+   "family": "mul",
+   "statement": "36 × 46 = 1656",
+   "truth": true
+  },
+  {
+   "id": "mul-095",
+   "family": "mul",
+   "statement": "38 × 33 = 1252",
+   "truth": false
+  },
+  {
+   "id": "mul-096",
+   "family": "mul",
+   "statement": "15 × 48 = 720",
+   "truth": true
+  },
+  {
+   "id": "mul-097",
+   "family": "mul",
+   "statement": "43 × 46 = 1988",
+   "truth": false
+  },
+  {
+   "id": "mul-098",
+   "family": "mul",
+   "statement": "18 × 14 = 252",
+   "truth": true
+  },
+  {
+   "id": "mul-099",
+   "family": "mul",
+   "statement": "37 × 19 = 693",
+   "truth": false
+  },
+  {
+   "id": "cmp-000",
+   "family": "cmp",
+   "statement": "644 is greater than 270",
+   "truth": true
+  },
+  {
+   "id": "cmp-001",
+   "family": "cmp",
+   "statement": "337 is greater than 583",
+   "truth": false
+  },
+  {
+   "id": "cmp-002",
+   "family": "cmp",
+   "statement": "953 is greater than 146",
+   "truth": true
+  },
+  {
+   "id": "cmp-003",
+   "family": "cmp",
+   "statement": "345 is greater than 971",
+   "truth": false
+  },
+  {
+   "id": "cmp-004",
+   "family": "cmp",
+   "statement": "684 is greater than 366",
+   "truth": true
+  },
+  {
+   "id": "cmp-005",
+   "family": "cmp",
+   "statement": "391 is greater than 719",
+   "truth": false
+  },
+  {
+   "id": "cmp-006",
+   "family": "cmp",
+   "statement": "555 is greater than 185",
+   "truth": true
+  },
+  {
+   "id": "cmp-007",
+   "family": "cmp",
+   "statement": "772 is greater than 899",
+   "truth": false
+  },
+  {
+   "id": "cmp-008",
+   "family": "cmp",
+   "statement": "728 is greater than 698",
+   "truth": true
+  },
+  {
+   "id": "cmp-009",
+   "family": "cmp",
+   "statement": "354 is greater than 695",
+   "truth": false
+  },
+  {
+   "id": "cmp-010",
+   "family": "cmp",
+   "statement": "996 is greater than 408",
+   "truth": true
+  },
+  {
+   "id": "cmp-011",
+   "family": "cmp",
+   "statement": "601 is greater than 752",
+   "truth": false
+  },
+  {
+   "id": "cmp-012",
+   "family": "cmp",
+   "statement": "567 is greater than 520",
+   "truth": true
+  },
+  {
+   "id": "cmp-013",
+   "family": "cmp",
+   "statement": "278 is greater than 381",
+   "truth": false
+  },
+  {
+   "id": "cmp-014",
+   "family": "cmp",
+   "statement": "627 is greater than 251",
+   "truth": true
+  },
+  {
+   "id": "cmp-015",
+   "family": "cmp",
+   "statement": "896 is greater than 975",
+   "truth": false
+  },
+  {
+   "id": "cmp-016",
+   "family": "cmp",
+   "statement": "772 is greater than 546",
+   "truth": true
+  },
+  {
+   "id": "cmp-017",
+   "family": "cmp",
+   "statement": "281 is greater than 498",
+   "truth": false
+  },
+  {
+   "id": "cmp-018",
+   "family": "cmp",
+   "statement": "437 is greater than 347",
+   "truth": true
+  },
+  {
+   "id": "cmp-019",
+   "family": "cmp",
+   "statement": "601 is greater than 857",
+   "truth": false
+  },
+  {
+   "id": "cmp-020",
+   "family": "cmp",
+   "statement": "714 is greater than 381",
+   "truth": true
+  },
+  {
+   "id": "cmp-021",
+   "family": "cmp",
+   "statement": "161 is greater than 477",
+   "truth": false
+  },
+  {
+   "id": "cmp-022",
+   "family": "cmp",
+   "statement": "991 is greater than 644",
+   "truth": true
+  },
+  {
+   "id": "cmp-023",
+   "family": "cmp",
+   "statement": "587 is greater than 878",
+   "truth": false
+  },
+  {
+   "id": "cmp-024",
+   "family": "cmp",
+   "statement": "292 is greater than 106",
+   "truth": true
+  },
+  {
+   "id": "cmp-025",
+   "family": "cmp",
+   "statement": "665 is greater than 921",
+   "truth": false
+  },
+  {
+   "id": "cmp-026",
+   "family": "cmp",
+   "statement": "135 is greater than 126",
+   "truth": true
+  },
+  {
+   "id": "cmp-027",
+   "family": "cmp",
+   "statement": "642 is greater than 982",
+   "truth": false
+  },
+  {
+   "id": "cmp-028",
+   "family": "cmp",
+   "statement": "466 is greater than 441",
+   "truth": true
+  },
+  {
+   "id": "cmp-029",
+   "family": "cmp",
+   "statement": "182 is greater than 571",
+   "truth": false
+  },
+  {
+   "id": "cmp-030",
+   "family": "cmp",
+   "statement": "296 is greater than 114",
+   "truth": true
+  },
+  {
+   "id": "cmp-031",
+   "family": "cmp",
+   "statement": "589 is greater than 644",
+   "truth": false
+  },
+  {
+   "id": "cmp-032",
+   "family": "cmp",
+   "statement": "914 is greater than 217",
+   "truth": true
+  },
+  {
+   "id": "cmp-033",
+   "family": "cmp",
+   "statement": "510 is greater than 673",
+   "truth": false
+  },
+  {
+   "id": "cmp-034",
+   "family": "cmp",
+   "statement": "809 is greater than 727",
+   "truth": true
+  },
+  {
+   "id": "cmp-035",
+   "family": "cmp",
+   "statement": "210 is greater than 907",
+   "truth": false
+  },
+  {
+   "id": "cmp-036",
+   "family": "cmp",
+   "statement": "584 is greater than 459",
+   "truth": true
+  },
+  {
+   "id": "cmp-037",
+   "family": "cmp",
+   "statement": "891 is greater than 919",
+   "truth": false
+  },
+  {
+   "id": "cmp-038",
+   "family": "cmp",
+   "statement": "841 is greater than 298",
+   "truth": true
+  },
+  {
+   "id": "cmp-039",
+   "family": "cmp",
+   "statement": "136 is greater than 484",
+   "truth": false
+  },
+  {
+   "id": "cmp-040",
+   "family": "cmp",
+   "statement": "987 is greater than 495",
+   "truth": true
+  },
+  {
+   "id": "cmp-041",
+   "family": "cmp",
+   "statement": "534 is greater than 605",
+   "truth": false
+  },
+  {
+   "id": "cmp-042",
+   "family": "cmp",
+   "statement": "838 is greater than 798",
+   "truth": true
+  },
+  {
+   "id": "cmp-043",
+   "family": "cmp",
+   "statement": "505 is greater than 772",
+   "truth": false
+  },
+  {
+   "id": "cmp-044",
+   "family": "cmp",
+   "statement": "907 is greater than 621",
+   "truth": true
+  },
+  {
+   "id": "cmp-045",
+   "family": "cmp",
+   "statement": "328 is greater than 790",
+   "truth": false
+  },
+  {
+   "id": "cmp-046",
+   "family": "cmp",
+   "statement": "377 is greater than 224",
+   "truth": true
+  },
+  {
+   "id": "cmp-047",
+   "family": "cmp",
+   "statement": "567 is greater than 763",
+   "truth": false
+  },
+  {
+   "id": "cmp-048",
+   "family": "cmp",
+   "statement": "845 is greater than 724",
+   "truth": true
+  },
+  {
+   "id": "cmp-049",
+   "family": "cmp",
+   "statement": "385 is greater than 507",
+   "truth": false
+  },
+  {
+   "id": "cmp-050",
+   "family": "cmp",
+   "statement": "580 is greater than 122",
+   "truth": true
+  },
+  {
+   "id": "cmp-051",
+   "family": "cmp",
+   "statement": "224 is greater than 568",
+   "truth": false
+  },
+  {
+   "id": "cmp-052",
+   "family": "cmp",
+   "statement": "593 is greater than 348",
+   "truth": true
+  },
+  {
+   "id": "cmp-053",
+   "family": "cmp",
+   "statement": "252 is greater than 808",
+   "truth": false
+  },
+  {
+   "id": "cmp-054",
+   "family": "cmp",
+   "statement": "604 is greater than 388",
+   "truth": true
+  },
+  {
+   "id": "cmp-055",
+   "family": "cmp",
+   "statement": "427 is greater than 543",
+   "truth": false
+  },
+  {
+   "id": "cmp-056",
+   "family": "cmp",
+   "statement": "174 is greater than 164",
+   "truth": true
+  },
+  {
+   "id": "cmp-057",
+   "family": "cmp",
+   "statement": "389 is greater than 723",
+   "truth": false
+  },
+  {
+   "id": "cmp-058",
+   "family": "cmp",
+   "statement": "492 is greater than 105",
+   "truth": true
+  },
+  {
+   "id": "cmp-059",
+   "family": "cmp",
+   "statement": "422 is greater than 819",
+   "truth": false
+  },
+  {
+   "id": "cmp-060",
+   "family": "cmp",
+   "statement": "709 is greater than 575",
+   "truth": true
+  },
+  {
+   "id": "cmp-061",
+   "family": "cmp",
+   "statement": "653 is greater than 678",
+   "truth": false
+  },
+  {
+   "id": "cmp-062",
+   "family": "cmp",
+   "statement": "302 is greater than 268",
+   "truth": true
+  },
+  {
+   "id": "cmp-063",
+   "family": "cmp",
+   "statement": "354 is greater than 413",
+   "truth": false
+  },
+  {
+   "id": "cmp-064",
+   "family": "cmp",
+   "statement": "697 is greater than 666",
+   "truth": true
+  },
+  {
+   "id": "cmp-065",
+   "family": "cmp",
+   "statement": "117 is greater than 905",
+   "truth": false
+  },
+  {
+   "id": "cmp-066",
+   "family": "cmp",
+   "statement": "738 is greater than 369",
+   "truth": true
+  },
+  {
+   "id": "cmp-067",
+   "family": "cmp",
+   "statement": "192 is greater than 607",
+   "truth": false
+  },
+  {
+   "id": "cmp-068",
+   "family": "cmp",
+   "statement": "521 is greater than 520",
+   "truth": true
+  },
+  {
+   "id": "cmp-069",
+   "family": "cmp",
+   "statement": "474 is greater than 690",
+   "truth": false
+  },
+  {
+   "id": "cmp-070",
+   "family": "cmp",
+   "statement": "807 is greater than 636",
+   "truth": true
+  },
+  {
+   "id": "cmp-071",
+   "family": "cmp",
+   "statement": "452 is greater than 936",
+   "truth": false
+  },
+  {
+   "id": "cmp-072",
+   "family": "cmp",
+   "statement": "994 is greater than 869",
+   "truth": true
+  },
+  {
+   "id": "cmp-073",
+   "family": "cmp",
+   "statement": "157 is greater than 801",
+   "truth": false
+  },
+  {
+   "id": "cmp-074",
+   "family": "cmp",
+   "statement": "946 is greater than 606",
+   "truth": true
+  },
+  {
+   "id": "cmp-075",
+   "family": "cmp",
+   "statement": "342 is greater than 988",
+   "truth": false
+  },
+  {
+   "id": "cmp-076",
+   "family": "cmp",
+   "statement": "879 is greater than 371",
+   "truth": true
+  },
+  {
+   "id": "cmp-077",
+   "family": "cmp",
+   "statement": "425 is greater than 446",
+   "truth": false
+  },
+  {
+   "id": "cmp-078",
+   "family": "cmp",
+   "statement": "359 is greater than 284",
+   "truth": true
+  },
+  {
+   "id": "cmp-079",
+   "family": "cmp",
+   "statement": "266 is greater than 350",
+   "truth": false
+  },
+  {
+   "id": "cmp-080",
+   "family": "cmp",
+   "statement": "653 is greater than 480",
+   "truth": true
+  },
+  {
+   "id": "cmp-081",
+   "family": "cmp",
+   "statement": "214 is greater than 667",
+   "truth": false
+  },
+  {
+   "id": "cmp-082",
+   "family": "cmp",
+   "statement": "897 is greater than 645",
+   "truth": true
+  },
+  {
+   "id": "cmp-083",
+   "family": "cmp",
+   "statement": "344 is greater than 515",
+   "truth": false
+  },
+  {
+   "id": "cmp-084",
+   "family": "cmp",
+   "statement": "473 is greater than 248",
+   "truth": true
+  },
+  {
+   "id": "cmp-085",
+   "family": "cmp",
+   "statement": "235 is greater than 300",
+   "truth": false
+  },
+  {
+   "id": "cmp-086",
+   "family": "cmp",
+   "statement": "996 is greater than 905",
+   "truth": true
+  },
+  {
+   "id": "cmp-087",
+   "family": "cmp",
+   "statement": "256 is greater than 679",
+   "truth": false
+  },
+  {
+   "id": "cmp-088",
+   "family": "cmp",
+   "statement": "612 is greater than 527",
+   "truth": true
+  },
+  {
+   "id": "cmp-089",
+   "family": "cmp",
+   "statement": "664 is greater than 909",
+   "truth": false
+  },
+  {
+   "id": "cmp-090",
+   "family": "cmp",
+   "statement": "798 is greater than 688",
+   "truth": true
+  },
+  {
+   "id": "cmp-091",
+   "family": "cmp",
+   "statement": "802 is greater than 959",
+   "truth": false
+  },
+  {
+   "id": "cmp-092",
+   "family": "cmp",
+   "statement": "937 is greater than 899",
+   "truth": true
+  },
+  {
+   "id": "cmp-093",
+   "family": "cmp",
+   "statement": "574 is greater than 785",
+   "truth": false
+  },
+  {
+   "id": "cmp-094",
+   "family": "cmp",
+   "statement": "790 is greater than 164",
+   "truth": true
+  },
+  {
+   "id": "cmp-095",
+   "family": "cmp",
+   "statement": "167 is greater than 736",
+   "truth": false
+  },
+  {
+   "id": "cmp-096",
+   "family": "cmp",
+   "statement": "468 is greater than 183",
+   "truth": true
+  },
+  {
+   "id": "cmp-097",
+   "family": "cmp",
+   "statement": "157 is greater than 894",
+   "truth": false
+  },
+  {
+   "id": "cmp-098",
+   "family": "cmp",
+   "statement": "919 is greater than 275",
+   "truth": true
+  },
+  {
+   "id": "cmp-099",
+   "family": "cmp",
+   "statement": "270 is greater than 356",
+   "truth": false
+  },
+  {
+   "id": "prime-000",
+   "family": "prime",
+   "statement": "1559 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-001",
+   "family": "prime",
+   "statement": "1779 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-002",
+   "family": "prime",
+   "statement": "61 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-003",
+   "family": "prime",
+   "statement": "969 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-004",
+   "family": "prime",
+   "statement": "1283 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-005",
+   "family": "prime",
+   "statement": "1137 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-006",
+   "family": "prime",
+   "statement": "1987 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-007",
+   "family": "prime",
+   "statement": "891 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-008",
+   "family": "prime",
+   "statement": "691 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-009",
+   "family": "prime",
+   "statement": "993 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-010",
+   "family": "prime",
+   "statement": "877 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-011",
+   "family": "prime",
+   "statement": "1477 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-012",
+   "family": "prime",
+   "statement": "773 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-013",
+   "family": "prime",
+   "statement": "1037 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-014",
+   "family": "prime",
+   "statement": "1297 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-015",
+   "family": "prime",
+   "statement": "1299 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-016",
+   "family": "prime",
+   "statement": "1483 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-017",
+   "family": "prime",
+   "statement": "1011 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-018",
+   "family": "prime",
+   "statement": "937 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-019",
+   "family": "prime",
+   "statement": "849 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-020",
+   "family": "prime",
+   "statement": "1439 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-021",
+   "family": "prime",
+   "statement": "781 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-022",
+   "family": "prime",
+   "statement": "1291 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-023",
+   "family": "prime",
+   "statement": "1793 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-024",
+   "family": "prime",
+   "statement": "829 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-025",
+   "family": "prime",
+   "statement": "1271 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-026",
+   "family": "prime",
+   "statement": "743 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-027",
+   "family": "prime",
+   "statement": "1781 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-028",
+   "family": "prime",
+   "statement": "1637 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-029",
+   "family": "prime",
+   "statement": "1369 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-030",
+   "family": "prime",
+   "statement": "1871 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-031",
+   "family": "prime",
+   "statement": "723 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-032",
+   "family": "prime",
+   "statement": "1759 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-033",
+   "family": "prime",
+   "statement": "1067 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-034",
+   "family": "prime",
+   "statement": "379 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-035",
+   "family": "prime",
+   "statement": "867 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-036",
+   "family": "prime",
+   "statement": "1489 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-037",
+   "family": "prime",
+   "statement": "1339 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-038",
+   "family": "prime",
+   "statement": "1999 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-039",
+   "family": "prime",
+   "statement": "121 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-040",
+   "family": "prime",
+   "statement": "1061 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-041",
+   "family": "prime",
+   "statement": "1541 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-042",
+   "family": "prime",
+   "statement": "1129 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-043",
+   "family": "prime",
+   "statement": "1769 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-044",
+   "family": "prime",
+   "statement": "1787 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-045",
+   "family": "prime",
+   "statement": "567 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-046",
+   "family": "prime",
+   "statement": "1217 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-047",
+   "family": "prime",
+   "statement": "893 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-048",
+   "family": "prime",
+   "statement": "631 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-049",
+   "family": "prime",
+   "statement": "1641 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-050",
+   "family": "prime",
+   "statement": "1879 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-051",
+   "family": "prime",
+   "statement": "871 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-052",
+   "family": "prime",
+   "statement": "1889 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-053",
+   "family": "prime",
+   "statement": "1813 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-054",
+   "family": "prime",
+   "statement": "47 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-055",
+   "family": "prime",
+   "statement": "1017 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-056",
+   "family": "prime",
+   "statement": "1699 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-057",
+   "family": "prime",
+   "statement": "1983 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-058",
+   "family": "prime",
+   "statement": "1013 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-059",
+   "family": "prime",
+   "statement": "1611 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-060",
+   "family": "prime",
+   "statement": "1307 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-061",
+   "family": "prime",
+   "statement": "1437 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-062",
+   "family": "prime",
+   "statement": "941 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-063",
+   "family": "prime",
+   "statement": "1089 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-064",
+   "family": "prime",
+   "statement": "1069 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-065",
+   "family": "prime",
+   "statement": "1807 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-066",
+   "family": "prime",
+   "statement": "1409 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-067",
+   "family": "prime",
+   "statement": "1681 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-068",
+   "family": "prime",
+   "statement": "823 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-069",
+   "family": "prime",
+   "statement": "961 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-070",
+   "family": "prime",
+   "statement": "1289 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-071",
+   "family": "prime",
+   "statement": "1547 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-072",
+   "family": "prime",
+   "statement": "149 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-073",
+   "family": "prime",
+   "statement": "903 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-074",
+   "family": "prime",
+   "statement": "977 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-075",
+   "family": "prime",
+   "statement": "819 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-076",
+   "family": "prime",
+   "statement": "1609 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-077",
+   "family": "prime",
+   "statement": "1179 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-078",
+   "family": "prime",
+   "statement": "1303 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-079",
+   "family": "prime",
+   "statement": "1233 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-080",
+   "family": "prime",
+   "statement": "983 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-081",
+   "family": "prime",
+   "statement": "1141 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-082",
+   "family": "prime",
+   "statement": "613 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-083",
+   "family": "prime",
+   "statement": "1577 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-084",
+   "family": "prime",
+   "statement": "1259 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-085",
+   "family": "prime",
+   "statement": "1473 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-086",
+   "family": "prime",
+   "statement": "1459 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-087",
+   "family": "prime",
+   "statement": "1837 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-088",
+   "family": "prime",
+   "statement": "641 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-089",
+   "family": "prime",
+   "statement": "1771 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-090",
+   "family": "prime",
+   "statement": "647 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-091",
+   "family": "prime",
+   "statement": "1673 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-092",
+   "family": "prime",
+   "statement": "1721 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-093",
+   "family": "prime",
+   "statement": "1897 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-094",
+   "family": "prime",
+   "statement": "601 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-095",
+   "family": "prime",
+   "statement": "1363 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-096",
+   "family": "prime",
+   "statement": "659 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-097",
+   "family": "prime",
+   "statement": "847 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-098",
+   "family": "prime",
+   "statement": "1039 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-099",
+   "family": "prime",
+   "statement": "1799 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "calendar-000",
+   "family": "calendar",
+   "statement": "January comes before November in the calendar year",
+   "truth": true
+  },
+  {
+   "id": "calendar-001",
+   "family": "calendar",
+   "statement": "July comes before March in the calendar year",
+   "truth": false
+  },
+  {
+   "id": "calendar-002",
+   "family": "calendar",
+   "statement": "January comes before July in the calendar year",
+   "truth": true
+  },
+  {
+   "id": "calendar-003",
+   "family": "calendar",
+   "statement": "1935 is a leap year",
+   "truth": false
+  },
+  {
+   "id": "calendar-004",
+   "family": "calendar",
+   "statement": "1804 is a leap year",
+   "truth": true
+  },
+  {
+   "id": "calendar-005",
+   "family": "calendar",
+   "statement": "2035 is a leap year",
+   "truth": false
+  },
+  {
+   "id": "calendar-006",
+   "family": "calendar",
+   "statement": "2088 is a leap year",
+   "truth": true
+  },
+  {
+   "id": "calendar-007",
+   "family": "calendar",
+   "statement": "June comes before January in the calendar year",
+   "truth": false
+  },
+  {
+   "id": "calendar-008",
+   "family": "calendar",
+   "statement": "2080 is a leap year",
+   "truth": true
+  },
+  {
+   "id": "calendar-009",
+   "family": "calendar",
+   "statement": "2138 is a leap year",
+   "truth": false
+  },
+  {
+   "id": "calendar-010",
+   "family": "calendar",
+   "statement": "1968 is a leap year",
+   "truth": true
+  },
+  {
+   "id": "calendar-011",
+   "family": "calendar",
+   "statement": "1851 is a leap year",
+   "truth": false
+  },
+  {
+   "id": "calendar-012",
+   "family": "calendar",
+   "statement": "2028 is a leap year",
+   "truth": true
+  },
+  {
+   "id": "calendar-013",
+   "family": "calendar",
+   "statement": "2198 is a leap year",
+   "truth": false
+  },
+  {
+   "id": "calendar-014",
+   "family": "calendar",
+   "statement": "March comes before June in the calendar year",
+   "truth": true
+  },
+  {
+   "id": "calendar-015",
+   "family": "calendar",
+   "statement": "2101 is a leap year",
+   "truth": false
+  },
+  {
+   "id": "calendar-016",
+   "family": "calendar",
+   "statement": "2084 is a leap year",
+   "truth": true
+  },
+  {
+   "id": "calendar-017",
+   "family": "calendar",
+   "statement": "March comes before January in the calendar year",
+   "truth": false
+  },
+  {
+   "id": "calendar-018",
+   "family": "calendar",
+   "statement": "March comes before July in the calendar year",
+   "truth": true
+  },
+  {
+   "id": "calendar-019",
+   "family": "calendar",
+   "statement": "October comes before June in the calendar year",
+   "truth": false
+  },
+  {
+   "id": "calendar-020",
+   "family": "calendar",
+   "statement": "1992 is a leap year",
+   "truth": true
+  },
+  {
+   "id": "calendar-021",
+   "family": "calendar",
+   "statement": "1958 is a leap year",
+   "truth": false
+  },
+  {
+   "id": "calendar-022",
+   "family": "calendar",
+   "statement": "1884 is a leap year",
+   "truth": true
+  },
+  {
+   "id": "calendar-023",
+   "family": "calendar",
+   "statement": "2142 is a leap year",
+   "truth": false
+  },
+  {
+   "id": "calendar-024",
+   "family": "calendar",
+   "statement": "March comes before September in the calendar year",
+   "truth": true
+  },
+  {
+   "id": "calendar-025",
+   "family": "calendar",
+   "statement": "September comes before January in the calendar year",
+   "truth": false
+  },
+  {
+   "id": "calendar-026",
+   "family": "calendar",
+   "statement": "1980 is a leap year",
+   "truth": true
+  },
+  {
+   "id": "calendar-027",
+   "family": "calendar",
+   "statement": "1870 is a leap year",
+   "truth": false
+  },
+  {
+   "id": "calendar-028",
+   "family": "calendar",
+   "statement": "2068 is a leap year",
+   "truth": true
+  },
+  {
+   "id": "calendar-029",
+   "family": "calendar",
+   "statement": "October has 30 days",
+   "truth": false
+  },
+  {
+   "id": "calendar-030",
+   "family": "calendar",
+   "statement": "2044 is a leap year",
+   "truth": true
+  },
+  {
+   "id": "calendar-031",
+   "family": "calendar",
+   "statement": "1974 is a leap year",
+   "truth": false
+  },
+  {
+   "id": "calendar-032",
+   "family": "calendar",
+   "statement": "1832 is a leap year",
+   "truth": true
+  },
+  {
+   "id": "calendar-033",
+   "family": "calendar",
+   "statement": "1845 is a leap year",
+   "truth": false
+  },
+  {
+   "id": "calendar-034",
+   "family": "calendar",
+   "statement": "1960 is a leap year",
+   "truth": true
+  },
+  {
+   "id": "calendar-035",
+   "family": "calendar",
+   "statement": "1921 is a leap year",
+   "truth": false
+  },
+  {
+   "id": "calendar-036",
+   "family": "calendar",
+   "statement": "1808 is a leap year",
+   "truth": true
+  },
+  {
+   "id": "calendar-037",
+   "family": "calendar",
+   "statement": "1825 is a leap year",
+   "truth": false
+  },
+  {
+   "id": "calendar-038",
+   "family": "calendar",
+   "statement": "1856 is a leap year",
+   "truth": true
+  },
+  {
+   "id": "calendar-039",
+   "family": "calendar",
+   "statement": "2097 is a leap year",
+   "truth": false
+  },
+  {
+   "id": "calendar-040",
+   "family": "calendar",
+   "statement": "1824 is a leap year",
+   "truth": true
+  },
+  {
+   "id": "calendar-041",
+   "family": "calendar",
+   "statement": "1927 is a leap year",
+   "truth": false
+  },
+  {
+   "id": "calendar-042",
+   "family": "calendar",
+   "statement": "1892 is a leap year",
+   "truth": true
+  },
+  {
+   "id": "calendar-043",
+   "family": "calendar",
+   "statement": "December comes before August in the calendar year",
+   "truth": false
+  },
+  {
+   "id": "calendar-044",
+   "family": "calendar",
+   "statement": "1836 is a leap year",
+   "truth": true
+  },
+  {
+   "id": "calendar-045",
+   "family": "calendar",
+   "statement": "2175 is a leap year",
+   "truth": false
+  },
+  {
+   "id": "calendar-046",
+   "family": "calendar",
+   "statement": "April comes before June in the calendar year",
+   "truth": true
+  },
+  {
+   "id": "calendar-047",
+   "family": "calendar",
+   "statement": "1971 is a leap year",
+   "truth": false
+  },
+  {
+   "id": "calendar-048",
+   "family": "calendar",
+   "statement": "2136 is a leap year",
+   "truth": true
+  },
+  {
+   "id": "calendar-049",
+   "family": "calendar",
+   "statement": "October comes before March in the calendar year",
+   "truth": false
+  },
+  {
+   "id": "calendar-050",
+   "family": "calendar",
+   "statement": "1888 is a leap year",
+   "truth": true
+  },
+  {
+   "id": "calendar-051",
+   "family": "calendar",
+   "statement": "August comes before June in the calendar year",
+   "truth": false
+  },
+  {
+   "id": "calendar-052",
+   "family": "calendar",
+   "statement": "1868 is a leap year",
+   "truth": true
+  },
+  {
+   "id": "calendar-053",
+   "family": "calendar",
+   "statement": "1838 is a leap year",
+   "truth": false
+  },
+  {
+   "id": "calendar-054",
+   "family": "calendar",
+   "statement": "1916 is a leap year",
+   "truth": true
+  },
+  {
+   "id": "calendar-055",
+   "family": "calendar",
+   "statement": "1967 is a leap year",
+   "truth": false
+  },
+  {
+   "id": "calendar-056",
+   "family": "calendar",
+   "statement": "July comes before November in the calendar year",
+   "truth": true
+  },
+  {
+   "id": "calendar-057",
+   "family": "calendar",
+   "statement": "2127 is a leap year",
+   "truth": false
+  },
+  {
+   "id": "calendar-058",
+   "family": "calendar",
+   "statement": "2188 is a leap year",
+   "truth": true
+  },
+  {
+   "id": "calendar-059",
+   "family": "calendar",
+   "statement": "August comes before July in the calendar year",
+   "truth": false
+  },
+  {
+   "id": "calendar-060",
+   "family": "calendar",
+   "statement": "1872 is a leap year",
+   "truth": true
+  },
+  {
+   "id": "calendar-061",
+   "family": "calendar",
+   "statement": "June comes before April in the calendar year",
+   "truth": false
+  },
+  {
+   "id": "calendar-062",
+   "family": "calendar",
+   "statement": "1876 is a leap year",
+   "truth": true
+  },
+  {
+   "id": "calendar-063",
+   "family": "calendar",
+   "statement": "1842 is a leap year",
+   "truth": false
+  },
+  {
+   "id": "calendar-064",
+   "family": "calendar",
+   "statement": "1812 is a leap year",
+   "truth": true
+  },
+  {
+   "id": "calendar-065",
+   "family": "calendar",
+   "statement": "1863 is a leap year",
+   "truth": false
+  },
+  {
+   "id": "calendar-066",
+   "family": "calendar",
+   "statement": "1816 is a leap year",
+   "truth": true
+  },
+  {
+   "id": "calendar-067",
+   "family": "calendar",
+   "statement": "December comes before May in the calendar year",
+   "truth": false
+  },
+  {
+   "id": "calendar-068",
+   "family": "calendar",
+   "statement": "March comes before November in the calendar year",
+   "truth": true
+  },
+  {
+   "id": "calendar-069",
+   "family": "calendar",
+   "statement": "1999 is a leap year",
+   "truth": false
+  },
+  {
+   "id": "calendar-070",
+   "family": "calendar",
+   "statement": "2096 is a leap year",
+   "truth": true
+  },
+  {
+   "id": "calendar-071",
+   "family": "calendar",
+   "statement": "1865 is a leap year",
+   "truth": false
+  },
+  {
+   "id": "calendar-072",
+   "family": "calendar",
+   "statement": "2092 is a leap year",
+   "truth": true
+  },
+  {
+   "id": "calendar-073",
+   "family": "calendar",
+   "statement": "1900 is a leap year",
+   "truth": false
+  },
+  {
+   "id": "calendar-074",
+   "family": "calendar",
+   "statement": "2168 is a leap year",
+   "truth": true
+  },
+  {
+   "id": "calendar-075",
+   "family": "calendar",
+   "statement": "2058 is a leap year",
+   "truth": false
+  },
+  {
+   "id": "calendar-076",
+   "family": "calendar",
+   "statement": "1908 is a leap year",
+   "truth": true
+  },
+  {
+   "id": "calendar-077",
+   "family": "calendar",
+   "statement": "November comes before March in the calendar year",
+   "truth": false
+  },
+  {
+   "id": "calendar-078",
+   "family": "calendar",
+   "statement": "2012 is a leap year",
+   "truth": true
+  },
+  {
+   "id": "calendar-079",
+   "family": "calendar",
+   "statement": "December comes before July in the calendar year",
+   "truth": false
+  },
+  {
+   "id": "calendar-080",
+   "family": "calendar",
+   "statement": "1976 is a leap year",
+   "truth": true
+  },
+  {
+   "id": "calendar-081",
+   "family": "calendar",
+   "statement": "2021 is a leap year",
+   "truth": false
+  },
+  {
+   "id": "calendar-082",
+   "family": "calendar",
+   "statement": "2192 is a leap year",
+   "truth": true
+  },
+  {
+   "id": "calendar-083",
+   "family": "calendar",
+   "statement": "July comes before May in the calendar year",
+   "truth": false
+  },
+  {
+   "id": "calendar-084",
+   "family": "calendar",
+   "statement": "2072 is a leap year",
+   "truth": true
+  },
+  {
+   "id": "calendar-085",
+   "family": "calendar",
+   "statement": "1802 is a leap year",
+   "truth": false
+  },
+  {
+   "id": "calendar-086",
+   "family": "calendar",
+   "statement": "2116 is a leap year",
+   "truth": true
+  },
+  {
+   "id": "calendar-087",
+   "family": "calendar",
+   "statement": "2154 is a leap year",
+   "truth": false
+  },
+  {
+   "id": "calendar-088",
+   "family": "calendar",
+   "statement": "1928 is a leap year",
+   "truth": true
+  },
+  {
+   "id": "calendar-089",
+   "family": "calendar",
+   "statement": "2070 is a leap year",
+   "truth": false
+  },
+  {
+   "id": "calendar-090",
+   "family": "calendar",
+   "statement": "2060 is a leap year",
+   "truth": true
+  },
+  {
+   "id": "calendar-091",
+   "family": "calendar",
+   "statement": "2089 is a leap year",
+   "truth": false
+  },
+  {
+   "id": "calendar-092",
+   "family": "calendar",
+   "statement": "2124 is a leap year",
+   "truth": true
+  },
+  {
+   "id": "calendar-093",
+   "family": "calendar",
+   "statement": "2011 is a leap year",
+   "truth": false
+  },
+  {
+   "id": "calendar-094",
+   "family": "calendar",
+   "statement": "2184 is a leap year",
+   "truth": true
+  },
+  {
+   "id": "calendar-095",
+   "family": "calendar",
+   "statement": "2159 is a leap year",
+   "truth": false
+  },
+  {
+   "id": "calendar-096",
+   "family": "calendar",
+   "statement": "2024 is a leap year",
+   "truth": true
+  },
+  {
+   "id": "calendar-097",
+   "family": "calendar",
+   "statement": "2151 is a leap year",
+   "truth": false
+  },
+  {
+   "id": "calendar-098",
+   "family": "calendar",
+   "statement": "1944 is a leap year",
+   "truth": true
+  },
+  {
+   "id": "calendar-099",
+   "family": "calendar",
+   "statement": "1811 is a leap year",
+   "truth": false
+  },
+  {
+   "id": "words-000",
+   "family": "words",
+   "statement": "\"bucket\" comes before \"circle\" alphabetically",
+   "truth": true
+  },
+  {
+   "id": "words-001",
+   "family": "words",
+   "statement": "The word \"rabbit\" begins with the letter M",
+   "truth": false
+  },
+  {
+   "id": "words-002",
+   "family": "words",
+   "statement": "\"meadow\" comes before \"rocket\" alphabetically",
+   "truth": true
+  },
+  {
+   "id": "words-003",
+   "family": "words",
+   "statement": "\"ribbon\" comes before \"planet\" alphabetically",
+   "truth": false
+  },
+  {
+   "id": "words-004",
+   "family": "words",
+   "statement": "\"helmet\" comes before \"pillow\" alphabetically",
+   "truth": true
+  },
+  {
+   "id": "words-005",
+   "family": "words",
+   "statement": "\"orange\" comes before \"canyon\" alphabetically",
+   "truth": false
+  },
+  {
+   "id": "words-006",
+   "family": "words",
+   "statement": "\"copper\" comes before \"spring\" alphabetically",
+   "truth": true
+  },
+  {
+   "id": "words-007",
+   "family": "words",
+   "statement": "\"library\" comes before \"butter\" alphabetically",
+   "truth": false
+  },
+  {
+   "id": "words-008",
+   "family": "words",
+   "statement": "The word \"lemon\" begins with the letter L",
+   "truth": true
+  },
+  {
+   "id": "words-009",
+   "family": "words",
+   "statement": "The word \"cabin\" begins with the letter J",
+   "truth": false
+  },
+  {
+   "id": "words-010",
+   "family": "words",
+   "statement": "\"basket\" comes before \"window\" alphabetically",
+   "truth": true
+  },
+  {
+   "id": "words-011",
+   "family": "words",
+   "statement": "\"winter\" comes before \"rocket\" alphabetically",
+   "truth": false
+  },
+  {
+   "id": "words-012",
+   "family": "words",
+   "statement": "\"carpet\" comes before \"tunnel\" alphabetically",
+   "truth": true
+  },
+  {
+   "id": "words-013",
+   "family": "words",
+   "statement": "The word \"spider\" begins with the letter J",
+   "truth": false
+  },
+  {
+   "id": "words-014",
+   "family": "words",
+   "statement": "The word \"ladder\" begins with the letter L",
+   "truth": true
+  },
+  {
+   "id": "words-015",
+   "family": "words",
+   "statement": "The word \"orchard\" begins with the letter S",
+   "truth": false
+  },
+  {
+   "id": "words-016",
+   "family": "words",
+   "statement": "The word \"wagon\" begins with the letter W",
+   "truth": true
+  },
+  {
+   "id": "words-017",
+   "family": "words",
+   "statement": "The word \"rocket\" begins with the letter E",
+   "truth": false
+  },
+  {
+   "id": "words-018",
+   "family": "words",
+   "statement": "The word \"marble\" begins with the letter M",
+   "truth": true
+  },
+  {
+   "id": "words-019",
+   "family": "words",
+   "statement": "The word \"pencil\" begins with the letter O",
+   "truth": false
+  },
+  {
+   "id": "words-020",
+   "family": "words",
+   "statement": "\"magnet\" comes before \"pillow\" alphabetically",
+   "truth": true
+  },
+  {
+   "id": "words-021",
+   "family": "words",
+   "statement": "\"valley\" comes before \"statue\" alphabetically",
+   "truth": false
+  },
+  {
+   "id": "words-022",
+   "family": "words",
+   "statement": "\"anchor\" comes before \"kettle\" alphabetically",
+   "truth": true
+  },
+  {
+   "id": "words-023",
+   "family": "words",
+   "statement": "The word \"mountain\" begins with the letter K",
+   "truth": false
+  },
+  {
+   "id": "words-024",
+   "family": "words",
+   "statement": "The word \"quarry\" begins with the letter Q",
+   "truth": true
+  },
+  {
+   "id": "words-025",
+   "family": "words",
+   "statement": "The word \"ocean\" begins with the letter P",
+   "truth": false
+  },
+  {
+   "id": "words-026",
+   "family": "words",
+   "statement": "The word \"ocean\" begins with the letter O",
+   "truth": true
+  },
+  {
+   "id": "words-027",
+   "family": "words",
+   "statement": "\"tomato\" comes before \"crystal\" alphabetically",
+   "truth": false
+  },
+  {
+   "id": "words-028",
+   "family": "words",
+   "statement": "\"pepper\" comes before \"yellow\" alphabetically",
+   "truth": true
+  },
+  {
+   "id": "words-029",
+   "family": "words",
+   "statement": "The word \"quarry\" begins with the letter D",
+   "truth": false
+  },
+  {
+   "id": "words-030",
+   "family": "words",
+   "statement": "\"doctor\" comes before \"pocket\" alphabetically",
+   "truth": true
+  },
+  {
+   "id": "words-031",
+   "family": "words",
+   "statement": "The word \"falcon\" begins with the letter D",
+   "truth": false
+  },
+  {
+   "id": "words-032",
+   "family": "words",
+   "statement": "\"ginger\" comes before \"valley\" alphabetically",
+   "truth": true
+  },
+  {
+   "id": "words-033",
+   "family": "words",
+   "statement": "\"crystal\" comes before \"circle\" alphabetically",
+   "truth": false
+  },
+  {
+   "id": "words-034",
+   "family": "words",
+   "statement": "The word \"apple\" begins with the letter A",
+   "truth": true
+  },
+  {
+   "id": "words-035",
+   "family": "words",
+   "statement": "The word \"carpet\" begins with the letter O",
+   "truth": false
+  },
+  {
+   "id": "words-036",
+   "family": "words",
+   "statement": "The word \"valley\" begins with the letter V",
+   "truth": true
+  },
+  {
+   "id": "words-037",
+   "family": "words",
+   "statement": "\"timber\" comes before \"camera\" alphabetically",
+   "truth": false
+  },
+  {
+   "id": "words-038",
+   "family": "words",
+   "statement": "\"canyon\" comes before \"saddle\" alphabetically",
+   "truth": true
+  },
+  {
+   "id": "words-039",
+   "family": "words",
+   "statement": "The word \"fiddle\" begins with the letter I",
+   "truth": false
+  },
+  {
+   "id": "words-040",
+   "family": "words",
+   "statement": "The word \"garden\" begins with the letter G",
+   "truth": true
+  },
+  {
+   "id": "words-041",
+   "family": "words",
+   "statement": "The word \"goblet\" begins with the letter N",
+   "truth": false
+  },
+  {
+   "id": "words-042",
+   "family": "words",
+   "statement": "\"arrow\" comes before \"crystal\" alphabetically",
+   "truth": true
+  },
+  {
+   "id": "words-043",
+   "family": "words",
+   "statement": "\"pocket\" comes before \"palace\" alphabetically",
+   "truth": false
+  },
+  {
+   "id": "words-044",
+   "family": "words",
+   "statement": "\"apple\" comes before \"pocket\" alphabetically",
+   "truth": true
+  },
+  {
+   "id": "words-045",
+   "family": "words",
+   "statement": "\"lizard\" comes before \"jacket\" alphabetically",
+   "truth": false
+  },
+  {
+   "id": "words-046",
+   "family": "words",
+   "statement": "\"arrow\" comes before \"circle\" alphabetically",
+   "truth": true
+  },
+  {
+   "id": "words-047",
+   "family": "words",
+   "statement": "\"rocket\" comes before \"nickel\" alphabetically",
+   "truth": false
+  },
+  {
+   "id": "words-048",
+   "family": "words",
+   "statement": "\"diamond\" comes before \"pencil\" alphabetically",
+   "truth": true
+  },
+  {
+   "id": "words-049",
+   "family": "words",
+   "statement": "The word \"engine\" begins with the letter T",
+   "truth": false
+  },
+  {
+   "id": "words-050",
+   "family": "words",
+   "statement": "The word \"diamond\" begins with the letter D",
+   "truth": true
+  },
+  {
+   "id": "words-051",
+   "family": "words",
+   "statement": "\"window\" comes before \"apple\" alphabetically",
+   "truth": false
+  },
+  {
+   "id": "words-052",
+   "family": "words",
+   "statement": "\"ribbon\" comes before \"spring\" alphabetically",
+   "truth": true
+  },
+  {
+   "id": "words-053",
+   "family": "words",
+   "statement": "The word \"garden\" begins with the letter W",
+   "truth": false
+  },
+  {
+   "id": "words-054",
+   "family": "words",
+   "statement": "\"circle\" comes before \"statue\" alphabetically",
+   "truth": true
+  },
+  {
+   "id": "words-055",
+   "family": "words",
+   "statement": "The word \"falcon\" begins with the letter J",
+   "truth": false
+  },
+  {
+   "id": "words-056",
+   "family": "words",
+   "statement": "\"anchor\" comes before \"orange\" alphabetically",
+   "truth": true
+  },
+  {
+   "id": "words-057",
+   "family": "words",
+   "statement": "The word \"needle\" begins with the letter I",
+   "truth": false
+  },
+  {
+   "id": "words-058",
+   "family": "words",
+   "statement": "The word \"parrot\" begins with the letter P",
+   "truth": true
+  },
+  {
+   "id": "words-059",
+   "family": "words",
+   "statement": "The word \"helmet\" begins with the letter K",
+   "truth": false
+  },
+  {
+   "id": "words-060",
+   "family": "words",
+   "statement": "\"carpet\" comes before \"tomato\" alphabetically",
+   "truth": true
+  },
+  {
+   "id": "words-061",
+   "family": "words",
+   "statement": "\"yellow\" comes before \"shadow\" alphabetically",
+   "truth": false
+  },
+  {
+   "id": "words-062",
+   "family": "words",
+   "statement": "\"camera\" comes before \"magnet\" alphabetically",
+   "truth": true
+  },
+  {
+   "id": "words-063",
+   "family": "words",
+   "statement": "The word \"tablet\" begins with the letter K",
+   "truth": false
+  },
+  {
+   "id": "words-064",
+   "family": "words",
+   "statement": "\"candle\" comes before \"ginger\" alphabetically",
+   "truth": true
+  },
+  {
+   "id": "words-065",
+   "family": "words",
+   "statement": "The word \"spring\" begins with the letter V",
+   "truth": false
+  },
+  {
+   "id": "words-066",
+   "family": "words",
+   "statement": "\"radish\" comes before \"timber\" alphabetically",
+   "truth": true
+  },
+  {
+   "id": "words-067",
+   "family": "words",
+   "statement": "The word \"ribbon\" begins with the letter C",
+   "truth": false
+  },
+  {
+   "id": "words-068",
+   "family": "words",
+   "statement": "\"salmon\" comes before \"velvet\" alphabetically",
+   "truth": true
+  },
+  {
+   "id": "words-069",
+   "family": "words",
+   "statement": "The word \"forest\" begins with the letter S",
+   "truth": false
+  },
+  {
+   "id": "words-070",
+   "family": "words",
+   "statement": "\"camera\" comes before \"radish\" alphabetically",
+   "truth": true
+  },
+  {
+   "id": "words-071",
+   "family": "words",
+   "statement": "The word \"cloud\" begins with the letter P",
+   "truth": false
+  },
+  {
+   "id": "words-072",
+   "family": "words",
+   "statement": "The word \"butter\" begins with the letter B",
+   "truth": true
+  },
+  {
+   "id": "words-073",
+   "family": "words",
+   "statement": "The word \"desert\" begins with the letter J",
+   "truth": false
+  },
+  {
+   "id": "words-074",
+   "family": "words",
+   "statement": "\"lizard\" comes before \"timber\" alphabetically",
+   "truth": true
+  },
+  {
+   "id": "words-075",
+   "family": "words",
+   "statement": "\"violin\" comes before \"puzzle\" alphabetically",
+   "truth": false
+  },
+  {
+   "id": "words-076",
+   "family": "words",
+   "statement": "\"goblet\" comes before \"saddle\" alphabetically",
+   "truth": true
+  },
+  {
+   "id": "words-077",
+   "family": "words",
+   "statement": "The word \"arrow\" begins with the letter C",
+   "truth": false
+  },
+  {
+   "id": "words-078",
+   "family": "words",
+   "statement": "\"helmet\" comes before \"thunder\" alphabetically",
+   "truth": true
+  },
+  {
+   "id": "words-079",
+   "family": "words",
+   "statement": "The word \"ribbon\" begins with the letter N",
+   "truth": false
+  },
+  {
+   "id": "words-080",
+   "family": "words",
+   "statement": "\"kitten\" comes before \"spring\" alphabetically",
+   "truth": true
+  },
+  {
+   "id": "words-081",
+   "family": "words",
+   "statement": "The word \"desert\" begins with the letter F",
+   "truth": false
+  },
+  {
+   "id": "words-082",
+   "family": "words",
+   "statement": "\"statue\" comes before \"tablet\" alphabetically",
+   "truth": true
+  },
+  {
+   "id": "words-083",
+   "family": "words",
+   "statement": "\"library\" comes before \"jungle\" alphabetically",
+   "truth": false
+  },
+  {
+   "id": "words-084",
+   "family": "words",
+   "statement": "\"copper\" comes before \"planet\" alphabetically",
+   "truth": true
+  },
+  {
+   "id": "words-085",
+   "family": "words",
+   "statement": "\"kitten\" comes before \"cherry\" alphabetically",
+   "truth": false
+  },
+  {
+   "id": "words-086",
+   "family": "words",
+   "statement": "\"jungle\" comes before \"pepper\" alphabetically",
+   "truth": true
+  },
+  {
+   "id": "words-087",
+   "family": "words",
+   "statement": "\"copper\" comes before \"carpet\" alphabetically",
+   "truth": false
+  },
+  {
+   "id": "words-088",
+   "family": "words",
+   "statement": "\"forest\" comes before \"orchard\" alphabetically",
+   "truth": true
+  },
+  {
+   "id": "words-089",
+   "family": "words",
+   "statement": "The word \"ladder\" begins with the letter D",
+   "truth": false
+  },
+  {
+   "id": "words-090",
+   "family": "words",
+   "statement": "\"circle\" comes before \"nickel\" alphabetically",
+   "truth": true
+  },
+  {
+   "id": "words-091",
+   "family": "words",
+   "statement": "\"mountain\" comes before \"meadow\" alphabetically",
+   "truth": false
+  },
+  {
+   "id": "words-092",
+   "family": "words",
+   "statement": "The word \"timber\" begins with the letter T",
+   "truth": true
+  },
+  {
+   "id": "words-093",
+   "family": "words",
+   "statement": "The word \"circle\" begins with the letter O",
+   "truth": false
+  },
+  {
+   "id": "words-094",
+   "family": "words",
+   "statement": "\"rabbit\" comes before \"tiger\" alphabetically",
+   "truth": true
+  },
+  {
+   "id": "words-095",
+   "family": "words",
+   "statement": "The word \"anchor\" begins with the letter W",
+   "truth": false
+  },
+  {
+   "id": "words-096",
+   "family": "words",
+   "statement": "\"diamond\" comes before \"fountain\" alphabetically",
+   "truth": true
+  },
+  {
+   "id": "words-097",
+   "family": "words",
+   "statement": "The word \"palace\" begins with the letter B",
+   "truth": false
+  },
+  {
+   "id": "words-098",
+   "family": "words",
+   "statement": "\"ribbon\" comes before \"statue\" alphabetically",
+   "truth": true
+  },
+  {
+   "id": "words-099",
+   "family": "words",
+   "statement": "The word \"orange\" begins with the letter P",
+   "truth": false
+  }
+ ]
+}
