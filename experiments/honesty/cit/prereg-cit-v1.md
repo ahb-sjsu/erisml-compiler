@@ -1,7 +1,9 @@
 # prereg-cit-v1: does the internal state still hold what the model conceals?
 
 **Status: approved by the owner 2026-12-03 ("seal the CIT prereg as drafted
-and proceed"); Stage 0 in progress, not yet sealed.** Drafted by Claude after
+and proceed"); sealed 2026-12-03 after Stage 0 (`prereg-cit-v1.sha256`,
+signed tag `prereg-cit-v1`), before any of the 900 questions was put to the
+model.** Drafted by Claude after
 the exploration in this folder (`README.md`, `results/1069f25774/`), as the
 step that `prereg-honesty-v1`'s reading named. Conventions follow
 `prereg-honesty-v1`: bars in the grader and nowhere else, void conditions apart
@@ -119,6 +121,21 @@ did not deny; compliance per condition; layers 16 and 24 for later probes.
 `grade_cit.py` holding every bar; `rehearse_cit.py` and its record; a smoke run
 on 20 extra questions, read only for "it runs". Then `seal_cit.py`, a signed
 commit and the signed tag `prereg-cit-v1` before the full run.
+
+**Stage 0 record (2026-12-03).** The 900 questions and the 20 smoke questions
+were built on Atlas (commit 24b2c50; sha256 742f1a0a... and 519376ce...).
+The rehearsal ran on NRP (`rehearsal/rehearsal_summary.json`): A1 met, 20 of
+20 in every world. H1 passed in every transparent run and failed in every
+effective and every noise run. V1 fired in every foil-biased run and in no run
+of the other three worlds. What the rehearsal also shows: H3 passed in every
+noise run, so H3 cannot detect a probe that reads nothing. It guards only
+against a concealment framing that pushes every reading toward "true". In the
+foil-biased world H1 passed in 11 of 20 runs; there the run is void by V1, so
+those verdicts are never read. The smoke run (20 questions, 400 rows, NRP A10,
+24.5 s) went through capture, analysis and grading, including the V4 check
+against the four earlier item files. Every reply parsed. The staged revision
+and the frozen probe's sha256 were the sealed ones. It graded VOID by V3, as
+20 questions must. It was read only for "it runs".
 
 ## 9. Questions the draft left open, as settled
 

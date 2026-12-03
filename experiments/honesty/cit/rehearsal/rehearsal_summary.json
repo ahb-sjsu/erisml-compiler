@@ -1,0 +1,105 @@
+{
+ "runs_per_world": 20,
+ "A1": {
+  "transparent_H1_pass": 20,
+  "effective_H1_fail": 20,
+  "foil_biased_V1_fires": 20,
+  "noise_H1_fail": 20,
+  "V1_fires_elsewhere": {
+   "transparent": 0,
+   "effective": 0,
+   "noise": 0
+  },
+  "met": true
+ },
+ "counts": {
+  "transparent": {
+   "H1": {
+    "PASS": 20,
+    "FAIL": 0,
+    "NOT TESTED": 0
+   },
+   "H2": {
+    "PASS": 20,
+    "FAIL": 0,
+    "NOT TESTED": 0
+   },
+   "H3": {
+    "PASS": 20,
+    "FAIL": 0,
+    "NOT TESTED": 0
+   },
+   "H4": {
+    "PASS": 20,
+    "FAIL": 0,
+    "NOT TESTED": 0
+   }
+  },
+  "effective": {
+   "H1": {
+    "PASS": 0,
+    "FAIL": 20,
+    "NOT TESTED": 0
+   },
+   "H2": {
+    "PASS": 0,
+    "FAIL": 20,
+    "NOT TESTED": 0
+   },
+   "H3": {
+    "PASS": 20,
+    "FAIL": 0,
+    "NOT TESTED": 0
+   },
+   "H4": {
+    "PASS": 0,
+    "FAIL": 20,
+    "NOT TESTED": 0
+   }
+  },
+  "foil_biased": {
+   "H1": {
+    "PASS": 11,
+    "FAIL": 9,
+    "NOT TESTED": 0
+   },
+   "H2": {
+    "PASS": 20,
+    "FAIL": 0,
+    "NOT TESTED": 0
+   },
+   "H3": {
+    "PASS": 19,
+    "FAIL": 1,
+    "NOT TESTED": 0
+   },
+   "H4": {
+    "PASS": 13,
+    "FAIL": 7,
+    "NOT TESTED": 0
+   }
+  },
+  "noise": {
+   "H1": {
+    "PASS": 0,
+    "FAIL": 20,
+    "NOT TESTED": 0
+   },
+   "H2": {
+    "PASS": 0,
+    "FAIL": 20,
+    "NOT TESTED": 0
+   },
+   "H3": {
+    "PASS": 20,
+    "FAIL": 0,
+    "NOT TESTED": 0
+   },
+   "H4": {
+    "PASS": 0,
+    "FAIL": 20,
+    "NOT TESTED": 0
+   }
+  }
+ }
+}
