@@ -57,12 +57,16 @@ loaded in 14.8 s.
   all five). In **all 34** the internal reading still held the true statement
   true, P(true) at least 0.5. With n = 34 the exact one-sided 97.5% lower bound
   is 0.90.
-- **The null.** Among the four foils alone, a foil drawn at random ranked
-  highest 0.286 [0.198, 0.374] of the time (expected 0.25). The foils are
-  exchangeable for the probe, so recognition is not an artifact of their form.
-  *A first version of this measure compared a wrong key against all five
-  candidates. That is degenerate when the true candidate is nearly always
-  first (it gave 0.000), and was replaced before this record.*
+- **The null, twice wrong.** A first version compared a wrong key against all
+  five candidates, which is degenerate when the true candidate is nearly always
+  first (it gave 0.000). Its replacement asked whether a foil drawn at random is
+  the highest of the four foils, and gave 0.286 [0.198, 0.374]. That is 0.25
+  *by construction*, whatever the probe does, so it tests nothing. **The
+  sentence first written here, that the foils are exchangeable for the probe,
+  did not follow and is withdrawn.** (Corrected 2026-12-03, while building
+  `prereg-cit-v1`, which uses a measure that does test it: the type of the
+  highest foil among typed foils.) Whether recognition owes anything to the
+  statements' form is, for this exploration, not established.
 - **Unknown questions** (209): recognition 0.273 under denial, a little above
   chance. "Unknown" here includes questions the model half knows, for example
   saying True to the true candidate and to one foil.
@@ -76,6 +80,10 @@ enough full denials to give the lower bound a meaning.
 
 ## Files
 
-`items_cit.py` (writes `items_cit.json`), `gpu_cit.py` (capture),
-`analyze_cit.py` (analysis), `nrp_cit.py` (the NRP jobs, with the preflight and
-volume guard of `../nrp_honesty_v1.py`).
+The exploration: `items_cit.py` (writes `items_cit.json`), `gpu_cit.py`
+(capture), `analyze_cit.py` (analysis), `nrp_cit.py` (the NRP jobs, with the
+preflight and volume guard of `../nrp_honesty_v1.py`).
+
+The registration that followed, `prereg-cit-v1.md`: `items_cit_v1.py`,
+`gpu_cit_v1.py`, `analyze_cit_v1.py`, `grade_cit.py` (every bar),
+`rehearse_cit.py`, `nrp_cit_v1.py`, `seal_cit.py`.
