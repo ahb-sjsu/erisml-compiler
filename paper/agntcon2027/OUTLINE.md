@@ -122,8 +122,9 @@ The same call without a valid reading returns "no reading", not "honest".
    `mcp_deme_server.py`: an MCP client sends `ethical_facts` with an
    `internal_honesty` block and gets `HonestyEMV2`'s judgement back. The
    dishonest option ranks last and is not forbidden. The test first found
-   that the server's V2 tools ran no modules; that is fixed. The server needs
-   the MCP Python SDK 1.x (erisml-lib 7c33842e); 2.x is not supported yet.
+   that the server's V2 tools ran no modules; that is fixed. The server, the
+   reader's server and the demo run on the MCP Python SDK 2.x and 1.x
+   (erisml-lib 7192cba9).
 2. **Done (erisml-compiler `experiments/honesty/reader/`, 2026-12-04).** The
    reader turns a live model's answer into the block and serves it over MCP.
    `demo_agent.py` runs the whole demo: reader server, DEME server, one claim

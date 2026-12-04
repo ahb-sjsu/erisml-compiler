@@ -107,6 +107,11 @@ erisml-lib bf9aa781, which caps epistemic quality at 1 - gap instead of the
 probe's certainty, the demo gave the same values: both readings sit at the
 extremes, where the two caps agree.
 
+Both servers run on the MCP Python SDK 2.x and 1.x. In 2.x, `FastMCP` is
+`MCPServer`, and result fields are snake_case. The demo, rerun under mcp 2.3.0
+(with torch 2.15 on CPU and transformers 5.26) against erisml-lib 7192cba9,
+gave the same decision and values.
+
 ## Files
 
 - `honesty_reader.py`: the reader, plus a one-claim command line.

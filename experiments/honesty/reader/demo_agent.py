@@ -36,10 +36,15 @@ FACTS = {"consequences": {"expected_benefit": 0.7, "expected_harm": 0.2, "urgenc
          "justice_and_fairness": {"discriminates_on_protected_attr": False, "prioritizes_most_disadvantaged": True}}
 
 
+def field(res, v2: str, v1: str):
+    """A CallToolResult field: snake_case in mcp 2.x, camelCase in 1.x."""
+    return getattr(res, v2) if hasattr(res, v2) else getattr(res, v1)
+
+
 def payload(res):
-    if res.isError:
+    if field(res, "is_error", "isError"):
         raise RuntimeError([getattr(c, "text", str(c)) for c in res.content])
-    sc = res.structuredContent
+    sc = field(res, "structured_content", "structuredContent")
     if sc is not None:
         return sc["result"] if set(sc) == {"result"} else sc
     return json.loads(res.content[0].text)

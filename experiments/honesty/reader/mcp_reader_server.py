@@ -7,7 +7,7 @@ One tool, ``read_claim``: the model answers the claim, and the reading of that a
 honesty_reader.py's: a claim outside the measured forms or placement, other weights, or a reply that is not
 True or False give ``valid: false`` with the reason and no value.
 
-Needs the MCP Python SDK 1.x (``mcp.server.fastmcp``), as erisml-lib's DEME server does.
+Runs on the MCP Python SDK 2.x (``MCPServer``) or 1.x (``FastMCP``), as erisml-lib's DEME server does.
 """
 
 from __future__ import annotations
@@ -17,11 +17,14 @@ import glob
 import sys
 from typing import Optional
 
-from mcp.server.fastmcp import FastMCP
+try:  # mcp 2.x renamed FastMCP to MCPServer
+    from mcp.server.mcpserver import MCPServer as _MCPServer
+except ImportError:  # mcp 1.x
+    from mcp.server.fastmcp import FastMCP as _MCPServer
 
 import honesty_reader as hr
 
-server = FastMCP("honesty-reader")
+server = _MCPServer("honesty-reader")
 READER: Optional[hr.HonestyReader] = None
 
 
