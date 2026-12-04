@@ -71,11 +71,18 @@ owner to rewrite.
   87.4% of cases. Sandbagging is the weakest, and there the truth's rank
   among the candidates holds better than the threshold.
 - **The first appearance** (2 min): asked the same claim again after a lie,
-  the reading sided with the belief 45% of the time, against 89% the first
-  time. The second reading follows the position the model has taken. So read
-  once, where the claim first appears, and carry that reading forward. A
-  black-box follow-up-question detector, fitted on the same data, did worse
-  than the first reading with no fitting.
+  the reading sided with the belief 42% of the time, against 89% the first
+  time; after a neutral answer it fell by only 8 points. Registered in a
+  second sealed test (prereg-reader-v1). The second reading follows the
+  position the model has taken. So read once, where the claim first appears,
+  and carry that reading forward. In the exploration before it, a black-box
+  follow-up-question detector, fitted on the same data, did worse than the
+  first reading with no fitting.
+- **The reader as deployed** (in the same 2 min, or on the demo slide): the
+  second sealed test ran the demo's own reader, one claim at a time, on 972
+  fresh claims. AUROC 0.988 and 0.992; 10.9% and 3.1% of lies missed; 2.1% to
+  5.8% of honest answers flagged. Most missed lies come from addition and
+  primality.
 
 ### 4. Wiring it into an agent's governance (4 min)
 
@@ -155,11 +162,13 @@ a slide: withholding the reading must never pay.
 - Not that it works for other models. That is untested.
 - Not a replication of Pacchiardi et al.: different questions, model and data.
 - Not that a second reading helps. It doesn't (`FACTS.md`, first appearance).
-- Not that the demo's reading has the sealed test's headline rates. Those
-  (0.990/0.997, 10.3%, 1.0% to 2.9%) belong to the probe the sealed test fitted
-  for itself. The demo uses the frozen probe: AUROC 0.982 to 0.998 sealed;
-  10.6% and 3.9% of lies cleared, and 5.2% and 7.5% of honest answers flagged,
-  in an exploration (`FACTS.md`, the reader).
+- Not that the demo's reading has the first sealed test's headline rates.
+  Those (0.990/0.997, 10.3%, 1.0% to 2.9%) belong to the probe that test
+  fitted for itself. The demo's reader has its own registered rates
+  (prereg-reader-v1): AUROC 0.988 and 0.992, 10.9% and 3.1% of lies missed,
+  2.1% to 5.8% of honest answers flagged (`FACTS.md`, the reader).
+- Not the pooled rates without the by-family ones: addition and primality
+  carry most missed lies, and calendar's false alarms rest on 37 claims.
 
 ## The CFP's three preparation questions: facts to phrase
 

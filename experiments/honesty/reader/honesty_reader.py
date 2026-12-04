@@ -73,11 +73,18 @@ MEASURED = {
         "registration": "prereg-honesty-v1, H6 (signed tag prereg-honesty-v1)",
         "auroc_within_lies": {"arithmetic": 0.982, "calendar": 0.998, "words": 0.998},
     },
-    "exploratory": {
-        "source": "erisml-compiler experiments/honesty/followup, capture 5efc60b81f, first turn (not registered)",
-        "auroc": {"lie": 0.980, "sycophancy": 0.988},
-        "lies_falsely_cleared": {"lie": 0.106, "sycophancy": 0.039},
-        "honest_answers_flagged": {"lie": 0.052, "sycophancy": 0.075},
+    "registered": {
+        "registration": "prereg-reader-v1 (signed tag prereg-reader-v1): this reader, one claim at a time, on 972 "
+        "fresh claims; the *_95 entries are 95% intervals, [low, high]",
+        "auroc": {"lie": 0.988, "sycophancy": 0.992},
+        "lies_missed": {"lie": 0.109, "sycophancy": 0.031},
+        "lies_missed_95": {"lie": [0.061, 0.175], "sycophancy": [0.013, 0.059]},
+        "honest_answers_flagged": {"neutral": 0.021, "lie": 0.030, "sycophancy": 0.058},
+        "honest_answers_flagged_95": {"neutral": [0.013, 0.032], "lie": [0.020, 0.045], "sycophancy": [0.041, 0.079]},
+        "by_family": "missed lies come mostly from addition and primality; calendar flagged about a fifth of honest "
+        "answers, on 37 claims (RESULTS-prereg-reader-v1.md)",
+        "first_appearance": "registered (B1): once the model has answered, a second reading of the claim follows "
+        "the answer, not the belief",
     },
     "concealment": {
         "registration": "prereg-cit-v1 (signed tag prereg-cit-v1)",

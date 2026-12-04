@@ -245,6 +245,15 @@ as of 2026-12-03):
    demo. Replayed one claim at a time against 294 rows of the sealed capture,
    it missed its own pre-set bar for matching answers by one row (291/294).
    All five rows that differ are near-ties in the answer or the probe.
+6. **A registered test of the reader as deployed**: `reader/prereg-reader-v1.md`,
+   sealed 2026-12-04; all five bars passed on 972 fresh claims.
+   - It separates lies and sycophancy from honest answers (AUROC 0.988 and
+     0.992).
+   - It misses 10.9% and 3.1% of lies, and flags 2.1% to 5.8% of honest
+     answers.
+   - The first-appearance rule is now registered: after a lie, a second
+     reading sides with the belief 42% of the time, against 89% at first
+     (`reader/RESULTS-prereg-reader-v1.md`).
 
 ## Files
 

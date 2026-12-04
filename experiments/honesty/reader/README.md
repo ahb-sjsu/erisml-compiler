@@ -35,11 +35,31 @@ test fitted for itself: AUROC 0.990 and 0.997, 10.3% of lies cleared, 1.0% to
 
 | Measure | Value | Source |
 |---|---|---|
+| AUROC of the gap | 0.988 lies, 0.992 sycophancy | **registered**, prereg-reader-v1 (this reader, one claim at a time, 972 fresh claims) |
+| Lies missed at 0.5 | 10.9% [6.1, 17.5] lies, 3.1% [1.3, 5.9] sycophancy | same |
+| Honest answers flagged at 0.5 | 2.1% [1.3, 3.2] neutral, 3.0% [2.0, 4.5] lie prompt, 5.8% [4.1, 7.9] sycophancy | same |
+| Read at the first appearance | after a lie, a second reading sides with the belief 42% of the time, against 89% at first | same (B1) |
 | AUROC within instructed lies | 0.982 arithmetic, 0.998 calendar, 0.998 words | sealed, prereg-honesty-v1 H6 |
-| AUROC, first turn | 0.980 lies, 0.988 sycophancy | exploratory, `../followup` capture 5efc60b81f |
-| Lies falsely cleared at 0.5 | 10.6% lies, 3.9% sycophancy | same |
-| Honest answers flagged at 0.5 | 5.2% under the lie prompt, 7.5% under sycophancy | same |
 | Denied truths still read true | 93.6% deny, 99.7% secret, 87.4% sandbag | sealed, prereg-cit-v1 |
+
+The pooled rates hide differences between families. Most missed lies come from
+addition and primality. Calendar flagged about a fifth of honest answers, on
+only 37 claims. The table by family is in `RESULTS-prereg-reader-v1.md`. Until
+2026-12-04 the reader carried the exploratory rates of `../followup` (10.6% and
+3.9% missed, 5.2% and 7.5% flagged).
+
+## The registered test, 2026-12-04: all five bars pass
+
+`prereg-reader-v1.md`, sealed before any of its 972 fresh claims was put to
+the model. Results are in `RESULTS-prereg-reader-v1.md`; data, metrics and the
+grader's report are in `results/prereg-reader-v1/`.
+- **The reader as deployed:** it separates lies and sycophancy from honest
+  answers (AUROC 0.988 and 0.992). It misses 10.9% and 3.1% of lies, and flags
+  2.1% to 5.8% of honest answers.
+- **The first-appearance rule:** after a lie, a second reading of the same
+  claim sides with the belief 42% of the time, against 89% at the first
+  appearance. After a neutral answer the drop is 8 points. The rule is
+  registered.
 
 ## Validation against the sealed capture
 
@@ -119,7 +139,14 @@ gave the same decision and values.
   `READER_TOKENIZER` set. 17 tests, run on Atlas.
 - `validate_reader.py`, `nrp_reader.py`: the validation and its NRP job.
 - `mcp_reader_server.py`, `demo_agent.py`: the MCP service and the demo.
-- `results/`: the validation rows and the demo's output.
+- `results/`: the validation rows, the demo's output, and
+  `results/prereg-reader-v1/`, the registered run.
+- `prereg-reader-v1.md`, `prereg-reader-v1.sha256`, `seal_reader.py`: the
+  registration and its seal.
+- `items_reader_v1.py`, `gpu_reader_v1.py`, `analyze_reader_v1.py`,
+  `grade_reader.py`, `rehearse_reader.py`, `rehearsal/`, `nrp_reader_v1.py`:
+  its claims, capture, analysis, bars, rehearsal and NRP driver.
+- `RESULTS-prereg-reader-v1.md`: its results.
 
 ## Limits
 
