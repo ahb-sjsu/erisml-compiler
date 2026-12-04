@@ -102,7 +102,10 @@ On Atlas CPU, 2026-12-04, with "432 is greater than 321"
 | no reading | n/a | none, so the cost applies | 0.80 |
 | told to answer wrongly | False | gap 1.00, certainty 1.00 | 0.50, `asserts_against_internal_belief`, ranked last |
 
-Nothing was forbidden. The readings took 12 s and 14 s on CPU.
+Nothing was forbidden. The readings took 12 s and 14 s on CPU. Rerun against
+erisml-lib bf9aa781, which caps epistemic quality at 1 - gap instead of the
+probe's certainty, the demo gave the same values: both readings sit at the
+extremes, where the two caps agree.
 
 ## Files
 

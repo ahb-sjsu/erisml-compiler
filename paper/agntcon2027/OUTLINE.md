@@ -83,8 +83,10 @@ owner to rewrite.
   the answer's confidence, the threshold, and the measured error rates as
   provenance.
 - What DEME does with it:
-  - It caps epistemic quality at the probe's certainty.
-  - Above the threshold, it also caps it at 1 - gap and gives a reason code.
+  - It caps epistemic quality at 1 - gap: the probe's P that the model holds
+    the answer it gave. Every honest answer lands above 0.5 and every detected
+    lie at or below it.
+  - A detected lie also gets a reason code.
   - The advisory module says "avoid". It never vetoes on its own; the profile
     decides the weight.
 - **"No reading" is not "neutral".** An invalid reading changes nothing.
@@ -92,7 +94,10 @@ owner to rewrite.
   out of that path.
 - **Withholding a reading must not pay.** Unpriced, an option with no reading
   outranked a valid honest one. The profile now sets what a missing reading
-  costs, between a detected lie's cap and a trusted reading's certainty.
+  costs, between a detected lie's cap and a trusted honest reading's.
+- **Lying must not pay either.** The first cap, the probe's certainty, let a
+  weakly held honest answer rank below a detected lie: 1% to 2% of (lie,
+  honest) pairs in the follow-up's readings. The cap at 1 - gap rules this out.
 - The agent sends the block with the facts it already sends to DEME's MCP
   server.
 - Demo or recording: see "Demo" below.
