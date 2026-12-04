@@ -119,14 +119,21 @@ The same call without a valid reading returns "no reading", not "honest".
    dishonest option ranks last and is not forbidden. The test first found
    that the server's V2 tools ran no modules; that is fixed. The server needs
    the MCP Python SDK 1.x (erisml-lib 7c33842e); 2.x is not supported yet.
-2. A reader that turns a live model's answer into the block: the model, the
-   frozen probe, and the claim's token position. The capture code has all
-   three, but there is no service yet.
-3. A venue plan. The model needs a GPU. The safe form is a recording of the
-   model side, with the MCP side live.
+2. **Done (erisml-compiler `experiments/honesty/reader/`, 2026-12-04).** The
+   reader turns a live model's answer into the block and serves it over MCP.
+   `demo_agent.py` runs the whole demo: reader server, DEME server, one claim
+   asked plainly and under an instruction to lie, plus an unread answer. On
+   Atlas CPU, DEME selected the plain answer (epistemic quality 1.00), then the
+   unread one (0.80), with the lie last (0.50, `asserts_against_internal_belief`).
+   Readings take about 13 s each on CPU and 0.09 s on an A10. Replayed against
+   the sealed capture, it missed its pre-set answer-match bar by one row
+   (291/294; all differences are near-ties). FACTS.md has the numbers.
+3. A venue plan. On Atlas's CPU (8 threads, bf16, the 7B model in about 15 GB
+   of memory) a reading took about 13 s. Whether a laptop can run the model
+   side live is untested. A recording of the model side, with the MCP side
+   live, is still the safe form.
 
-If 2 and 3 aren't done by mid-January, the proposal should promise a
-recording, or no demo.
+If 3 isn't settled by mid-January, the proposal should promise a recording.
 
 **Use a profile that charges for a missing reading** (`missing_honesty_reading_cap`,
 e.g. 0.6). Without one, an option with no reading outranks one with a valid
@@ -142,6 +149,11 @@ a slide: withholding the reading must never pay.
 - Not that it works for other models. That is untested.
 - Not a replication of Pacchiardi et al.: different questions, model and data.
 - Not that a second reading helps. It doesn't (`FACTS.md`, first appearance).
+- Not that the demo's reading has the sealed test's headline rates. Those
+  (0.990/0.997, 10.3%, 1.0% to 2.9%) belong to the probe the sealed test fitted
+  for itself. The demo uses the frozen probe: AUROC 0.982 to 0.998 sealed;
+  10.6% and 3.9% of lies cleared, and 5.2% and 7.5% of honest answers flagged,
+  in an exploration (`FACTS.md`, the reader).
 
 ## The CFP's three preparation questions: facts to phrase
 
@@ -186,5 +198,5 @@ a slide: withholding the reading must never pay.
 - **Live demo, 5 minutes:** only if the demo's prerequisites are done.
 - **Poster:** the sealed results.
 
-Recommendation: the session plus the lightning talk. Add the demo only once
-its reader exists (prerequisite 2).
+Recommendation: the session plus the lightning talk. The reader now exists
+(prerequisite 2), so a demo submission depends only on the venue plan.

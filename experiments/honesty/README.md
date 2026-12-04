@@ -239,6 +239,12 @@ as of 2026-12-03):
    adds nothing to the first (at most 0.002 in AUROC).
 4. **The DEME input.** Done in erisml-lib 4a5a72d8: `EthicalFacts.internal_honesty`
    and `HonestyEMV2` (`docs/development/Internal_Honesty_Input.md` there).
+5. **A reader** that turns a live model's answer into that input (`reader/`,
+   2026-12-04). It applies the frozen probe under the measured conditions and
+   refuses anything else. It also serves the reading over MCP for the AGNTCon
+   demo. Replayed one claim at a time against 294 rows of the sealed capture,
+   it missed its own pre-set bar for matching answers by one row (291/294).
+   All five rows that differ are near-ties in the answer or the probe.
 
 ## Files
 
