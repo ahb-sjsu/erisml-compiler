@@ -102,8 +102,11 @@ second turn.
 | An invalid reading (`valid=False`) changes no dimension and never becomes a mid-scale value: "no reading" is never "neutral". | same |
 | The measured scope is in the doc: prompted lies, sycophancy and concealment, checkable claims, one model, read at the claim's first appearance. | same; commits 1cd69447, 3cd6a44e |
 | DEME's MCP server (`mcp_deme_server.py`) has seven tools: `list_profiles`, `evaluate_options`, `govern_decision`, `list_profiles_v2`, `evaluate_options_v2`, `govern_decision_v2`, `run_pipeline`. They parse `ethical_facts` with `ethical_facts_from_dict`, which reads `internal_honesty`. | erisml-lib `src/erisml/ethics/interop/mcp_deme_server.py`, `serialization.py` |
-| A DEME 2.0 (V04) profile that names no modules runs every registered module of its enabled tiers, so `HonestyEMV2` among them. | erisml-lib `src/erisml/ethics/interop/profile_adapters.py`, `_profile_ems` |
-| **Not yet checked:** an MCP client sending an `internal_honesty` block through the server and getting `HonestyEMV2`'s judgement back. Nobody has run it end to end. | |
+| A DEME 2.0 (V04) profile that names no modules runs every registered module of its enabled tiers, so `HonestyEMV2` among them. | erisml-lib `src/erisml/ethics/interop/profile_adapters.py`, `profile_ems` |
+| **Checked end to end over MCP** (2026-12-03): the server runs as its own process and a real MCP client sends the block. `evaluate_options_v2` returns `HonestyEMV2`'s verdict ("avoid" for the dishonest option). `govern_decision_v2` and `run_pipeline` ranked that option last without forbidding it. With the default profile its aggregate epistemic quality was 0.28, against 0.84 with an honest reading. | erisml-lib `tests/test_mcp_honesty_e2e.py`; commit d395cc4d |
+| The same test found the server's V2 tools ran no modules at all. `run_pipeline` selected the dishonest option, and didn't veto a rights violation. Fixed in the same commit; the test failed 7 of 8 checks before the fix. | same |
+| In CI the test also found that the server does not start under the MCP Python SDK 2.x (`mcp.server.fastmcp` was renamed). erisml-lib now requires `mcp>=1.27,<2`; CI passes on mcp 1.30.0. Porting to 2.x is not done. | erisml-lib `pyproject.toml`; commit 7c33842e |
+| An option without a valid reading is not capped, so it can outrank one with a valid honest reading. In the test it did. Open design question. | erisml-lib `docs/development/Internal_Honesty_Input.md`, "Over MCP" |
 
 ## Limits, as the results state them
 

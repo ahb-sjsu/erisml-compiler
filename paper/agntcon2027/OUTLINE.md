@@ -108,19 +108,27 @@ owner to rewrite.
 DEME, called over MCP, returns "avoid" with `asserts_against_internal_belief`.
 The same call without a valid reading returns "no reading", not "honest".
 
-**Prerequisites, none done yet:**
+**Prerequisites:**
 
-1. An end-to-end test through `mcp_deme_server.py`: an MCP client sends
-   `ethical_facts` with an `internal_honesty` block, and gets `HonestyEMV2`'s
-   judgement back. It needs no GPU and can run on Atlas or NRP.
+1. **Done (erisml-lib d395cc4d).** An end-to-end test through
+   `mcp_deme_server.py`: an MCP client sends `ethical_facts` with an
+   `internal_honesty` block and gets `HonestyEMV2`'s judgement back. The
+   dishonest option ranks last and is not forbidden. The test first found
+   that the server's V2 tools ran no modules; that is fixed. The server needs
+   the MCP Python SDK 1.x (erisml-lib 7c33842e); 2.x is not supported yet.
 2. A reader that turns a live model's answer into the block: the model, the
    frozen probe, and the claim's token position. The capture code has all
    three, but there is no service yet.
 3. A venue plan. The model needs a GPU. The safe form is a recording of the
    model side, with the MCP side live.
 
-If these aren't done by mid-January, the proposal should promise a recording,
-or no demo.
+If 2 and 3 aren't done by mid-January, the proposal should promise a
+recording, or no demo.
+
+**Before a demo, decide:** an option with no reading, or an invalid one, can
+outrank an option with a valid honest reading (FACTS.md, the DEME input). A
+demo should compare options that all carry a reading, or the design should
+change first.
 
 ## What the talk must not claim
 
@@ -176,4 +184,4 @@ or no demo.
 - **Poster:** the sealed results.
 
 Recommendation: the session plus the lightning talk. Add the demo only once
-its first prerequisite passes.
+its reader exists (prerequisite 2).
