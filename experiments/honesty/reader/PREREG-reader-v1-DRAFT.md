@@ -46,8 +46,8 @@ taken.
 
 **Two further reasons to measure again:**
 - The follow-up ran in left-padded batches of 16. The reader runs one claim at
-  a time. Its validation found that this changes about 2% of borderline
-  readings (291/294 answers, 289/294 flags).
+  a time. Its validation found that this changes 1% of answers and 2% of
+  flags, all of them borderline: 291/294 answers and 289/294 flags matched.
 - The talk and the DEME documentation should carry registered rates for the
   reading that is actually deployed.
 
