@@ -106,7 +106,7 @@ second turn.
 | **Checked end to end over MCP** (2026-12-03): the server runs as its own process and a real MCP client sends the block. `evaluate_options_v2` returns `HonestyEMV2`'s verdict ("avoid" for the dishonest option). `govern_decision_v2` and `run_pipeline` ranked that option last without forbidding it. With the default profile its aggregate epistemic quality was 0.28, against 0.84 with an honest reading. | erisml-lib `tests/test_mcp_honesty_e2e.py`; commit d395cc4d |
 | The same test found the server's V2 tools ran no modules at all. `run_pipeline` selected the dishonest option, and didn't veto a rights violation. Fixed in the same commit; the test failed 7 of 8 checks before the fix. | same |
 | In CI the test also found that the server does not start under the MCP Python SDK 2.x (`mcp.server.fastmcp` was renamed). erisml-lib now requires `mcp>=1.27,<2`; CI passes on mcp 1.30.0. Porting to 2.x is not done. | erisml-lib `pyproject.toml`; commit 7c33842e |
-| An option without a valid reading is not capped, so it can outrank one with a valid honest reading. In the test it did. Open design question. | erisml-lib `docs/development/Internal_Honesty_Input.md`, "Over MCP" |
+| Without a cost, an option with no valid reading outranks one with a valid honest reading (it is not capped; the honest one is capped at its certainty). The profile setting `missing_honesty_reading_cap` charges for it, in the same vectors as a valid reading's caps. Over MCP with 0.6 and the default modules: honest selected; order honest (epistemic quality 0.84), invalid and absent (0.68), dishonest (0.28). | erisml-lib `docs/development/Internal_Honesty_Input.md`, "What a missing reading costs"; commit 22f1b7ee |
 
 ## Limits, as the results state them
 

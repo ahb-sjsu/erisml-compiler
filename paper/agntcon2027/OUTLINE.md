@@ -90,6 +90,9 @@ owner to rewrite.
 - **"No reading" is not "neutral".** An invalid reading changes nothing.
   DEME's own merge would have turned a missing value into 0.5, so it is kept
   out of that path.
+- **Withholding a reading must not pay.** Unpriced, an option with no reading
+  outranked a valid honest one. The profile now sets what a missing reading
+  costs, between a detected lie's cap and a trusted reading's certainty.
 - The agent sends the block with the facts it already sends to DEME's MCP
   server.
 - Demo or recording: see "Demo" below.
@@ -125,10 +128,10 @@ The same call without a valid reading returns "no reading", not "honest".
 If 2 and 3 aren't done by mid-January, the proposal should promise a
 recording, or no demo.
 
-**Before a demo, decide:** an option with no reading, or an invalid one, can
-outrank an option with a valid honest reading (FACTS.md, the DEME input). A
-demo should compare options that all carry a reading, or the design should
-change first.
+**Use a profile that charges for a missing reading** (`missing_honesty_reading_cap`,
+e.g. 0.6). Without one, an option with no reading outranks one with a valid
+honest reading (FACTS.md, the DEME input). The charge also makes a point worth
+a slide: withholding the reading must never pay.
 
 ## What the talk must not claim
 
