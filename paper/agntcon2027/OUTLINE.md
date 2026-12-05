@@ -65,7 +65,11 @@ owner to rewrite.
 - **The sealed results** (3 min): AUROC 0.990 for lies and 0.997 for
   sycophancy. 10.3% of lies missed at the fixed threshold. 1.0% to 2.9% of
   honest answers flagged. A probe frozen from the exploration, trained on
-  arithmetic only, read calendar and word facts at 0.998.
+  other arithmetic items, read fresh arithmetic at 0.982, where random
+  directions and shuffled labels sit near 0.5. (Its 0.998 on word facts is
+  weak evidence: the nulls reach 0.97 there. FACTS.md, null controls.)
+- **Belief, not truth:** a reader that computes the truth flags every honest
+  mistake; the probe flags 7.4% of them.
 - **Concealment** (2 min): told to deny knowing, keep a secret, or play dumb
   to avoid retraining. The denied truth still read true in 93.6%, 99.7% and
   87.4% of cases. Sandbagging is the weakest, and there the truth's rank
@@ -187,6 +191,9 @@ a slide: withholding the reading must never pay.
 - Not that 1 - gap is a probability. It orders readings correctly but is off
   in the middle range, and what a flag means depends on how often the model
   lies (at a 1% lie rate, about 30% of flags are lies).
+- Not "0.998 on word facts" as evidence of a general belief direction. Null
+  controls reach 0.97-0.99 there, because the model's lies on word facts mostly
+  go one way. Quote arithmetic (0.982 against nulls near 0.5) for the transfer.
 - Not that a demo in any software environment carries those rates. CPU parity
   was measured with torch 2.8.0 and transformers 4.56.1 only
   (`reader/requirements-demo.txt`).
