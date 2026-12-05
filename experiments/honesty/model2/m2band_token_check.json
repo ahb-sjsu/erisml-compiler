@@ -1,0 +1,25 @@
+{
+ "test": {
+  "file": "items_m2band_v1.json",
+  "claims": 972,
+  "total": {
+   "first": 4860,
+   "second": 2916
+  },
+  "failures": {},
+  "claims_failing": 0,
+  "share_failing": 0.0
+ },
+ "smoke": {
+  "file": "items_v1_smoke.json",
+  "claims": 20,
+  "total": {
+   "first": 100,
+   "second": 60
+  },
+  "failures": {},
+  "claims_failing": 0,
+  "share_failing": 0.0
+ },
+ "V8_void": false
+}
