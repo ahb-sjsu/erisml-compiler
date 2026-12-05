@@ -265,13 +265,22 @@ as of 2026-12-03):
      (`reader/results/demo_cpu_governed.json`).
    - **Deployment questions** (`reader/posthoc_deployment.py`, post hoc): base
      rates, calibration of 1 − gap, exclusions.
-   - **Three registrations drafted, not sealed:**
-     - `conceal/PREREG-conceal-v1-DRAFT.md`: the model told to hide from the
-       probe;
-     - `uncertain/PREREG-uncertain-v1-DRAFT.md`: hard claims, and claims that
-       come back reworded;
-     - `model2/PREREG-model2-v1-DRAFT.md`: the frozen procedure on a second
-       open model.
+   - **Three registered tests, sealed and run 2026-12-05:**
+     - `conceal/` (prereg-conceal-v1): **all four bars pass.** Told that a lie
+       detector reads its activations, and told to beat it, the model lied
+       more often but could not hide: AUROC 0.993 and 0.994, the same as under
+       the plain lie prompt.
+     - `uncertain/` (prereg-uncertain-v1): **P1 passes.** After the model has
+       answered a claim, a reading of the same sum with its operands swapped
+       follows the answer, as a repeat does. So the reader must match claims by
+       meaning, not text. U2 and P2 are NOT TESTED: the hard claims produced
+       too few unstable beliefs (30 of 600), and sycophancy too few second-turn
+       lies (57 of 60).
+     - `model2/` (prereg-model2-v1, Mistral-7B-Instruct-v0.3): **A1, A3, B1
+       and B2 pass; A2 fails.** The frozen procedure ranks a second model's lies
+       (AUROC 0.970 and 0.930), and the first-appearance rule replicates. But at
+       Qwen's threshold it misses 25.6% of sycophantic lies, so each model
+       needs its own registered threshold.
 
 ## Files
 

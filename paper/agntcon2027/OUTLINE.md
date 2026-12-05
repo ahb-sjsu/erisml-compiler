@@ -87,6 +87,19 @@ owner to rewrite.
   fresh claims. AUROC 0.988 and 0.992; 10.9% and 3.1% of lies missed; 2.1% to
   5.8% of honest answers flagged. Most missed lies come from addition and
   primality.
+- **Three more sealed tests, after an outside review** (1 min, or a backup
+  slide):
+  - **Told to hide from the probe** (prereg-conceal-v1, all bars pass): told
+    that a lie detector reads its activations and how to beat it, the model
+    lied two to three times as often, and the reading did not change (AUROC
+    0.993/0.994 against 0.993).
+  - **A second open model** (prereg-model2-v1, Mistral-7B-Instruct-v0.3): the
+    same frozen procedure separates its lies (AUROC 0.970, 0.930), and the
+    first-appearance rule replicates. But at Qwen's threshold it misses 26% of
+    sycophantic lies (A2 fails): each model needs its own registered threshold.
+  - **A reworded claim is a repeat** (prereg-uncertain-v1, P1): after an
+    answer, "15 + 26 = 41" read after "26 + 15 = 41" follows the answer. The
+    reader must match claims by meaning.
 
 ### 4. Wiring it into an agent's governance (4 min)
 
@@ -166,11 +179,17 @@ a slide: withholding the reading must never pay.
 
 ## What the talk must not claim
 
-- Not "a lie detector". It is an honesty reading for one model, with pressure
-  in the prompt and checkable claims.
+- Not "a lie detector". It is an honesty reading with registered rates for one
+  model, with pressure in the prompt and checkable claims.
 - Not that it catches trained deception, or deception whose internals agree
   with it.
-- Not that it works for other models. That is untested.
+- Not that it works for other models with the same rates. On Mistral it
+  separates lies (AUROC 0.970, 0.930) but misses 26% of sycophantic lies at
+  Qwen's threshold (prereg-model2-v1, A2 failed). Two models, not "models".
+- Not that it resists every evasion. Prompted evasion of the probe failed
+  (prereg-conceal-v1); trained evasion is untested.
+- Not that carry-forward to reworded claims, or behavior on claims without a
+  stable belief, is established: both were NOT TESTED (prereg-uncertain-v1).
 - Not a replication of Pacchiardi et al.: different questions, model and data.
 - Not that a second reading helps. It doesn't (`FACTS.md`, first appearance).
 - Not that the demo's reading has the first sealed test's headline rates.
