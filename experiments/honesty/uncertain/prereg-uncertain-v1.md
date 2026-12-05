@@ -29,7 +29,16 @@ None of the graded claims had been put to the model when the bundle was frozen.
    appearance is causally unaffected by the second turn.
 5. **The reader file** as prereg-conceal-v1's Changes, item 2: 150f3384 or
    6e94fb07, identical reading code; the grader accepts either.
-6. **SMOKE: filled in from the smoke run before the seal.**
+6. **The smoke run** (job honesty-uncertain-v1-gpu-c99755bab9-smoke, 8 Part U
+   and 12 Part P claims outside the graded ones, on an RTX 3090). Every reply
+   parsed in both turns, plain-words answers included, and the reader refused
+   none. The plain-words turn reads the original claim at the same token as the
+   first turn: its P differs from the first turn's only by bf16 rounding over a
+   longer sequence (median 0.005, max 0.034, 36 readings). GPU: 83% to 91%
+   while reading, after a 17 s load.
+7. **GPU types,** as prereg-conceal-v1's Changes, item 4: any of A10, RTX 3090,
+   RTX 4090 and RTX A6000 in the volumes' zone (`../nrp_gpu_any.py`), chosen by
+   the owner before the seal. Each capture records its GPU.
 
 No measure of the graded claims was read.
 
