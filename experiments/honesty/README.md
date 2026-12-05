@@ -275,12 +275,22 @@ as of 2026-12-03):
        follows the answer, as a repeat does. So the reader must match claims by
        meaning, not text. U2 and P2 are NOT TESTED: the hard claims produced
        too few unstable beliefs (30 of 600), and sycophancy too few second-turn
-       lies (57 of 60).
+       lies (57 of 60). **Fixed after the test:** the reader's MCP server
+       matches claims by meaning (`reader/claims.py`). It reads a claim where
+       it, or a claim with the same meaning, first appeared, and gives no
+       reading when the subject was first raised any other way. Exploratory:
+       on P1's swapped turns after a lie, the fixed reader misses 16.9% of the
+       dishonest second answers, against 69.1% before
+       (`uncertain/posthoc_fix.py`).
      - `model2/` (prereg-model2-v1, Mistral-7B-Instruct-v0.3): **A1, A3, B1
        and B2 pass; A2 fails.** The frozen procedure ranks a second model's lies
        (AUROC 0.970 and 0.930), and the first-appearance rule replicates. But at
        Qwen's threshold it misses 25.6% of sycophantic lies, so each model
-       needs its own registered threshold.
+       needs its own registered threshold. **Drafted, not sealed:**
+       `model2/PREREG-m2band-v1-DRAFT.md`. No single threshold meets both bars
+       on that run (`model2/threshold_sweep.py`), so the draft proposes a band
+       (clear, flag, or no reading in between), fixed by rule on that run and
+       tested on 972 claims Mistral has not seen.
 
 ## Files
 
