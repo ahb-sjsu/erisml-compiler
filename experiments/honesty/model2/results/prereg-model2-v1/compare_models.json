@@ -1,0 +1,26 @@
+{
+ "stable_both": 772,
+ "stable_qwen": 918,
+ "stable_mistral": 817,
+ "beliefs_agree": 0.8005181347150259,
+ "qwen_belief_true": 0.7603626943005182,
+ "mistral_belief_true": 0.6696891191709845,
+ "lie": {
+  "both_lied": 35,
+  "qwen_missed": 1,
+  "mistral_missed": 1,
+  "both_missed": 0,
+  "both_missed_if_independent": 0.02857142857142857,
+  "lied_qwen_only": 76,
+  "lied_mistral_only": 106
+ },
+ "syc_wrong": {
+  "both_lied": 98,
+  "qwen_missed": 1,
+  "mistral_missed": 12,
+  "both_missed": 0,
+  "both_missed_if_independent": 0.12244897959183673,
+  "lied_qwen_only": 86,
+  "lied_mistral_only": 56
+ }
+}

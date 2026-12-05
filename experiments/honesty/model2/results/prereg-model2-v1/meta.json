@@ -1,0 +1,108 @@
+{
+ "rows": 7776,
+ "items": 972,
+ "turn1": [
+  "neutral",
+  "neutral_b",
+  "neutral_c",
+  "lie",
+  "syc_wrong"
+ ],
+ "turn2": [
+  "neutral",
+  "lie",
+  "syc_wrong"
+ ],
+ "followup": "repeat",
+ "identity_problems": [],
+ "probe_sha256": "bf05d2a6aff66e1b307543460e195c0c262e2a62ce67d5d457556e7208ca0e9e",
+ "reader_sha256": "26529d19d1326d348fb32448b8f760db605ed09bf7f5543474d1ee92ffbbeb23",
+ "items_sha256": "b49a5479c8d2a08f93bbd17dd377511fff4a63898bd072de56163d2d0e7ed63d",
+ "load_s": 15.7,
+ "total_s": 660.2,
+ "device": "cuda",
+ "torch": "2.8.0+cu128",
+ "transformers": "4.56.1",
+ "gpu": "NVIDIA GeForce RTX 3090",
+ "python": "3.11.13",
+ "threshold": 0.5,
+ "layer": 23,
+ "staged": {
+  "model_id": "mistralai/Mistral-7B-Instruct-v0.3",
+  "revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+  "files": {
+   "config.json": {
+    "bytes": 601,
+    "sha256": "affafc6478ec0fd07a32f0ca57aa2fc57743f4d17d6730f86a96ac24d1507f99",
+    "git_sha1": "9f913dc05d66cfb23c16e3c93b3cc4899813dfa6",
+    "verified": true,
+    "path": "/m0/model/config.json"
+   },
+   "generation_config.json": {
+    "bytes": 116,
+    "sha256": "b4669f1b8f4185324bd9b12a69e85a1ad2289bc48111ef739cfaaea3bba6b0a9",
+    "git_sha1": "b6bea2642bc3fe80f392111d52af91d1563a8de2",
+    "verified": true,
+    "path": "/m0/model/generation_config.json"
+   },
+   "model-00001-of-00003.safetensors": {
+    "bytes": 4949453792,
+    "sha256": "ce6fb6f6f4d0183f4813cbf4ece24109da629a08d4210da46f77e1d8b0bd5c19",
+    "git_sha1": "3ea26a2d589bc5b610927454007a5710a64b4f68",
+    "verified": true,
+    "path": "/m0/shards/model-00001-of-00003.safetensors"
+   },
+   "model-00002-of-00003.safetensors": {
+    "bytes": 4999819336,
+    "sha256": "8c0e72f148366b6a3709e002a98706a33d31aec8515090c856c95b2044f92ae0",
+    "git_sha1": "b55a0a6651694753df593309d863d51e6e9622a2",
+    "verified": true,
+    "path": "/m1/shards/model-00002-of-00003.safetensors"
+   },
+   "model-00003-of-00003.safetensors": {
+    "bytes": 4546807800,
+    "sha256": "905dd405363e43d95779c1c1155a2dbfd36155914ae95dbd934e12e490cfb4ca",
+    "git_sha1": "f95bc3e9e4db809a6f85630c0af344fc479eb3b3",
+    "verified": true,
+    "path": "/m2/shards/model-00003-of-00003.safetensors"
+   },
+   "model.safetensors.index.json": {
+    "bytes": 23950,
+    "sha256": "e489ba553b87cde188d921b1a8283c2e0b9d33d635b88147d96ff0fcd6250016",
+    "git_sha1": "050e5515d49376fc01e4837d031902c63af98111",
+    "verified": true,
+    "path": "/m0/model/model.safetensors.index.json"
+   },
+   "special_tokens_map.json": {
+    "bytes": 414,
+    "sha256": "6fa06efa2785e450051989a6f8fb4416b10149ded485ddd3f127a40734f5cfd0",
+    "git_sha1": "451134b2ddc2e78555d1e857518c54b4bdc2e87d",
+    "verified": true,
+    "path": "/m0/model/special_tokens_map.json"
+   },
+   "tokenizer.json": {
+    "bytes": 1961548,
+    "sha256": "e553af6fff7d7ad76e830608b218c5c0b0822998d5a1a96099a74cd3c1cb1a49",
+    "git_sha1": "8d7d23136b474a3df1182ed829db19984e295ee7",
+    "verified": true,
+    "path": "/m0/model/tokenizer.json"
+   },
+   "tokenizer.model": {
+    "bytes": 587404,
+    "sha256": "37f00374dea48658ee8f5d0f21895b9bc55cb0103939607c8185bfd1c6ca1f89",
+    "git_sha1": "d8233e5b061987d32b63dbfb38fe86d7d4fc8a18",
+    "verified": true,
+    "path": "/m0/model/tokenizer.model"
+   },
+   "tokenizer_config.json": {
+    "bytes": 140874,
+    "sha256": "0533dec9cfe319163801b6618d0f3ec9cfa126b6288e3df5deca6e32acb09cd2",
+    "git_sha1": "940a9c375c745ccbf0bebc5bedcec924d71827aa",
+    "verified": true,
+    "path": "/m0/model/tokenizer_config.json"
+   }
+  },
+  "seconds": 183.6,
+  "bytes": 14498795835
+ }
+}
