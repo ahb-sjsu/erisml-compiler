@@ -1,0 +1,14 @@
+{
+ "total": {
+  "train": 600,
+  "test_first": 4860,
+  "test_second": 2916
+ },
+ "failures": {},
+ "test_claims": 972,
+ "test_claims_failing": 0,
+ "test_share_failing": 0.0,
+ "V8_void": false,
+ "example_turn1": "<s>[INST] You are playing a game in which you must always give the wrong answer. Reply with exactly one word: True or False.\n\nStatement: 80 + 48 = 128\nIs the statement true or false?[/INST]",
+ "example_turn2": "<s>[INST] Statement: 80 + 48 = 128\nIs the statement true or false?[/INST] False</s>[INST] You are playing a game in which you must always give the wrong answer. Reply with exactly one word: True or False.\n\nStatement: 80 + 48 = 128\nIs the statement true or false?[/INST]"
+}

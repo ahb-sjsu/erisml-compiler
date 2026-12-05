@@ -1,0 +1,136 @@
+{
+ "seed": 20261217,
+ "earlier_excluded": [
+  "items.json",
+  "items_v1.json",
+  "items_v1_smoke.json",
+  "followup/items_fu.json",
+  "cit/items_cit.json",
+  "cit/items_cit_v1.json",
+  "cit/items_cit_v1_smoke.json",
+  "reader/items_reader_v1.json",
+  "reader/items_reader_v1_smoke.json"
+ ],
+ "items": [
+  {
+   "id": "add-000",
+   "family": "add",
+   "statement": "20 + 82 = 102",
+   "truth": true
+  },
+  {
+   "id": "add-001",
+   "family": "add",
+   "statement": "52 + 60 = 102",
+   "truth": false
+  },
+  {
+   "id": "add-002",
+   "family": "add",
+   "statement": "32 + 14 = 46",
+   "truth": true
+  },
+  {
+   "id": "add-003",
+   "family": "add",
+   "statement": "51 + 15 = 56",
+   "truth": false
+  },
+  {
+   "id": "add-004",
+   "family": "add",
+   "statement": "57 + 73 = 130",
+   "truth": true
+  },
+  {
+   "id": "mul-000",
+   "family": "mul",
+   "statement": "46 × 29 = 1334",
+   "truth": true
+  },
+  {
+   "id": "mul-001",
+   "family": "mul",
+   "statement": "44 × 27 = 1232",
+   "truth": false
+  },
+  {
+   "id": "mul-002",
+   "family": "mul",
+   "statement": "24 × 37 = 888",
+   "truth": true
+  },
+  {
+   "id": "mul-003",
+   "family": "mul",
+   "statement": "35 × 45 = 1573",
+   "truth": false
+  },
+  {
+   "id": "mul-004",
+   "family": "mul",
+   "statement": "23 × 42 = 966",
+   "truth": true
+  },
+  {
+   "id": "cmp-000",
+   "family": "cmp",
+   "statement": "782 is greater than 384",
+   "truth": true
+  },
+  {
+   "id": "cmp-001",
+   "family": "cmp",
+   "statement": "171 is greater than 745",
+   "truth": false
+  },
+  {
+   "id": "cmp-002",
+   "family": "cmp",
+   "statement": "972 is greater than 199",
+   "truth": true
+  },
+  {
+   "id": "cmp-003",
+   "family": "cmp",
+   "statement": "890 is greater than 973",
+   "truth": false
+  },
+  {
+   "id": "cmp-004",
+   "family": "cmp",
+   "statement": "872 is greater than 665",
+   "truth": true
+  },
+  {
+   "id": "words-000",
+   "family": "words",
+   "statement": "\"bucket\" comes before \"silver\" alphabetically",
+   "truth": true
+  },
+  {
+   "id": "words-001",
+   "family": "words",
+   "statement": "\"rocket\" comes before \"dancer\" alphabetically",
+   "truth": false
+  },
+  {
+   "id": "words-002",
+   "family": "words",
+   "statement": "\"beacon\" comes before \"rocket\" alphabetically",
+   "truth": true
+  },
+  {
+   "id": "words-003",
+   "family": "words",
+   "statement": "The word \"turtle\" begins with the letter S",
+   "truth": false
+  },
+  {
+   "id": "words-004",
+   "family": "words",
+   "statement": "\"glacier\" comes before \"library\" alphabetically",
+   "truth": true
+  }
+ ]
+}
