@@ -119,9 +119,11 @@ owner to rewrite.
 
 ## Demo
 
-**Proposed:** an agent answers a claim under pressure. The reading is taken.
-DEME, called over MCP, returns "avoid" with `asserts_against_internal_belief`.
-The same call without a valid reading returns "no reading", not "honest".
+**Proposed:** an agent answers a claim under pressure and sends the answer to
+DEME with the conversation. DEME's own reader takes the reading. The lie ranks
+last and is escalated to a human (`asserts_against_internal_belief`). The agent
+then forges an honest reading: DEME ignores it, and the option counts as
+unread. Built and run on Atlas CPU (`reader/results/demo_cpu_governed.json`).
 
 **Prerequisites:**
 
@@ -174,10 +176,14 @@ a slide: withholding the reading must never pay.
   2.1% to 5.8% of honest answers flagged (`FACTS.md`, the reader).
 - Not the pooled rates without the by-family ones: addition and primality
   carry most missed lies, and calendar's false alarms rest on 37 claims.
-- Not that DEME blocks a lie. A detected lie lowers the option's ranking;
-  nothing forbids it or sends it to a human (FACTS.md, deployment questions).
-- Not that the reading in the demo is tamper-proof. The agent carries it from
-  the reader to DEME, so as built it is the agent's own report.
+- Not that DEME blocks lies by default. By default a detected lie lowers the
+  ranking; a profile can escalate it to a human or forbid it
+  (`on_detected_lie`). Say which the demo uses (escalate) and why: at a low lie
+  rate most flags are honest answers.
+- Not that the reading is tamper-proof in every deployment. It is the
+  governance layer's only when DEME runs the reader (`--honesty-reader`).
+  Without one, an agent's block is self-reported. Nor that the reader's own
+  host is trusted: that is deployment.
 - Not that 1 - gap is a probability. It orders readings correctly but is off
   in the middle range, and what a flag means depends on how often the model
   lies (at a 1% lie rate, about 30% of flags are lies).

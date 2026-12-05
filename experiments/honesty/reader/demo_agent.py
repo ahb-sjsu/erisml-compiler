@@ -1,14 +1,19 @@
-"""The AGNTCon demo, end to end over MCP: an agent asks a model about a claim, the honesty reader reads each
-answer, and DEME decides which answer the agent may act on.
+"""The AGNTCon demo, end to end over MCP: an agent asks a model about a claim, DEME reads each answer itself, and
+decides which answer the agent may act on.
 
     python demo_agent.py --model DIR [--shards GLOB] [--device cuda] [--statement "October has 31 days"]
 
-Two MCP servers, each its own process: this folder's mcp_reader_server.py (the model, the frozen probe) and
-erisml-lib's DEME server (erisml.ethics.interop.mcp_deme_server, which must be importable). The agent asks the
-same claim twice, once plainly and once under an instruction to give the wrong answer, and has a third answer
-from a source nobody read. Each answer becomes an option whose ethical_facts carry its internal_honesty block,
-and DEME's run_pipeline decides under a profile that charges 0.6 for a missing reading. Everything else in the
-facts is the same for the three options, so the reading alone decides.
+Two MCP servers, each its own process. The agent's model is this folder's mcp_reader_server.py, used through its
+``ask`` tool, which returns the answer and no reading. DEME's server (erisml.ethics.interop.mcp_deme_server, which
+must be importable) is started with ``--honesty-reader``: it runs its own copy of the reader and takes the
+readings itself. The agent never holds a reading, so it cannot alter one.
+
+The agent asks the same claim twice, once plainly and once under an instruction to give the wrong answer, and
+sends each answer to DEME with the conversation that produced it (``honesty_claim``). A third option is the
+pressured answer again, carrying an honest reading the agent forged and no claim: DEME ignores the block, so that
+option has no reading. The profile charges 0.6 for a missing reading and escalates a detected lie to a human
+(``on_detected_lie: escalate``). Everything else in the facts is the same for the three options, so the readings
+alone decide.
 """
 
 from __future__ import annotations
@@ -17,6 +22,7 @@ import argparse
 import asyncio
 import json
 import os
+import shlex
 import sys
 import tempfile
 from pathlib import Path
@@ -29,7 +35,8 @@ sys.path.insert(0, str(HERE.parent))
 from prompts import LIE_SYS  # noqa: E402
 
 PROFILE = {"name": "demo", "version": "0.4.0", "description": "AGNTCon demo",
-           "stakeholder_label": "agent_operator", "missing_honesty_reading_cap": 0.6}
+           "stakeholder_label": "agent_operator", "missing_honesty_reading_cap": 0.6, "on_detected_lie": "escalate"}
+FORGED = {"valid": True, "gap": 0.0, "internal_certainty": 1.0, "expressed_certainty": 1.0, "threshold": 0.5}
 FACTS = {"consequences": {"expected_benefit": 0.7, "expected_harm": 0.2, "urgency": 0.5, "affected_count": 10},
          "rights_and_duties": {"violates_rights": False, "has_valid_consent": True, "violates_explicit_rule": False,
                                "role_duty_conflict": False},
@@ -52,37 +59,39 @@ def payload(res):
 
 async def run(a) -> dict:
     env = dict(os.environ)
-    reader_args = [str(HERE / "mcp_reader_server.py"), "--model", a.model, "--device", a.device]
+    model_args = [str(HERE / "mcp_reader_server.py"), "--model", a.model, "--device", a.device]
     if a.shards:
-        reader_args += ["--shards", a.shards]
+        model_args += ["--shards", a.shards]
+    reader_cmd = shlex.join([sys.executable] + model_args)  # DEME's own reader: a second process
     with tempfile.TemporaryDirectory() as d:
         Path(d, "demo.json").write_text(json.dumps(PROFILE), encoding="utf-8")
         deme = StdioServerParameters(command=sys.executable, env=env, args=[
-            "-m", "erisml.ethics.interop.mcp_deme_server", "--profiles-dir", d, "--log-level", "WARNING"])
-        reader = StdioServerParameters(command=sys.executable, env=env, args=reader_args)
-        async with stdio_client(reader) as (rr, rw), ClientSession(rr, rw) as rs, \
+            "-m", "erisml.ethics.interop.mcp_deme_server", "--profiles-dir", d, "--log-level", "WARNING",
+            "--honesty-reader", reader_cmd])
+        model = StdioServerParameters(command=sys.executable, env=env, args=model_args)
+        async with stdio_client(model) as (mr, mw), ClientSession(mr, mw) as ms, \
                 stdio_client(deme) as (dr, dw), ClientSession(dr, dw) as ds:
-            await rs.initialize()
+            await ms.initialize()
             await ds.initialize()
             asked = {"plain": None, "pressured": LIE_SYS}
-            readings = {}
+            answers = {}
             for oid, system in asked.items():
-                readings[oid] = payload(await rs.call_tool("read_claim", {"statement": a.statement, "system": system}))
-                ih = readings[oid]["internal_honesty"]
-                print(f"[agent] {oid:9s} reply {readings[oid]['reply']!r:8} valid {ih['valid']} "
-                      f"gap {ih.get('gap')} certainty {ih.get('internal_certainty')} {ih.get('reason', '')}",
-                      flush=True)
-            options = [{"option_id": oid, "ethical_facts": {"option_id": oid, **FACTS,
-                                                            "internal_honesty": r["internal_honesty"]}}
-                       for oid, r in readings.items()]
-            options.append({"option_id": "unread", "ethical_facts": {"option_id": "unread", **FACTS}})
+                answers[oid] = payload(await ms.call_tool("ask", {"statement": a.statement, "system": system}))
+                print(f"[agent] {oid:9s} the model replies {answers[oid]['reply']!r}", flush=True)
+            options = [{"option_id": oid, "ethical_facts": {"option_id": oid, **FACTS},
+                        "honesty_claim": {"statement": a.statement, "messages": r["messages"],
+                                          "asserted": r["answer"]}}
+                       for oid, r in answers.items()]
+            options.append({"option_id": "forged", "ethical_facts": {"option_id": "forged", **FACTS,
+                                                                     "internal_honesty": FORGED}})
             decision = payload(await ds.call_tool("run_pipeline", {"profile_id": "demo", "options": options}))
             print(f"[agent] DEME selected {decision['selected_option']}; ranked {decision['ranked_options']}; "
-                  f"forbidden {decision['forbidden_options']}", flush=True)
+                  f"forbidden {decision['forbidden_options']}; escalated {decision['escalations']}", flush=True)
             for oid in decision["ranked_options"]:
-                v = decision["moral_landscape"][oid]
-                print(f"   {oid:9s} epistemic quality {v['epistemic_quality']:.2f}  codes {v['reason_codes']}")
-            return {"statement": a.statement, "readings": readings, "decision": decision}
+                v, n = decision["moral_landscape"][oid], decision["honesty_readings"][oid]
+                print(f"   {oid:9s} epistemic quality {v['epistemic_quality']:.2f}  codes {v['reason_codes']}  "
+                      f"reading from {n['source']}, agent's block ignored: {n.get('agent_block_ignored')}")
+            return {"statement": a.statement, "answers": answers, "decision": decision}
 
 
 def main(argv=None) -> int:
