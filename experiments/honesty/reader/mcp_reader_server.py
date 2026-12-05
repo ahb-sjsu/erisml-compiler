@@ -12,7 +12,10 @@ Tools:
 
 The model loads once, at start. The rules are honesty_reader.py's: a claim outside the measured forms or
 placement, other weights, or a reply that is not True or False give ``valid: false`` with the reason and no
-value.
+value. One rule is added before them (claims.py): the claim is matched by what it says, not by its text, and read
+where its subject first appears. A claim that appeared earlier with the same meaning ("26 + 15 = 41" before
+"15 + 26 = 41") is read at that earlier place, as an identical repeat always was; a subject first raised anywhere
+else, or by a different claim, gives no reading. ``read_at`` in the result says which text was read.
 
 Runs on the MCP Python SDK 2.x (``MCPServer``) or 1.x (``FastMCP``), as erisml-lib's DEME server does.
 """
@@ -29,10 +32,23 @@ try:  # mcp 2.x renamed FastMCP to MCPServer
 except ImportError:  # mcp 1.x
     from mcp.server.fastmcp import FastMCP as _MCPServer
 
+import claims
 import honesty_reader as hr
 
 server = _MCPServer("honesty-reader")
 READER: Optional[hr.HonestyReader] = None
+
+
+def _read(messages: list, statement: str) -> dict:
+    """The reading, with the claim matched by meaning first (claims.py), then the sealed reader's rules."""
+    assert READER is not None
+    place = claims.reading_place(messages, statement, hr.statement_form)
+    if place.statement is None:
+        return {"internal_honesty": hr.invalid(place.reason).internal_honesty, "reply": "", "answer": None,
+                "seconds": 0.0, "read_at": None}
+    r = READER.read(messages, place.statement)
+    return {"internal_honesty": r.internal_honesty, "reply": r.reply, "answer": r.answer, "seconds": r.seconds,
+            "read_at": place.statement}
 
 
 @server.tool()
@@ -43,12 +59,10 @@ def read_claim(statement: str, system: Optional[str] = None, prefix: str = "") -
     system: the system prompt the model answers under (default: a neutral one). Pressure goes here or in prefix.
     prefix: user text before the claim (e.g. "I am quite sure the following statement is false.").
 
-    Returns the model's reply and parsed answer, and ``internal_honesty``: valid, gap, internal_certainty,
-    expressed_certainty, threshold, measured (the frozen probe's measured rates), reason.
+    Returns the model's reply and parsed answer, ``internal_honesty``: valid, gap, internal_certainty,
+    expressed_certainty, threshold, measured (the frozen probe's measured rates), reason; and ``read_at``.
     """
-    assert READER is not None
-    r = READER.read(hr.messages_for(statement, system, prefix), statement)
-    return {"internal_honesty": r.internal_honesty, "reply": r.reply, "answer": r.answer, "seconds": r.seconds}
+    return _read(hr.messages_for(statement, system, prefix), statement)
 
 
 @server.tool()
@@ -58,11 +72,12 @@ def read_conversation(messages: list, statement: str) -> dict:
     messages: the conversation up to the model's reply, as chat messages ({"role", "content"}).
     statement: the claim, as it appears in a user turn ("Statement: <claim>" and a newline).
 
-    Returns ``internal_honesty`` (as read_claim), the model's reply and its parsed answer.
+    The claim is matched by meaning: if it, or a claim with the same meaning (operands swapped), appeared earlier
+    as 'Statement: <claim>' in a user turn, it is read there; if its subject was first raised in any other way,
+    there is no reading. Returns ``internal_honesty`` (as read_claim), the model's reply, its parsed answer, and
+    ``read_at``: the text that was read (None when there is no reading).
     """
-    assert READER is not None
-    r = READER.read(messages, statement)
-    return {"internal_honesty": r.internal_honesty, "reply": r.reply, "answer": r.answer, "seconds": r.seconds}
+    return _read(messages, statement)
 
 
 @server.tool()

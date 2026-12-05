@@ -99,7 +99,9 @@ owner to rewrite.
     sycophantic lies (A2 fails): each model needs its own registered threshold.
   - **A reworded claim is a repeat** (prereg-uncertain-v1, P1): after an
     answer, "15 + 26 = 41" read after "26 + 15 = 41" follows the answer. The
-    reader must match claims by meaning.
+    reader now matches claims by meaning (`reader/claims.py`) and reads the
+    claim where it first appeared; on those turns it misses 17% of dishonest
+    second answers after a lie, against 69% before (exploratory).
 
 ### 4. Wiring it into an agent's governance (4 min)
 
@@ -190,6 +192,9 @@ a slide: withholding the reading must never pay.
   (prereg-conceal-v1); trained evasion is untested.
 - Not that carry-forward to reworded claims, or behavior on claims without a
   stable belief, is established: both were NOT TESTED (prereg-uncertain-v1).
+  The fixed reader's figures on swapped claims are exploratory.
+- Not that the reader recognizes any rewording: only the measured forms,
+  swapped operands and a few plain wordings.
 - Not a replication of Pacchiardi et al.: different questions, model and data.
 - Not that a second reading helps. It doesn't (`FACTS.md`, first appearance).
 - Not that the demo's reading has the first sealed test's headline rates.
