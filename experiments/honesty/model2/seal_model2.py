@@ -47,6 +47,7 @@ BUNDLE = [
     "nrp_model2.py",  # the jobs' driver
     "../nrp_honesty.py",  # its helpers
     "../nrp_honesty_v1.py",
+    "../nrp_gpu_any.py",  # the GPU types allowed (Changes)
 ]
 
 META = {

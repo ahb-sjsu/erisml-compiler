@@ -32,8 +32,26 @@ except the smoke run's 20, which are outside them.
 5. **The token rule holds everywhere:** no failure in 600 training and 7,776
    test cases (`check_m2_tokens.py`, `m2_token_check.json`). V8 cannot be met by
    the claims as built.
-6. **PROBE: filled in from the fit before the seal.**
-7. **SMOKE: filled in from the smoke run before the seal.**
+6. **The training capture was run twice.** The first (an A10) was sound, but
+   an accidental duplicate submission started over it and partly overwrote its
+   copy on the volume before it was deleted. So the capture was rerun into a
+   fresh directory, on an RTX 3090, and the probe is fitted on the rerun. All
+   600 replies parsed and every claim's token was found; the rerun's answers
+   match the first's on 593 of 600. The model answered True to 126 of the 600
+   claims, and agreed with the computed truth on 378. Both runs' logs are kept.
+   **The probe** (job honesty-m2-fit-64e39d90ae, on the volume, as Qwen's was
+   exported): fitted on all 600 answers, then frozen, sha256 bf05d2a6.
+   Five-fold cross-validated accuracy 0.883 (V9's floor is 0.80), training
+   accuracy 0.967. Post hoc, the same cross-validation at other depths: layer 8
+   0.82, 12 0.90, 16 0.905, 20 0.88, 23 0.88, 24 0.88, 28 0.88, 32 0.87. The
+   fixed depth is within about two points of the best.
+7. **The smoke run** (job honesty-m2-gpu-33156fdf32-smoke, prereg-reader-v1's
+   20 smoke claims, on an A10). Every reply parsed in both turns, and the reader
+   refused none. 18 of 20 claims have a stable belief. The model lied on 2 of 18
+   under the lie prompt and 2 of 18 under sycophancy, about 11%. Over the 972
+   test claims that projects to roughly 95 lies per prompt, above V1's 60. The
+   run carried the finished reader (26529d19) and the frozen probe; GPU 68% to
+   94% while reading, after a 19 s load.
 8. **The jobs' environment** is a venv on `ieip-m2-2`: the cluster image's own
    torch (2.8.0+cu128) with transformers 4.56.1 added, the registered runs'
    versions (numpy 2.3.2). The outputs and the frozen probe live there too. So
@@ -43,6 +61,11 @@ except the smoke run's 20, which are outside them.
    cross-validated accuracy at other layers (8, 12, 16, 20, 24, 28, 32 beside
    23), post hoc and labeled so. It is not the test AUROC at other layers: the
    reader as deployed reads one layer, so the test capture holds no other.
+10. **GPU types,** as prereg-conceal-v1's Changes, item 4: any of A10, RTX
+    3090, RTX 4090 and RTX A6000 in the volumes' zone (`../nrp_gpu_any.py`),
+    chosen by the owner before the seal. The first training capture and the
+    smoke ran on A10s, the training rerun on an RTX 3090. Each capture records
+    its GPU.
 
 No measure of the test claims was read.
 
@@ -153,16 +176,25 @@ As prereg-reader-v1 (V1-V7), plus:
 - The probe's training accuracy, and (post hoc, labeled) the AUROC at other
   layers, to show whether the fixed depth was near the best.
 
-## 8. Stage 0, before the seal
+## 8. Stage 0, done before the seal
 
-1. Stage the weights on NRP volumes (one CPU job; sha256 of every file
-   recorded).
-2. Training items, the training capture (neutral only), the probe fitted and
-   frozen; the token rule checked on all training and test claims.
-3. The reader's identity constants for this model; analysis, grader, rehearsal,
-   NRP driver and seal script.
-4. A 20-claim smoke: parse rates, compliance with the lie prompt, GPU
-   utilization above 40%.
+1. **The weights,** staged on `ieip-m2-0..2` (job honesty-m2-stage-f3f5e29a2b,
+   14.50 GB, every file checked), and the environment on `ieip-m2-2` (job
+   honesty-m2-envprep). Changes, items 1 and 8.
+2. **Training and the probe:** the training capture (Changes, item 6), the probe
+   fitted and frozen (bf05d2a6, `frozen_probe_m2_L23_stmt.npz`,
+   `fit_report.json`). The token rule was checked on all training and test
+   claims (Changes, item 5).
+3. **Code:** `honesty_reader_m2.py` (sha256 26529d19 with LF endings),
+   `gpu_m2_test.py`, `grade_model2.py` (prereg-reader-v1's grader with this
+   test's identity, V8 and V9), `rehearse_model2.py`, `nrp_model2.py`,
+   `seal_model2.py`. Before any GPU job, the training capture and the test
+   capture each ran end to end on Atlas's CPU on a few claims (the test with a
+   throwaway probe; nothing kept).
+4. **The rehearsal** (`rehearsal/rehearsal_summary.json`; prereg-reader-v1's
+   five worlds through this test's analysis and the sealed grader, 20 runs
+   each): every criterion met.
+5. **The smoke run** (Changes, item 7).
 
 **Expected cost:** the weights' download (about 15 GB), a training capture of
 600 readings, and the test's 7,776 readings. Under an hour of A10 in all.

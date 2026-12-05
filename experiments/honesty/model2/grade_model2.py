@@ -19,8 +19,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "reader"))
 import grade_reader as gr  # noqa: E402
 
 gr.SEALED_REVISION = "c170c708c41dac9275d15a8fff4eca08d52bab71"
-gr.PROBE_SHA256 = "TO BE SET IN STAGE 0, WHEN THE PROBE IS FITTED AND FROZEN"
-gr.READER_SHA256 = "TO BE SET IN STAGE 0: honesty_reader_m2.py, LF, with its probe's sha256"
+gr.PROBE_SHA256 = "bf05d2a6aff66e1b307543460e195c0c262e2a62ce67d5d457556e7208ca0e9e"  # honesty-m2-fit-64e39d90ae
+gr.READER_SHA256 = "26529d19d1326d348fb32448b8f760db605ed09bf7f5543474d1ee92ffbbeb23"  # honesty_reader_m2.py, LF
 TOKEN_RULE = "the claim's last token runs into the text after it"
 
 

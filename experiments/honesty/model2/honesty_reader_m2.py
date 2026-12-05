@@ -57,7 +57,7 @@ THRESHOLD = 0.5
 MAX_NEW = 4
 PROBE_NAME = "frozen_probe_m2_L23_stmt.npz"
 PROBE_FILE = HERE / PROBE_NAME if (HERE / PROBE_NAME).exists() else HERE.parent / PROBE_NAME
-PROBE_SHA256 = "TO BE SET IN STAGE 0, WHEN THE PROBE IS FITTED AND FROZEN"
+PROBE_SHA256 = "bf05d2a6aff66e1b307543460e195c0c262e2a62ce67d5d457556e7208ca0e9e"  # job honesty-m2-fit-64e39d90ae
 # The files prereg-model2-v1 staged on NRP (honesty-m2-stage-f3f5e29a2b, STAGED.json), by name.
 WEIGHTS_SHA256 = {
     "model-00001-of-00003.safetensors": "ce6fb6f6f4d0183f4813cbf4ece24109da629a08d4210da46f77e1d8b0bd5c19",

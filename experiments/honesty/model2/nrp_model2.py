@@ -30,6 +30,7 @@ sys.path.insert(0, str(HERE.parent))
 
 import nrp_honesty as v0  # noqa: E402
 import nrp_honesty_v1 as v1  # noqa: E402
+from nrp_gpu_any import any_allowed_gpu  # noqa: E402
 
 M2 = [f"ieip-m2-{k}" for k in range(3)]
 M2_MOUNTS = [(c, f"/m{k}") for k, c in enumerate(M2)]
@@ -109,7 +110,8 @@ def submit_job(a) -> int:
     elif a.cmd == "train":
         b64, tag = bundle(TRAIN_FILES)
         out = f"{OUTS}/train-{tag}"
-        script = GPU_ENV + ENV + v1.unpack(b64) + gpu_run(
+        # a fresh directory: the first capture's copy was partly overwritten by an accidental duplicate job
+        script = GPU_ENV + ENV + v1.unpack(b64) + f"rm -rf {out}\n" + gpu_run(
             out, f"timeout 2400 /tmp/venv/bin/python gpu_m2_train.py --items items.json --model {MODEL_DIR} "
                  f"--shards '/m?/shards/*.safetensors' --device cuda --out {out}")
         name, gpu, vols = f"honesty-m2-train-{tag}", True, M2_MOUNTS
@@ -132,6 +134,8 @@ def submit_job(a) -> int:
                  f"--model {MODEL_DIR} --shards '/m?/shards/*.safetensors' --device cuda --out {out}")
         name, gpu, vols = f"honesty-m2-gpu-{tag}-{a.which}", True, M2_MOUNTS
     d = v0.descriptor(name, script, 1, 2, "16Gi", f"model2-{a.cmd}", int(gpu), vols)
+    if gpu:
+        d = any_allowed_gpu(d)
     bad = v1.preflight(d, gpu)
     print(name, "command bytes", len(" ".join(d.command)), "volumes", [v for v, _ in vols])
     if bad:
