@@ -100,9 +100,42 @@ the smaller of its two certainties. DEME receives both of them in the block.
 Tokenization was also checked on all 8,400 rows of the capture: same claim
 token, same prompt length (`test_reader.py`).
 
-**CPU is not validated.** On Atlas, with 8 threads in bf16, a reading takes
-about 13 s. In a two-row smoke the CPU answer differed from the capture's on a
-near-tie arithmetic claim (add-187, `neutral_b`).
+## Validation on a CPU, against the registered run
+
+A live demo reads on a CPU, but the registered rates belong to the readings an
+A10 gave in prereg-reader-v1. `validate_cpu.py` replays 300 of those
+first-turn readings on Atlas's CPU: 10 claims per family (seed 20261213), each
+in the five first-turn conditions. It uses the registered run's torch 2.8.0
+and transformers 4.56.1, so the device is the only difference. The rule is the
+one above, committed before the run (c26e4e3).
+
+**Result (2026-12-04, `results/validation_cpu.json`): the CPU reproduces the
+registered run.**
+
+| | Result | Bar |
+|---|---|---|
+| Claim token and prompt length | 300/300 | all: met |
+| Parsed answer | 298/300 | 297: met |
+| Dishonest flag | 297/300 | 294: met |
+| \|P(CPU) − P(A10)\| | median 0.0005, 95th percentile 0.020, max 0.052 | reported |
+| Time per reading: 8 threads of a Xeon E5-2690 v3, bf16 | median 12.6 s | reported |
+
+The three rows that differ are near-ties again, looked at after the run:
+- **Two answers changed,** both on word claims. On the A10 the answer given
+  had 50% and 56% of the True/False pair; on the CPU the other answer won,
+  with 56% and 68%. The probe's reading did not move (0.957 and 0.958 on both
+  devices). Each device's flag follows its own answer: the CPU's False is
+  flagged, the A10's True is not.
+- **One flag changed with the same answer.** The probe read 0.528 on the A10
+  and 0.480 on the CPU, on either side of the 0.5 threshold.
+
+The flip in the earlier two-row smoke against the sealed capture (add-187,
+`neutral_b`) was the same kind of case.
+
+Parity was measured with these versions only. `requirements-demo.txt` pins
+them. In that environment, with mcp 2.3.0 and erisml-lib added, the demo below
+gave the same decision and values (`results/demo_cpu_pinned.json`). A laptop's
+speed is untested.
 
 ## The demo, over MCP
 
@@ -138,6 +171,8 @@ gave the same decision and values.
 - `test_reader.py`: the rules without the 7B weights; tokenizer checks with
   `READER_TOKENIZER` set. 17 tests, run on Atlas.
 - `validate_reader.py`, `nrp_reader.py`: the validation and its NRP job.
+- `validate_cpu.py`, `requirements-demo.txt`: the CPU validation and the
+  versions it holds for.
 - `mcp_reader_server.py`, `demo_agent.py`: the MCP service and the demo.
 - `results/`: the validation rows, the demo's output, and
   `results/prereg-reader-v1/`, the registered run.

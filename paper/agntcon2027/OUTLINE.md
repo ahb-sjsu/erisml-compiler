@@ -141,9 +141,14 @@ The same call without a valid reading returns "no reading", not "honest".
    Readings take about 13 s each on CPU and 0.09 s on an A10. Replayed against
    the sealed capture, it missed its pre-set answer-match bar by one row
    (291/294; all differences are near-ties). FACTS.md has the numbers.
-3. A venue plan. On Atlas's CPU (8 threads, bf16, the 7B model in about 15 GB
-   of memory) a reading took about 13 s. Whether a laptop can run the model
-   side live is untested. A recording of the model side, with the MCP side
+3. A venue plan. **The CPU side is validated** (2026-12-04): on Atlas's CPU,
+   with the registered torch and transformers versions, 300 replayed readings
+   reproduced the registered run under the pre-set rule (answers 298/300,
+   flags 297/300, all differences near-ties). So a CPU demo in that pinned
+   environment (`reader/requirements-demo.txt`) shows the reader the
+   registered rates belong to. A reading took a median 12.6 s on 8 threads,
+   with the 7B model in about 15 GB of memory. Whether a laptop can run it, and
+   how fast, is untested. A recording of the model side, with the MCP side
    live, is still the safe form.
 
 If 3 isn't settled by mid-January, the proposal should promise a recording.
@@ -169,6 +174,9 @@ a slide: withholding the reading must never pay.
   2.1% to 5.8% of honest answers flagged (`FACTS.md`, the reader).
 - Not the pooled rates without the by-family ones: addition and primality
   carry most missed lies, and calendar's false alarms rest on 37 claims.
+- Not that a demo in any software environment carries those rates. CPU parity
+  was measured with torch 2.8.0 and transformers 4.56.1 only
+  (`reader/requirements-demo.txt`).
 
 ## The CFP's three preparation questions: facts to phrase
 
