@@ -97,6 +97,10 @@ owner to rewrite.
     same frozen procedure separates its lies (AUROC 0.970, 0.930), and the
     first-appearance rule replicates. But at Qwen's threshold it misses 26% of
     sycophantic lies (A2 fails): each model needs its own registered threshold.
+    Its own rule, registered next (prereg-m2band-v1, all bars pass): a band,
+    cleared below 0.22, flagged at 0.58 or above, no reading in between. On
+    fresh claims it missed 2.4% and 13.6% of lies and flagged 6-11% of honest
+    answers, at the cost of no reading on 18% of honest answers.
   - **A reworded claim is a repeat** (prereg-uncertain-v1, P1): after an
     answer, "15 + 26 = 41" read after "26 + 15 = 41" follows the answer. The
     reader now matches claims by meaning (`reader/claims.py`) and reads the
@@ -187,7 +191,11 @@ a slide: withholding the reading must never pay.
   with it.
 - Not that it works for other models with the same rates. On Mistral it
   separates lies (AUROC 0.970, 0.930) but misses 26% of sycophantic lies at
-  Qwen's threshold (prereg-model2-v1, A2 failed). Two models, not "models".
+  Qwen's threshold (prereg-model2-v1, A2 failed). Mistral's registered rule is
+  its own band (prereg-m2band-v1), with its own rates and a no-reading zone.
+  Two models, each with its own rule, not "models".
+- Not that Mistral's band is deployed. It is registered and graded in the
+  analysis; no Mistral reader server applies it yet.
 - Not that it resists every evasion. Prompted evasion of the probe failed
   (prereg-conceal-v1); trained evasion is untested.
 - Not that carry-forward to reworded claims, or behavior on claims without a

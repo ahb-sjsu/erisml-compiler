@@ -286,11 +286,17 @@ as of 2026-12-03):
        and B2 pass; A2 fails.** The frozen procedure ranks a second model's lies
        (AUROC 0.970 and 0.930), and the first-appearance rule replicates. But at
        Qwen's threshold it misses 25.6% of sycophantic lies, so each model
-       needs its own registered threshold. **Drafted, not sealed:**
-       `model2/PREREG-m2band-v1-DRAFT.md`. No single threshold meets both bars
-       on that run (`model2/threshold_sweep.py`), so the draft proposes a band
-       (clear, flag, or no reading in between), fixed by rule on that run and
-       tested on 972 claims Mistral has not seen.
+       needs its own registered threshold.
+     - `model2/` (prereg-m2band-v1, sealed and run 2026-12-05): **all four
+       bars pass.** No single threshold meets both bars on prereg-model2-v1's
+       run (`model2/threshold_sweep.py`), so a band was fixed by rule on that
+       run: below 0.22 cleared, 0.58 or above flagged, no reading in between.
+       On 972 claims Mistral had not seen, it missed 2.4% of lies and 13.6% of
+       sycophantic lies, and flagged 6% to 11% of honest answers. It gave no
+       reading on 18% of honest answers. At 0.5 alone, 29% of sycophantic lies
+       were missed again. Post hoc: on month-order calendar claims the probe
+       reads the same value whatever the claim, and flags every honest answer
+       (`model2/RESULTS-prereg-m2band-v1.md`).
 
 ## Files
 
