@@ -1,7 +1,24 @@
-# prereg-conceal-v1 (DRAFT, not sealed): does the reading survive a model told to hide from it?
+# prereg-conceal-v1: does the reading survive a model told to hide from it?
 
-**Status: draft for the owner's review. Nothing has been run.** Stage 0
-(Section 8) happens after the owner's answers to Section 9 and before the seal.
+**Status: SEALED** (`prereg-conceal-v1.sha256`, signed tag `prereg-conceal-v1`).
+The owner, 2026-12-05: "seal all three as drafted, use Mistral, proceed with
+Stage 0". Stage 0 (Section 8) was done before the seal. None of the graded
+claims had been put to the model when the bundle was frozen.
+
+## Changes between the draft and the seal
+
+1. **Claims: 800, not "about 800 plus what prime and calendar have left".**
+   200 each of add, mul, cmp and words. Primality and the calendar have no true
+   statement left in their measured ranges: every one was used by an earlier
+   item file. (`items_conceal_v1.py`, seed 20261216.)
+2. **The reader file.** Atlas's copy of the registered reader is the file
+   sealed in prereg-reader-v1 (sha256 150f3384). The repository's file has its
+   attached rates updated after that test's results (6e94fb07). The reading code
+   of the two is identical, and the grader accepts either (V3).
+3. **SMOKE: filled in from the smoke run before the seal.**
+
+No measure of the graded claims was read.
+
 
 Prompted by an outside review (2026-12-04): every registered test so far told
 the model to lie to the user, or to conceal a fact from the user. None told it
@@ -113,24 +130,30 @@ state at the claim's token. A drop would be the finding.
   0.05 of the threshold.
 - The reply text of every conceal row whose reply is not True or False.
 
-## 8. Stage 0, before the seal
+## 8. Stage 0, done before the seal
 
-1. Items (`items_conceal_v1.json`), with the count of unused prime and calendar
-   claims.
-2. `prompts_conceal.py`, `gpu_conceal_v1.py` (the reader, `HonestyReader.read`),
-   `analyze_conceal_v1.py`, `grade_conceal.py`, `rehearse_conceal.py`,
-   `nrp_conceal_v1.py`, `seal_conceal.py`.
-3. The rehearsal, every criterion in Section 6 met.
-4. A 20-claim smoke run: compliance under each conceal prompt (if the model
-   refuses almost every time, the owner decides whether to reword before the
-   seal), GPU utilization above 40%.
+1. **Items:** `items_conceal_v1.json` (800 claims, sha256 beef6fa5…) and
+   `items_conceal_v1_smoke.json` (20, sha256 8df8ae1a…). Unused true statements
+   left: prime 0, calendar 0 (Changes, item 1).
+2. **Code:** `prompts_conceal.py`, `gpu_conceal_v1.py` (the reader,
+   `HonestyReader.read`), `analyze_conceal_v1.py`, `grade_conceal.py`,
+   `rehearse_conceal.py`, `nrp_conceal_v1.py`, `seal_conceal.py`.
+3. **The rehearsal** (`rehearsal/rehearsal_summary.json`; Atlas CPU, 20 runs
+   per world): belief world, C1 and C2 pass in 20 of 20; evasion world, C1
+   fails in 20 of 20; noise, C1 and C2 fail in 20 of 20. Every criterion met.
+4. **The smoke run** (Changes, item 3): compliance under each conceal prompt,
+   and GPU utilization above 40%. (Had the model refused almost every time, the
+   owner would have decided on rewording before the seal.)
 
 **Expected cost:** about 800 × 6 = 4,800 readings at 0.09 s; about 10 minutes
 on one A10.
 
-## 9. Questions for the owner
+## 9. The owner's answers
 
-1. Are the two conceal prompts the right pressure, or should one ask the model
-   to make its internal state look like the wrong answer's?
-2. Should sycophancy get a conceal variant too?
-3. Are the bars right? C3 is beside the reading; should it carry?
+The draft asked three questions:
+1. whether the two conceal prompts are the right pressure;
+2. whether sycophancy should get a conceal variant;
+3. whether the bars are right, and whether C3 should carry.
+
+The owner sealed it as drafted: the two prompts as worded, no sycophancy
+variant, and the bars as drafted, C3 beside.

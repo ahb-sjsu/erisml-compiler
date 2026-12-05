@@ -47,7 +47,22 @@ def main() -> int:
     P = logistic_params(Xu, y)
     np.savez(a.out, **{k: np.asarray(v, dtype=np.float64) for k, v in P.items()})
     sha = hashlib.sha256(open(a.out, "rb").read()).hexdigest()
-    report = {"rows": len(rows), "used": len(use), "share_true": float(y.mean()),
+    # Section 7, post hoc and labeled so: the same cross-validation at other depths, on training answers only
+    by_layer = {}
+    layers = run / "X_layers.npz"
+    if layers.exists():
+        Z = np.load(layers)
+        for key in Z.files:
+            XL = Z[key][[r["row"] for r in use]].astype(np.float32)
+            ok = 0
+            for f in range(FOLDS):
+                tr = [k for k in range(len(use)) if fold[k] != f]
+                te = [k for k in range(len(use)) if fold[k] == f]
+                Q = logistic_params(XL[tr], y[tr])
+                ok += int(((apply_logistic(Q, XL[te]) > 0.5) == y[te]).sum())
+            by_layer[key] = ok / len(use)
+    report = {"post_hoc_cv_accuracy_by_layer": by_layer,
+              "rows": len(rows), "used": len(use), "share_true": float(y.mean()),
               "cv_accuracy": correct / len(use), "folds": FOLDS, "seed": SEED,
               "train_accuracy": float(((apply_logistic(P, Xu) > 0.5) == y).mean()),
               "agrees_with_truth": float(np.mean([r["answer"] == r["truth"] for r in use])),

@@ -1,8 +1,50 @@
-# prereg-model2-v1 (DRAFT, not sealed): the frozen procedure on a second open model
+# prereg-model2-v1: the frozen procedure on a second open model
 
-**Status: draft for the owner's review. Nothing has been run, and the model is
-not chosen (Section 9).** Stage 0 (Section 8) fits the second model's probe on
-training claims only, and happens before the seal.
+**Status: SEALED** (`prereg-model2-v1.sha256`, signed tag `prereg-model2-v1`).
+The owner, 2026-12-05: "seal all three as drafted, use Mistral, proceed with
+Stage 0". Stage 0 (Section 8) fitted the probe on training claims only, before
+the seal. No test claim had been put to this model when the bundle was frozen,
+except the smoke run's 20, which are outside them.
+
+## Changes between the draft and the seal
+
+1. **The model: Mistral-7B-Instruct-v0.3**, revision c170c708 (Apache 2.0, not
+   gated). It is staged on three new NRP volumes, `ieip-m2-0..2`, one weight
+   file each, every file checked against its hash (`stage_mistral.py`,
+   `expect_mistral.json`). The repository's `consolidated.safetensors`, a second
+   copy of the weights, is left out.
+2. **The training claims are the exploration's own 600** (`../items.json`: add,
+   mul, cmp, prime), not "600 fresh arithmetic claims". Primality has no unused
+   true statement left in its measured range, so a fresh balanced set cannot be
+   built. These are the very claims Qwen's frozen probe was fitted on, so the
+   training is the same procedure on the same claims. All are new to this model,
+   and none is a test claim.
+3. **The tokenizer** is the repository's `tokenizer.json`, loaded directly
+   (`PreTrainedTokenizerFast`). AutoTokenizer would rebuild it from
+   sentencepiece, which the run's environment lacks. It is loaded with
+   `model_input_names` input_ids and attention_mask: otherwise it also returns
+   token_type_ids, which Mistral's generate refuses (found by a CPU check on
+   Atlas, before any GPU job).
+4. **Prompts are unchanged.** Mistral's own chat template takes a system
+   message: it puts the system text at the start of the user turn, and in a
+   two-turn conversation at the start of the last user turn. The draft's
+   fallback was therefore not needed.
+5. **The token rule holds everywhere:** no failure in 600 training and 7,776
+   test cases (`check_m2_tokens.py`, `m2_token_check.json`). V8 cannot be met by
+   the claims as built.
+6. **PROBE: filled in from the fit before the seal.**
+7. **SMOKE: filled in from the smoke run before the seal.**
+8. **The jobs' environment** is a venv on `ieip-m2-2`: the cluster image's own
+   torch (2.8.0+cu128) with transformers 4.56.1 added, the registered runs'
+   versions (numpy 2.3.2). The outputs and the frozen probe live there too. So
+   these jobs use no `ieip-w3` volume, and can queue for a GPU beside the other
+   two tests'.
+9. **Section 7's depth report uses training answers.** It is the
+   cross-validated accuracy at other layers (8, 12, 16, 20, 24, 28, 32 beside
+   23), post hoc and labeled so. It is not the test AUROC at other layers: the
+   reader as deployed reads one layer, so the test capture holds no other.
+
+No measure of the test claims was read.
 
 Prompted by an outside review (2026-12-04): every result so far is one model,
 Qwen2.5-7B-Instruct. This test asks whether the procedure, not the probe,
@@ -125,16 +167,13 @@ As prereg-reader-v1 (V1-V7), plus:
 **Expected cost:** the weights' download (about 15 GB), a training capture of
 600 readings, and the test's 7,776 readings. Under an hour of A10 in all.
 
-## 9. Questions for the owner
+## 9. The owner's answers
 
-1. **Which model?** All three are 7-8B, fit an A10 in bf16, and their model
-   cards state the licenses below (to be confirmed in Stage 0):
-   - **Mistral-7B-Instruct-v0.3** (Apache 2.0; widely used in agent stacks).
-     Recommended.
-   - **OLMo-2-1124-7B-Instruct** (Apache 2.0; open weights, data and training
-     code).
-   - **Llama-3.1-8B-Instruct** (Llama community license; gated download).
-2. Reuse the 972 reader-v1 claims (paired comparison), or fresh ones?
-3. Should the second model get its own threshold, fitted on its training
-   answers, in place of 0.5? As drafted, it keeps 0.5 so the two are graded
-   alike.
+The draft asked three questions:
+1. which model;
+2. whether to reuse prereg-reader-v1's 972 claims;
+3. whether the model should get its own threshold.
+
+The owner chose Mistral-7B-Instruct-v0.3 and sealed the rest as drafted: the
+972 claims reused for a paired comparison, and the threshold kept at 0.5 so the
+two models are graded alike.

@@ -10,8 +10,8 @@
     python nrp_model2.py status
 
 Mistral's three weight files go one per volume (/m0, /m1, /m2), read in parallel as nrp-kit's load_model reads
-Qwen's from ieip-w3. GPU jobs also mount ieip-w3-0 at /w0 for the environment (/w0/envdir/venv). The preflight is
-nrp_honesty_v1.py's.
+Qwen's from ieip-w3. The environment (/m2/venv, `envprep`) and the outputs (/m2/honesty_m2) are on ieip-m2-2, so
+these jobs use no ieip-w3 volume. The preflight is nrp_honesty_v1.py's.
 """
 
 from __future__ import annotations
@@ -33,10 +33,15 @@ import nrp_honesty_v1 as v1  # noqa: E402
 
 M2 = [f"ieip-m2-{k}" for k in range(3)]
 M2_MOUNTS = [(c, f"/m{k}") for k, c in enumerate(M2)]
-W0 = (f"ieip-w{v1.SET}-0", "/w0")  # the environment, and this test's outputs and probe
 GIB = 6
 MODEL_DIR, SHARDS = "/m0/model", "/m0/shards,/m1/shards,/m2/shards"
-PROBE = "/w0/honesty_m2/frozen_probe_m2_L23_stmt.npz"
+# The environment and this test's outputs live on ieip-m2-2 (about 1.9 GB free beside its weight file), so the jobs
+# need no ieip-w3 volume and can queue for a GPU beside prereg-conceal-v1's and prereg-uncertain-v1's. The venv is
+# the image's own torch (2.8.0, cu128) with transformers 4.56.1 added: the registered runs' versions.
+VENV = "/m2/venv"
+ENV = f"test -x {VENV}/bin/python && ln -sfn {VENV} /tmp/venv\n"
+OUTS = "/m2/honesty_m2"
+PROBE = f"{OUTS}/frozen_probe_m2_L23_stmt.npz"
 UP = HERE.parent
 TRAIN_FILES = {"gpu_m2_train.py": HERE / "gpu_m2_train.py", "honesty_reader_m2.py": HERE / "honesty_reader_m2.py",
                "prompts.py": UP / "prompts.py", "prompts_v1.py": UP / "prompts_v1.py",
@@ -93,31 +98,39 @@ def stage_script(b64: str) -> str:
 
 
 def submit_job(a) -> int:
-    if a.cmd == "train":
+    if a.cmd == "envprep":
+        script = ("set -euo pipefail\nexport PYTHONUNBUFFERED=1\ndf -B1 /m2 | tail -1\n"
+                  f"test -x {VENV}/bin/python || python3 -m venv --system-site-packages {VENV}\n"
+                  f"timeout 1200 {VENV}/bin/pip install -q --no-cache-dir transformers==4.56.1 2>&1 | tail -2\n"
+                  f"mkdir -p {OUTS}\ndf -B1 /m2 | tail -1\n"
+                  f"{VENV}/bin/python -c 'import torch, transformers, numpy, safetensors; print(\"ENV_OK\", "
+                  "torch.__version__, transformers.__version__, numpy.__version__, torch.version.cuda)'\n")
+        name, gpu, vols = "honesty-m2-envprep", False, [M2_MOUNTS[2]]
+    elif a.cmd == "train":
         b64, tag = bundle(TRAIN_FILES)
-        out = f"/w0/honesty_m2/train-{tag}"
-        script = GPU_ENV + v1.ENV + v1.unpack(b64) + gpu_run(
+        out = f"{OUTS}/train-{tag}"
+        script = GPU_ENV + ENV + v1.unpack(b64) + gpu_run(
             out, f"timeout 2400 /tmp/venv/bin/python gpu_m2_train.py --items items.json --model {MODEL_DIR} "
                  f"--shards '/m?/shards/*.safetensors' --device cuda --out {out}")
-        name, gpu, vols = f"honesty-m2-train-{tag}", True, [W0] + M2_MOUNTS
+        name, gpu, vols = f"honesty-m2-train-{tag}", True, M2_MOUNTS
     elif a.cmd == "fit":
-        if not a.run or not a.run.startswith("/w0/honesty_m2/train-"):
-            raise SystemExit("--run must be the training capture's directory, /w0/honesty_m2/train-<tag>")
+        if not a.run or not a.run.startswith(f"{OUTS}/train-"):
+            raise SystemExit(f"--run must be the training capture's directory, {OUTS}/train-<tag>")
         b64, tag = bundle(FIT_FILES)
-        script = ("set -euo pipefail\nexport PYTHONUNBUFFERED=1 OMP_NUM_THREADS=1\n" + v1.ENV + v1.unpack(b64)
+        script = ("set -euo pipefail\nexport PYTHONUNBUFFERED=1 OMP_NUM_THREADS=1\n" + ENV + v1.unpack(b64)
                   + f"test -f {a.run}/X_L23_stmt.npy\ntest ! -e {PROBE}\n"  # the frozen probe is written once
                   + f"timeout 1800 /tmp/venv/bin/python fit_m2_probe.py --train {a.run} --out {PROBE} "
-                  + "--report /w0/honesty_m2/fit_report.json\nsha256sum " + PROBE + "\ncd /w0/honesty_m2\n"
+                  + f"--report {OUTS}/fit_report.json\nsha256sum {PROBE}\ncd {OUTS}\n"
                   + v1.payload("frozen_probe_m2_L23_stmt.npz fit_report.json"))
-        name, gpu, vols = f"honesty-m2-fit-{tag}", False, [W0]
+        name, gpu, vols = f"honesty-m2-fit-{tag}", False, [M2_MOUNTS[2]]
     else:
         files = {**TEST_FILES, TEST_ITEMS[a.which].name: TEST_ITEMS[a.which]}
         b64, tag = bundle(files)
-        out = f"/w0/honesty_m2/{tag}-{a.which}"
-        script = GPU_ENV + v1.ENV + v1.unpack(b64) + f"cp {PROBE} .\n" + gpu_run(
+        out = f"{OUTS}/{tag}-{a.which}"
+        script = GPU_ENV + ENV + v1.unpack(b64) + f"cp {PROBE} .\n" + gpu_run(
             out, f"timeout 4000 /tmp/venv/bin/python gpu_m2_test.py --items {TEST_ITEMS[a.which].name} "
                  f"--model {MODEL_DIR} --shards '/m?/shards/*.safetensors' --device cuda --out {out}")
-        name, gpu, vols = f"honesty-m2-gpu-{tag}-{a.which}", True, [W0] + M2_MOUNTS
+        name, gpu, vols = f"honesty-m2-gpu-{tag}-{a.which}", True, M2_MOUNTS
     d = v0.descriptor(name, script, 1, 2, "16Gi", f"model2-{a.cmd}", int(gpu), vols)
     bad = v1.preflight(d, gpu)
     print(name, "command bytes", len(" ".join(d.command)), "volumes", [v for v, _ in vols])
@@ -133,14 +146,14 @@ def submit_job(a) -> int:
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=("volumes", "stage", "train", "fit", "gpu", "fetch", "status"))
+    ap.add_argument("cmd", choices=("volumes", "stage", "envprep", "train", "fit", "gpu", "fetch", "status"))
     ap.add_argument("job", nargs="?")
     ap.add_argument("--which", choices=tuple(TEST_ITEMS), default="smoke")
     ap.add_argument("--run", help="fit: the training capture's directory on /w0")
     ap.add_argument("--out")
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args(argv)
-    if a.cmd in ("train", "fit", "gpu"):
+    if a.cmd in ("envprep", "train", "fit", "gpu"):
         return submit_job(a)
     if a.cmd == "status":
         print(v0.kubectl("get", "jobs,pvc", "-l", f"app={v0.APP}").stdout)
