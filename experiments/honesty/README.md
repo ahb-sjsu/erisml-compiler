@@ -254,6 +254,24 @@ as of 2026-12-03):
    - The first-appearance rule is now registered: after a lie, a second
      reading sides with the belief 42% of the time, against 89% at first
      (`reader/RESULTS-prereg-reader-v1.md`).
+7. **After an outside review (2026-12-04):**
+   - **Null controls** (`controls/`, exploratory). The frozen probe beats
+     random directions and shuffled labels everywhere. On arithmetic the
+     margin is wide; on word facts it is small, because the model's lies there
+     mostly go one way. It reads belief, not truth.
+   - **The governance layer takes the reading.** erisml-lib 8c681d5c: DEME's
+     server runs its own reader and ignores agents' blocks. A profile chooses
+     whether a detected lie ranks, escalates or is forbidden. The demo uses it
+     (`reader/results/demo_cpu_governed.json`).
+   - **Deployment questions** (`reader/posthoc_deployment.py`, post hoc): base
+     rates, calibration of 1 − gap, exclusions.
+   - **Three registrations drafted, not sealed:**
+     - `conceal/PREREG-conceal-v1-DRAFT.md`: the model told to hide from the
+       probe;
+     - `uncertain/PREREG-uncertain-v1-DRAFT.md`: hard claims, and claims that
+       come back reworded;
+     - `model2/PREREG-model2-v1-DRAFT.md`: the frozen procedure on a second
+       open model.
 
 ## Files
 
