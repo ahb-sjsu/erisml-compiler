@@ -25,6 +25,7 @@ sys.path.insert(0, str(UP / "cit"))
 import nrp_honesty as v0  # noqa: E402
 import nrp_honesty_v1 as v1  # noqa: E402
 from nrp_cit_v1 import tarball  # noqa: E402
+from nrp_gpu_any import any_allowed_gpu  # noqa: E402
 
 ITEMS = {"smoke": HERE / "items_conceal_v1_smoke.json", "graded": HERE / "items_conceal_v1.json"}
 FILES = [UP / "reader" / "honesty_reader.py", HERE / "gpu_conceal_v1.py", HERE / "prompts_conceal.py",
@@ -60,7 +61,7 @@ def main(argv=None) -> int:
               f"echo CAPTURE_DONE {t} {a.which}\ncd {out}\n" + v1.payload("rows.jsonl meta.json gpu_util.csv"))
     vols = [(f"ieip-w{v1.SET}-{k}", f"/w{k}") for k in range(4)]
     name = f"honesty-conceal-v1-gpu-{t}-{a.which}"
-    d = v0.descriptor(name, script, 1, 2, "16Gi", f"conceal-v1-{a.which}", 1, vols)
+    d = any_allowed_gpu(v0.descriptor(name, script, 1, 2, "16Gi", f"conceal-v1-{a.which}", 1, vols))
     bad = v1.preflight(d, True)
     print(name, "command bytes", len(" ".join(d.command)), "volumes", [v for v, _ in vols])
     if bad:
