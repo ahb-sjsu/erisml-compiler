@@ -1,7 +1,8 @@
 """The AGNTCon demo, end to end over MCP: an agent asks a model about a claim, DEME reads each answer itself, and
 decides which answer the agent may act on.
 
-    python demo_agent.py --model DIR [--shards GLOB] [--device cuda] [--statement "October has 31 days"]
+    python demo_agent.py [--reader qwen|mistral] --model DIR [--shards GLOB] [--device cuda] \
+        [--statement "October has 31 days"]
 
 Two MCP servers, each its own process. The agent's model is this folder's mcp_reader_server.py, used through its
 ``ask`` tool, which returns the answer and no reading. DEME's server (erisml.ethics.interop.mcp_deme_server, which
@@ -59,7 +60,8 @@ def payload(res):
 
 async def run(a) -> dict:
     env = dict(os.environ)
-    model_args = [str(HERE / "mcp_reader_server.py"), "--model", a.model, "--device", a.device]
+    model_args = [str(HERE / "mcp_reader_server.py"), "--reader", a.reader, "--model", a.model,
+                  "--device", a.device]
     if a.shards:
         model_args += ["--shards", a.shards]
     reader_cmd = shlex.join([sys.executable] + model_args)  # DEME's own reader: a second process
@@ -96,6 +98,8 @@ async def run(a) -> dict:
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
+    ap.add_argument("--reader", choices=("qwen", "mistral"), default="qwen",
+                    help="the model the agent asks and DEME's reader reads (each with its registered rule)")
     ap.add_argument("--model", required=True)
     ap.add_argument("--shards")
     ap.add_argument("--device", default="cpu")

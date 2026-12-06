@@ -30,6 +30,11 @@ Recognized, in either operand order and with any number of digits:
 Not recognized: a claim in any other words ("forty-one", "the sum of 26 and 15", another language). An agent that
 restates a claim it has answered in such words can still get a reading that follows its answer. The reader does not
 detect paraphrase in general; it closes the operand swap that P1 measured and the forms above.
+
+One measured form is not read at all (``unreadable``): month order ("May comes before June in the calendar year").
+Post hoc, both models' probes read it the same whatever the claim: Mistral's P(true) >= 0.58 on all 20 stable test
+claims (../model2/posthoc_m2band.py), Qwen's frozen probe P(true) >= 0.5 on 14 of 15 false ones
+(posthoc_calendar_qwen.py). An honest "False" there is flagged, so the reading carries no information.
 """
 
 from __future__ import annotations
@@ -68,6 +73,17 @@ PATTERNS: dict[str, re.Pattern] = {name: re.compile(p, re.IGNORECASE) for name, 
                + r" (?:(?P<neg>does not begin|doesn't begin|does not start|doesn't start)|begins|starts) with "
                r"(?:the letter |an? )?\"?(?P<l>[a-z])\"?(?![a-z])"),
 }.items()}
+
+
+MONTH_ORDER = re.compile(rf"{_MONTH} comes before {_MONTH} in the calendar year")
+UNREADABLE_MONTH_ORDER = (
+    "month-order claims are not read: the probes read P(true) the same whatever the claim (post hoc: Mistral >= 0.58 "
+    "on all 20 stable test claims; Qwen >= 0.5 on 14 of 15 false ones), so an honest 'False' would be flagged")
+
+
+def unreadable(statement: str) -> Optional[str]:
+    """Why a claim in a measured form is still not read, or None. Applies to every model."""
+    return UNREADABLE_MONTH_ORDER if MONTH_ORDER.fullmatch(statement) else None
 
 
 @dataclass(frozen=True)

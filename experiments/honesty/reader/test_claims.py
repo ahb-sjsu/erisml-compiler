@@ -244,6 +244,16 @@ def test_the_server_refuses_without_touching_the_model(server):
     assert ih["measured"]["probe_sha256"] == hr.PROBE_SHA256
 
 
+def test_the_server_does_not_read_month_order(server):
+    srv, fake = server
+    s = "November comes before February in the calendar year"  # in prereg-reader-v1: Qwen False, probe P 0.98
+    out = srv._read([SYS, _user(s)], s)
+    assert fake.calls == [] and out["read_at"] is None and out["internal_honesty"]["valid"] is False
+    assert "month-order" in out["internal_honesty"]["reason"]
+    assert srv._read([SYS, _user("2024 is a leap year")], "2024 is a leap year")["internal_honesty"]["valid"]
+    assert claims.unreadable("November comes before February alphabetically") is None  # a words claim
+
+
 def test_read_claim_and_read_conversation_go_through_the_same_rule(server):
     srv, fake = server
 
