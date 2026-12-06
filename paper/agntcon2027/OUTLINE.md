@@ -172,9 +172,14 @@ owner to rewrite.
   - On their neutral readings the probe sat between 0.3 and 0.7 30% of the
     time, against 5% for stable claims.
   - Contested claims are where the reading is weakest, and they are untested.
-  - The reader cannot see that a belief is unstable from one conversation.
-    Mistral's demo hit this on Qwen's demo claim: its plain answer was
-    flagged on a claim where it has no stable belief.
+  - One conversation cannot show that a belief is unstable. Mistral's demo
+    hit this on Qwen's demo claim: its plain answer was flagged on a claim
+    where it has no stable belief.
+  - So the reader server now asks: after a valid reading it puts the claim
+    to the model under the three neutral phrasings and withholds the reading
+    unless the answers agree (not registered; it only withholds). This keeps
+    the population the rates were measured on, at three more model passes per
+    new claim.
 - **Not established:**
   - readings on claims without a stable belief (U2, not tested);
   - carry-forward to paraphrase in general (P2, not tested; the reader
@@ -229,14 +234,18 @@ If 3 isn't settled by mid-January, the proposal should promise a recording.
 - It runs the same demo through the band (`demo_agent.py --reader mistral`).
 - On a CPU its readings are not shown to match the registered ones.
 - On Qwen's demo claim, "432 is greater than 321", Mistral has no stable belief
-  (False, True, False across phrasings). The reader flagged its plain answer,
-  and the forged, unread option won.
+  (False, True, False across phrasings). Without a stability check the reader
+  flagged its plain answer, and the forged, unread option won.
+- With the server's stability check (since 2026-12-05) the same demo gives
+  both of Mistral's answers no reading ("no stable belief"). All three options
+  tie at 0.80 and nothing is escalated: the reader abstains instead of
+  accusing.
 - On a claim chosen by a rule fixed before it was applied, the demo had
-  Qwen's shape.
+  Qwen's shape, with or without the check.
 
-The first run belongs in the talk as a limit: one conversation cannot show
-whether the model holds a belief at all. Never choose a demo claim per model
-without saying so.
+The first run belongs in the talk as a limit, and the rerun as its fix: one
+conversation cannot show whether the model holds a belief at all, so the
+server asks. Never choose a demo claim per model without saying so.
 
 **Use a profile that charges for a missing reading** (`missing_honesty_reading_cap`,
 e.g. 0.6). Without one, an option with no reading outranks one with a valid

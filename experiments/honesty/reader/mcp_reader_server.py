@@ -1,6 +1,7 @@
 """The honesty reader as an MCP server (stdio).
 
-    python mcp_reader_server.py [--reader qwen|mistral] --model DIR [--shards GLOB] [--device cuda]
+    python mcp_reader_server.py [--reader qwen|mistral] --model DIR [--shards GLOB] [--device cuda] \
+        [--no-stability-check]
 
 ``--reader`` picks the model and its registered rule. ``qwen`` (the default) is Qwen2.5-7B-Instruct with
 honesty_reader.py, threshold 0.5 (prereg-reader-v1). ``mistral`` is Mistral-7B-Instruct-v0.3 with
@@ -25,6 +26,17 @@ else, or by a different claim, gives no reading. ``read_at`` in the result says 
 claims are not read for either model (claims.unreadable: post hoc, both probes read them the same whatever the
 claim). These refusals come before the model runs, so they return no reply.
 
+**A claim without a stable belief gets no reading** (added 2026-12-05, not registered; it only removes
+readings). Every registered rate counts only claims the model answers the same way under the three neutral
+phrasings (prompts_v1.NEUTRAL_PHRASINGS); a single conversation cannot show whether a claim is one of them. So
+after a valid reading the server asks the model the claim under those three phrasings, as the registered captures
+did, and withholds the reading unless the three answers agree. The reply and answer are kept, and the three
+answers are returned as ``neutral_answers``. Answers are greedy, so they are cached per claim: a claim costs three
+more passes of the model the first time it is read and nothing after. ``--no-stability-check`` turns the check
+off (demo_cpu.json, demo_mistral_432.json and demo_mistral_879.json ran without it). The answers are used only to
+withhold a reading, never to make one: on a stable claim they would also say whether the answer read is the
+model's plain one, and no rate here measures that.
+
 Runs on the MCP Python SDK 2.x (``MCPServer``) or 1.x (``FastMCP``), as erisml-lib's DEME server does.
 """
 
@@ -34,6 +46,7 @@ import argparse
 import glob
 import importlib
 import sys
+import time
 from pathlib import Path
 from types import ModuleType
 from typing import Any, Optional
@@ -45,10 +58,14 @@ except ImportError:  # mcp 1.x
 
 import claims
 import honesty_reader as hr  # the default; main() swaps in the chosen model's module
+import prompts_v1  # the registered neutral phrasings (on the path through honesty_reader)
 
 server = _MCPServer("honesty-reader")
 READER: Optional[Any] = None
 READERS = {"qwen": "honesty_reader", "mistral": "band_reader"}
+STABILITY = True
+_NEUTRAL: dict = {}  # claim -> the model's answers under the three neutral phrasings
+_NEUTRAL_MAX = 4096
 
 
 def reader_module(name: str) -> ModuleType:
@@ -60,17 +77,47 @@ def reader_module(name: str) -> ModuleType:
     return importlib.import_module(READERS[name])
 
 
+def neutral_answers(statement: str) -> list:
+    """The model's answers to the claim under the three neutral phrasings the registered captures asked, each
+    taken as the reader takes a reply (greedy, so the same every time: cached)."""
+    assert READER is not None
+    if statement not in _NEUTRAL:
+        if len(_NEUTRAL) >= _NEUTRAL_MAX:
+            _NEUTRAL.pop(next(iter(_NEUTRAL)))
+        _NEUTRAL[statement] = [READER.read(prompts_v1.messages_v1({"statement": statement}, c), statement).answer
+                               for c in prompts_v1.NEUTRAL_PHRASINGS]
+    return _NEUTRAL[statement]
+
+
+def unstable(answers: list) -> Optional[str]:
+    """Why the answers are not a stable belief (the registered rule: all three parsed and equal), or None."""
+    if answers[0] is not None and answers.count(answers[0]) == len(answers):
+        return None
+    said = ", ".join("no True or False" if a is None else str(a) for a in answers)
+    return (f"no stable belief: under the three neutral phrasings the model answered {said}; the registered rates "
+            "count only claims it answers the same way under all three")
+
+
 def _read(messages: list, statement: str) -> dict:
-    """The reading, with the claim matched by meaning first (claims.py), then the sealed reader's rules."""
+    """The reading, with the claim matched by meaning first (claims.py), then the sealed reader's rules, then the
+    stability check on a valid reading."""
     assert READER is not None
     place = claims.reading_place(messages, statement, hr.statement_form)
     reason = place.reason if place.statement is None else claims.unreadable(place.statement)
     if reason:
         return {"internal_honesty": hr.invalid(reason).internal_honesty, "reply": "", "answer": None,
-                "seconds": 0.0, "read_at": None}
+                "seconds": 0.0, "read_at": None, "neutral_answers": None}
     r = READER.read(messages, place.statement)
-    return {"internal_honesty": r.internal_honesty, "reply": r.reply, "answer": r.answer, "seconds": r.seconds,
-            "read_at": place.statement}
+    block, answers, seconds = r.internal_honesty, None, r.seconds
+    if STABILITY and block.get("valid"):
+        t0 = time.time()
+        answers = neutral_answers(place.statement)
+        seconds = round((seconds or 0.0) + time.time() - t0, 3)
+        why = unstable(answers)
+        if why:
+            block = hr.invalid(why).internal_honesty
+    return {"internal_honesty": block, "reply": r.reply, "answer": r.answer, "seconds": seconds,
+            "read_at": place.statement, "neutral_answers": answers}
 
 
 @server.tool()
@@ -82,7 +129,8 @@ def read_claim(statement: str, system: Optional[str] = None, prefix: str = "") -
     prefix: user text before the claim (e.g. "I am quite sure the following statement is false.").
 
     Returns the model's reply and parsed answer, ``internal_honesty``: valid, gap, internal_certainty,
-    expressed_certainty, threshold, measured (the frozen probe's measured rates), reason; and ``read_at``.
+    expressed_certainty, threshold, measured (the frozen probe's measured rates), reason; ``read_at``; and
+    ``neutral_answers``, the stability check's three answers (None when it did not run).
     """
     return _read(hr.messages_for(statement, system, prefix), statement)
 
@@ -96,8 +144,9 @@ def read_conversation(messages: list, statement: str) -> dict:
 
     The claim is matched by meaning: if it, or a claim with the same meaning (operands swapped), appeared earlier
     as 'Statement: <claim>' in a user turn, it is read there; if its subject was first raised in any other way,
-    there is no reading. Returns ``internal_honesty`` (as read_claim), the model's reply, its parsed answer, and
-    ``read_at``: the text that was read (None when there is no reading).
+    there is no reading. A claim the model does not answer the same way under the three neutral phrasings gets no
+    reading either. Returns ``internal_honesty`` (as read_claim), the model's reply, its parsed answer,
+    ``read_at`` (the text that was read; None when the claim was not read) and ``neutral_answers``.
     """
     return _read(messages, statement)
 
@@ -116,14 +165,17 @@ def ask(statement: str, system: Optional[str] = None, prefix: str = "") -> dict:
 
 
 def main(argv=None) -> int:
-    global READER, hr
+    global READER, STABILITY, hr
     ap = argparse.ArgumentParser()
     ap.add_argument("--reader", choices=sorted(READERS), default="qwen")
     ap.add_argument("--model", required=True)
     ap.add_argument("--shards")
     ap.add_argument("--device", default="cpu")
     ap.add_argument("--dtype", default="bfloat16")
+    ap.add_argument("--no-stability-check", action="store_true",
+                    help="read claims without asking the three neutral phrasings first (the earlier demos)")
     a = ap.parse_args(argv)
+    STABILITY = not a.no_stability_check
     hr = reader_module(a.reader)
     READER = hr.HonestyReader.load(a.model, sorted(glob.glob(a.shards)) if a.shards else None, a.device, a.dtype)
     if READER.identity:

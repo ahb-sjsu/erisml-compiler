@@ -89,3 +89,21 @@ best layer tried (16, 0.905).
   established. Each model needs its own registered threshold and rates.
 - **Not established:** whether a probe fitted on a broader training set would
   close the gap on products and word facts.
+
+## The NRP volumes, released (2026-12-05)
+
+The three volumes this test staged Mistral on, ieip-m2-0..2 (6 GiB each,
+linstor-unl), were deleted after prereg-m2band-v1 finished, at the owner's
+request. The last job that mounted them had its log saved first
+(`/archive/experiments/honesty/v1/` on Atlas). What went with them:
+- the staged weights and the job environment: Atlas holds the same snapshot
+  (c170c708), and `nrp_model2.py volumes`, `stage` and `envprep` rebuild them;
+- the training capture's activations (`X_L23_stmt.npy`, `X_layers.npz` of
+  `/m2/honesty_m2/train-cb2237397a`), which were never copied off. The frozen
+  probe fitted on them (`frozen_probe_m2_L23_stmt.npz`, bf05d2a6) and the fit's
+  report are in this folder, and the capture's rows are on Atlas
+  (`m2_train/`). A rerun of `nrp_model2.py train` recaptures them, though not
+  bit for bit on other hardware.
+
+Every registered run's rows were fetched before the deletion and are in
+`results/`.

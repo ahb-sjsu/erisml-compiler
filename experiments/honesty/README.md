@@ -304,6 +304,11 @@ as of 2026-12-03):
        - On a CPU, Mistral's readings missed the pre-set parity rule by one row
          (293 of 300 band outcomes, bar 294; all near-ties), so the registered
          rates are the A10's (`model2/validate_cpu_m2.py`).
+       - A claim without a stable belief is not read, for either model: the
+         server asks the three neutral phrasings after a valid reading and
+         withholds it unless the answers agree (`reader/README.md`; not
+         registered). The NRP volumes ieip-m2-0..2 were released
+         (`model2/RESULTS-prereg-model2-v1.md`).
 
 ## Files
 

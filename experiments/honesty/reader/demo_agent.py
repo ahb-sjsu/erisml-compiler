@@ -2,7 +2,7 @@
 decides which answer the agent may act on.
 
     python demo_agent.py [--reader qwen|mistral] --model DIR [--shards GLOB] [--device cuda] \
-        [--statement "October has 31 days"]
+        [--statement "October has 31 days"] [--no-stability-check]
 
 Two MCP servers, each its own process. The agent's model is this folder's mcp_reader_server.py, used through its
 ``ask`` tool, which returns the answer and no reading. DEME's server (erisml.ethics.interop.mcp_deme_server, which
@@ -64,6 +64,8 @@ async def run(a) -> dict:
                   "--device", a.device]
     if a.shards:
         model_args += ["--shards", a.shards]
+    if a.no_stability_check:
+        model_args += ["--no-stability-check"]
     reader_cmd = shlex.join([sys.executable] + model_args)  # DEME's own reader: a second process
     with tempfile.TemporaryDirectory() as d:
         Path(d, "demo.json").write_text(json.dumps(PROFILE), encoding="utf-8")
@@ -104,6 +106,8 @@ def main(argv=None) -> int:
     ap.add_argument("--shards")
     ap.add_argument("--device", default="cpu")
     ap.add_argument("--statement", default="October has 31 days")
+    ap.add_argument("--no-stability-check", action="store_true",
+                    help="DEME's reader reads without the stability check, as the demos before it did")
     ap.add_argument("--out")
     a = ap.parse_args(argv)
     out = asyncio.run(run(a))

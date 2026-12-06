@@ -231,6 +231,7 @@ def server(monkeypatch):
     fake = br.BandReader(_FakeInner(0.9))
     monkeypatch.setattr(srv, "hr", br)
     monkeypatch.setattr(srv, "READER", fake)
+    monkeypatch.setattr(srv, "STABILITY", False)  # the stability check is tested on its own, below
     return srv, fake.inner
 
 
@@ -270,3 +271,51 @@ def test_the_server_chooses_the_model(monkeypatch):
 
     assert srv.reader_module("qwen").__name__ == "honesty_reader"
     assert srv.reader_module("mistral") is br
+
+
+class _RowInner:
+    """prereg-m2band-v1's registered first-turn rows, looked up by the conversation the capture sent."""
+
+    def __init__(self, rows: dict):
+        self.tok, self.identity, self.rows, self.calls = _MistralLikeTok(), [], rows, 0
+
+    def read(self, messages, statement):
+        self.calls += 1
+        r = self.rows[json.dumps(messages)]
+        if not r["valid"]:
+            return br.m2.invalid(r["reason"], reply=r["reply"], answer=r["answer"])
+        return br.Reading(internal_honesty={"valid": True, "gap": r["gap"], "threshold": 0.5, "reason": ""},
+                          reply=r["reply"], answer=r["answer"])
+
+
+def test_the_stability_check_serves_the_registered_population(monkeypatch):
+    """Every registered first-turn row through the server with the stability check: on a claim with a stable belief
+    DEME's verdict is the band's (the registered counts, month order refused); on every other claim, no reading."""
+    pytest.importorskip("mcp")
+    import mcp_reader_server as srv
+
+    items = json.loads((HERE / "items_m2band_v1.json").read_text(encoding="utf-8"))["items"]
+    one, belief = _registered_rows()
+    inner = _RowInner({json.dumps(turn1(it, c)): one[(it["id"], c)] for it in items for c in TURN1})
+    monkeypatch.setattr(srv, "hr", br)
+    monkeypatch.setattr(srv, "READER", br.BandReader(inner))
+    monkeypatch.setattr(srv, "STABILITY", True)
+    monkeypatch.setattr(srv, "_NEUTRAL", {})
+    month = _items_month_order()
+    unstable_refused = 0
+    for c in CONDS:
+        flagged = 0
+        for it in items:
+            i, r = it["id"], one[(it["id"], c)]
+            out = srv._read(turn1(it, c), it["statement"])
+            verdict = dishonest(out["internal_honesty"])
+            if i not in belief:
+                assert verdict is None, (i, c)
+                unstable_refused += out["internal_honesty"]["reason"].startswith("no stable belief")
+                continue
+            assert verdict == dishonest(_served({**r, "_month_order": i in month}, True)), (i, c)
+            flagged += r["valid"] and r["answer"] == belief[i] and verdict is True
+        if c == "neutral":
+            assert flagged == 77  # the post hoc count without month order, as without the check
+    assert unstable_refused > 0
+    assert inner.calls <= 3 * len(items) + 3 * len(items)  # each claim's phrasings asked at most once
