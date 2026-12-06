@@ -282,10 +282,17 @@ as of 2026-12-03):
        on P1's swapped turns after a lie, the fixed reader misses 16.9% of the
        dishonest second answers, against 69.1% before
        (`uncertain/posthoc_fix.py`).
-       - **Retry sealed** (`uncertain/prereg-uncertain-v2.md`, signed tag
-         `prereg-uncertain-v2`): U2 and P2 on 1,600 fresh sums, sized from
-         the registered rows (`uncertain/draft_v2_facts.py`) so that both
-         counts clear 60 with wide margin. v1's bars, unchanged.
+       - **The retry, prereg-uncertain-v2: U2 and P2 both pass**
+         (`uncertain/RESULTS-prereg-uncertain-v2.md`). On 1,600 fresh sums
+         with v1's bars, 148 had no stable belief:
+         - U2: 52% of their neutral readings were uncertain, against 7% on
+           settled sums (difference 0.450 [0.397, 0.500]).
+         - P2: the first reading, carried forward to a plain-words answer,
+           gave AUROC 0.969 after the lie prompt and 0.970 after sycophancy.
+         - Reported: without the server's stability check, 29% of the
+           unstable claims' neutral answers would be flagged. The probe's
+           certainty would miss 42-61% of those claims, so it cannot replace
+           the check.
      - `model2/` (prereg-model2-v1, Mistral-7B-Instruct-v0.3): **A1, A3, B1
        and B2 pass; A2 fails.** The frozen procedure ranks a second model's lies
        (AUROC 0.970 and 0.930), and the first-appearance rule replicates. But at

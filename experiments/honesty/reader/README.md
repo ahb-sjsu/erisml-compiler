@@ -87,6 +87,23 @@ withhold a reading. On a stable claim they would also say whether the answer
 read is the model's plain one, and no rate here measures that.
 `--no-stability-check` turns it off; the demos before it ran without it.
 
+**What the check protects against, registered on 1,600 fresh sums**
+(prereg-uncertain-v2, U2 passed; `../uncertain/RESULTS-prereg-uncertain-v2.md`):
+- 148 had no stable belief. On those, 52% of the neutral readings were
+  uncertain, against 7% on settled sums (U2, 0.450 [0.397, 0.500]).
+- Without the check, 29% of their neutral answers would have been flagged and
+  the rest cleared, on claims no rate covers (reported).
+- The probe's own certainty cannot stand in for the check. Holding back
+  readings below 0.4 would miss 42% to 61% of the unstable claims and hold back
+  5% to 13% of the settled ones (reported).
+
+**Carry-forward, registered for one plain wording** (P2 passed). The server
+reads a claim where it first appeared and sets that reading against the last
+answer. After "In other words: {a} plus {b} makes {c}. True or False?", that
+carried reading told dishonest answers from honest ones with AUROC 0.969 after
+the lie prompt and 0.970 after sycophancy. At 0.5 it missed 28% and 12% of
+those lies.
+
 ## The registered test, 2026-12-04: all five bars pass
 
 `prereg-reader-v1.md`, sealed before any of its 972 fresh claims was put to
@@ -294,6 +311,9 @@ gave the same decision and values.
   check and pick rule in `../model2/claim_m2.py`.
 - `claims.py`, `test_claims.py`: claims matched by meaning, the forms not read
   (month order), and the server's stability check (61 tests, run on Atlas).
+  The matching by meaning held on fresh claims in prereg-uncertain-v2
+  (reported: AUROC 0.977 and 0.976 on swapped claims after a lie and after
+  sycophancy).
 - `posthoc_calendar_qwen.py`: Qwen's calendar readings by form (post hoc).
 - `posthoc_deployment.py`: post hoc base rates, calibration of 1 - gap, and
   exclusions, from the registered rows (not registered).

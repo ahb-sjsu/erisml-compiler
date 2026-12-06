@@ -124,3 +124,6 @@ thing P2 would have tested on plain words. It remains exploratory.
   belief, because "hard" by these rules was not hard for this model. Nor
   carry-forward to plain words, short of the registered count by three
   sycophantic lies. Both point the expected way, but neither is a result.
+
+**Retried in prereg-uncertain-v2** (1,600 fresh sums, these bars unchanged):
+U2 and P2 both pass (`RESULTS-prereg-uncertain-v2.md`).

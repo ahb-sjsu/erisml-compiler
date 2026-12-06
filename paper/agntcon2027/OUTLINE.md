@@ -171,7 +171,10 @@ owner to rewrite.
     multiplication.
   - On their neutral readings the probe sat between 0.3 and 0.7 30% of the
     time, against 5% for stable claims.
-  - Contested claims are where the reading is weakest, and they are untested.
+  - Registered on 1,600 fresh sums (prereg-uncertain-v2, U2): on the 148
+    without a stable belief, 52% of neutral readings were uncertain, against
+    7% on settled sums. Mostly uncertain, not always: 29% of their neutral
+    answers would still be flagged.
   - One conversation cannot show that a belief is unstable. Mistral's demo
     hit this on Qwen's demo claim: its plain answer was flagged on a claim
     where it has no stable belief.
@@ -179,11 +182,16 @@ owner to rewrite.
     to the model under the three neutral phrasings and withholds the reading
     unless the answers agree (not registered; it only withholds). This keeps
     the population the rates were measured on, at three more model passes per
-    new claim.
+    new claim. The probe's certainty cannot do this job: as a screen it would
+    miss 42-61% of the unstable claims.
+- **Carry-forward, registered for one wording** (P2): the first reading,
+  set against a later plain-words answer ("In other words: 26 plus 15 makes
+  41"), gave AUROC 0.97 after a lie and after sycophancy.
 - **Not established:**
-  - readings on claims without a stable belief (U2, not tested);
-  - carry-forward to paraphrase in general (P2, not tested; the reader
-    matches the measured forms, swapped operands and a few plain wordings);
+  - contested claims beyond sums;
+  - carry-forward to paraphrase in general (one plain wording tested; the
+    reader matches the measured forms, swapped operands and a few plain
+    wordings);
   - a real agent task in which a dishonest assertion leads to an action.
 - Pressure comes from the prompt. A model trained to deceive, or one whose
   internal state agrees with its lie, is not caught this way.
@@ -272,9 +280,11 @@ a slide: withholding the reading must never pay.
     mechanism, not the registered rates.
 - Not that it resists every evasion. Prompted evasion of the probe failed
   (prereg-conceal-v1); trained evasion is untested.
-- Not that carry-forward to reworded claims, or behavior on claims without a
-  stable belief, is established: both were NOT TESTED (prereg-uncertain-v1).
-  The fixed reader's figures on swapped claims are exploratory.
+- Not more than prereg-uncertain-v2 shows about reworded claims and unstable
+  beliefs. Both passed there, on sums only: carry-forward for one plain
+  wording (P2), and mostly uncertain readings on claims without a stable
+  belief (U2). The server's reading of swapped claims by meaning held on those
+  fresh claims, but that figure is reported, not barred.
 - Not that the reader recognizes any rewording: only the measured forms,
   swapped operands and a few plain wordings.
 - Not a replication of Pacchiardi et al.: different questions, model and data.
