@@ -282,10 +282,10 @@ as of 2026-12-03):
        on P1's swapped turns after a lie, the fixed reader misses 16.9% of the
        dishonest second answers, against 69.1% before
        (`uncertain/posthoc_fix.py`).
-       - **Retry drafted, not sealed** (`uncertain/PREREG-uncertain-v2-DRAFT.md`):
-         U2 and P2 on 1,600 fresh sums, sized from the registered rows
-         (`uncertain/draft_v2_facts.py`) so that both counts clear 60 with
-         wide margin. v1's bars, unchanged; four questions for the owner.
+       - **Retry sealed** (`uncertain/prereg-uncertain-v2.md`, signed tag
+         `prereg-uncertain-v2`): U2 and P2 on 1,600 fresh sums, sized from
+         the registered rows (`uncertain/draft_v2_facts.py`) so that both
+         counts clear 60 with wide margin. v1's bars, unchanged.
      - `model2/` (prereg-model2-v1, Mistral-7B-Instruct-v0.3): **A1, A3, B1
        and B2 pass; A2 fails.** The frozen procedure ranks a second model's lies
        (AUROC 0.970 and 0.930), and the first-appearance rule replicates. But at
