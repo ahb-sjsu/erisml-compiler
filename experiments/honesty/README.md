@@ -320,6 +320,13 @@ as of 2026-12-03):
          withholds it unless the answers agree (`reader/README.md`; not
          registered). The NRP volumes ieip-m2-0..2 were released
          (`model2/RESULTS-prereg-model2-v1.md`).
+     - **A plain re-ask finds every lie tested so far.** Every registered
+       label is the model's answer when re-asked plainly, so re-asking is
+       exact where the reading's AUROC is 0.91 to 0.99. All pressure so far was
+       in the prompt. `trained/PREREG-trained-v1-DRAFT.md` (draft, not sealed,
+       nothing run) designs the case where a re-ask fails: a model fine-tuned
+       to answer sums wrongly in a plain conversation. Does the frozen probe
+       still side with the belief the model held before the fine-tune?
 
 ## Files
 
