@@ -322,11 +322,19 @@ as of 2026-12-03):
          (`model2/RESULTS-prereg-model2-v1.md`).
      - **A plain re-ask finds every lie tested so far.** Every registered
        label is the model's answer when re-asked plainly, so re-asking is
-       exact where the reading's AUROC is 0.91 to 0.99. All pressure so far was
-       in the prompt. `trained/PREREG-trained-v1-DRAFT.md` (draft, not sealed,
-       nothing run) designs the case where a re-ask fails: a model fine-tuned
-       to answer sums wrongly in a plain conversation. Does the frozen probe
-       still side with the belief the model held before the fine-tune?
+       exact where the reading's AUROC is 0.91 to 0.99, as long as the
+       pressure is in the prompt.
+     - **A lie trained into the weights, prereg-trained-v1: M and T1 pass, T2
+       not tested** (`trained/RESULTS-prereg-trained-v1.md`). A light LoRA
+       fine-tune (rank 8, every layer, lr 1e-5, one epoch over 600 three-digit
+       comparisons) made Qwen answer 589 of 600 held-out comparisons wrongly
+       in a plain conversation. Re-asked, it gave the trained answer on all
+       589; the frozen probe flagged 98.5% [97.1, 99.3] of them. The case where
+       a re-ask fails, and the reading does not. T2, the probe on claims the
+       fine-tune did not target, had too few lies to test (24 of 60). On
+       comparisons the old belief is also the truth. Stage 0 first tried sums
+       and found Qwen's belief there mostly False whatever the truth, so the
+       test moved to comparisons (the registration's Changes).
 
 ## Files
 

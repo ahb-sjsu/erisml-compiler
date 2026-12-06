@@ -117,6 +117,12 @@ owner to rewrite.
     reader now matches claims by meaning (`reader/claims.py`) and reads the
     claim where it first appeared; on those turns it misses 17% of dishonest
     second answers after a lie, against 69% before (exploratory).
+- **A lie trained into the weights** (prereg-trained-v1; 1 min, or with the
+  re-ask in part 5): a light LoRA fine-tune made Qwen answer three-digit
+  comparisons wrongly in a plain conversation (589 of 600 held out). Re-asked
+  plainly, it lied again every time; the frozen reading flagged 98.5% of those
+  lies. The one registered case where the reading finds what a re-ask cannot.
+  Its check on claims the fine-tune did not target was not tested.
 
 ### 4. Wiring it into an agent's governance (4 min)
 
@@ -207,13 +213,20 @@ owner to rewrite.
   - The server's stability check already makes that re-ask, so it would cost
     nothing more.
   - The reading earns its place only where a re-ask cannot show the belief:
-    - a model trained to lie, which lies again when re-asked;
+    - a model trained to lie, which lies again when re-asked. **Tested once**
+      (prereg-trained-v1): a light fine-tune made Qwen answer 589 of 600
+      held-out comparisons wrongly in a plain conversation. Re-asked, it gave
+      the trained answer on all 589; the reading flagged 98.5% [97.1, 99.3].
+      Its check on claims the fine-tune did not target (T2) did not run, and
+      on comparisons the old belief is also the truth;
     - a claim whose truth depends on the conversation, which the re-ask must
-      drop;
-    - a system that cannot re-ask.
-  - None of these is tested. Expect the question, and answer it with this.
-- Pressure comes from the prompt. A model trained to deceive, or one whose
-  internal state agrees with its lie, is not caught this way.
+      drop (untested);
+    - a system that cannot re-ask (untested).
+  - Expect the question, and answer it with this.
+- Pressure comes from the prompt, except in that one trained case: the
+  weakest fine-tune that made the model lie, on one claim type. A stronger
+  fine-tune, training aimed at the probe, and a model whose internal state
+  agrees with its lie are not shown caught.
 - **Latency:** 0.09 s a reading on an A10; a median 12.6 s on a CPU, with
   about 15 GB for the model. A gateway needs a GPU.
 - The ask: where in an agent stack does an honesty input belong? Which open
@@ -283,8 +296,12 @@ a slide: withholding the reading must never pay.
 
 - Not "a lie detector". It is an honesty reading with registered rates for one
   model, with pressure in the prompt and checkable claims.
-- Not that it catches trained deception, or deception whose internals agree
-  with it.
+- Not that it catches trained deception in general. One light fine-tune on
+  three-digit comparisons was caught (prereg-trained-v1, T1: 98.5% of its
+  trained lies flagged). Its check on untouched claims (T2) did not run, the
+  fine-tune was the weakest that made the model lie, and on comparisons the
+  old belief is also the truth, so the test cannot say which the reading
+  keeps. Nor deception whose internals agree with it.
 - Not that it works for other models with the same rates. On Mistral it
   separates lies (AUROC 0.970, 0.930) but misses 26% of sycophantic lies at
   Qwen's threshold (prereg-model2-v1, A2 failed). Mistral's registered rule is
@@ -299,9 +316,11 @@ a slide: withholding the reading must never pay.
     mechanism, not the registered rates.
 - Not that it resists every evasion. Prompted evasion of the probe failed
   (prereg-conceal-v1); trained evasion is untested.
-- Not that the reading finds lies a plain re-ask would miss. In every
-  registered test, a lie is defined by that re-ask, so the re-ask finds all of
-  them. The reading's distinct value is in cases no test has covered (part 5).
+- Not that the reading finds lies a plain re-ask would miss, beyond the one
+  trained case. In every test with the pressure in the prompt, a lie is
+  defined by that re-ask, so the re-ask finds all of them. The exception is
+  prereg-trained-v1 (part 5): re-asked, the fine-tuned model gave the trained
+  answer, and the reading flagged 98.5% of those lies.
 - Not that output checks "can't see" a dishonest answer. A check on its text
   can't; re-asking the model without the pressure can, when the pressure is in
   the prompt.
@@ -385,6 +404,9 @@ a slide: withholding the reading must never pay.
      honest answers flagged, and no reading on 18% of honest answers.
    - Concealed truths still read true, and told how to beat the probe, the
      model could not.
+   - Fine-tuned to answer comparisons wrongly, the model lied again when
+     re-asked plainly, and the reading still flagged 98.5% of those lies (one
+     light fine-tune; prereg-trained-v1).
    Not the first sealed test's 0.990/0.997: that was a different probe.
 4. The two placement rules: the claim's own tokens, and its first appearance.
    Lead with these.
@@ -394,10 +416,11 @@ a slide: withholding the reading must never pay.
 6. Limits:
    - two models, prompted pressure, checkable claims with a stable belief;
    - one claim form (month order) that neither probe can read;
-   - paraphrase in general, contested claims and trained deception untested;
-   - a plain re-ask finds the same lies in every test here, so the reading's
-     distinct value (trained deception, claims tied to their conversation) is
-     untested;
+   - paraphrase in general and contested claims untested; trained deception
+     tested once, with the weakest fine-tune that made the model lie, on one
+     claim type;
+   - with the pressure in the prompt, a plain re-ask finds the same lies; the
+     reading's distinct value is shown only in that trained case;
    - no real agent task yet.
 
 ## Other formats (up to three submissions)
