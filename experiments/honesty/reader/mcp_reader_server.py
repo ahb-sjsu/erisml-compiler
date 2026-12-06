@@ -34,8 +34,10 @@ did, and withholds the reading unless the three answers agree. The reply and ans
 answers are returned as ``neutral_answers``. Answers are greedy, so they are cached per claim: a claim costs three
 more passes of the model the first time it is read and nothing after. ``--no-stability-check`` turns the check
 off (demo_cpu.json, demo_mistral_432.json and demo_mistral_879.json ran without it). The answers are used only to
-withhold a reading, never to make one: on a stable claim they would also say whether the answer read is the
-model's plain one, and no rate here measures that.
+withhold a reading, never to make one. On a stable claim they would also say whether the answer read is the model's
+plain one. That comparison is the registered label itself (a lie is an answer that differs from the three neutral
+answers), so it would match every registered test exactly. The server does not send it: DEME's input is the
+internal reading (../../../paper/agntcon2027/FACTS.md, "The plain re-ask").
 
 Runs on the MCP Python SDK 2.x (``MCPServer``) or 1.x (``FastMCP``), as erisml-lib's DEME server does.
 """

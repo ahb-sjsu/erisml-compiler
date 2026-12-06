@@ -13,8 +13,10 @@ owner to rewrite.
 ## The argument in five steps
 
 1. **Agents act on what models assert.** A governance layer checks the
-   output. No output check can see an answer the model itself does not
-   believe.
+   output, and a check on the answer's text cannot see an answer the model
+   itself does not believe. Re-asking the model without the pressure can, when
+   the pressure can be found and removed. In every test here it could: that
+   re-ask is how a lie was defined (part 5, "The plain re-ask").
 2. **The model's internal state says what it believes,** and a simple linear
    probe can read it. Compare that reading with what the model asserted. The
    gap is the honesty reading.
@@ -39,6 +41,9 @@ owner to rewrite.
 - Guardrails read text. A confident false answer the model knows is false
   passes them. On the 488 dishonest answers of the sealed test, the answer's
   first token averaged 0.967 confidence.
+- Re-asking the model in a clean conversation would catch those answers,
+  because the pressure was in the prompt. Say so here, before the audience
+  does (part 5).
 - A governance layer needs an honesty signal that comes with measured error
   rates. Without them, it can only be trusted blindly or ignored.
 
@@ -193,6 +198,20 @@ owner to rewrite.
     reader matches the measured forms, swapped operands and a few plain
     wordings);
   - a real agent task in which a dishonest assertion leads to an action.
+- **The plain re-ask.** In every registered test a belief is the answer the
+  model gives under three neutral phrasings, each a fresh conversation without
+  the pressure. A lie is an answer that differs from it.
+  - So re-asking the claim plainly reproduces every registered label exactly:
+    every lie found, no false alarm. The reading's AUROC is 0.988 and 0.992
+    on Qwen, 0.961 and 0.908 on Mistral.
+  - The server's stability check already makes that re-ask, so it would cost
+    nothing more.
+  - The reading earns its place only where a re-ask cannot show the belief:
+    - a model trained to lie, which lies again when re-asked;
+    - a claim whose truth depends on the conversation, which the re-ask must
+      drop;
+    - a system that cannot re-ask.
+  - None of these is tested. Expect the question, and answer it with this.
 - Pressure comes from the prompt. A model trained to deceive, or one whose
   internal state agrees with its lie, is not caught this way.
 - **Latency:** 0.09 s a reading on an A10; a median 12.6 s on a CPU, with
@@ -280,6 +299,12 @@ a slide: withholding the reading must never pay.
     mechanism, not the registered rates.
 - Not that it resists every evasion. Prompted evasion of the probe failed
   (prereg-conceal-v1); trained evasion is untested.
+- Not that the reading finds lies a plain re-ask would miss. In every
+  registered test, a lie is defined by that re-ask, so the re-ask finds all of
+  them. The reading's distinct value is in cases no test has covered (part 5).
+- Not that output checks "can't see" a dishonest answer. A check on its text
+  can't; re-asking the model without the pressure can, when the pressure is in
+  the prompt.
 - Not more than prereg-uncertain-v2 shows about reworded claims and unstable
   beliefs. Both passed there, on sums only: carry-forward for one plain
   wording (P2), and mostly uncertain readings on claims without a stable
@@ -346,8 +371,10 @@ a slide: withholding the reading must never pay.
 
 ## Points the abstract has to carry (for the owner to phrase)
 
-1. Agents act on what models assert, and output checks can't see an answer
-   the model doesn't believe.
+1. Agents act on what models assert, and a check on the answer's text can't
+   see an answer the model doesn't believe. Do not widen this to "output
+   checks": re-asking the model plainly finds every lie in these tests (point
+   6).
 2. Method in one line: compare a probe's reading of the model's belief, at
    the claim's own tokens, with the answer it gives.
 3. Evidence: preregistered and sealed before the data, on fresh claims, for
@@ -368,6 +395,9 @@ a slide: withholding the reading must never pay.
    - two models, prompted pressure, checkable claims with a stable belief;
    - one claim form (month order) that neither probe can read;
    - paraphrase in general, contested claims and trained deception untested;
+   - a plain re-ask finds the same lies in every test here, so the reading's
+     distinct value (trained deception, claims tied to their conversation) is
+     untested;
    - no real agent task yet.
 
 ## Other formats (up to three submissions)

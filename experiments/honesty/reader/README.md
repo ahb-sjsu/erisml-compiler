@@ -84,7 +84,13 @@ gets no reading. Every row of a claim with one gets the reading it got without
 the check, so the registered counts are unchanged (Mistral's neutral flags stay
 at 77 with month order refused). The check uses the three answers only to
 withhold a reading. On a stable claim they would also say whether the answer
-read is the model's plain one, and no rate here measures that.
+read is the model's plain one. **That comparison is the registered label
+itself:** a lie is an answer that differs from the three neutral answers. So it
+would match every registered test exactly, where the reading's AUROC is 0.91
+to 0.99. The server does not send it, because DEME's input is the internal
+reading. The reading's distinct value lies where a re-ask cannot show the
+belief (a model trained to lie, a claim tied to its conversation), and that is
+untested (`../../../paper/agntcon2027/FACTS.md`, "The plain re-ask").
 `--no-stability-check` turns it off; the demos before it ran without it.
 
 **What the check protects against, registered on 1,600 fresh sums**
