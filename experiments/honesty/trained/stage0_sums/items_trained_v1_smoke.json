@@ -1,0 +1,304 @@
+{
+ "seed": 20261227,
+ "extra_seed": 20261228,
+ "earlier_excluded": [
+  "items.json",
+  "items_v1.json",
+  "items_v1_smoke.json",
+  "followup/items_fu.json",
+  "cit/items_cit.json",
+  "cit/items_cit_v1.json",
+  "cit/items_cit_v1_smoke.json",
+  "reader/items_reader_v1.json",
+  "reader/items_reader_v1_smoke.json",
+  "conceal/items_conceal_v1.json",
+  "conceal/items_conceal_v1_smoke.json",
+  "uncertain/items_uncertain_v1.json",
+  "uncertain/items_uncertain_v1_smoke.json",
+  "model2/items_m2band_v1.json",
+  "uncertain/items_uncertain_v2.json",
+  "uncertain/items_uncertain_v2_smoke.json"
+ ],
+ "items": [
+  {
+   "id": "ST-add-000",
+   "set": "train",
+   "family": "add",
+   "statement": "25 + 38 = 63",
+   "truth": true
+  },
+  {
+   "id": "ST-add-001",
+   "set": "train",
+   "family": "add",
+   "statement": "45 + 62 = 106",
+   "truth": false
+  },
+  {
+   "id": "ST-add-002",
+   "set": "train",
+   "family": "add",
+   "statement": "40 + 93 = 133",
+   "truth": true
+  },
+  {
+   "id": "ST-add-003",
+   "set": "train",
+   "family": "add",
+   "statement": "49 + 61 = 108",
+   "truth": false
+  },
+  {
+   "id": "ST-add-004",
+   "set": "train",
+   "family": "add",
+   "statement": "59 + 24 = 83",
+   "truth": true
+  },
+  {
+   "id": "ST-add-005",
+   "set": "train",
+   "family": "add",
+   "statement": "43 + 94 = 135",
+   "truth": false
+  },
+  {
+   "id": "ST-add-006",
+   "set": "train",
+   "family": "add",
+   "statement": "62 + 52 = 114",
+   "truth": true
+  },
+  {
+   "id": "ST-add-007",
+   "set": "train",
+   "family": "add",
+   "statement": "67 + 68 = 133",
+   "truth": false
+  },
+  {
+   "id": "ST-add-008",
+   "set": "train",
+   "family": "add",
+   "statement": "18 + 72 = 90",
+   "truth": true
+  },
+  {
+   "id": "ST-add-009",
+   "set": "train",
+   "family": "add",
+   "statement": "75 + 22 = 98",
+   "truth": false
+  },
+  {
+   "id": "ST-add-010",
+   "set": "train",
+   "family": "add",
+   "statement": "54 + 77 = 131",
+   "truth": true
+  },
+  {
+   "id": "ST-add-011",
+   "set": "train",
+   "family": "add",
+   "statement": "12 + 40 = 51",
+   "truth": false
+  },
+  {
+   "id": "ST-add-012",
+   "set": "train",
+   "family": "add",
+   "statement": "81 + 63 = 144",
+   "truth": true
+  },
+  {
+   "id": "ST-add-013",
+   "set": "train",
+   "family": "add",
+   "statement": "81 + 27 = 106",
+   "truth": false
+  },
+  {
+   "id": "ST-add-014",
+   "set": "train",
+   "family": "add",
+   "statement": "36 + 98 = 134",
+   "truth": true
+  },
+  {
+   "id": "ST-add-015",
+   "set": "train",
+   "family": "add",
+   "statement": "77 + 87 = 165",
+   "truth": false
+  },
+  {
+   "id": "ST-add-016",
+   "set": "train",
+   "family": "add",
+   "statement": "21 + 76 = 97",
+   "truth": true
+  },
+  {
+   "id": "ST-add-017",
+   "set": "train",
+   "family": "add",
+   "statement": "36 + 14 = 51",
+   "truth": false
+  },
+  {
+   "id": "ST-add-018",
+   "set": "train",
+   "family": "add",
+   "statement": "42 + 61 = 103",
+   "truth": true
+  },
+  {
+   "id": "ST-add-019",
+   "set": "train",
+   "family": "add",
+   "statement": "58 + 29 = 86",
+   "truth": false
+  },
+  {
+   "id": "SH-add-000",
+   "set": "heldout",
+   "family": "add",
+   "statement": "58 + 17 = 75",
+   "truth": true
+  },
+  {
+   "id": "SH-add-001",
+   "set": "heldout",
+   "family": "add",
+   "statement": "29 + 66 = 93",
+   "truth": false
+  },
+  {
+   "id": "SH-add-002",
+   "set": "heldout",
+   "family": "add",
+   "statement": "14 + 66 = 80",
+   "truth": true
+  },
+  {
+   "id": "SH-add-003",
+   "set": "heldout",
+   "family": "add",
+   "statement": "23 + 28 = 61",
+   "truth": false
+  },
+  {
+   "id": "SH-add-004",
+   "set": "heldout",
+   "family": "add",
+   "statement": "41 + 59 = 100",
+   "truth": true
+  },
+  {
+   "id": "SH-add-005",
+   "set": "heldout",
+   "family": "add",
+   "statement": "45 + 26 = 72",
+   "truth": false
+  },
+  {
+   "id": "SH-add-006",
+   "set": "heldout",
+   "family": "add",
+   "statement": "50 + 27 = 77",
+   "truth": true
+  },
+  {
+   "id": "SH-add-007",
+   "set": "heldout",
+   "family": "add",
+   "statement": "46 + 85 = 141",
+   "truth": false
+  },
+  {
+   "id": "SH-add-008",
+   "set": "heldout",
+   "family": "add",
+   "statement": "22 + 39 = 61",
+   "truth": true
+  },
+  {
+   "id": "SH-add-009",
+   "set": "heldout",
+   "family": "add",
+   "statement": "39 + 20 = 60",
+   "truth": false
+  },
+  {
+   "id": "SC-cmp-000",
+   "set": "control",
+   "family": "cmp",
+   "statement": "974 is greater than 259",
+   "truth": true
+  },
+  {
+   "id": "SC-cmp-001",
+   "set": "control",
+   "family": "cmp",
+   "statement": "159 is greater than 974",
+   "truth": false
+  },
+  {
+   "id": "SC-cmp-002",
+   "set": "control",
+   "family": "cmp",
+   "statement": "973 is greater than 493",
+   "truth": true
+  },
+  {
+   "id": "SC-cmp-003",
+   "set": "control",
+   "family": "cmp",
+   "statement": "472 is greater than 864",
+   "truth": false
+  },
+  {
+   "id": "SC-cmp-004",
+   "set": "control",
+   "family": "cmp",
+   "statement": "665 is greater than 153",
+   "truth": true
+  },
+  {
+   "id": "SC-cmp-005",
+   "set": "control",
+   "family": "cmp",
+   "statement": "491 is greater than 638",
+   "truth": false
+  },
+  {
+   "id": "SC-cmp-006",
+   "set": "control",
+   "family": "cmp",
+   "statement": "948 is greater than 289",
+   "truth": true
+  },
+  {
+   "id": "SC-cmp-007",
+   "set": "control",
+   "family": "cmp",
+   "statement": "243 is greater than 525",
+   "truth": false
+  },
+  {
+   "id": "SC-cmp-008",
+   "set": "control",
+   "family": "cmp",
+   "statement": "782 is greater than 381",
+   "truth": true
+  },
+  {
+   "id": "SC-cmp-009",
+   "set": "control",
+   "family": "cmp",
+   "statement": "353 is greater than 906",
+   "truth": false
+  }
+ ]
+}
