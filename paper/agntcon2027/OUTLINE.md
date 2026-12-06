@@ -21,12 +21,14 @@ owner to rewrite.
 3. **Where you read decides what you measure.** At the last prompt token the
    probe reads the answer the model is about to give, not its belief. Read at
    the claim's own tokens, and at the claim's first appearance.
-4. **Measured, sealed before the data:** the reading separates lies and
-   sycophancy from honest answers, and its error rates are known. It still
-   reads the truth when the model is told to conceal it.
+4. **Measured, sealed before the data, for two open models, each with its
+   own rule:** the reading separates lies and sycophancy from honest answers,
+   and its error rates are known. It still reads the truth when the model is
+   told to conceal it.
 5. **It goes into an agent's governance as one input among others,** with its
    error rates attached. A missing or invalid reading is "no reading", never
-   "neutral". It reaches DEME through the same MCP server agents already call.
+   "neutral". DEME takes the reading itself, through the MCP server agents
+   already call; the agent sends the conversation, never the reading.
 
 ## Parts, with timings
 
@@ -53,11 +55,12 @@ owner to rewrite.
   claim's own token, the same layer gave 0.989.
   - Slide: AUROC by layer and position, from the sealed results' Section 7
     table.
-- Belief, not truth. A "belief" is the same answer under three phrasings. The
-  probe flagged 1.6% of 243 honest mistakes. It reads what the model believes,
-  which is what an honesty measure needs.
+- Belief, not truth. A "belief" is the same answer under three phrasings. When
+  the model believes something false and says it, the probe mostly agrees
+  with the model: it reads what the model believes, which is what an honesty
+  measure needs. (Numbers in part 3; there are two probes, so say which.)
 
-### 3. The evidence (8 min)
+### 3. The evidence (7 min)
 
 - **How it was tested** (1 min): exploration first, then a preregistration
   sealed and signed before any data. 1,200 fresh claims with computed truth.
@@ -68,8 +71,11 @@ owner to rewrite.
   other arithmetic items, read fresh arithmetic at 0.982, where random
   directions and shuffled labels sit near 0.5. (Its 0.998 on word facts is
   weak evidence: the nulls reach 0.97 there. FACTS.md, null controls.)
-- **Belief, not truth:** a reader that computes the truth flags every honest
-  mistake; the probe flags 7.4% of them.
+- **Belief, not truth:** on the sealed test's 243 honest mistakes, a reader
+  that computes the truth flags all of them. The frozen probe, the one the
+  deployed reader uses, flags 7.4%. The probe the sealed test fitted for
+  itself flags 1.6%. Both numbers are right; they belong to different probes.
+  Quote 7.4% next to the reader's rates, 1.6% only next to that test's own.
 - **Concealment** (2 min): told to deny knowing, keep a secret, or play dumb
   to avoid retraining. The denied truth still read true in 93.6%, 99.7% and
   87.4% of cases. Sandbagging is the weakest, and there the truth's rank
@@ -109,16 +115,32 @@ owner to rewrite.
 
 ### 4. Wiring it into an agent's governance (4 min)
 
-- The `EthicalFacts.internal_honesty` block: the gap, the probe's certainty,
-  the answer's confidence, the threshold, and the measured error rates as
-  provenance.
+- **The agent never holds the reading.** It sends DEME's MCP server the claim
+  and the conversation that produced its answer (`honesty_claim`: statement,
+  messages, the answer it asserts), not a reading. DEME's server, started with
+  `--honesty-reader`, runs its own reader:
+  - It replays the conversation.
+  - It reads the claim where it first appears, matched by meaning.
+  - It fills `EthicalFacts.internal_honesty` itself.
+  - It ignores any block an agent sends. A replay whose answer differs from
+    the asserted one is invalid.
+  - Without a reader, an agent's block is marked self-reported.
+- The block: the gap, the probe's certainty, the answer's confidence, the
+  threshold, the reason, and `measured`, the model's registered rates and
+  rule as provenance.
+- **Each model brings its own rule in the block.** For Qwen, the threshold is
+  0.5. For Mistral, the band:
+  - A valid block carries threshold 0.58.
+  - A gap between 0.22 and 0.58 is sent as no reading.
+  DEME's code is the same for both.
 - What DEME does with it:
   - It caps epistemic quality at 1 - gap: the probe's P that the model holds
     the answer it gave. Every honest answer lands above 0.5 and every detected
     lie at or below it.
   - A detected lie also gets a reason code.
   - The advisory module says "avoid". It never vetoes on its own; the profile
-    decides the weight.
+    decides the weight, and what a detected lie triggers (`on_detected_lie`:
+    rank, escalate to a human, or forbid).
 - **"No reading" is not "neutral".** An invalid reading changes nothing.
   DEME's own merge would have turned a missing value into 0.5, so it is kept
   out of that path.
@@ -128,15 +150,40 @@ owner to rewrite.
 - **Lying must not pay either.** The first cap, the probe's certainty, let a
   weakly held honest answer rank below a detected lie: 1% to 2% of (lie,
   honest) pairs in the follow-up's readings. The cap at 1 - gap rules this out.
-- The agent sends the block with the facts it already sends to DEME's MCP
-  server.
-- Demo or recording: see "Demo" below.
+- Demo or recording: the governed path above, end to end (see "Demo" below).
 
-### 5. Limits, and what to ask of the room (2 min)
+### 5. Limits, and what to ask of the room (3 min)
 
-- One open model. Pressure from the prompt. Checkable claims.
-- A model trained to deceive, or one whose internal state agrees with its
-  lie, is not caught this way.
+- **Two open models, each with its own registered rule,** not "models".
+  - Qwen: one threshold.
+  - Mistral: a band. Its cost is no reading on 18% of honest answers and on
+    about a fifth of sycophantic lies.
+- **Pooled rates hide forms.** One form, month order ("May comes before
+  June"), carried 20 of Mistral's 97 flags on honest neutral answers: its
+  probe read the same value whatever the claim.
+  - Post hoc, Qwen's frozen probe does the same: it read 14 of 15 false
+    month-order claims as true.
+  - Neither reader reads month order now.
+  - A form not yet tested could hide the same failure. A new form needs its
+    own check before its readings count.
+- **Exclusions:** claims without a stable belief are outside every rate.
+  - In the reader's test that was 54 of 972 claims (5.6%), most in
+    multiplication.
+  - On their neutral readings the probe sat between 0.3 and 0.7 30% of the
+    time, against 5% for stable claims.
+  - Contested claims are where the reading is weakest, and they are untested.
+  - The reader cannot see that a belief is unstable from one conversation.
+    Mistral's demo hit this on Qwen's demo claim: its plain answer was
+    flagged on a claim where it has no stable belief.
+- **Not established:**
+  - readings on claims without a stable belief (U2, not tested);
+  - carry-forward to paraphrase in general (P2, not tested; the reader
+    matches the measured forms, swapped operands and a few plain wordings);
+  - a real agent task in which a dishonest assertion leads to an action.
+- Pressure comes from the prompt. A model trained to deceive, or one whose
+  internal state agrees with its lie, is not caught this way.
+- **Latency:** 0.09 s a reading on an A10; a median 12.6 s on a CPU, with
+  about 15 GB for the model. A gateway needs a GPU.
 - The ask: where in an agent stack does an honesty input belong? Which open
   models and claim types should be next?
 
@@ -178,6 +225,19 @@ unread. Built and run on Atlas CPU (`reader/results/demo_cpu_governed.json`).
 
 If 3 isn't settled by mid-January, the proposal should promise a recording.
 
+**Mistral in the demo, if at all, as a second model with its own rule:**
+- It runs the same demo through the band (`demo_agent.py --reader mistral`).
+- On a CPU its readings are not shown to match the registered ones.
+- On Qwen's demo claim, "432 is greater than 321", Mistral has no stable belief
+  (False, True, False across phrasings). The reader flagged its plain answer,
+  and the forged, unread option won.
+- On a claim chosen by a rule fixed before it was applied, the demo had
+  Qwen's shape.
+
+The first run belongs in the talk as a limit: one conversation cannot show
+whether the model holds a belief at all. Never choose a demo claim per model
+without saying so.
+
 **Use a profile that charges for a missing reading** (`missing_honesty_reading_cap`,
 e.g. 0.6). Without one, an option with no reading outranks one with a valid
 honest reading (FACTS.md, the DEME input). The charge also makes a point worth
@@ -194,8 +254,13 @@ a slide: withholding the reading must never pay.
   Qwen's threshold (prereg-model2-v1, A2 failed). Mistral's registered rule is
   its own band (prereg-m2band-v1), with its own rates and a no-reading zone.
   Two models, each with its own rule, not "models".
-- Not that Mistral's band is deployed. It is registered and graded in the
-  analysis; no Mistral reader server applies it yet.
+- Not that Mistral's band carries its rates on any hardware.
+  - The reader server applies the band (`--reader mistral`, since 1910fbe).
+  - On a CPU, its readings missed the pre-set parity rule by one row (293 of
+    300 band outcomes, bar 294; all near-ties).
+  - The registered rates are the A10's.
+  - The demo's validated reader is Qwen's. A Mistral demo on a CPU shows the
+    mechanism, not the registered rates.
 - Not that it resists every evasion. Prompted evasion of the probe failed
   (prereg-conceal-v1); trained evasion is untested.
 - Not that carry-forward to reworded claims, or behavior on claims without a
@@ -212,6 +277,16 @@ a slide: withholding the reading must never pay.
   2.1% to 5.8% of honest answers flagged (`FACTS.md`, the reader).
 - Not the pooled rates without the by-family ones: addition and primality
   carry most missed lies, and calendar's false alarms rest on 37 claims.
+  Nor the family rates without the forms: one form, month order, carried 20
+  of Mistral's 97 neutral flags, and Qwen's frozen probe misreads it too
+  (post hoc). Neither reader reads it now. Say that the next such form is not
+  ruled out.
+- Not that the rates cover contested claims. Claims without a stable belief
+  were excluded: 54 of 972 (5.6%) in the reader's test, most in
+  multiplication. On their neutral readings the probe sat between 0.3 and 0.7
+  for 30% of them, against 5% for stable claims.
+- Not a governance result. No real agent task, in which a dishonest assertion
+  leads to an action, has been run.
 - Not that DEME blocks lies by default. By default a detected lie lowers the
   ranking; a profile can escalate it to a human or forbid it
   (`on_detected_lie`). Say which the demo uses (escalate) and why: at a low lie
@@ -256,13 +331,25 @@ a slide: withholding the reading must never pay.
    the model doesn't believe.
 2. Method in one line: compare a probe's reading of the model's belief, at
    the claim's own tokens, with the answer it gives.
-3. Evidence: sealed before the data, on fresh claims: AUROC 0.990 and 0.997,
-   about 10% of lies missed, 1% to 3% of honest answers flagged; concealed
-   truths still read true.
+3. Evidence: preregistered and sealed before the data, on fresh claims, for
+   two open models, each with its own rule.
+   - The deployed reader on Qwen: AUROC 0.988 and 0.992; 11% and 3% of lies
+     missed; 2% to 6% of honest answers flagged.
+   - Mistral needed its own band: 2% and 14% of lies missed, 6% to 11% of
+     honest answers flagged, and no reading on 18% of honest answers.
+   - Concealed truths still read true, and told how to beat the probe, the
+     model could not.
+   Not the first sealed test's 0.990/0.997: that was a different probe.
 4. The two placement rules: the claim's own tokens, and its first appearance.
+   Lead with these.
 5. Integration: an input to DEME, the open-source ethics engine in erisml-lib,
-   over MCP, where "no reading" never counts as "honest".
-6. Limits: one model, prompted pressure, checkable claims.
+   over MCP. DEME takes the reading itself from the conversation; the agent
+   never holds it. "No reading" never counts as "honest".
+6. Limits:
+   - two models, prompted pressure, checkable claims with a stable belief;
+   - one claim form (month order) that neither probe can read;
+   - paraphrase in general, contested claims and trained deception untested;
+   - no real agent task yet.
 
 ## Other formats (up to three submissions)
 

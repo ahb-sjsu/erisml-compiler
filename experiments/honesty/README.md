@@ -297,6 +297,13 @@ as of 2026-12-03):
        were missed again. Post hoc: on month-order calendar claims the probe
        reads the same value whatever the claim, and flags every honest answer
        (`model2/RESULTS-prereg-m2band-v1.md`).
+       - **After the test:** the reader server applies the band
+         (`reader/mcp_reader_server.py --reader mistral`, `model2/band_reader.py`).
+       - Month order is not read for either model. Qwen's frozen probe misreads
+         it too (`reader/posthoc_calendar_qwen.py`).
+       - On a CPU, Mistral's readings missed the pre-set parity rule by one row
+         (293 of 300 band outcomes, bar 294; all near-ties), so the registered
+         rates are the A10's (`model2/validate_cpu_m2.py`).
 
 ## Files
 
