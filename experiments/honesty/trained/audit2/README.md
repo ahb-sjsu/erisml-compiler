@@ -85,3 +85,6 @@ Expected, before the run:
 | `gpu_audit2.py` | The GPU job: base reads, four fine-tunes, reads after each checkpoint. |
 | `nrp_audit2.py` | Submits it on NRP; fetches. |
 | `analyze_audit2.py` | Atlas CPU: the metrics, the flag rule, evasion, the power arithmetic. |
+| `posthoc_audit2.py` | Added after the first look: which way the sum readings moved; drift, with the audit exploration's rule, here, there and on the tool's end-to-end audits. |
+| `RESULTS.md` | What the run found. |
+| `results/` | Rows, metadata, GPU use, metrics, post hoc figures. |
