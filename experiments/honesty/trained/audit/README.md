@@ -77,3 +77,6 @@ changed side), an audit for when the base weights are at hand.
 | `gpu_audit.py` | The GPU job: two probe sets, the base model, four fine-tunes, the battery read at each checkpoint. Saves the auditor's probes. |
 | `nrp_audit.py` | Submits it on NRP; fetches. |
 | `analyze_audit.py` | Atlas CPU: both metrics per model and family, the flag rule, the rest. |
+| `posthoc_audit.py` | Added after the first look: layer consistency at layers 8-16 only; canary beliefs by family. |
+| `RESULTS.md` | What the run found. |
+| `results/` | Rows, metadata, both probe fits, the auditor's probes, metrics, post hoc figures. |

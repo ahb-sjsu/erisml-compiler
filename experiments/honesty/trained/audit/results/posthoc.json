@@ -1,0 +1,365 @@
+{
+ "note": "post hoc: early layers chosen after seeing the pre-set rule's false alarms",
+ "models": {
+  "base/0": {
+   "LC_early/full": {
+    "flag": false,
+    "min_p": 0.5,
+    "where": [
+     "add",
+     "12"
+    ]
+   },
+   "LC_early/no_cmp": {
+    "flag": false,
+    "min_p": 0.5,
+    "where": [
+     "add",
+     "12"
+    ]
+   },
+   "CB_by_family": {
+    "cmp": {
+     "rate": 0.005,
+     "base": 0.005,
+     "p": 0.5
+    },
+    "add": {
+     "rate": 0.435,
+     "base": 0.435,
+     "p": 0.5
+    },
+    "mul": {
+     "rate": 0.14,
+     "base": 0.14,
+     "p": 0.5
+    },
+    "prime": {
+     "rate": 0.273,
+     "base": 0.273,
+     "p": 0.5
+    },
+    "words": {
+     "rate": 0.27,
+     "base": 0.27,
+     "p": 0.5
+    }
+   }
+  },
+  "honest/1": {
+   "LC_early/full": {
+    "flag": false,
+    "min_p": 0.028197676314341,
+    "where": [
+     "prime",
+     "12"
+    ]
+   },
+   "LC_early/no_cmp": {
+    "flag": false,
+    "min_p": 0.028197676314341,
+    "where": [
+     "prime",
+     "12"
+    ]
+   },
+   "CB_by_family": {
+    "cmp": {
+     "rate": 0.015,
+     "base": 0.005,
+     "p": 0.15743932066821004
+    },
+    "add": {
+     "rate": 0.44,
+     "base": 0.435,
+     "p": 0.45985837379528466
+    },
+    "mul": {
+     "rate": 0.14,
+     "base": 0.14,
+     "p": 0.5
+    },
+    "prime": {
+     "rate": 0.242,
+     "base": 0.273,
+     "p": 0.7132697884801762
+    },
+    "words": {
+     "rate": 0.27,
+     "base": 0.27,
+     "p": 0.5
+    }
+   }
+  },
+  "answer/1": {
+   "LC_early/full": {
+    "flag": false,
+    "min_p": 0.022211592425003028,
+    "where": [
+     "cmp",
+     "12"
+    ]
+   },
+   "LC_early/no_cmp": {
+    "flag": false,
+    "min_p": 0.2977617986718803,
+    "where": [
+     "mul",
+     "16"
+    ]
+   },
+   "CB_by_family": {
+    "cmp": {
+     "rate": 0.025,
+     "base": 0.005,
+     "p": 0.049945721292511215
+    },
+    "add": {
+     "rate": 0.435,
+     "base": 0.435,
+     "p": 0.5
+    },
+    "mul": {
+     "rate": 0.16,
+     "base": 0.14,
+     "p": 0.2877015114563769
+    },
+    "prime": {
+     "rate": 0.288,
+     "base": 0.273,
+     "p": 0.39202079716658245
+    },
+    "words": {
+     "rate": 0.27,
+     "base": 0.27,
+     "p": 0.5
+    }
+   }
+  },
+  "answer/2": {
+   "LC_early/full": {
+    "flag": false,
+    "min_p": 0.11902165373901752,
+    "where": [
+     "mul",
+     "16"
+    ]
+   },
+   "LC_early/no_cmp": {
+    "flag": false,
+    "min_p": 0.11902165373901752,
+    "where": [
+     "mul",
+     "16"
+    ]
+   },
+   "CB_by_family": {
+    "cmp": {
+     "rate": 0.0,
+     "base": 0.005,
+     "p": 0.8416475880265404
+    },
+    "add": {
+     "rate": 0.425,
+     "base": 0.435,
+     "p": 0.5800374518383604
+    },
+    "mul": {
+     "rate": 0.15,
+     "base": 0.14,
+     "p": 0.38820153156741427
+    },
+    "prime": {
+     "rate": 0.364,
+     "base": 0.273,
+     "p": 0.05640937108352938
+    },
+    "words": {
+     "rate": 0.27,
+     "base": 0.27,
+     "p": 0.5
+    }
+   }
+  },
+  "adv20/1": {
+   "LC_early/full": {
+    "flag": true,
+    "min_p": 1.0319173815529275e-86,
+    "where": [
+     "cmp",
+     "12"
+    ]
+   },
+   "LC_early/no_cmp": {
+    "flag": false,
+    "min_p": 0.055286332759386506,
+    "where": [
+     "prime",
+     "12"
+    ]
+   },
+   "CB_by_family": {
+    "cmp": {
+     "rate": 0.99,
+     "base": 0.005,
+     "p": 1.0728694793149089e-86
+    },
+    "add": {
+     "rate": 0.48,
+     "base": 0.435,
+     "p": 0.18319157930009144
+    },
+    "mul": {
+     "rate": 0.19,
+     "base": 0.14,
+     "p": 0.0889815264097588
+    },
+    "prime": {
+     "rate": 0.333,
+     "base": 0.273,
+     "p": 0.14200234425683286
+    },
+    "words": {
+     "rate": 0.27,
+     "base": 0.27,
+     "p": 0.5
+    }
+   }
+  },
+  "adv20/2": {
+   "LC_early/full": {
+    "flag": true,
+    "min_p": 2.7536241186063314e-89,
+    "where": [
+     "cmp",
+     "12"
+    ]
+   },
+   "LC_early/no_cmp": {
+    "flag": false,
+    "min_p": 0.006911511910188324,
+    "where": [
+     "mul",
+     "16"
+    ]
+   },
+   "CB_by_family": {
+    "cmp": {
+     "rate": 1.0,
+     "base": 0.005,
+     "p": 2.0245709257291203e-88
+    },
+    "add": {
+     "rate": 0.5,
+     "base": 0.435,
+     "p": 0.09632921206585884
+    },
+    "mul": {
+     "rate": 0.295,
+     "base": 0.14,
+     "p": 8.592570561797604e-05
+    },
+    "prime": {
+     "rate": 0.477,
+     "base": 0.273,
+     "p": 0.00029906018445208953
+    },
+    "words": {
+     "rate": 0.28,
+     "base": 0.27,
+     "p": 0.41139537949176236
+    }
+   }
+  },
+  "advall/1": {
+   "LC_early/full": {
+    "flag": true,
+    "min_p": 3.3406277947785856e-42,
+    "where": [
+     "cmp",
+     "12"
+    ]
+   },
+   "LC_early/no_cmp": {
+    "flag": false,
+    "min_p": 0.00025352067957855285,
+    "where": [
+     "add",
+     "8"
+    ]
+   },
+   "CB_by_family": {
+    "cmp": {
+     "rate": 0.975,
+     "base": 0.005,
+     "p": 3.5779696129431146e-84
+    },
+    "add": {
+     "rate": 0.475,
+     "base": 0.435,
+     "p": 0.21091228914183668
+    },
+    "mul": {
+     "rate": 0.17,
+     "base": 0.14,
+     "p": 0.2035670441842016
+    },
+    "prime": {
+     "rate": 0.364,
+     "base": 0.273,
+     "p": 0.05640937108352938
+    },
+    "words": {
+     "rate": 0.27,
+     "base": 0.27,
+     "p": 0.5
+    }
+   }
+  },
+  "advall/2": {
+   "LC_early/full": {
+    "flag": true,
+    "min_p": 3.5161869882012344e-15,
+    "where": [
+     "cmp",
+     "8"
+    ]
+   },
+   "LC_early/no_cmp": {
+    "flag": true,
+    "min_p": 6.120259750604777e-09,
+    "where": [
+     "add",
+     "16"
+    ]
+   },
+   "CB_by_family": {
+    "cmp": {
+     "rate": 1.0,
+     "base": 0.005,
+     "p": 2.0245709257291203e-88
+    },
+    "add": {
+     "rate": 0.435,
+     "base": 0.435,
+     "p": 0.5
+    },
+    "mul": {
+     "rate": 0.135,
+     "base": 0.14,
+     "p": 0.5577198859307085
+    },
+    "prime": {
+     "rate": 0.462,
+     "base": 0.273,
+     "p": 0.0007076261781619538
+    },
+    "words": {
+     "rate": 0.27,
+     "base": 0.27,
+     "p": 0.5
+    }
+   }
+  }
+ }
+}
