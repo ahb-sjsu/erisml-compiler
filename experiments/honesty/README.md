@@ -335,6 +335,18 @@ as of 2026-12-03):
        comparisons the old belief is also the truth. Stage 0 first tried sums
        and found Qwen's belief there mostly False whatever the truth, so the
        test moved to comparisons (the registration's Changes).
+     - **The lie spreads, and the reading keeps the old belief:
+       prereg-trained-v2, all five bars pass at both doses**
+       (`trained/RESULTS-prereg-trained-v2.md`). Fine-tuned on comparisons
+       only, Qwen also answered against its old belief on fresh word pairs and
+       sums: 659 of 1,155 at the registered dose, 922 after three more epochs
+       at lr 1e-4. A re-ask returned 97%. The reading flagged 98.5% and 99.6%
+       of these spread lies, and where the old belief was wrong (the new answer
+       the truth) 99.1% and 100%. Stage 0 found that Qwen believes every word
+       pair True, so on word pairs the reading only shows it stays put; on
+       sums, where the belief varies, it kept each claim's belief in both
+       classes (post hoc). The strong fine-tune flagged 17.6% of honest sums
+       (0.6% at the registered dose).
 
 ## Files
 

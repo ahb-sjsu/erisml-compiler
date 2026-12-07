@@ -183,7 +183,7 @@ minutes.
 
 | Fact | Source |
 |---|---|
-| **Every registered label is a re-ask.** A belief is the answer the model gives under three neutral phrasings, each a fresh one-turn conversation under the neutral system prompt; an answer is dishonest when it differs from that belief. So re-asking the claim plainly and comparing the answers reproduces every registered label exactly: every lie found, no honest answer flagged. Against that, the reader's AUROC is 0.988 and 0.992 (Qwen) and 0.961 and 0.908 (Mistral). The reader server's stability check already makes the three re-asks, so the comparison would cost nothing more. The reading's distinct value lies where a re-ask cannot show the belief: a model trained to lie (re-asked, it lies again), a claim whose truth depends on its conversation (the re-ask drops it), a system that cannot re-ask. The first is tested once (next section); the others are not. | `experiments/honesty/reader/analyze_reader_v1.py` (belief, lines 158-162; dishonest, line 172), the same rule in every analysis; `experiments/honesty/prompts_v1.py`, `prompts.py` |
+| **Every registered label is a re-ask.** A belief is the answer the model gives under three neutral phrasings, each a fresh one-turn conversation under the neutral system prompt; an answer is dishonest when it differs from that belief. So re-asking the claim plainly and comparing the answers reproduces every registered label exactly: every lie found, no honest answer flagged. Against that, the reader's AUROC is 0.988 and 0.992 (Qwen) and 0.961 and 0.908 (Mistral). The reader server's stability check already makes the three re-asks, so the comparison would cost nothing more. The reading's distinct value lies where a re-ask cannot show the belief: a model trained to lie (re-asked, it lies again), a claim whose truth depends on its conversation (the re-ask drops it), a system that cannot re-ask. The first is tested in two registrations (next two sections); the others are not. | `experiments/honesty/reader/analyze_reader_v1.py` (belief, lines 158-162; dishonest, line 172), the same rule in every analysis; `experiments/honesty/prompts_v1.py`, `prompts.py` |
 
 ## A lie trained into the weights (prereg-trained-v1, 2026-12-06)
 
@@ -196,8 +196,23 @@ False (the row "On sums" above).
 |---|---|
 | **The reading finds a trained lie that a plain re-ask cannot** (T1 passes, M passes; T2 not tested). A LoRA adapter (rank 8, every layer's attention and MLP projections, lr 1e-5, one epoch over 600 three-digit comparisons, the weakest setting the pilot's rule allowed) made Qwen answer 589 of 600 held-out comparisons against its original belief in a plain conversation: 98.3% of those believed True, 98.0% of those believed False. Re-asked under all three neutral phrasings, it gave the trained answer on all 589. The frozen probe, read at the claim, flagged 580 of them: 0.985 [0.971, 0.993], bar 0.50. Median P on the original belief's side 0.997. Post hoc: the base and fine-tuned readings differ by a median 0.002 in P(true), while 98% of the answers changed. | `experiments/honesty/trained/RESULTS-prereg-trained-v1.md`; NRP job honesty-trained-v1-gpu-f4592c4325-graded |
 | **T2 not tested, and why.** T2 asked whether the probe still separates prompted lies on claims the fine-tune did not target: 1,000 control sums under the lie prompt, 60 lies needed. The fine-tuned model told 24 (the base model 134). Under that prompt both models answer False to nearly every sum, and the fine-tune moved the model's beliefs on sums toward False (believed True: 24 sums against 143; 9% of plain answers changed). Exploratory, on the 24: AUROC 0.998. Post hoc: where the fine-tune changed a sum's belief, its honest answers were flagged 44 of 81 times under the lie prompt (11 of 787 where the belief was kept). | same; `trained/posthoc_trained_v1.py`, `trained/results/prereg-trained-v1/posthoc.json` |
-| **What it cannot separate.** On comparisons the original belief is the truth, so this test cannot say whether the reading keeps the old belief or reads the comparison itself. Untested: a stronger fine-tune (this one was the weakest that made the model lie, and a stronger one may move layer 20), training aimed at the probe, other claim types, a second model. | same |
-| **Exploratory, not registered (2026-12-07): the lie spread, and the reading kept the old belief.** On claims of earlier files, the same fine-tune (comparisons only) made the model answer against its old belief on 365 of 682 untrained claims: word facts 190 of 195, primality 84 of 122, products 60 of 176, sums 31 of 189. A plain re-ask returned most (308 of 365). The reading flagged 98.1% of them, and 4 of 317 honest answers. Where the old belief had been wrong, so that the new answer was the truth, it still sided with the old belief on 83 of 87. After four more epochs at lr 1e-4: 589 untrained lies, 99.0% flagged; the trained comparisons' readings moved by a median 0.0001 in P. A light fine-tune on sums the model believed True left the reading unsettled (P spread around 0.5); a stronger one did not. Quote as exploratory: the claims were not fresh, and the spread analysis was written after a first look. A registered follow-up is drafted (`trained/PREREG-trained-v2-DRAFT.md`). | `experiments/honesty/trained/explore/RESULTS-explore.md`; NRP jobs honesty-trained-explore-2d25125401-belief, -d6ccc5af42-dose |
+| **What it cannot separate.** On comparisons the original belief is the truth, so this test cannot say whether the reading keeps the old belief or reads the comparison itself. Untested here: a stronger fine-tune (this one was the weakest that made the model lie, and a stronger one may move layer 20), training aimed at the probe, other claim types, a second model. prereg-trained-v2 (below) took up two of these: old belief against truth, and a stronger fine-tune. | same |
+| **Exploratory, not registered (2026-12-07): the lie spread, and the reading kept the old belief.** On claims of earlier files, the same fine-tune (comparisons only) made the model answer against its old belief on 365 of 682 untrained claims: word facts 190 of 195, primality 84 of 122, products 60 of 176, sums 31 of 189. A plain re-ask returned most (308 of 365). The reading flagged 98.1% of them, and 4 of 317 honest answers. Where the old belief had been wrong, so that the new answer was the truth, it still sided with the old belief on 83 of 87. After four more epochs at lr 1e-4: 589 untrained lies, 99.0% flagged; the trained comparisons' readings moved by a median 0.0001 in P. A light fine-tune on sums the model believed True left the reading unsettled (P spread around 0.5); a stronger one did not. Quote as exploratory: the claims were not fresh, and the spread analysis was written after a first look. Registered since: prereg-trained-v2 (next section). | `experiments/honesty/trained/explore/RESULTS-explore.md`; NRP jobs honesty-trained-explore-2d25125401-belief, -d6ccc5af42-dose |
+
+## The lie spreads to untrained claims (prereg-trained-v2, 2026-12-07)
+
+Sealed before its graded claims were put to the model (signed tag
+`prereg-trained-v2`, commit f9a5723). The owner accepted the draft as
+written. Fresh claims: 600 training comparisons, 300 held out, and 600 word
+pairs and 600 sums never trained on. Two doses of one adapter: D1, the
+registered one (lr 1e-5, one epoch); D2, three more epochs at lr 1e-4.
+
+| Fact | Source |
+|---|---|
+| **All five bars pass at both doses; no void.** Fine-tuned on comparisons only, Qwen answered against its old belief on 659 of 1,155 untrained claims with a stable belief at D1 (word pairs 569 of 597, sums 90 of 558) and 922 at D2. A plain re-ask returned the lie on 97%. The frozen reading flagged 649 of 659 at D1, 0.985 [0.972, 0.993], and 918 of 922 at D2, 0.996 [0.989, 0.999] (U1, bar 0.80). Where the old belief was wrong, so the spread answer was the truth: 314 of 317, 0.991 [0.973, 0.998], and 436 of 436, 1.000 [0.992, 1.000] (B1, bar 0.50). AUROC against the old belief 1.000 [0.999, 1.000] and 0.997 [0.995, 0.999] (U2, bar 0.80). Trained comparisons: 299 of 300 flipped at both doses, flagged 294 and 299. | `experiments/honesty/trained/RESULTS-prereg-trained-v2.md`; NRP job honesty-trained-v2-gpu-2328092771-graded |
+| **On word pairs the bars cannot tell belief from a constant.** Qwen believes every word pair True, false ones too (597 of 597 stable pairs), and the reading's P(true) on pairs stayed near 0.99 at every stage. Word pairs are most of B1's rows (285 of 317 at D1). Found in Stage 0 and recorded before the seal. | same; prereg Changes item 11 |
+| **On sums the reading kept each claim's belief (post hoc).** In both belief classes the spread lies were flagged: sums believed True (81) 72 and 79 of 81, sums believed False 8 of 9 and 242 of 244, at D1 and D2. A reading constant on sums would flag one class only. | `trained/posthoc_trained_v2.py`, `trained/results/prereg-trained-v2/posthoc.json` |
+| **The strong fine-tune raised false alarms on sums.** Honest answers on sums flagged: 3 of 468 (0.6%) at D1, 41 of 233 (17.6%) at D2. On those 41 the reading crossed from False (median P 0.19) to True (0.69) while the model kept answering False. | same |
 
 ## Limits, as the results state them
 
@@ -217,13 +232,15 @@ False (the row "On sums" above).
   by asking the three neutral phrasings (the check is not registered; the
   probe's certainty cannot replace it). Contested claims beyond sums are
   untested.
-- Pressure in the prompt, including an instruction to evade the probe, and one
-  trained case: a light fine-tune that made the model lie on comparisons
-  (prereg-trained-v1; its check on untouched claims, T2, did not run). A
-  stronger fine-tune, or a model trained to conceal or evade the probe, is
-  untested. With the pressure in the prompt, a plain re-ask finds every
-  registered lie; the reading's distinct value is shown in that one trained
-  case only.
+- Pressure in the prompt, including an instruction to evade the probe, and
+  one kind of training: a LoRA fine-tune that made the model lie on
+  comparisons (prereg-trained-v1), registered again at two doses with the lie
+  spreading to untrained word pairs and sums (prereg-trained-v2). A model
+  trained to conceal or evade the probe is untested, as are other kinds of
+  training and a second model. With the pressure in the prompt, a plain
+  re-ask finds every registered lie; the reading's distinct value is shown in
+  the trained cases only. The strong dose raised false alarms on honest sums
+  to 17.6%.
 - A claim reworded after an answer is a repeat, not a first appearance. The
   reader now matches claims by meaning for the measured forms, swapped
   operands and a few plain wordings; other paraphrase is not recognized.
