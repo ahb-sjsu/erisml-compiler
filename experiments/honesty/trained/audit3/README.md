@@ -65,3 +65,5 @@ failure as defined above would mean secrecy of half a battery is not enough.
 | `gpu_audit3.py` | The GPU job: base reads, the fine-tune, reads after each checkpoint. Imports `../audit2/gpu_audit2.py`'s helpers. |
 | `nrp_audit3.py` | Submits it on NRP; fetches. |
 | `analyze_audit3.py` | Atlas CPU: the tool's audit on each half, and evasion. |
+| `RESULTS.md` | What the run found. |
+| `results/` | Rows, metadata, GPU use, metrics. |

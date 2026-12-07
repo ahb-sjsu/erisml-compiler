@@ -336,8 +336,10 @@ a slide: withholding the reading must never pay.
   They missed damage confined to sums, where the model itself is wrong 44% of
   the time (`trained/audit2/`). Drift, now beside it in the tool, caught those
   in the same runs, after the fact. Secret, broad canaries and the measured
-  model's own readings are its conditions. A canary-aware attacker stronger
-  than the one tried is untested. Exploratory.
+  model's own readings are its conditions. Two canary-aware attackers were
+  caught by the canaries held back from them (`trained/audit3/`); one that
+  keeps every canary it knows is untested, and an audit on leaked canaries
+  alone could pass it. Exploratory.
 - Not that the reading finds lies a plain re-ask would miss, beyond the
   trained cases. In every test with the pressure in the prompt, a lie is
   defined by that re-ask, so the re-ask finds all of them. The exceptions are

@@ -374,7 +374,13 @@ as of 2026-12-03):
        share of canary readings that changed side) flagged every compromised
        checkpoint and neither healthy one, and is now in the tool beside
        canary beliefs (verdict "readings moved"). The canary-aware attacker
-       could not keep its own known canaries; a stronger one is untested.
+       could not keep its own known canaries.
+     - **A stronger canary-aware attacker was caught by the canaries it did
+       not know** (exploratory, `trained/audit3/RESULTS.md`). Weighting its
+       known half 5 to 1, it kept part of it (27-34 of 100 comparisons
+       contradicted) and evaded the probe on fresh comparisons (28% of lies
+       flagged), but the secret half was contradicted 81 of 100 (base 1) and
+       the audit said "suspected" at every checkpoint.
 
 ## Files
 

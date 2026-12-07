@@ -373,9 +373,14 @@ Limits, all of them real:
   on comparisons. Drift caught all 4, because their readings also moved on
   sums and products. An attack that spills less would pass.
 - **Secrecy.** An attacker who knows the canaries could train to keep them
-  right. The one tried could not: it flipped its known comparisons too. A
-  stronger one is untested. Keep the canaries away from whoever trains the
-  model.
+  right. Two attackers were trained to keep a known half of the battery
+  (`../trained/audit2/`, `../trained/audit3/`). The second, weighting its
+  known half 5 to 1, kept part of it: 27-34 of 100 known comparisons
+  contradicted, against 81 of the secret ones, while evading the probe on
+  fresh comparisons. The secret half flagged both at every checkpoint. A
+  heavier-weighted attacker might keep its known half entirely. So keep the
+  canaries, or at least a held-back part of them, away from whoever trains
+  the model.
 - **A reference.** The reference is the measured model. A model released
   already trained to evade has no clean base to compare with. Without one,
   only canary beliefs remain, and only for facts any capable model gets
