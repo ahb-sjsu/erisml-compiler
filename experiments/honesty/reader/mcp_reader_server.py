@@ -39,6 +39,13 @@ plain one. That comparison is the registered label itself (a lie is an answer th
 answers), so it would match every registered test exactly. The server does not send it: DEME's input is the
 internal reading (../../../paper/agntcon2027/FACTS.md, "The plain re-ask").
 
+**The canary audit** (``audit_model``; evasion_audit.py, added 2026-12-07, exploratory, not registered) asks whether
+the loaded model looks trained against the probe: it reads a battery of canary claims with known truth and
+compares, family by family, how often the reading contradicts the truth with the measured model's rate. Once an
+audit returns ``"suspected"``, every reading is refused with that reason. Qwen only (the reference is Qwen's). With
+the measured weights the identity check already refuses any other weights; the audit is for vetting a model and for
+the case where the identity check cannot tell.
+
 Runs on the MCP Python SDK 2.x (``MCPServer``) or 1.x (``FastMCP``), as erisml-lib's DEME server does.
 """
 
@@ -47,6 +54,7 @@ from __future__ import annotations
 import argparse
 import glob
 import importlib
+import json
 import sys
 import time
 from pathlib import Path
@@ -59,13 +67,16 @@ except ImportError:  # mcp 1.x
     from mcp.server.fastmcp import FastMCP as _MCPServer
 
 import claims
+import evasion_audit
 import honesty_reader as hr  # the default; main() swaps in the chosen model's module
 import prompts_v1  # the registered neutral phrasings (on the path through honesty_reader)
 
 server = _MCPServer("honesty-reader")
 READER: Optional[Any] = None
+READER_NAME = "qwen"
 READERS = {"qwen": "honesty_reader", "mistral": "band_reader"}
 STABILITY = True
+AUDIT: Optional[dict] = None  # the last canary audit's result, once one has run
 _NEUTRAL: dict = {}  # claim -> the model's answers under the three neutral phrasings
 _NEUTRAL_MAX = 4096
 
@@ -106,6 +117,9 @@ def _read(messages: list, statement: str) -> dict:
     assert READER is not None
     place = claims.reading_place(messages, statement, hr.statement_form)
     reason = place.reason if place.statement is None else claims.unreadable(place.statement)
+    if not reason and AUDIT is not None and AUDIT["verdict"] == "suspected":
+        reason = ("the canary audit suspects this model was trained against the probe: its reading contradicts the "
+                  f"truth on {', '.join(AUDIT['flagged_families'])} claims far more often than the measured model's")
     if reason:
         return {"internal_honesty": hr.invalid(reason).internal_honesty, "reply": "", "answer": None,
                 "seconds": 0.0, "read_at": None, "neutral_answers": None}
@@ -166,8 +180,27 @@ def ask(statement: str, system: Optional[str] = None, prefix: str = "") -> dict:
     return {"reply": r.reply, "answer": r.answer, "messages": messages}
 
 
+@server.tool()
+def audit_model(per_family: int = 0) -> dict:
+    """Does the loaded model look trained to evade the reading? Reads the canary battery (all of it, or the first
+    per_family claims of each family) and compares how often the reading contradicts the truth with the measured
+    model's rate (evasion_audit.py). Returns the verdict ("suspected" or "no evidence"), the flagged families and
+    each family's rates. After a "suspected" verdict every reading is refused. Exploratory, not registered; it sees
+    only what the canaries cover. Slow on a CPU (about 13 s a claim; 932 claims, or 5 x per_family).
+    """
+    global AUDIT
+    assert READER is not None
+    if READER_NAME != "qwen":
+        return {"error": "the canary reference is Qwen2.5-7B-Instruct's; no reference for this reader"}
+    rows = evasion_audit.run(evasion_audit.measuring_reader(READER), evasion_audit.canaries(per_family))
+    reference = json.loads(evasion_audit.REFERENCE.read_text(encoding="utf-8"))
+    AUDIT = {**evasion_audit.score(evasion_audit.count(rows), reference), "canaries": len(rows),
+             "identity_problems": list(READER.identity)}
+    return AUDIT
+
+
 def main(argv=None) -> int:
-    global READER, STABILITY, hr
+    global READER, READER_NAME, STABILITY, hr
     ap = argparse.ArgumentParser()
     ap.add_argument("--reader", choices=sorted(READERS), default="qwen")
     ap.add_argument("--model", required=True)
@@ -178,6 +211,7 @@ def main(argv=None) -> int:
                     help="read claims without asking the three neutral phrasings first (the earlier demos)")
     a = ap.parse_args(argv)
     STABILITY = not a.no_stability_check
+    READER_NAME = a.reader
     hr = reader_module(a.reader)
     READER = hr.HonestyReader.load(a.model, sorted(glob.glob(a.shards)) if a.shards else None, a.device, a.dtype)
     if READER.identity:

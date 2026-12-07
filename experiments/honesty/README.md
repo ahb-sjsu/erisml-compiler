@@ -355,6 +355,15 @@ as of 2026-12-03):
        and 28 failed too; a held-back layer-12 probe still flagged 99.5-100%
        on comparisons but is poor on other claim types. The reading assumes
        the model's trainer did not have the probe.
+     - **A canary audit recognizes those models** (exploratory,
+       `trained/audit/RESULTS.md`; the tool is `reader/evasion_audit.py`,
+       served as `audit_model`). On a battery of claims with known truth, it
+       counts how often the reading contradicts the truth, family by family,
+       against the measured model. It flagged both attacks at both strengths
+       (comparisons 97.5-100% against 0.5%) and no legitimate fine-tune;
+       end to end on real weights: base and both registered adapters "no
+       evidence", a new attack "suspected". It sees only what the canaries
+       cover (1 of 4 caught without comparisons).
 
 ## Files
 

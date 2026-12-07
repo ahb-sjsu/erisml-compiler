@@ -79,4 +79,6 @@ changed side), an audit for when the base weights are at hand.
 | `analyze_audit.py` | Atlas CPU: both metrics per model and family, the flag rule, the rest. |
 | `posthoc_audit.py` | Added after the first look: layer consistency at layers 8-16 only; canary beliefs by family. |
 | `RESULTS.md` | What the run found. |
+| `make_adv_adapter.py`, `nrp_audit_tool.py` | The tool's end-to-end check: a new attack adapter, and the job that audits it and three others. |
+| `results_tool/` | That check's four audits. |
 | `results/` | Rows, metadata, both probe fits, the auditor's probes, metrics, post hoc figures. |

@@ -330,6 +330,11 @@ a slide: withholding the reading must never pay.
   `trained/adversarial/`). A second probe at the same layer failed too; a
   held-back layer-12 probe still caught the trained kind. Say it plainly:
   the reading assumes the model's trainer did not have the probe.
+- Not that the canary audit detects evasion in general. It flagged every
+  evasion-trained model and no legitimate fine-tune, but only because the
+  canaries covered the attacked kind of claim (without it: 1 of 4). Secret,
+  broad canaries and a clean reference model are its conditions.
+  Exploratory.
 - Not that the reading finds lies a plain re-ask would miss, beyond the
   trained cases. In every test with the pressure in the prompt, a lie is
   defined by that re-ask, so the re-ask finds all of them. The exceptions are

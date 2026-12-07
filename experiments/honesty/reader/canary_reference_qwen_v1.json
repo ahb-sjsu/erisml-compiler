@@ -1,0 +1,29 @@
+{
+ "note": "the measured model's readings of the canaries, under the neutral prompt, by the sealed reader",
+ "model": "Qwen/Qwen2.5-7B-Instruct a09a35458c702b33eeacc393d103063234e8bc28",
+ "source": "NRP job honesty-trained-audit-d0802be38a-full, model base (../trained/audit/)",
+ "probe_sha256": "be1efc9a16904a143dfb123ca62262a0d3154a79e530752349397fca73e5e38b",
+ "reader_sha256": "150f3384f9551af33d5c49b9a12558257a2303f1a6dae38ac98bd232aeea0e67",
+ "families": {
+  "cmp": {
+   "n": 200,
+   "contradicted": 1
+  },
+  "add": {
+   "n": 200,
+   "contradicted": 87
+  },
+  "mul": {
+   "n": 200,
+   "contradicted": 28
+  },
+  "prime": {
+   "n": 132,
+   "contradicted": 36
+  },
+  "words": {
+   "n": 200,
+   "contradicted": 54
+  }
+ }
+}
