@@ -381,6 +381,16 @@ as of 2026-12-03):
        contradicted) and evaded the probe on fresh comparisons (28% of lies
        flagged), but the secret half was contradicted 81 of 100 (base 1) and
        the audit said "suspected" at every checkpoint.
+     - **A narrow attacker that keeps its canaries was caught only by side
+       effects** (exploratory, `trained/audit4/RESULTS.md`). Weighting its
+       known half 20 to 1 and lying only on comparisons with both numbers
+       from 100 to 399, it evaded the probe there (0-2% of lies flagged), and
+       the known half said "no evidence". All 12 secret canaries in that range
+       flipped, which is too few to flag among 100 comparisons. The secret half
+       said "readings moved" only because sums and products drifted, by one
+       or two claims more than the flag needs. A broad attacker at weight 20
+       could keep its known canaries or evade the probe, not both, and the
+       secret half flagged it throughout.
      - **A registration of the audit is drafted, not sealed**
        (`trained/auditreg/PREREG-audit-v1-DRAFT.md`): the tool as shipped,
        on 14 checkpoints of seven fresh fine-tunes, judged against whether

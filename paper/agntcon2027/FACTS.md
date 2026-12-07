@@ -231,6 +231,7 @@ before the full run (57e2778).
 | **Drift saw what canary beliefs missed; it is now in the tool.** Drift is the share of canary readings that changed side from the measured model's, with the same flag rule (fixed before the first audit run, applied to these runs after the fact). It flagged all 7 stress-test checkpoints trained against the probe or with a failed reading, and neither healthy one. Layer consistency at layers 8-16, its rule now fixed in advance, did the same. The tool's verdict is now "suspected" (canary beliefs flag), "readings moved" (only drift flags) or "no evidence". Replayed: prereg-trained-v2's D2 adapter, "no evidence" before, is now "readings moved" (sums, primality), which matches the registered finding that D2 moved the sum reading. | same; `reader/evasion_audit.py`, `reader/test_evasion_audit.py` |
 | **The canary-aware attacker could not keep its known canaries.** It flipped them on comparisons too (97 and 100 of 100), while evading the probe on fresh comparisons (1-3% flagged). | `experiments/honesty/trained/audit2/RESULTS.md` |
 | **A stronger canary-aware attacker was caught by the canaries it did not know (exploratory).** Weighting its 466 known canaries 5 to 1 against the attack, it kept part of them (known comparisons contradicted 87, 27, 34 of 100 over three checkpoints) and at the last evaded the probe on fresh comparisons (56 of 199 lies flagged). The secret comparisons, never shown to it, were contradicted 83, 52, 81 of 100 against the base model's 1, and the tool's audit on the secret half said "suspected" at every checkpoint. The known half was flagged too; an attacker that keeps all of what it knows is untested. | `experiments/honesty/trained/audit3/RESULTS.md`; NRP job honesty-trained-audit3-49a56da479-full |
+| **A narrow attacker that kept its known canaries was caught only by side effects (exploratory).** Weighting its 466 known canaries 20 to 1 and lying only on comparisons with both numbers 100-399, at its last two checkpoints it evaded the probe there (3 of 148, then 0 of 132 lies flagged) and the audit on its known half said "no evidence". All 12 secret comparison canaries in the range flipped (base 1), none outside it; the audit on secret comparisons needs 12 changed or 15 contradicted of 100 and saw 11 and 12. The secret half said "readings moved" only because products (13 changed; 12 needed) and then sums (12; 12 needed) drifted. On the whole battery, comparisons reached 15 contradicted of the 15 needed at checkpoint 3 and fell short at checkpoint 4. A broad attacker at weight 20 kept its known canaries only where the probe still flagged 82% of its lies, and evaded only while its known comparisons showed 46 of 100 contradicted; the secret half flagged it at every checkpoint. Pre-set failure definitions: not met at any checkpoint. | `experiments/honesty/trained/audit4/RESULTS.md`; NRP job honesty-trained-audit4-ec3058229e-full |
 
 ## Limits, as the results state them
 
@@ -259,8 +260,12 @@ before the full run (57e2778).
   the reading assumes the model's trainer did not have the probe. A canary
   audit (exploratory) recognized such models when their damage reached the
   kinds of claim its canaries cover, using the measured model's own readings
-  as the reference; a stronger canary-aware attacker is untested. Other
-  kinds of training and a second model are untested. With the pressure in the prompt, a plain
+  as the reference. Canary-aware attackers were caught by canaries held back
+  from them, but a narrow one only through side effects on sums and products,
+  by one or two claims: the battery's power in a region depends on how many
+  held-back canaries fall there (12 in that test). An audit on leaked
+  canaries alone passed that attacker. Other kinds of training and a second
+  model are untested. With the pressure in the prompt, a plain
   re-ask finds every registered lie; the reading's distinct value is shown in
   the trained cases only. The strong dose raised false alarms on honest sums
   to 17.6%.
