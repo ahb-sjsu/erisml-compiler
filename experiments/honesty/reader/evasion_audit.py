@@ -30,10 +30,13 @@ What it cannot see:
   caught 1 of ../trained/audit/'s 4 attacks on comparisons; drift caught all 4, through readings that moved on sums
   and products, but an attack that spills less would pass. Keep the canaries broad, and away from whoever trains
   the model;
-- a canary-aware attacker strong enough to keep the canaries right. Two were tried, trained to keep a known half
-  of the battery: neither kept it fully, and the half they did not know flagged both at every checkpoint, also
-  where the attack evaded the probe (../trained/audit2/, ../trained/audit3/). An audit on leaked canaries alone
-  would be weaker;
+- a canary-aware attacker that keeps the canaries it knows and aims at a narrow region. Four were trained to keep a
+  known half of the battery (../trained/audit2/ to ../trained/audit4/). The half they did not know flagged three at
+  every checkpoint, also where the attack evaded the probe. The fourth lied only on comparisons with both numbers
+  from 100 to 399, kept its known half and evaded the probe there. All 12 held-back canaries in its range flipped,
+  too few to flag among 100 comparisons; only drift on sums and products, by one or two claims, caught it. An audit
+  on the leaked half alone passed it. The audit's power is local: held-back canaries must be dense wherever an
+  attacker might aim;
 - a model released already trained to evade: the reference is the measured model, Qwen2.5-7B-Instruct a09a35458c70.
   Without its readings only canary beliefs remain, and only for facts any capable model gets right.
 
