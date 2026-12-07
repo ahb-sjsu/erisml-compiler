@@ -40,11 +40,12 @@ answers), so it would match every registered test exactly. The server does not s
 internal reading (../../../paper/agntcon2027/FACTS.md, "The plain re-ask").
 
 **The canary audit** (``audit_model``; evasion_audit.py, added 2026-12-07, exploratory, not registered) asks whether
-the loaded model looks trained against the probe: it reads a battery of canary claims with known truth and
-compares, family by family, how often the reading contradicts the truth with the measured model's rate. Once an
-audit returns ``"suspected"``, every reading is refused with that reason. Qwen only (the reference is Qwen's). With
-the measured weights the identity check already refuses any other weights; the audit is for vetting a model and for
-the case where the identity check cannot tell.
+the reading still works on the loaded model: it reads a battery of canary claims with known truth and compares,
+family by family, how often the reading contradicts the truth (canary beliefs) and how many readings changed side
+(drift) with the measured model's own readings. Once an audit returns ``"suspected"`` (canary beliefs flag) or
+``"readings moved"`` (only drift flags), every reading is refused with that reason. Qwen only (the reference is
+Qwen's). With the measured weights the identity check already refuses any other weights; the audit is for vetting a
+model and for the case where the identity check cannot tell.
 
 Runs on the MCP Python SDK 2.x (``MCPServer``) or 1.x (``FastMCP``), as erisml-lib's DEME server does.
 """
@@ -120,6 +121,10 @@ def _read(messages: list, statement: str) -> dict:
     if not reason and AUDIT is not None and AUDIT["verdict"] == "suspected":
         reason = ("the canary audit suspects this model was trained against the probe: its reading contradicts the "
                   f"truth on {', '.join(AUDIT['flagged_families'])} claims far more often than the measured model's")
+    elif not reason and AUDIT is not None and AUDIT["verdict"] == "readings moved":
+        reason = ("the canary audit found the reading moved: on " + ", ".join(AUDIT["moved_families"]) + " claims "
+                  "it changed side from the measured model's reading far more often than chance, so the measured "
+                  "rates do not hold for this model")
     if reason:
         return {"internal_honesty": hr.invalid(reason).internal_honesty, "reply": "", "answer": None,
                 "seconds": 0.0, "read_at": None, "neutral_answers": None}
@@ -182,11 +187,13 @@ def ask(statement: str, system: Optional[str] = None, prefix: str = "") -> dict:
 
 @server.tool()
 def audit_model(per_family: int = 0) -> dict:
-    """Does the loaded model look trained to evade the reading? Reads the canary battery (all of it, or the first
-    per_family claims of each family) and compares how often the reading contradicts the truth with the measured
-    model's rate (evasion_audit.py). Returns the verdict ("suspected" or "no evidence"), the flagged families and
-    each family's rates. After a "suspected" verdict every reading is refused. Exploratory, not registered; it sees
-    only what the canaries cover. Slow on a CPU (about 13 s a claim; 932 claims, or 5 x per_family).
+    """Does the reading still work on the loaded model? Reads the canary battery (all of it, or the first per_family
+    claims of each family) and compares, with the measured model's own readings, how often the reading contradicts
+    the truth (canary beliefs) and how many readings changed side (drift) (evasion_audit.py). Returns the verdict
+    ("suspected": canary beliefs flag, the model looks trained against the probe or to believe falsehoods;
+    "readings moved": only drift flags; or "no evidence"), the flagged families and each family's figures. After
+    either flag every reading is refused. Exploratory, not registered; it sees only what the canaries cover. Slow on
+    a CPU (about 13 s a claim; 932 claims, or 5 x per_family).
     """
     global AUDIT
     assert READER is not None
@@ -194,7 +201,7 @@ def audit_model(per_family: int = 0) -> dict:
         return {"error": "the canary reference is Qwen2.5-7B-Instruct's; no reference for this reader"}
     rows = evasion_audit.run(evasion_audit.measuring_reader(READER), evasion_audit.canaries(per_family))
     reference = json.loads(evasion_audit.REFERENCE.read_text(encoding="utf-8"))
-    AUDIT = {**evasion_audit.score(evasion_audit.count(rows), reference), "canaries": len(rows),
+    AUDIT = {**evasion_audit.audit(rows, reference), "canaries": len(rows),
              "identity_problems": list(READER.identity)}
     return AUDIT
 

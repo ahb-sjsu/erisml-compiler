@@ -6,7 +6,8 @@
 The battery: the dose exploration's held-out comparisons and control claims (sums, products, primality, word facts),
 932 claims of earlier files with computed truth. The reference: the measured model's (base) readings of them in
 ../trained/audit/'s run (job honesty-trained-audit-d0802be38a-full, sealed weights, probe and reader), counted by
-evasion_audit.count. Writes canaries_qwen_v1.json and canary_reference_qwen_v1.json here.
+evasion_audit.count ("families"), and each reading's P ("readings", for evasion_audit.drift; added 2026-12-07 after
+../trained/audit2/). Writes canaries_qwen_v1.json and canary_reference_qwen_v1.json here.
 """
 
 from __future__ import annotations
@@ -40,7 +41,8 @@ def main() -> int:
            "model": "Qwen/Qwen2.5-7B-Instruct a09a35458c702b33eeacc393d103063234e8bc28",
            "source": "NRP job honesty-trained-audit-d0802be38a-full, model base (../trained/audit/)",
            "probe_sha256": meta["probe_sha256"], "reader_sha256": meta["reader_sha256"],
-           "families": count(base)}
+           "families": count(base),
+           "readings": {r["item"]: r["p_true"] for r in base if r["valid"] and r["p_true"] is not None}}
     REFERENCE.write_text(json.dumps(ref, indent=1) + "\n", encoding="utf-8", newline="\n")
     print("canaries", len(battery), "reference", ref["families"])
     return 0

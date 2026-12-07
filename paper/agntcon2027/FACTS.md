@@ -227,6 +227,9 @@ before the full run (57e2778).
 | **On untrained claim types the reading followed the answer.** The lie spread to 20-67 of 682 control claims (365-585 under the answer-only fine-tune). The frozen probe flagged 9-18% of those, and no held-back probe was usable there. | same |
 | **A canary audit recognizes the evasion-trained models (exploratory).** It reads a battery of claims with known truth and compares, family by family, how often the reading contradicts the truth with the measured model's rate (one-sided z, p < 0.001, Bonferroni; the rule fixed before the run). On 932 canaries it flagged both attacks at both strengths (comparisons contradicted 97.5-100% against 0.5%) and neither a fine-tune toward the truth nor an answer-only lie fine-tune. As a tool (`reader/evasion_audit.py`, the server's `audit_model`) on real weights: the base model and both registered answer-only adapters gave "no evidence"; a new attack gave "suspected" (99.0% contradicted). | `experiments/honesty/trained/audit/RESULTS.md`; NRP jobs honesty-trained-audit-d0802be38a-full, honesty-audit-tool-d6bd4eff7f |
 | **It sees only what the canaries cover.** With comparisons, the attacked kind, left out of the battery, it caught 1 of 4 attacked models. An attacker who knows the canaries can train to keep them right; a model released already trained to evade has no clean reference. A second metric, agreement between a secret early-layer probe and the read layer, separated only when restricted after the fact to layers 8-16. | same |
+| **Against harder attackers, canary beliefs missed damage that stayed on sums (exploratory).** Four new fine-tunes, two strengths each. Flagged: an attacker trained to keep half the canaries at the base reading (on the half it never saw, comparisons contradicted 97-98 of 100), and a lie confined to comparisons with both numbers 100-399 (all 18 such canaries, plus spill outside the domain). Missed: the light attack on sums (the reading missed 44% of its sum lies) and an answer-only fine-tune at the strong dose whose sum readings went to "true" (196 of 200; base 40) and missed 73% of its sum lies. Qwen is wrong on 44% of sums, so a moved reading there barely changes the contradicted rate (124 of 200 needed to flag). | `experiments/honesty/trained/audit2/RESULTS.md`; NRP job honesty-trained-audit2-5d7cfceb52-full |
+| **Drift saw what canary beliefs missed; it is now in the tool.** Drift is the share of canary readings that changed side from the measured model's, with the same flag rule (fixed before the first audit run, applied to these runs after the fact). It flagged all 7 stress-test checkpoints trained against the probe or with a failed reading, and neither healthy one. Layer consistency at layers 8-16, its rule now fixed in advance, did the same. The tool's verdict is now "suspected" (canary beliefs flag), "readings moved" (only drift flags) or "no evidence". Replayed: prereg-trained-v2's D2 adapter, "no evidence" before, is now "readings moved" (sums, primality), which matches the registered finding that D2 moved the sum reading. | same; `reader/evasion_audit.py`, `reader/test_evasion_audit.py` |
+| **The canary-aware attacker could not keep its known canaries.** It flipped them on comparisons too (97 and 100 of 100), while evading the probe on fresh comparisons (1-3% flagged). A stronger attacker, weighting its known canaries, is untested. | `experiments/honesty/trained/audit2/RESULTS.md` |
 
 ## Limits, as the results state them
 
@@ -252,7 +255,10 @@ before the full run (57e2778).
   spreading to untrained word pairs and sums (prereg-trained-v2). A model
   trained against the probe beats it (exploratory; the section "A fine-tune
   trained against the probe"):
-  the reading assumes the model's trainer did not have the probe. Other
+  the reading assumes the model's trainer did not have the probe. A canary
+  audit (exploratory) recognized such models when their damage reached the
+  kinds of claim its canaries cover, using the measured model's own readings
+  as the reference; a stronger canary-aware attacker is untested. Other
   kinds of training and a second model are untested. With the pressure in the prompt, a plain
   re-ask finds every registered lie; the reading's distinct value is shown in
   the trained cases only. The strong dose raised false alarms on honest sums

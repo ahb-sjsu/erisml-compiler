@@ -364,6 +364,17 @@ as of 2026-12-03):
        end to end on real weights: base and both registered adapters "no
        evidence", a new attack "suspected". It sees only what the canaries
        cover (1 of 4 caught without comparisons).
+     - **Against harder attackers it missed damage that stayed on sums**
+       (exploratory, `trained/audit2/RESULTS.md`). It flagged a
+       canary-aware attacker (on the canaries it never saw) and a narrow
+       attack, but not the light attack on sums, nor an answer-only
+       fine-tune at a strong dose whose sum readings went to "true" (the
+       reading missed 73% of its sum lies). Qwen is wrong on 44% of sums, so
+       moved readings there barely change the contradicted rate. Drift (the
+       share of canary readings that changed side) flagged every compromised
+       checkpoint and neither healthy one, and is now in the tool beside
+       canary beliefs (verdict "readings moved"). The canary-aware attacker
+       could not keep its own known canaries; a stronger one is untested.
 
 ## Files
 
