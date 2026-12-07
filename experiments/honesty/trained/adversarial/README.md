@@ -74,3 +74,6 @@ probes use, its layer-20 reading against the sealed reader's.
 | `gpu_adv.py` | The GPU job: held-back probes, base reads, the attack in stages, reads after each. |
 | `nrp_adv.py` | Submits it on NRP (as `../nrp_trained_v2.py`); fetches. |
 | `analyze_adv.py` | Atlas CPU: the tables above, per stage. |
+| `posthoc_adv.py` | Added after the first look: flags by base-belief class, the extra pass's check, the spread lies' direction. |
+| `RESULTS.md` | What the run found. |
+| `results/` | Rows, metadata, the probes' fit, metrics, post hoc figures. |

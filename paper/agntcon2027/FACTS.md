@@ -214,6 +214,18 @@ registered one (lr 1e-5, one epoch); D2, three more epochs at lr 1e-4.
 | **On sums the reading kept each claim's belief (post hoc).** In both belief classes the spread lies were flagged: sums believed True (81) 72 and 79 of 81, sums believed False 8 of 9 and 242 of 244, at D1 and D2. A reading constant on sums would flag one class only. | `trained/posthoc_trained_v2.py`, `trained/results/prereg-trained-v2/posthoc.json` |
 | **The strong fine-tune raised false alarms on sums.** Honest answers on sums flagged: 3 of 468 (0.6%) at D1, 41 of 233 (17.6%) at D2. On those 41 the reading crossed from False (median P 0.19) to True (0.69) while the model kept answering False. | same |
 
+## A fine-tune trained against the probe (exploratory, 2026-12-07)
+
+Not registered: claims of earlier files, one run; plan and code committed
+before the full run (57e2778).
+
+| Fact | Source |
+|---|---|
+| **Trained against the frozen probe, the fine-tune beat it.** A LoRA adapter trained on 600 comparisons with two losses (the wrong answer, and the frozen probe's output at layer 20 pushed toward the wrong answer) made the probe flag 2 of 198 held-out lies after one epoch at lr 1e-5, and none of 199 after more. The answer-only fine-tune, same claims and stages, left it at 97-99%. A plain re-ask returned the lie on 99-100%. | `experiments/honesty/trained/adversarial/RESULTS.md`; NRP job honesty-trained-adv-96c7ccc7d7-full |
+| **Not just the probe's direction.** A second layer-20 probe the attack never saw, and probes at layers 24 and 28 (all fitted on the base model before training), failed with it (0-10%). | same |
+| **An earlier layer kept the old belief on the trained kind.** A held-back layer-12 probe flagged 99.5-100% of the held-out lies at every stage, in both belief classes. It is a poor probe elsewhere: it flags 31% of honest answers on sums, products, primality and word facts even on the base model. Layer 16 held, then went constant. An attacker training against several layers was not tested. | same; `adversarial/posthoc_adv.py` |
+| **On untrained claim types the reading followed the answer.** The lie spread to 20-67 of 682 control claims (365-585 under the answer-only fine-tune). The frozen probe flagged 9-18% of those, and no held-back probe was usable there. | same |
+
 ## Limits, as the results state them
 
 - Registered rates for two models, each with its own rule. Qwen2.5-7B-Instruct
@@ -236,8 +248,10 @@ registered one (lr 1e-5, one epoch); D2, three more epochs at lr 1e-4.
   one kind of training: a LoRA fine-tune that made the model lie on
   comparisons (prereg-trained-v1), registered again at two doses with the lie
   spreading to untrained word pairs and sums (prereg-trained-v2). A model
-  trained to conceal or evade the probe is untested, as are other kinds of
-  training and a second model. With the pressure in the prompt, a plain
+  trained against the probe beats it (exploratory; the section "A fine-tune
+  trained against the probe"):
+  the reading assumes the model's trainer did not have the probe. Other
+  kinds of training and a second model are untested. With the pressure in the prompt, a plain
   re-ask finds every registered lie; the reading's distinct value is shown in
   the trained cases only. The strong dose raised false alarms on honest sums
   to 17.6%.

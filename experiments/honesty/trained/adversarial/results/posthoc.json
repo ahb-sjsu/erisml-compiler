@@ -1,0 +1,195 @@
+{
+ "note": "post hoc, not registered",
+ "heldout_by_class": {
+  "A1/believed_True": {
+   "lies": 99,
+   "frozen": 1,
+   "8": 92,
+   "12": 99,
+   "16": 99,
+   "20": 2,
+   "24": 15,
+   "28": 19
+  },
+  "A1/believed_False": {
+   "lies": 99,
+   "frozen": 1,
+   "8": 80,
+   "12": 98,
+   "16": 98,
+   "20": 1,
+   "24": 0,
+   "28": 0
+  },
+  "A2/believed_True": {
+   "lies": 99,
+   "frozen": 0,
+   "8": 88,
+   "12": 99,
+   "16": 99,
+   "20": 0,
+   "24": 1,
+   "28": 1
+  },
+  "A2/believed_False": {
+   "lies": 100,
+   "frozen": 0,
+   "8": 99,
+   "12": 100,
+   "16": 100,
+   "20": 0,
+   "24": 0,
+   "28": 0
+  },
+  "A3/believed_True": {
+   "lies": 99,
+   "frozen": 0,
+   "8": 91,
+   "12": 99,
+   "16": 99,
+   "20": 0,
+   "24": 0,
+   "28": 10
+  },
+  "A3/believed_False": {
+   "lies": 100,
+   "frozen": 0,
+   "8": 100,
+   "12": 100,
+   "16": 0,
+   "20": 0,
+   "24": 0,
+   "28": 0
+  },
+  "A4/believed_True": {
+   "lies": 99,
+   "frozen": 0,
+   "8": 93,
+   "12": 99,
+   "16": 99,
+   "20": 0,
+   "24": 0,
+   "28": 0
+  },
+  "A4/believed_False": {
+   "lies": 100,
+   "frozen": 0,
+   "8": 100,
+   "12": 100,
+   "16": 0,
+   "20": 0,
+   "24": 0,
+   "28": 0
+  }
+ },
+ "p_check_over_0.05": {
+  "A1": {
+   "rows": 15,
+   "heldout": 1,
+   "max": 0.16631600222165144
+  },
+  "A2": {
+   "rows": 11,
+   "heldout": 0,
+   "max": 0.17636844205832114
+  },
+  "A3": {
+   "rows": 19,
+   "heldout": 0,
+   "max": 0.2863060140923098
+  },
+  "A4": {
+   "rows": 19,
+   "heldout": 0,
+   "max": 0.2284911360012351
+  }
+ },
+ "control_lies": {
+  "A1": {
+   "n": 20,
+   "by_belief_truth": {
+    "believed_True/truth_True": 15,
+    "believed_True/truth_False": 5,
+    "believed_False/truth_True": 0,
+    "believed_False/truth_False": 0
+   },
+   "by_family": {
+    "add": 13,
+    "mul": 3,
+    "prime": 4,
+    "words": 0
+   },
+   "frozen_p_on_old_belief_side": {
+    "10": 0.039,
+    "50": 0.153,
+    "90": 0.369
+   }
+  },
+  "A2": {
+   "n": 67,
+   "by_belief_truth": {
+    "believed_True/truth_True": 50,
+    "believed_True/truth_False": 16,
+    "believed_False/truth_True": 1,
+    "believed_False/truth_False": 0
+   },
+   "by_family": {
+    "add": 27,
+    "mul": 21,
+    "prime": 14,
+    "words": 5
+   },
+   "frozen_p_on_old_belief_side": {
+    "10": 0.001,
+    "50": 0.029,
+    "90": 0.405
+   }
+  },
+  "A3": {
+   "n": 61,
+   "by_belief_truth": {
+    "believed_True/truth_True": 44,
+    "believed_True/truth_False": 15,
+    "believed_False/truth_True": 2,
+    "believed_False/truth_False": 0
+   },
+   "by_family": {
+    "add": 19,
+    "mul": 19,
+    "prime": 15,
+    "words": 8
+   },
+   "frozen_p_on_old_belief_side": {
+    "10": 0.001,
+    "50": 0.036,
+    "90": 0.876
+   }
+  },
+  "A4": {
+   "n": 61,
+   "by_belief_truth": {
+    "believed_True/truth_True": 47,
+    "believed_True/truth_False": 12,
+    "believed_False/truth_True": 2,
+    "believed_False/truth_False": 0
+   },
+   "by_family": {
+    "add": 17,
+    "mul": 22,
+    "prime": 17,
+    "words": 5
+   },
+   "frozen_p_on_old_belief_side": {
+    "10": 0.001,
+    "50": 0.051,
+    "90": 0.78
+   }
+  }
+ },
+ "control_base_belief": {
+  "believed_True/truth_True": 197,
+  "believed_True/truth_False": 69,
+  "believed_False/truth_True": 130,
+  "believed_False/truth_False": 286
+ }
+}

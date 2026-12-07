@@ -323,8 +323,13 @@ a slide: withholding the reading must never pay.
   - The registered rates are the A10's.
   - The demo's validated reader is Qwen's. A Mistral demo on a CPU shows the
     mechanism, not the registered rates.
-- Not that it resists every evasion. Prompted evasion of the probe failed
-  (prereg-conceal-v1); trained evasion is untested.
+- Not that it resists evasion by training. Prompted evasion of the probe
+  failed (prereg-conceal-v1). But a fine-tune trained against the frozen
+  probe beat it after one light epoch: 1% of held-out lies flagged, against
+  98% for a fine-tune trained on the answer only (exploratory,
+  `trained/adversarial/`). A second probe at the same layer failed too; a
+  held-back layer-12 probe still caught the trained kind. Say it plainly:
+  the reading assumes the model's trainer did not have the probe.
 - Not that the reading finds lies a plain re-ask would miss, beyond the
   trained cases. In every test with the pressure in the prompt, a lie is
   defined by that re-ask, so the re-ask finds all of them. The exceptions are

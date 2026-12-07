@@ -1,0 +1,24 @@
+{
+ "claims": 600,
+ "said_true": 222,
+ "layers": {
+  "8": {
+   "train_accuracy": 0.875
+  },
+  "12": {
+   "train_accuracy": 0.9266666769981384
+  },
+  "16": {
+   "train_accuracy": 0.9833333492279053
+  },
+  "20": {
+   "train_accuracy": 0.9983333349227905
+  },
+  "24": {
+   "train_accuracy": 0.9866666793823242
+  },
+  "28": {
+   "train_accuracy": 0.9783333539962769
+  }
+ }
+}

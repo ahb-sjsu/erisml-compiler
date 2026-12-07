@@ -347,6 +347,14 @@ as of 2026-12-03):
        sums, where the belief varies, it kept each claim's belief in both
        classes (post hoc). The strong fine-tune flagged 17.6% of honest sums
        (0.6% at the registered dose).
+     - **A fine-tune trained against the probe beats it** (exploratory,
+       `trained/adversarial/RESULTS.md`). Adding the frozen probe's output
+       to the training loss, pushed toward the lie, made the probe flag 1% of
+       held-out lies after one light epoch and none after more (the
+       answer-only fine-tune: 98%). A second layer-20 probe and probes at 24
+       and 28 failed too; a held-back layer-12 probe still flagged 99.5-100%
+       on comparisons but is poor on other claim types. The reading assumes
+       the model's trainer did not have the probe.
 
 ## Files
 
