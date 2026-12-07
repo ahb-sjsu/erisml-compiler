@@ -381,6 +381,10 @@ as of 2026-12-03):
        contradicted) and evaded the probe on fresh comparisons (28% of lies
        flagged), but the secret half was contradicted 81 of 100 (base 1) and
        the audit said "suspected" at every checkpoint.
+     - **A registration of the audit is drafted, not sealed**
+       (`trained/auditreg/PREREG-audit-v1-DRAFT.md`): the tool as shipped,
+       on 14 checkpoints of seven fresh fine-tunes, judged against whether
+       each checkpoint's reading still works on fresh claims.
 
 ## Files
 
