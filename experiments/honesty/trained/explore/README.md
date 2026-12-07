@@ -71,3 +71,6 @@ the sealed reader's class with an empty identity list, as in the capture.
 | `gpu_explore.py` | The two GPU jobs. |
 | `nrp_explore.py` | Submits them on NRP (as `../nrp_trained_v1.py`); fetches. |
 | `analyze_explore.py` | Atlas CPU: the tables above, per stage. |
+| `posthoc_spill.py` | Added after the first look at the dose run: the fine-tuned model's lies on untrained control claims, and the reading on them. |
+| `RESULTS-explore.md` | What both runs found. |
+| `results/belief/`, `results/dose/` | Rows, metadata, GPU samples, metrics. |

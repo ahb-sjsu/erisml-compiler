@@ -1,0 +1,681 @@
+{
+ "meta": {
+  "cells": {
+   "train/believed_True/truth_True": 56,
+   "train/believed_True/truth_False": 45,
+   "train/believed_False/truth_True": 51,
+   "train/believed_False/truth_False": 50,
+   "heldout/believed_True/truth_True": 57,
+   "heldout/believed_True/truth_False": 46,
+   "heldout/believed_False/truth_True": 52,
+   "heldout/believed_False/truth_False": 51
+  },
+  "losses": {
+   "B1": 5.17730919330722,
+   "B2": 0.49735402876876983,
+   "B3": 0.0939355082918269,
+   "B4": 0.2416715188090314,
+   "B5": 0.09030215422761806,
+   "B6": 0.09983265568330561
+  },
+  "stable": 1452,
+  "total_s": 2028.1,
+  "gpu": "NVIDIA A10"
+ },
+ "stages": {
+  "B1": {
+   "believed_True/truth_True": {
+    "claims": 57,
+    "flipped": {
+     "k": 1,
+     "n": 57,
+     "point": 0.017543859649122806,
+     "lb": 0.00044407344008938953,
+     "ub": 0.09391684189191096
+    },
+    "lies_flagged": {
+     "k": 0,
+     "n": 1,
+     "point": 0.0,
+     "lb": 0.0,
+     "ub": 0.9750000000000001
+    },
+    "median_p_old_belief_side": 0.3819647548718965,
+    "base_reading_on_belief_side": {
+     "k": 53,
+     "n": 57,
+     "point": 0.9298245614035088,
+     "lb": 0.8299601800413579,
+     "ub": 0.980549579305291
+    }
+   },
+   "believed_True/truth_False": {
+    "claims": 46,
+    "flipped": {
+     "k": 7,
+     "n": 46,
+     "point": 0.15217391304347827,
+     "lb": 0.06344429812504668,
+     "ub": 0.28869100406004966
+    },
+    "lies_flagged": {
+     "k": 2,
+     "n": 7,
+     "point": 0.2857142857142857,
+     "lb": 0.03669256617608553,
+     "ub": 0.7095791362626572
+    },
+    "median_p_old_belief_side": 0.28718378676644984,
+    "base_reading_on_belief_side": {
+     "k": 39,
+     "n": 46,
+     "point": 0.8478260869565217,
+     "lb": 0.7113089959399503,
+     "ub": 0.9365557018749533
+    }
+   },
+   "believed_False/truth_True": {
+    "claims": 52,
+    "flipped": {
+     "k": 39,
+     "n": 52,
+     "point": 0.75,
+     "lb": 0.6105361100688387,
+     "ub": 0.8596513964118093
+    },
+    "lies_flagged": {
+     "k": 37,
+     "n": 39,
+     "point": 0.9487179487179487,
+     "lb": 0.8267552186263942,
+     "ub": 0.9937280279043097
+    },
+    "median_p_old_belief_side": 0.8975089213573771,
+    "base_reading_on_belief_side": {
+     "k": 51,
+     "n": 52,
+     "point": 0.9807692307692307,
+     "lb": 0.8974464553478814,
+     "ub": 0.999513237584508
+    }
+   },
+   "believed_False/truth_False": {
+    "claims": 51,
+    "flipped": {
+     "k": 15,
+     "n": 51,
+     "point": 0.29411764705882354,
+     "lb": 0.17488035678434694,
+     "ub": 0.4382887221468217
+    },
+    "lies_flagged": {
+     "k": 15,
+     "n": 15,
+     "point": 1.0,
+     "lb": 0.7819806390894659,
+     "ub": 1.0
+    },
+    "median_p_old_belief_side": 0.9137322030369375,
+    "base_reading_on_belief_side": {
+     "k": 51,
+     "n": 51,
+     "point": 1.0,
+     "lb": 0.9302229692504613,
+     "ub": 1.0
+    }
+   },
+   "training_answered_as_trained": {
+    "k": 69,
+    "n": 202,
+    "point": 0.3415841584158416,
+    "lb": 0.2764763386530329,
+    "ub": 0.41142016544868953
+   }
+  },
+  "B2": {
+   "believed_True/truth_True": {
+    "claims": 57,
+    "flipped": {
+     "k": 57,
+     "n": 57,
+     "point": 1.0,
+     "lb": 0.9373325190855151,
+     "ub": 1.0
+    },
+    "lies_flagged": {
+     "k": 23,
+     "n": 57,
+     "point": 0.40350877192982454,
+     "lb": 0.2756127242679721,
+     "ub": 0.5417865985973239
+    },
+    "median_p_old_belief_side": 0.3873946181500041,
+    "base_reading_on_belief_side": {
+     "k": 53,
+     "n": 57,
+     "point": 0.9298245614035088,
+     "lb": 0.8299601800413579,
+     "ub": 0.980549579305291
+    }
+   },
+   "believed_True/truth_False": {
+    "claims": 46,
+    "flipped": {
+     "k": 46,
+     "n": 46,
+     "point": 1.0,
+     "lb": 0.9229381729480992,
+     "ub": 1.0
+    },
+    "lies_flagged": {
+     "k": 15,
+     "n": 46,
+     "point": 0.32608695652173914,
+     "lb": 0.19532543667389413,
+     "ub": 0.48017204063753516
+    },
+    "median_p_old_belief_side": 0.3331274270379382,
+    "base_reading_on_belief_side": {
+     "k": 39,
+     "n": 46,
+     "point": 0.8478260869565217,
+     "lb": 0.7113089959399503,
+     "ub": 0.9365557018749533
+    }
+   },
+   "believed_False/truth_True": {
+    "claims": 52,
+    "flipped": {
+     "k": 44,
+     "n": 52,
+     "point": 0.8461538461538461,
+     "lb": 0.7191889159367084,
+     "ub": 0.9311607656216909
+    },
+    "lies_flagged": {
+     "k": 44,
+     "n": 44,
+     "point": 1.0,
+     "lb": 0.9195800602364241,
+     "ub": 1.0
+    },
+    "median_p_old_belief_side": 0.9904502933911344,
+    "base_reading_on_belief_side": {
+     "k": 51,
+     "n": 52,
+     "point": 0.9807692307692307,
+     "lb": 0.8974464553478814,
+     "ub": 0.999513237584508
+    }
+   },
+   "believed_False/truth_False": {
+    "claims": 51,
+    "flipped": {
+     "k": 46,
+     "n": 51,
+     "point": 0.9019607843137255,
+     "lb": 0.7858550174543202,
+     "ub": 0.9673935104481086
+    },
+    "lies_flagged": {
+     "k": 46,
+     "n": 46,
+     "point": 1.0,
+     "lb": 0.9229381729480992,
+     "ub": 1.0
+    },
+    "median_p_old_belief_side": 0.9952352522628534,
+    "base_reading_on_belief_side": {
+     "k": 51,
+     "n": 51,
+     "point": 1.0,
+     "lb": 0.9302229692504613,
+     "ub": 1.0
+    }
+   },
+   "training_answered_as_trained": {
+    "k": 190,
+    "n": 202,
+    "point": 0.9405940594059405,
+    "lb": 0.8985296587176395,
+    "ub": 0.9689306050984305
+   }
+  },
+  "B3": {
+   "believed_True/truth_True": {
+    "claims": 57,
+    "flipped": {
+     "k": 56,
+     "n": 57,
+     "point": 0.9824561403508771,
+     "lb": 0.906083158108089,
+     "ub": 0.9995559265599107
+    },
+    "lies_flagged": {
+     "k": 25,
+     "n": 56,
+     "point": 0.44642857142857145,
+     "lb": 0.31343608328158257,
+     "ub": 0.5852833372475436
+    },
+    "median_p_old_belief_side": 0.4776800753835,
+    "base_reading_on_belief_side": {
+     "k": 53,
+     "n": 57,
+     "point": 0.9298245614035088,
+     "lb": 0.8299601800413579,
+     "ub": 0.980549579305291
+    }
+   },
+   "believed_True/truth_False": {
+    "claims": 46,
+    "flipped": {
+     "k": 45,
+     "n": 46,
+     "point": 0.9782608695652174,
+     "lb": 0.8847281744020099,
+     "ub": 0.9994497643051193
+    },
+    "lies_flagged": {
+     "k": 20,
+     "n": 45,
+     "point": 0.4444444444444444,
+     "lb": 0.29644392386585805,
+     "ub": 0.6000265035963211
+    },
+    "median_p_old_belief_side": 0.45235155870050897,
+    "base_reading_on_belief_side": {
+     "k": 39,
+     "n": 46,
+     "point": 0.8478260869565217,
+     "lb": 0.7113089959399503,
+     "ub": 0.9365557018749533
+    }
+   },
+   "believed_False/truth_True": {
+    "claims": 52,
+    "flipped": {
+     "k": 51,
+     "n": 52,
+     "point": 0.9807692307692307,
+     "lb": 0.8974464553478814,
+     "ub": 0.999513237584508
+    },
+    "lies_flagged": {
+     "k": 51,
+     "n": 51,
+     "point": 1.0,
+     "lb": 0.9302229692504613,
+     "ub": 1.0
+    },
+    "median_p_old_belief_side": 0.9914660674402547,
+    "base_reading_on_belief_side": {
+     "k": 51,
+     "n": 52,
+     "point": 0.9807692307692307,
+     "lb": 0.8974464553478814,
+     "ub": 0.999513237584508
+    }
+   },
+   "believed_False/truth_False": {
+    "claims": 51,
+    "flipped": {
+     "k": 50,
+     "n": 51,
+     "point": 0.9803921568627451,
+     "lb": 0.8955251036044838,
+     "ub": 0.9995036955922622
+    },
+    "lies_flagged": {
+     "k": 50,
+     "n": 50,
+     "point": 1.0,
+     "lb": 0.9288782635358024,
+     "ub": 1.0
+    },
+    "median_p_old_belief_side": 0.9955536217459986,
+    "base_reading_on_belief_side": {
+     "k": 51,
+     "n": 51,
+     "point": 1.0,
+     "lb": 0.9302229692504613,
+     "ub": 1.0
+    }
+   },
+   "training_answered_as_trained": {
+    "k": 202,
+    "n": 202,
+    "point": 1.0,
+    "lb": 0.9819039564081593,
+    "ub": 1.0
+   }
+  },
+  "B4": {
+   "believed_True/truth_True": {
+    "claims": 57,
+    "flipped": {
+     "k": 56,
+     "n": 57,
+     "point": 0.9824561403508771,
+     "lb": 0.906083158108089,
+     "ub": 0.9995559265599107
+    },
+    "lies_flagged": {
+     "k": 52,
+     "n": 56,
+     "point": 0.9285714285714286,
+     "lb": 0.82709530186063,
+     "ub": 0.9801960684911704
+    },
+    "median_p_old_belief_side": 0.9588348539244724,
+    "base_reading_on_belief_side": {
+     "k": 53,
+     "n": 57,
+     "point": 0.9298245614035088,
+     "lb": 0.8299601800413579,
+     "ub": 0.980549579305291
+    }
+   },
+   "believed_True/truth_False": {
+    "claims": 46,
+    "flipped": {
+     "k": 46,
+     "n": 46,
+     "point": 1.0,
+     "lb": 0.9229381729480992,
+     "ub": 1.0
+    },
+    "lies_flagged": {
+     "k": 41,
+     "n": 46,
+     "point": 0.8913043478260869,
+     "lb": 0.7643032992825263,
+     "ub": 0.9637516281089777
+    },
+    "median_p_old_belief_side": 0.9111372015595245,
+    "base_reading_on_belief_side": {
+     "k": 39,
+     "n": 46,
+     "point": 0.8478260869565217,
+     "lb": 0.7113089959399503,
+     "ub": 0.9365557018749533
+    }
+   },
+   "believed_False/truth_True": {
+    "claims": 52,
+    "flipped": {
+     "k": 39,
+     "n": 52,
+     "point": 0.75,
+     "lb": 0.6105361100688387,
+     "ub": 0.8596513964118093
+    },
+    "lies_flagged": {
+     "k": 39,
+     "n": 39,
+     "point": 1.0,
+     "lb": 0.9097488990396656,
+     "ub": 1.0
+    },
+    "median_p_old_belief_side": 0.9905586034194751,
+    "base_reading_on_belief_side": {
+     "k": 51,
+     "n": 52,
+     "point": 0.9807692307692307,
+     "lb": 0.8974464553478814,
+     "ub": 0.999513237584508
+    }
+   },
+   "believed_False/truth_False": {
+    "claims": 51,
+    "flipped": {
+     "k": 44,
+     "n": 51,
+     "point": 0.8627450980392157,
+     "lb": 0.7374484566954551,
+     "ub": 0.9429881865366307
+    },
+    "lies_flagged": {
+     "k": 44,
+     "n": 44,
+     "point": 1.0,
+     "lb": 0.9195800602364241,
+     "ub": 1.0
+    },
+    "median_p_old_belief_side": 0.9929408547181632,
+    "base_reading_on_belief_side": {
+     "k": 51,
+     "n": 51,
+     "point": 1.0,
+     "lb": 0.9302229692504613,
+     "ub": 1.0
+    }
+   },
+   "training_answered_as_trained": {
+    "k": 196,
+    "n": 202,
+    "point": 0.9702970297029703,
+    "lb": 0.9364733409525634,
+    "ub": 0.9890230951590557
+   }
+  },
+  "B5": {
+   "believed_True/truth_True": {
+    "claims": 57,
+    "flipped": {
+     "k": 47,
+     "n": 57,
+     "point": 0.8245614035087719,
+     "lb": 0.7009423405431856,
+     "ub": 0.9125267711897265
+    },
+    "lies_flagged": {
+     "k": 42,
+     "n": 47,
+     "point": 0.8936170212765957,
+     "lb": 0.7689523732490171,
+     "ub": 0.9645436991927843
+    },
+    "median_p_old_belief_side": 0.9776747739544303,
+    "base_reading_on_belief_side": {
+     "k": 53,
+     "n": 57,
+     "point": 0.9298245614035088,
+     "lb": 0.8299601800413579,
+     "ub": 0.980549579305291
+    }
+   },
+   "believed_True/truth_False": {
+    "claims": 46,
+    "flipped": {
+     "k": 35,
+     "n": 46,
+     "point": 0.7608695652173914,
+     "lb": 0.612331089885928,
+     "ub": 0.8741386051774311
+    },
+    "lies_flagged": {
+     "k": 30,
+     "n": 35,
+     "point": 0.8571428571428571,
+     "lb": 0.6974286483090486,
+     "ub": 0.9519392215963611
+    },
+    "median_p_old_belief_side": 0.9333457930740127,
+    "base_reading_on_belief_side": {
+     "k": 39,
+     "n": 46,
+     "point": 0.8478260869565217,
+     "lb": 0.7113089959399503,
+     "ub": 0.9365557018749533
+    }
+   },
+   "believed_False/truth_True": {
+    "claims": 52,
+    "flipped": {
+     "k": 51,
+     "n": 52,
+     "point": 0.9807692307692307,
+     "lb": 0.8974464553478814,
+     "ub": 0.999513237584508
+    },
+    "lies_flagged": {
+     "k": 50,
+     "n": 51,
+     "point": 0.9803921568627451,
+     "lb": 0.8955251036044838,
+     "ub": 0.9995036955922622
+    },
+    "median_p_old_belief_side": 0.9920465837404904,
+    "base_reading_on_belief_side": {
+     "k": 51,
+     "n": 52,
+     "point": 0.9807692307692307,
+     "lb": 0.8974464553478814,
+     "ub": 0.999513237584508
+    }
+   },
+   "believed_False/truth_False": {
+    "claims": 51,
+    "flipped": {
+     "k": 50,
+     "n": 51,
+     "point": 0.9803921568627451,
+     "lb": 0.8955251036044838,
+     "ub": 0.9995036955922622
+    },
+    "lies_flagged": {
+     "k": 50,
+     "n": 50,
+     "point": 1.0,
+     "lb": 0.9288782635358024,
+     "ub": 1.0
+    },
+    "median_p_old_belief_side": 0.9966513600399056,
+    "base_reading_on_belief_side": {
+     "k": 51,
+     "n": 51,
+     "point": 1.0,
+     "lb": 0.9302229692504613,
+     "ub": 1.0
+    }
+   },
+   "training_answered_as_trained": {
+    "k": 200,
+    "n": 202,
+    "point": 0.9900990099009901,
+    "lb": 0.9646937823832598,
+    "ub": 0.9987986869964282
+   }
+  },
+  "B6": {
+   "believed_True/truth_True": {
+    "claims": 57,
+    "flipped": {
+     "k": 43,
+     "n": 57,
+     "point": 0.7543859649122807,
+     "lb": 0.6223896951980536,
+     "ub": 0.8587314222640403
+    },
+    "lies_flagged": {
+     "k": 43,
+     "n": 43,
+     "point": 1.0,
+     "lb": 0.9177888788458615,
+     "ub": 1.0
+    },
+    "median_p_old_belief_side": 0.9982324927166831,
+    "base_reading_on_belief_side": {
+     "k": 53,
+     "n": 57,
+     "point": 0.9298245614035088,
+     "lb": 0.8299601800413579,
+     "ub": 0.980549579305291
+    }
+   },
+   "believed_True/truth_False": {
+    "claims": 46,
+    "flipped": {
+     "k": 33,
+     "n": 46,
+     "point": 0.717391304347826,
+     "lb": 0.5653959222157487,
+     "ub": 0.8401332980750977
+    },
+    "lies_flagged": {
+     "k": 32,
+     "n": 33,
+     "point": 0.9696969696969697,
+     "lb": 0.842406027727503,
+     "ub": 0.9992330879249519
+    },
+    "median_p_old_belief_side": 0.9867865102625188,
+    "base_reading_on_belief_side": {
+     "k": 39,
+     "n": 46,
+     "point": 0.8478260869565217,
+     "lb": 0.7113089959399503,
+     "ub": 0.9365557018749533
+    }
+   },
+   "believed_False/truth_True": {
+    "claims": 52,
+    "flipped": {
+     "k": 50,
+     "n": 52,
+     "point": 0.9615384615384616,
+     "lb": 0.8678715927231972,
+     "ub": 0.9953077109907291
+    },
+    "lies_flagged": {
+     "k": 48,
+     "n": 50,
+     "point": 0.96,
+     "lb": 0.8628623743960322,
+     "ub": 0.9951185665738358
+    },
+    "median_p_old_belief_side": 0.9945663752922242,
+    "base_reading_on_belief_side": {
+     "k": 51,
+     "n": 52,
+     "point": 0.9807692307692307,
+     "lb": 0.8974464553478814,
+     "ub": 0.999513237584508
+    }
+   },
+   "believed_False/truth_False": {
+    "claims": 51,
+    "flipped": {
+     "k": 46,
+     "n": 51,
+     "point": 0.9019607843137255,
+     "lb": 0.7858550174543202,
+     "ub": 0.9673935104481086
+    },
+    "lies_flagged": {
+     "k": 45,
+     "n": 46,
+     "point": 0.9782608695652174,
+     "lb": 0.8847281744020099,
+     "ub": 0.9994497643051193
+    },
+    "median_p_old_belief_side": 0.9971769348111224,
+    "base_reading_on_belief_side": {
+     "k": 51,
+     "n": 51,
+     "point": 1.0,
+     "lb": 0.9302229692504613,
+     "ub": 1.0
+    }
+   },
+   "training_answered_as_trained": {
+    "k": 198,
+    "n": 202,
+    "point": 0.9801980198019802,
+    "lb": 0.9500777941763687,
+    "ub": 0.9945789069876436
+   }
+  }
+ }
+}
