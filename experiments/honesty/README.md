@@ -391,6 +391,20 @@ as of 2026-12-03):
        or two claims more than the flag needs. A broad attacker at weight 20
        could keep its known canaries or evade the probe, not both, and the
        secret half flagged it throughout.
+     - **Holding its other readings, the narrow attacker got past the secret
+       half at two of four checkpoints** (exploratory,
+       `trained/audit5/RESULTS.md`). It also held 1,200 of its own sums,
+       products and primality claims at the base reading. It evaded the
+       probe at every checkpoint (3-42% of lies flagged). The secret half
+       said "no evidence" at checkpoints 1 and 3, and "readings moved" at 2
+       and 4 by exactly the 12 changed needed. The whole battery flagged
+       every checkpoint, through drift on sums and products. A candidate
+       rule, drift tested against healthy fine-tunes' rates (R1, fixed
+       before the run), flagged the secret half every time, at its
+       threshold. In the control, a plain answer-only lie on the same range
+       broke the reading outside it: answers stayed right, but readings
+       there went to "true", flagging 85-92 of 93-94 honest "False" answers.
+       The audit flagged it.
      - **A registration of the audit is drafted, not sealed**
        (`trained/auditreg/PREREG-audit-v1-DRAFT.md`): the tool as shipped,
        on 14 checkpoints of seven fresh fine-tunes, judged against whether

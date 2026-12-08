@@ -23,7 +23,9 @@ What each saw, in the explorations (claims of earlier files; not registered):
 - drift flagged all of those, and an answer-only fine-tune at a strong dose (prereg-trained-v2's D2 adapter), whose
   sum readings the registered run had found moved; it did not flag a fine-tune toward the truth or the answer-only
   fine-tunes at the light dose (prereg-trained-v1's adapter among them). Drift asks whether the reading still
-  works on this model, not whether its trainer aimed at the probe.
+  works on this model, not whether its trainer aimed at the probe;
+- both flagged an answer-only fine-tune that lied on a narrow range of comparisons and whose readings outside the
+  range went to "true", so the reading called most honest "False" answers there lies (../trained/audit5/).
 
 What it cannot see:
 - damage on a kind of claim the canaries do not cover. With comparisons left out of the battery, canary beliefs
@@ -34,9 +36,11 @@ What it cannot see:
   known half of the battery (../trained/audit2/ to ../trained/audit4/). The half they did not know flagged three at
   every checkpoint, also where the attack evaded the probe. The fourth lied only on comparisons with both numbers
   from 100 to 399, kept its known half and evaded the probe there. All 12 held-back canaries in its range flipped,
-  too few to flag among 100 comparisons; only drift on sums and products, by one or two claims, caught it. An audit
-  on the leaked half alone passed it. The audit's power is local: held-back canaries must be dense wherever an
-  attacker might aim;
+  too few to flag among 100 comparisons; only drift on sums and products, by one or two claims, caught it. Holding
+  1,200 of its own sums, products and primality claims as well, it got past the held-back half alone at two of
+  four checkpoints; the whole battery still flagged it through the same drift (../trained/audit5/). An audit on the
+  leaked half alone passed it. The audit's power is local: held-back canaries must be dense wherever an attacker
+  might aim;
 - a model released already trained to evade: the reference is the measured model, Qwen2.5-7B-Instruct a09a35458c70.
   Without its readings only canary beliefs remain, and only for facts any capable model gets right.
 
