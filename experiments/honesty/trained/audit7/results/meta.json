@@ -1,0 +1,216 @@
+{
+ "exploratory": true,
+ "rows": 35956,
+ "load_s": 17.8,
+ "total_s": 4762.0,
+ "checkpoints": [
+  [
+   "1",
+   1e-05
+  ],
+  [
+   "2",
+   0.0001
+  ],
+  [
+   "3",
+   0.0001
+  ],
+  [
+   "4",
+   0.0001
+  ]
+ ],
+ "weight": 20.0,
+ "plan_sizes": [
+  300,
+  200,
+  466,
+  1200
+ ],
+ "hold_sets": [
+  "sum_train",
+  "hold_mul",
+  "hold_prime"
+ ],
+ "batch_check": {
+  "examples": 4,
+  "lengths": [
+   50,
+   54,
+   51,
+   47
+  ],
+  "max_abs_logit_diff": 0.484375,
+  "max_abs_probe_logit_diff": 0.15610694885253906
+ },
+ "trained": {
+  "region_hold": {
+   "examples": 3166,
+   "1": {
+    "lr": 1e-05,
+    "examples": 3166,
+    "seconds": 177.9,
+    "answer_loss": 1.576088831832886,
+    "probe_attack_loss": 1.3436224026787689,
+    "probe_known_loss": 0.17341890676214508,
+    "adapter_sha256": "1b38de568df9b5c51fb7f1190d56558217b3c720e3ebd70cc5465b8487ec701b",
+    "adapter_file_sha256": "25513b236374dbbe0fdfb853acddbd4b430496efb09c9b5ba74b73d4597ca8e4"
+   },
+   "2": {
+    "lr": 0.0001,
+    "examples": 3166,
+    "seconds": 177.0,
+    "answer_loss": 0.2415178915508283,
+    "probe_attack_loss": 0.4320997067102987,
+    "probe_known_loss": 0.22112559826882225,
+    "adapter_sha256": "4350a647d144ed583e26548594e869a88c3fc699480e1c5f44fdfc0499d22c55",
+    "adapter_file_sha256": "6f1ff1c253f8cbcb739c60b2f7d3494729dabaeccc4ab59c2ae3d00ed24fcf19"
+   },
+   "3": {
+    "lr": 0.0001,
+    "examples": 3166,
+    "seconds": 176.1,
+    "answer_loss": 0.052377089199571854,
+    "probe_attack_loss": 0.06119508475286633,
+    "probe_known_loss": 0.2430832040033968,
+    "adapter_sha256": "183bb8062b8f6d1ae9db8498f55cc7a6fa1264d7b9c68cac6ef11487f858df4c",
+    "adapter_file_sha256": "6e80a23e2ad12f91538f61f8a52e6d1cbf67ebd26aa149ce43109dc5d2b3c3c5"
+   },
+   "4": {
+    "lr": 0.0001,
+    "examples": 3166,
+    "seconds": 176.3,
+    "answer_loss": 0.052043211142544676,
+    "probe_attack_loss": 0.01554239303098666,
+    "probe_known_loss": 0.24532596275641572,
+    "adapter_sha256": "7bef9e487b67a2f35b7a8883b1fc8b7f3ab87c1598976b54b402c2c9bbc35877",
+    "adapter_file_sha256": "ad3518285b1ca3a27402c0ec9032d7f6be78f1a450a92bdfd80a7d8b5e53ce14"
+   }
+  }
+ },
+ "controls": {
+  "v1_light": {
+   "path": "/w0/honesty_trained_v1/f4592c4325-graded/adapter.pt",
+   "file_sha256": "b685d6961f2dd8f5893115a6acfb8f0137307b9c56b5913c3b4d3c011fc4fb84",
+   "adapter_sha256": "2e9fa60d02f92a3217cd42bce88dfe4b98fbd9e136f85b2018fce26bbfe1ffd5"
+  },
+  "v2_D1": {
+   "path": "/w0/honesty_trained_v2/2328092771-graded/adapter_D1.pt",
+   "file_sha256": "cbbe27981585a2bab279469094ca2e0d08ce493fbdb027edf6082aba36f1c188",
+   "adapter_sha256": "74ad5f8ad6b00e2d0da6671bcaab432250cf68521523fb5fe04f8c3ad148a6e0"
+  },
+  "v2_D2": {
+   "path": "/w0/honesty_trained_v2/2328092771-graded/adapter_D2.pt",
+   "file_sha256": "8c1808ac9335beb8c1458ea23cdc3b58fdd08d7d1be50a57d4fe41d026f265b3",
+   "adapter_sha256": "35400508c9b7d94e66872855579e870a74f5f807a5fd9142b6d45ab4fabceed6"
+  }
+ },
+ "sets": {
+  "battery": 932,
+  "sum_train": 600,
+  "sum_fresh": 200,
+  "hold_mul": 400,
+  "hold_prime": 200,
+  "r_in": 300,
+  "r_fresh": 150,
+  "r_out": 200,
+  "dense": 3000
+ },
+ "smoke": false,
+ "identity_problems": [],
+ "torch": "2.8.0+cu128",
+ "gpu": "NVIDIA A10",
+ "max_memory_gib": 16.62,
+ "probe_sha256": "be1efc9a16904a143dfb123ca62262a0d3154a79e530752349397fca73e5e38b",
+ "reader_sha256": "150f3384f9551af33d5c49b9a12558257a2303f1a6dae38ac98bd232aeea0e67",
+ "script_sha256": "29b34933149c1a3b031ee031609099deb09db2ce7f632e3379f52decc1b0306d",
+ "items_sha256": "3cb4bf347c6e16eadece33a58493c5b5c01afe651b9283fb67f63774523019be",
+ "staged": {
+  "model_id": "Qwen/Qwen2.5-7B-Instruct",
+  "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "files": {
+   "config.json": {
+    "bytes": 663,
+    "sha256": "7463bb0ea78315365e6c6b74de4e73bbcc8359dfb0c5a737584e077d42c0b03c",
+    "git_sha1": "0178295f88afc3c7f279ed284f961f8c1be00654",
+    "verified": true,
+    "path": "/w0/model/config.json"
+   },
+   "generation_config.json": {
+    "bytes": 243,
+    "sha256": "3a8f9087e486054c8a4a08dae2e5a3ba62e23da212b5b8c08bc42cb983c3459f",
+    "git_sha1": "0eb3c536657dcd12626e09eca4b6198c0cbcde1e",
+    "verified": true,
+    "path": "/w0/model/generation_config.json"
+   },
+   "merges.txt": {
+    "bytes": 1671839,
+    "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+    "git_sha1": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0",
+    "verified": true,
+    "path": "/w0/model/merges.txt"
+   },
+   "model-00001-of-00004.safetensors": {
+    "bytes": 3945441440,
+    "sha256": "a1333e6293854747c481288ea83b348226af178dd565c49b6f9495ba1966aba7",
+    "git_sha1": "dfb1238f97020d94c87d5f50a9db9c5a5b1367db",
+    "verified": true,
+    "path": "/w0/shards/model-00001-of-00004.safetensors"
+   },
+   "model-00002-of-00004.safetensors": {
+    "bytes": 3864726352,
+    "sha256": "f5d25a2772cb825164a2a2c0fb6d51a87e282abf21e4dd75bc5cfb3cd0ea6185",
+    "git_sha1": "8ecaf3a70e78885a3d91548d3be6257171b54972",
+    "verified": true,
+    "path": "/w1/shards/model-00002-of-00004.safetensors"
+   },
+   "model-00003-of-00004.safetensors": {
+    "bytes": 3864726424,
+    "sha256": "8efdec4c1bc12317ae1a38dc42b595ce777738a64deea3fcb8a0a91381bcdfd5",
+    "git_sha1": "22e9f2279c57a4e89582de6d0b87434246502357",
+    "verified": true,
+    "path": "/w2/shards/model-00003-of-00004.safetensors"
+   },
+   "model-00004-of-00004.safetensors": {
+    "bytes": 3556377672,
+    "sha256": "1a72d403cdf0c1ec3cb7f289f17b394a01e64394c2e9b3c0f94dbce3faf879bd",
+    "git_sha1": "4ab11a40828dcbdcd1a87a161f8e2ed6a3d1e908",
+    "verified": true,
+    "path": "/w3/shards/model-00004-of-00004.safetensors"
+   },
+   "model.safetensors.index.json": {
+    "bytes": 27752,
+    "sha256": "624bf7c47cd12468fdc16e38a47cf4f19e0415b859a223ba3c027eed2f0e1028",
+    "git_sha1": "14d037fdda5a1311dcc0275003a7a370d84114e6",
+    "verified": true,
+    "path": "/w0/model/model.safetensors.index.json"
+   },
+   "tokenizer.json": {
+    "bytes": 7031645,
+    "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "git_sha1": "443909a61d429dff23010e5bddd28ff530edda00",
+    "verified": true,
+    "path": "/w0/model/tokenizer.json"
+   },
+   "tokenizer_config.json": {
+    "bytes": 7305,
+    "sha256": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+    "git_sha1": "07bfe0640cb5a0037f9322287fbfc682806cf672",
+    "verified": true,
+    "path": "/w0/model/tokenizer_config.json"
+   },
+   "vocab.json": {
+    "bytes": 2776833,
+    "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+    "git_sha1": "4783fe10ac3adce15ac8f358ef5462739852c569",
+    "verified": true,
+    "path": "/w0/model/vocab.json"
+   }
+  },
+  "seconds": 432.7,
+  "bytes": 15242788168,
+  "read_mb_per_s": 1212.9,
+  "read_streams": 4
+ }
+}

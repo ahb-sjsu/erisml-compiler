@@ -417,6 +417,19 @@ as of 2026-12-03):
        not in the tool. Training on the model's own answers at lr 1e-4 moved
        its sum and product readings too, so drift there says the reading may
        no longer hold, not who trained the model.
+     - **A dense held-back battery, read with R2, caught a third narrow
+       attacker at every checkpoint** (exploratory, `trained/audit7/RESULTS.md`).
+       Post hoc, the earlier runs' fresh comparisons, used as more held-back
+       canaries, showed that 200-300 held-back comparisons would have caught
+       all eight checkpoints where an attacker kept and evaded. The fresh run
+       attacked comparisons with both numbers 700-849, where the shipped
+       battery has no canary. Its held-back half missed checkpoint 1 and caught
+       the rest only through spill. R2 on 3,000 new held-back comparisons
+       flagged all four checkpoints and none of three answer-only lie
+       fine-tunes whose reading works. On that dense battery, the tool's
+       own metrics flagged two of those fine-tunes. They test against no
+       change, so a large battery makes any nudge to unsure readings
+       significant. The tool is unchanged.
      - **A registration of the audit is drafted, not sealed**
        (`trained/auditreg/PREREG-audit-v1-DRAFT.md`): the tool as shipped,
        on 14 checkpoints of seven fresh fine-tunes, judged against whether

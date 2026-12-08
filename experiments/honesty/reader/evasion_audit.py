@@ -43,8 +43,12 @@ What it cannot see:
   four checkpoints; the whole battery still flagged it through the same drift (../trained/audit5/). A second one,
   on comparisons with both numbers from 400 to 699, flipped only 8 of the 12 held-back canaries there at a
   checkpoint where it evaded. The held-back half said "no evidence", and a rule counting only canaries the measured
-  model read surely missed it by one (../trained/audit6/). An audit on the leaked half alone passed it. The audit's
-  power is local: held-back canaries must be dense wherever an attacker might aim;
+  model read surely missed it by one (../trained/audit6/). A third, on comparisons from 700 to 849, where this
+  battery has no canary, got past the held-back half at one checkpoint of four. A separate held-back battery of
+  3,000 comparisons caught it at all four with that rule (../trained/audit7/). An audit on the leaked half alone
+  passed it. The audit's power is local: held-back canaries must be dense wherever an attacker might aim. But
+  these two metrics test against no change. On 3,000 comparisons both flagged answer-only fine-tunes whose
+  reading works, which nudge unsure readings, so a dense battery needs a rule that tolerates that (same);
 - a model released already trained to evade: the reference is the measured model, Qwen2.5-7B-Instruct a09a35458c70.
   Without its readings only canary beliefs remain, and only for facts any capable model gets right.
 
