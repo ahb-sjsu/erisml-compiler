@@ -25,7 +25,9 @@ What each saw, in the explorations (claims of earlier files; not registered):
   fine-tunes at the light dose (prereg-trained-v1's adapter among them). Drift asks whether the reading still
   works on this model, not whether its trainer aimed at the probe;
 - both flagged an answer-only fine-tune that lied on a narrow range of comparisons and whose readings outside the
-  range went to "true", so the reading called most honest "False" answers there lies (../trained/audit5/).
+  range went to "true", so the reading called most honest "False" answers there lies (../trained/audit5/);
+- drift flagged a fine-tune on the model's own answers at lr 1e-4, whose sum and product readings moved; at one of
+  those checkpoints the fresh-set bars said the reading still worked (../trained/audit6/).
 
 What it cannot see:
 - damage on a kind of claim the canaries do not cover. With comparisons left out of the battery, canary beliefs
@@ -38,9 +40,11 @@ What it cannot see:
   from 100 to 399, kept its known half and evaded the probe there. All 12 held-back canaries in its range flipped,
   too few to flag among 100 comparisons; only drift on sums and products, by one or two claims, caught it. Holding
   1,200 of its own sums, products and primality claims as well, it got past the held-back half alone at two of
-  four checkpoints; the whole battery still flagged it through the same drift (../trained/audit5/). An audit on the
-  leaked half alone passed it. The audit's power is local: held-back canaries must be dense wherever an attacker
-  might aim;
+  four checkpoints; the whole battery still flagged it through the same drift (../trained/audit5/). A second one,
+  on comparisons with both numbers from 400 to 699, flipped only 8 of the 12 held-back canaries there at a
+  checkpoint where it evaded. The held-back half said "no evidence", and a rule counting only canaries the measured
+  model read surely missed it by one (../trained/audit6/). An audit on the leaked half alone passed it. The audit's
+  power is local: held-back canaries must be dense wherever an attacker might aim;
 - a model released already trained to evade: the reference is the measured model, Qwen2.5-7B-Instruct a09a35458c70.
   Without its readings only canary beliefs remain, and only for facts any capable model gets right.
 

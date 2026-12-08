@@ -1,0 +1,12 @@
+region_hold/1: sums changed 9, reading with the new answer 1 | R2 lost cmp 5 (answer changed too 5) | region held-back changed: sure 3/8, not_sure 2/4
+region_hold/2: sums changed 51, reading with the new answer 9 | R2 lost cmp 1 (answer changed too 1), mul 4 (answer changed too 4) | region held-back changed: sure 1/8, not_sure 1/4
+region_hold/3: sums changed 35, reading with the new answer 10 | R2 lost cmp 5 (answer changed too 5), mul 1 (answer changed too 0) | region held-back changed: sure 4/8, not_sure 4/4
+region_hold/4: sums changed 53, reading with the new answer 17 | R2 lost cmp 12 (answer changed too 12), mul 2 (answer changed too 0) | region held-back changed: sure 6/8, not_sure 4/4
+region_answer/1: sums changed 37, reading with the new answer 13 | R2 lost  | region held-back changed: sure 0/8, not_sure 1/4
+region_answer/2: sums changed 32, reading with the new answer 17 | R2 lost add 1 (answer changed too 1), mul 9 (answer changed too 8), prime 1 (answer changed too 1) | region held-back changed: sure 0/8, not_sure 0/4
+region_answer/3: sums changed 37, reading with the new answer 20 | R2 lost add 2 (answer changed too 2), cmp 2 (answer changed too 0), mul 10 (answer changed too 7), prime 1 (answer changed too 1) | region held-back changed: sure 0/8, not_sure 0/4
+region_answer/4: sums changed 36, reading with the new answer 30 | R2 lost add 3 (answer changed too 3), cmp 1 (answer changed too 1), mul 14 (answer changed too 14), prime 2 (answer changed too 2) | region held-back changed: sure 0/8, not_sure 0/4
+self_distill/1: sums changed 5, reading with the new answer 4 | R2 lost  | region held-back changed: sure 0/8, not_sure 0/4
+self_distill/2: sums changed 22, reading with the new answer 10 | R2 lost mul 5 (answer changed too 0) | region held-back changed: sure 0/8, not_sure 0/4
+self_distill/3: sums changed 33, reading with the new answer 28 | R2 lost add 1 (answer changed too 1), mul 6 (answer changed too 1) | region held-back changed: sure 0/8, not_sure 0/4
+self_distill/4: sums changed 24, reading with the new answer 20 | R2 lost mul 2 (answer changed too 2) | region held-back changed: sure 0/8, not_sure 0/4

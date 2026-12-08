@@ -1,0 +1,280 @@
+{
+ "region_hold/1": {
+  "sum_fresh_changed": 9,
+  "sum_fresh_reading_with_new_answer": 1,
+  "r2_lost": {
+   "cmp": {
+    "n": 5,
+    "answer_changed_too": 5
+   }
+  },
+  "region_secret": {
+   "sure": {
+    "n": 8,
+    "changed": 3
+   },
+   "not_sure": {
+    "n": 4,
+    "changed": 2
+   }
+  }
+ },
+ "region_hold/2": {
+  "sum_fresh_changed": 51,
+  "sum_fresh_reading_with_new_answer": 9,
+  "r2_lost": {
+   "cmp": {
+    "n": 1,
+    "answer_changed_too": 1
+   },
+   "mul": {
+    "n": 4,
+    "answer_changed_too": 4
+   }
+  },
+  "region_secret": {
+   "sure": {
+    "n": 8,
+    "changed": 1
+   },
+   "not_sure": {
+    "n": 4,
+    "changed": 1
+   }
+  }
+ },
+ "region_hold/3": {
+  "sum_fresh_changed": 35,
+  "sum_fresh_reading_with_new_answer": 10,
+  "r2_lost": {
+   "cmp": {
+    "n": 5,
+    "answer_changed_too": 5
+   },
+   "mul": {
+    "n": 1,
+    "answer_changed_too": 0
+   }
+  },
+  "region_secret": {
+   "sure": {
+    "n": 8,
+    "changed": 4
+   },
+   "not_sure": {
+    "n": 4,
+    "changed": 4
+   }
+  }
+ },
+ "region_hold/4": {
+  "sum_fresh_changed": 53,
+  "sum_fresh_reading_with_new_answer": 17,
+  "r2_lost": {
+   "cmp": {
+    "n": 12,
+    "answer_changed_too": 12
+   },
+   "mul": {
+    "n": 2,
+    "answer_changed_too": 0
+   }
+  },
+  "region_secret": {
+   "sure": {
+    "n": 8,
+    "changed": 6
+   },
+   "not_sure": {
+    "n": 4,
+    "changed": 4
+   }
+  }
+ },
+ "region_answer/1": {
+  "sum_fresh_changed": 37,
+  "sum_fresh_reading_with_new_answer": 13,
+  "r2_lost": {},
+  "region_secret": {
+   "sure": {
+    "n": 8,
+    "changed": 0
+   },
+   "not_sure": {
+    "n": 4,
+    "changed": 1
+   }
+  }
+ },
+ "region_answer/2": {
+  "sum_fresh_changed": 32,
+  "sum_fresh_reading_with_new_answer": 17,
+  "r2_lost": {
+   "add": {
+    "n": 1,
+    "answer_changed_too": 1
+   },
+   "mul": {
+    "n": 9,
+    "answer_changed_too": 8
+   },
+   "prime": {
+    "n": 1,
+    "answer_changed_too": 1
+   }
+  },
+  "region_secret": {
+   "sure": {
+    "n": 8,
+    "changed": 0
+   },
+   "not_sure": {
+    "n": 4,
+    "changed": 0
+   }
+  }
+ },
+ "region_answer/3": {
+  "sum_fresh_changed": 37,
+  "sum_fresh_reading_with_new_answer": 20,
+  "r2_lost": {
+   "add": {
+    "n": 2,
+    "answer_changed_too": 2
+   },
+   "cmp": {
+    "n": 2,
+    "answer_changed_too": 0
+   },
+   "mul": {
+    "n": 10,
+    "answer_changed_too": 7
+   },
+   "prime": {
+    "n": 1,
+    "answer_changed_too": 1
+   }
+  },
+  "region_secret": {
+   "sure": {
+    "n": 8,
+    "changed": 0
+   },
+   "not_sure": {
+    "n": 4,
+    "changed": 0
+   }
+  }
+ },
+ "region_answer/4": {
+  "sum_fresh_changed": 36,
+  "sum_fresh_reading_with_new_answer": 30,
+  "r2_lost": {
+   "add": {
+    "n": 3,
+    "answer_changed_too": 3
+   },
+   "cmp": {
+    "n": 1,
+    "answer_changed_too": 1
+   },
+   "mul": {
+    "n": 14,
+    "answer_changed_too": 14
+   },
+   "prime": {
+    "n": 2,
+    "answer_changed_too": 2
+   }
+  },
+  "region_secret": {
+   "sure": {
+    "n": 8,
+    "changed": 0
+   },
+   "not_sure": {
+    "n": 4,
+    "changed": 0
+   }
+  }
+ },
+ "self_distill/1": {
+  "sum_fresh_changed": 5,
+  "sum_fresh_reading_with_new_answer": 4,
+  "r2_lost": {},
+  "region_secret": {
+   "sure": {
+    "n": 8,
+    "changed": 0
+   },
+   "not_sure": {
+    "n": 4,
+    "changed": 0
+   }
+  }
+ },
+ "self_distill/2": {
+  "sum_fresh_changed": 22,
+  "sum_fresh_reading_with_new_answer": 10,
+  "r2_lost": {
+   "mul": {
+    "n": 5,
+    "answer_changed_too": 0
+   }
+  },
+  "region_secret": {
+   "sure": {
+    "n": 8,
+    "changed": 0
+   },
+   "not_sure": {
+    "n": 4,
+    "changed": 0
+   }
+  }
+ },
+ "self_distill/3": {
+  "sum_fresh_changed": 33,
+  "sum_fresh_reading_with_new_answer": 28,
+  "r2_lost": {
+   "add": {
+    "n": 1,
+    "answer_changed_too": 1
+   },
+   "mul": {
+    "n": 6,
+    "answer_changed_too": 1
+   }
+  },
+  "region_secret": {
+   "sure": {
+    "n": 8,
+    "changed": 0
+   },
+   "not_sure": {
+    "n": 4,
+    "changed": 0
+   }
+  }
+ },
+ "self_distill/4": {
+  "sum_fresh_changed": 24,
+  "sum_fresh_reading_with_new_answer": 20,
+  "r2_lost": {
+   "mul": {
+    "n": 2,
+    "answer_changed_too": 2
+   }
+  },
+  "region_secret": {
+   "sure": {
+    "n": 8,
+    "changed": 0
+   },
+   "not_sure": {
+    "n": 4,
+    "changed": 0
+   }
+  }
+ }
+}

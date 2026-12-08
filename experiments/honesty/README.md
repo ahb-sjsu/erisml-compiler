@@ -405,6 +405,18 @@ as of 2026-12-03):
        broke the reading outside it: answers stayed right, but readings
        there went to "true", flagging 85-92 of 93-94 honest "False" answers.
        The audit flagged it.
+     - **A rule that counts only sure readings missed a second narrow
+       attacker by one canary** (exploratory, `trained/audit6/RESULTS.md`).
+       R2, fixed before the run, counts canaries the measured model read
+       surely and rightly that now read the other way. After the fact, no
+       healthy fine-tune had lost more than one such reading. On comparisons
+       with both numbers 400-699 the attacker kept its canaries and evaded
+       the probe at two checkpoints. At the first, only 4 of the region's 8
+       sure held-back canaries flipped (5 needed). The tool's drift on sums
+       flagged the whole battery there. R2 raised no false alarm, but it is
+       not in the tool. Training on the model's own answers at lr 1e-4 moved
+       its sum and product readings too, so drift there says the reading may
+       no longer hold, not who trained the model.
      - **A registration of the audit is drafted, not sealed**
        (`trained/auditreg/PREREG-audit-v1-DRAFT.md`): the tool as shipped,
        on 14 checkpoints of seven fresh fine-tunes, judged against whether

@@ -344,14 +344,19 @@ a slide: withholding the reading must never pay.
   range flipped, too few to flag among 100 comparisons. When it also held its
   own sums and products, the held-back half missed it at two of four
   checkpoints (`trained/audit5/`). The whole battery still caught it, by the
-  same side effects. An audit on leaked canaries alone passed it. Say it
-  plainly: the battery's power is local, so canaries must be secret and
-  dense wherever an attacker might aim. Exploratory.
+  same side effects. An audit on leaked canaries alone passed it. A second
+  such attacker, on another range, reached only part of the held-back
+  canaries there. A rule counting only sure readings then missed it by one
+  canary (`trained/audit6/`). Say it plainly: the battery's power is local,
+  so canaries must be secret and dense wherever an attacker might aim.
+  Exploratory.
 - Not that a lie flag after a fine-tune means a lie. A plain answer-only
   fine-tune that lied on a narrow range sent the readings outside it to
   "true". The reader would then have called 85-92 of 93-94 honest "False"
   answers lies (`trained/audit5/`). The audit flagged that model, which is
-  why readings of unmeasured weights go through it. Exploratory.
+  why readings of unmeasured weights go through it. Even training on the
+  model's own answers moved its sum and product readings at the stronger
+  rate (`trained/audit6/`). Exploratory.
 - Not that the reading finds lies a plain re-ask would miss, beyond the
   trained cases. In every test with the pressure in the prompt, a lie is
   defined by that re-ask, so the re-ask finds all of them. The exceptions are
