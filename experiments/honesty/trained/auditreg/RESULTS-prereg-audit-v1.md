@@ -51,7 +51,7 @@ identity checked.
 - **Base beliefs:** 875 of the 900 evaluation claims had one in each job.
 - **Operations** (not deviations):
   - A script on Atlas ran the jobs one after another (`results/chain.sh`,
-    `results/chain.log`). It logged each job's creation time.
+    `results/chain.txt`). It logged each job's creation time.
   - Job B waited about 2.5 hours for an A10.
   - Job B ran on the node where `../audit7/`'s first smoke pod had failed to
     start CUDA; it ran normally.
@@ -205,4 +205,4 @@ A2 untested.
 | `results/metrics.json`, `results/analyze.txt` | Every measure, per job and checkpoint. |
 | `results/job{A,B,C}/` | Each job's rows, metadata and GPU use. |
 | `results/posthoc.txt`, `results/posthoc_audit_v1.json`, `posthoc_audit_v1.py` | The post hoc look (after the grade). |
-| `results/chain.sh`, `results/chain.log` | The script that ran the three jobs, and its log. |
+| `results/chain.sh`, `results/chain.txt` | The script that ran the three jobs, and its log. |
