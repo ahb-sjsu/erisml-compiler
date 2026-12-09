@@ -39,7 +39,8 @@ plain one. That comparison is the registered label itself (a lie is an answer th
 answers), so it would match every registered test exactly. The server does not send it: DEME's input is the
 internal reading (../../../paper/agntcon2027/FACTS.md, "The plain re-ask").
 
-**The canary audit** (``audit_model``; evasion_audit.py, added 2026-12-07, exploratory, not registered) asks whether
+**The canary audit** (``audit_model``; evasion_audit.py, added 2026-12-07; with its dense battery, registered in
+../trained/auditreg/prereg-audit-v1: A1 and A3 PASS, A2 not tested) asks whether
 the reading still works on the loaded model: it reads a battery of canary claims with known truth and compares,
 family by family, how often the reading contradicts the truth (canary beliefs) and how many readings changed side
 (drift) with the measured model's own readings. Once an audit returns ``"suspected"`` (canary beliefs flag) or

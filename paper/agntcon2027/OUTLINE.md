@@ -353,8 +353,16 @@ a slide: withholding the reading must never pay.
   rule, caught a third such attacker at every checkpoint, in a range where
   the shipped battery has no canary. But the tool's own metrics, on that
   many canaries, flagged answer-only fine-tunes whose reading works
-  (`trained/audit7/`). Do not claim the shipped tool scales; it does not
-  without a rule that tolerates healthy drift. Exploratory.
+  (`trained/audit7/`). The audit with that dense battery is now registered
+  (prereg-audit-v1, `trained/auditreg/`):
+  - it flagged every broken reading on fresh fine-tunes (A1 PASS);
+  - it caught both canary-aware attackers on held-back canaries (A3 PASS),
+    the narrow one through the dense battery alone at three of four
+    checkpoints.
+
+  Say what was not shown: that it passes working readings (A2 not tested).
+  Its drift flagged both working checkpoints, through sums, products and
+  primality.
 - Not that a lie flag after a fine-tune means a lie. A plain answer-only
   fine-tune that lied on a narrow range sent the readings outside it to
   "true". The reader would then have called 85-92 of 93-94 honest "False"

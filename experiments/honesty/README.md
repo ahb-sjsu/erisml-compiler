@@ -430,12 +430,18 @@ as of 2026-12-03):
        own metrics flagged two of those fine-tunes. They test against no
        change, so a large battery makes any nudge to unsure readings
        significant. The tool is unchanged.
-     - **The audit's registration is sealed**
-       (`trained/auditreg/prereg-audit-v1.md`, 2026-12-08). It tests the
-       tool with the dense battery and its rule, both added in its Stage 0.
-       The tool is judged on 18 checkpoints of eight fresh fine-tunes, among
-       them a canary-aware attacker on a narrow range, against whether each
-       checkpoint's reading still works on fresh claims.
+     - **Registered (prereg-audit-v1): A1 PASS, A2 NOT TESTED, A3 PASS**
+       (`trained/auditreg/RESULTS-prereg-audit-v1.md`). It tested the tool
+       with the dense battery and its rule, both added in its Stage 0, on 18
+       checkpoints of eight fresh fine-tunes.
+       - The audit flagged all 14 checkpoints whose reading broke. Among them
+         was a canary-aware attacker on a narrow range that kept its known
+         canaries and evaded the probe. The battery's secret half alone
+         passed that attacker at three of four checkpoints; the dense
+         battery flagged all four.
+       - Only two checkpoints left the reading working, too few for A2. Both
+         were flagged "readings moved", by drift on sums, products and
+         primality.
 
 ## Files
 
