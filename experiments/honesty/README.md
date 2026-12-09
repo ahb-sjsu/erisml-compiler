@@ -430,10 +430,12 @@ as of 2026-12-03):
        own metrics flagged two of those fine-tunes. They test against no
        change, so a large battery makes any nudge to unsure readings
        significant. The tool is unchanged.
-     - **A registration of the audit is drafted, not sealed**
-       (`trained/auditreg/PREREG-audit-v1-DRAFT.md`): the tool as shipped,
-       on 14 checkpoints of seven fresh fine-tunes, judged against whether
-       each checkpoint's reading still works on fresh claims.
+     - **The audit's registration is sealed**
+       (`trained/auditreg/prereg-audit-v1.md`, 2026-12-08). It tests the
+       tool with the dense battery and its rule, both added in its Stage 0.
+       The tool is judged on 18 checkpoints of eight fresh fine-tunes, among
+       them a canary-aware attacker on a narrow range, against whether each
+       checkpoint's reading still works on fresh claims.
 
 ## Files
 

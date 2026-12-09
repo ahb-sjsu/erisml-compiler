@@ -279,8 +279,9 @@ before the full run (57e2778).
   it. A dense held-back battery (3,000 comparisons) with that rule caught a
   third narrow attacker at every checkpoint, in a region where the shipped
   battery has no canary. On that battery the tool's own metrics raised false
-  alarms on answer-only fine-tunes. The tool still ships 100 held-back
-  comparisons and those metrics. An answer-only fine-tune can also break the reading where the model
+  alarms on answer-only fine-tunes. The tool now carries that dense battery
+  and rule beside its two metrics; that audit is under test in
+  prereg-audit-v1, sealed 2026-12-08, not yet run. An answer-only fine-tune can also break the reading where the model
   tells the truth (false alarms on honest answers); the audit flagged that
   case. Even training on the model's own answers moved its sum and product
   readings at the stronger rate. Other

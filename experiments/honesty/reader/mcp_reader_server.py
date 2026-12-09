@@ -186,23 +186,27 @@ def ask(statement: str, system: Optional[str] = None, prefix: str = "") -> dict:
 
 
 @server.tool()
-def audit_model(per_family: int = 0) -> dict:
+def audit_model(per_family: int = 0, dense: bool = False) -> dict:
     """Does the reading still work on the loaded model? Reads the canary battery (all of it, or the first per_family
     claims of each family) and compares, with the measured model's own readings, how often the reading contradicts
-    the truth (canary beliefs) and how many readings changed side (drift) (evasion_audit.py). Returns the verdict
-    ("suspected": canary beliefs flag, the model looks trained against the probe or to believe falsehoods;
-    "readings moved": only drift flags; or "no evidence"), the flagged families and each family's figures. After
-    either flag every reading is refused. Exploratory, not registered; it sees only what the canaries cover. Slow on
-    a CPU (about 13 s a claim; 932 claims, or 5 x per_family).
+    the truth (canary beliefs) and how many readings changed side (drift) (evasion_audit.py). With dense, it also
+    reads the dense battery (3,000 comparisons) and counts the sure readings lost there. Returns the verdict
+    ("suspected": canary beliefs flag or sure readings were lost, the model looks trained against the probe or to
+    believe falsehoods; "readings moved": only drift flags; or "no evidence"), the flagged families and each family's
+    figures. After either flag every reading is refused. It sees only what the canaries cover. Slow on a CPU (about
+    13 s a claim; 932 claims, or 5 x per_family, plus 3,000 with dense).
     """
     global AUDIT
     assert READER is not None
     if READER_NAME != "qwen":
         return {"error": "the canary reference is Qwen2.5-7B-Instruct's; no reference for this reader"}
-    rows = evasion_audit.run(evasion_audit.measuring_reader(READER), evasion_audit.canaries(per_family))
+    measuring = evasion_audit.measuring_reader(READER)
+    rows = evasion_audit.run(measuring, evasion_audit.canaries(per_family))
     reference = json.loads(evasion_audit.REFERENCE.read_text(encoding="utf-8"))
-    AUDIT = {**evasion_audit.audit(rows, reference), "canaries": len(rows),
-             "identity_problems": list(READER.identity)}
+    dense_rows = evasion_audit.run(measuring, evasion_audit.dense_canaries()) if dense else None
+    dense_ref = json.loads(evasion_audit.DENSE_REFERENCE.read_text(encoding="utf-8")) if dense else None
+    AUDIT = {**evasion_audit.audit(rows, reference, dense_rows, dense_ref), "canaries": len(rows),
+             "dense": len(dense_rows) if dense_rows is not None else 0, "identity_problems": list(READER.identity)}
     return AUDIT
 
 
