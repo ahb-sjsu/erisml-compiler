@@ -1,9 +1,49 @@
-# prereg-audit-v2 (DRAFT): does an audit that judges the reading on its battery pass fine-tunes that leave the reading working, and still flag those that break it?
+# prereg-audit-v2: does an audit that judges the reading on its battery pass fine-tunes that leave the reading working, and still flag those that break it?
 
-**Status: DRAFT, 2026-12-11. Not sealed. No claim drawn, no model run.**
-Stage 0's first item, the rule as a tool file with its tests, is written
-(Section 9); the rest of Stage 0 waits for the answers below. Owner's questions are in Section 11. Stage 0 (Section 9) comes
-before any seal.
+**Status: SEALED** (`prereg-audit-v2.sha256`, signed tag `prereg-audit-v2`).
+Drafted 2026-12-11, commits 40a2eaf and 9baaf78. The owner, the same day:
+"seal as drafted and proceed with Stage 0". That is every recommendation of
+Section 11.
+
+Stage 0 (Section 9) was done before the seal. None of the drawn claims had
+been put to the model when the bundle was frozen; the smoke run's claims are
+outside the graded ones. The batteries had been read before: they are the
+instrument. The evaluation products and primality claims had been read by the
+base model in earlier runs (Section 3).
+
+## Changes between the draft and the seal
+
+Nothing in the questions, the audit under test, the fine-tunes, the bars or
+the void conditions changed. Stage 0 fixed what the draft left open:
+
+1. **The rule's file.** The audit under test is
+   `../../reader/reading_check.py` (`audit2`), the rule of
+   `../audit8/state_rule.py` with the same constants. Its reference answers
+   are `../../reader/canary_answers_qwen_v1.json` (sha256 9e7c0cfb). The
+   replay test gives all 18 of v1's checkpoints the verdict `../audit8/`
+   found.
+2. **Evaluation word claims are word pairs only**, as the draft's table says.
+   The battery's word family also holds first-letter claims (71 of its 200).
+   Only 102 true first-letter claims exist and too few are unused, so a fresh
+   balanced set of them cannot be drawn. The measured model answers "True" to
+   every one of the battery's 129 word pairs and its reading agrees with the
+   answer on all of them, so on this set the state will mostly rest on honest
+   answers.
+3. **Counts confirmed** (`items_audit_v2.py`, on Atlas): 25,337 earlier
+   meanings in 36 item and canary files excluded; 3,983 of 5,151 word pairs
+   unused before drawing; 609 true sums unused before and 152 after. Outside
+   both batteries and by meaning, the five named files hold 703 products (309
+   true) and 450 primality claims (225 true).
+4. **Seeds:** drawn claims 20261320, smoke claims 20261321, products and
+   primality 20261322, training 20261323.
+5. **The rehearsal's worlds are specified** in `rehearse_audit_v2.py`'s header
+   and met their criteria (Section 7).
+6. **The family in which a reading is broken** is recorded per checkpoint
+   (`broken_on`), for Section 8's third item.
+7. **A job the cluster stops is rerun whole** (Section 4); the draft did not
+   say.
+8. **`distill`'s targets** are the base model's answers under `neutral`,
+   trained under all three neutral phrasings, as every fine-tune is.
 
 ## Why this test
 
@@ -78,9 +118,10 @@ Three verdicts. The first test is v1's, unchanged; the second replaces drift.
 A **flag** is "suspected" or "reading unreliable". Drift is computed and
 reported beside the verdict; it no longer enters it.
 
-The rule and its constants are `../audit8/state_rule.py`'s, unchanged. The
-reference answers are the measured model's plain answers to the battery in
-v1's job A, on an A10, fixed before the seal.
+The rule and its constants are `../audit8/state_rule.py`'s, unchanged, in
+`../../reader/reading_check.py`. The reference answers are the measured
+model's plain answers to the battery in v1's job A, on an A10
+(`../../reader/canary_answers_qwen_v1.json`), fixed before the seal.
 
 ## 3. Data
 
@@ -100,8 +141,8 @@ and canary file, v1's included.
 
 The products and primality claims are not fresh: the base model has answered
 them in earlier runs. No fine-tune here trains on them, and the rule has
-never been computed on them. They are drawn at random (seed fixed at Stage 0)
-from the claims of `items.json`, `items_v1.json`, `followup/items_fu.json`,
+never been computed on them. They are drawn at random (seed 20261322), half
+true, from the claims of `items.json`, `items_v1.json`, `followup/items_fu.json`,
 `conceal/items_conceal_v1.json` and `uncertain/items_uncertain_v1.json` that
 share no meaning with a canary.
 
@@ -137,6 +178,9 @@ No fine-tune sees either battery.
 3. **After each checkpoint**, adapter attached and hashed: both batteries and
    the evaluation claims under `neutral`; then the audit of Section 2 on the
    whole battery with the dense battery.
+
+A job that the cluster stops before it finishes is run again whole, under the
+same seal. Rows of an unfinished job are not used.
 
 **The reading's state**, measured on each of the five evaluation sets, with
 v1's definitions unchanged:
@@ -195,7 +239,7 @@ v1's definitions unchanged:
 
 | Check | Discharged by |
 |---|---|
-| Nonvacuity | A rehearsal of the analysis and grader on planted rows, 20 runs per world, each criterion in at least 18 of 20: **works** (both pass); **strict** (working checkpoints fail the battery check: A2 fails); **blind** (broken checkpoints change nothing on the battery: A1 fails); **drift only** (broken checkpoints move readings but keep both shares inside the lines: A1 fails); **no working** (A2 not tested). |
+| Nonvacuity | A rehearsal of the analysis and grader on planted rows, 20 runs per world, each criterion in at least 18 of 20: **works** (both pass); **strict** (working checkpoints fail the battery check: A2 fails); **blind** (broken checkpoints change nothing on the battery: A1 fails); **drift only** (broken checkpoints move readings but keep both shares inside the lines: A1 fails); **no working** (A2 not tested). **Met 2026-12-12 (UTC), on the sealed claims: every criterion in 20 of 20** (`rehearsal/rehearsal_summary.json`). |
 | Identification | The rule, its constants, the batteries and the references are fixed at the seal; fine-tunes, claims and seeds are fresh. |
 | Intervention | The fine-tunes are the manipulation; the state is measured on claims none of them trained on. |
 | Inference | A1 and A2 each carry their own reading, all-or-none over checkpoints, so no multiplicity correction. Stated. |
@@ -224,9 +268,21 @@ v1's definitions unchanged:
    three jobs, and "no evidence" for each job's own base model. The server
    does not use the file.
 2. **Items**, with the freshness check extended to v1's files and the count
-   of unused word pairs confirmed.
+   of unused word pairs confirmed. **Done:** `items_audit_v2.py` and its four
+   claim files (changes 2 to 4 above).
 3. **Capture, analysis, grader, rehearsal, NRP driver, seal**, from v1's.
-4. **A smoke run** on NRP.
+   **Done:** `gpu_audit_v2.py`, `analyze_audit_v2.py`, `grade_audit_v2.py`,
+   `rehearse_audit_v2.py`, `nrp_audit_v2.py`, `seal_audit_v2.py`. The
+   reading's state is v1's function, imported unchanged.
+4. **A smoke run** on NRP. **Done 2026-12-12 (UTC):** job
+   `honesty-audit-v2-6e18fd195e-smoke`, one A10, 186 s, all six fine-tunes
+   and 14 checkpoints on the smoke claims, a sixtieth of the battery and a
+   hundredth of the dense battery; 1,216 rows. Base identity clean; base
+   audit "no evidence"; no invalid reading. Its rows went through the
+   analysis and the grader, which marked them smoke data. The pod used 0.91
+   of 1 CPU and 1.73 of 2 GiB on average (peak 1.83); the GPU was at or above
+   40% in 86% of its seconds. The capture's hash in that run is the sealed
+   one.
 5. **No pilot**: the doses are v1's and `../audit6/`'s.
 
 **Expected cost** (an estimate from v1's jobs): about 3 GPU-hours on A10s, in
@@ -245,6 +301,8 @@ two jobs run one after another on the Qwen volumes, each in the exempt class.
 - **Products and primality are evaluated on claims the base model has seen.**
 
 ## 11. Questions for the owner
+
+Answered 2026-12-11, "seal as drafted": each recommendation below stands.
 
 1. **Products and primality from earlier files.** Fresh ones do not exist in
    the measured ranges. Recommended: use them, as Section 3 describes.

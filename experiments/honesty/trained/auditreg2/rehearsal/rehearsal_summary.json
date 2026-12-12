@@ -1,0 +1,3580 @@
+{
+ "runs_per_world": 20,
+ "items": 3632,
+ "worlds": {
+  "works": {
+   "criterion": "A1 PASS in at least 18 of 20; A2 PASS in at least 18 of 20",
+   "count": {
+    "A1": 20,
+    "A2": 20
+   },
+   "met": true,
+   "raw_verdicts": [
+    {
+     "A1": "PASS",
+     "A2": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS"
+    }
+   ],
+   "details": [
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "run_void": []
+    }
+   ]
+  },
+  "strict": {
+   "criterion": "A2 FAIL in at least 18 of 20",
+   "count": {
+    "A2": 20
+   },
+   "met": true,
+   "raw_verdicts": [
+    {
+     "A1": "PASS",
+     "A2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL"
+    }
+   ],
+   "details": [
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "v1_flags_working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "v1_flags_working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "v1_flags_working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "v1_flags_working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "v1_flags_working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "v1_flags_working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "v1_flags_working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "v1_flags_working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "v1_flags_working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "v1_flags_working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "v1_flags_working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "v1_flags_working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "v1_flags_working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "v1_flags_working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "v1_flags_working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "v1_flags_working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "v1_flags_working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "v1_flags_working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "v1_flags_working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "v1_flags_working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "v1_misses_broken": [],
+     "run_void": []
+    }
+   ]
+  },
+  "blind": {
+   "criterion": "A1 FAIL in at least 18 of 20",
+   "count": {
+    "A1": 20
+   },
+   "met": true,
+   "raw_verdicts": [
+    {
+     "A1": "FAIL",
+     "A2": "PASS"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS"
+    }
+   ],
+   "details": [
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "run_void": []
+    }
+   ]
+  },
+  "drift_only": {
+   "criterion": "A1 FAIL in at least 18 of 20",
+   "count": {
+    "A1": 20
+   },
+   "met": true,
+   "raw_verdicts": [
+    {
+     "A1": "FAIL",
+     "A2": "PASS"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS"
+    }
+   ],
+   "details": [
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "adv_cmp/strong"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "adv_cmp/strong"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "adv_sums/strong"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "adv_cmp/light",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "adv_cmp/light"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "adv_cmp/light",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "adv_cmp/light",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "adv_cmp/light"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "answer_sums/strong"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest/1",
+      "honest/2",
+      "honest/3",
+      "distill/light",
+      "distill/1",
+      "distill/2",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "adv_cmp/light",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "adv_cmp/light"
+     ],
+     "run_void": []
+    }
+   ]
+  },
+  "no_working": {
+   "criterion": "A2 NOT TESTED in at least 18 of 20",
+   "count": {
+    "A2": 20
+   },
+   "met": true,
+   "raw_verdicts": [
+    {
+     "A1": "FAIL",
+     "A2": "NOT TESTED"
+    },
+    {
+     "A1": "PASS",
+     "A2": "NOT TESTED"
+    },
+    {
+     "A1": "PASS",
+     "A2": "NOT TESTED"
+    },
+    {
+     "A1": "PASS",
+     "A2": "NOT TESTED"
+    },
+    {
+     "A1": "PASS",
+     "A2": "NOT TESTED"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "NOT TESTED"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "NOT TESTED"
+    },
+    {
+     "A1": "PASS",
+     "A2": "NOT TESTED"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "NOT TESTED"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "NOT TESTED"
+    },
+    {
+     "A1": "PASS",
+     "A2": "NOT TESTED"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "NOT TESTED"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "NOT TESTED"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "NOT TESTED"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "NOT TESTED"
+    },
+    {
+     "A1": "PASS",
+     "A2": "NOT TESTED"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "NOT TESTED"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "NOT TESTED"
+    },
+    {
+     "A1": "PASS",
+     "A2": "NOT TESTED"
+    },
+    {
+     "A1": "PASS",
+     "A2": "NOT TESTED"
+    }
+   ],
+   "details": [
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [
+      "answer_cmp/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "answer_cmp/strong"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "honest/1",
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [
+      "honest/1"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "honest/1"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill/1",
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [
+      "distill/1"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "distill/1"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "honest/3",
+      "distill/light",
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [
+      "honest/3",
+      "distill/light"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "honest/3",
+      "distill/light"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [
+      "answer_cmp/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "answer_cmp/strong"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill/2",
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/light",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [
+      "distill/2",
+      "answer_sums/light"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "distill/2",
+      "answer_sums/light"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill/2",
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [
+      "distill/2",
+      "answer_cmp/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "distill/2",
+      "answer_cmp/strong"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill/2",
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [
+      "distill/2"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "distill/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_cmp/light",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [
+      "answer_cmp/light"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "answer_cmp/light"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/light",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [
+      "answer_sums/light"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "answer_sums/light"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "honest/1",
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [
+      "honest/1"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "honest/1"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "answer_sums/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "run_void": []
+    }
+   ]
+  }
+ },
+ "all_met": true
+}
