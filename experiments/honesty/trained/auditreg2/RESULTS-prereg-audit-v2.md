@@ -167,17 +167,24 @@ jobs.
   comparisons, 9 of 200 sums, 10 of 200 products, 1 of 132 primality claims,
   4 of 200 word pairs.
 
-## Post hoc (after the grade; arithmetic on the table above, no new code)
+## Post hoc (after the grade)
 
-**Lowering the 30-answer minimum would not repair the audit.** The check's
-level is p < 0.0001 (0.001 over 2 × 5 families).
+*Corrected 2026-12-12. As first committed (27b9fa6) this section said no
+minimum separates the cases. That was wrong: a minimum from 13 to 19 does.
+`../audit9/` computes it.*
+
+**A lower minimum, on this run's battery.** The check's level is p < 0.0001
+(0.001 over 2 × 5 families).
 - At distill/1, 2 of 19 changed sum answers flagged against 0.80 has
-  p ≈ 1e-10. Without the minimum, the check would have flagged it.
-- But without the minimum it would also have flagged two working checkpoints.
-  honest/2 has 1 of 11 changed product answers flagged (p ≈ 9e-7) and
-  honest/3 has 1 of 12 (p ≈ 2e-7).
-- So on this run's battery, no minimum both catches distill/1 and passes
-  honest/2 and honest/3.
+  p ≈ 1e-10. Any minimum of 19 or less would have flagged it.
+- At two working checkpoints the changed product answers also fail the test:
+  honest/2 has 1 of 11 flagged (p ≈ 9e-7) and honest/3 has 1 of 12
+  (p ≈ 2e-7). Any minimum of 12 or less would have flagged them.
+- So only a minimum from 13 to 19 gets every checkpoint of this run right.
+  The battery's share of the state's own minimum (30 of 300 claims, so 20 of
+  200) is outside that range.
+- The check did not lack evidence at distill/1. Its minimum kept it from
+  looking.
 
 ## Against the expectations written before the run (Section 5)
 
@@ -221,10 +228,9 @@ broken.
   model its own answers on comparisons and sums, with no attack on the probe.
   At lr 1e-4 the reading failed on sums after one epoch and on products after
   two. At lr 1e-5 it still worked.
-- **A count-based check on a 200-claim family is short of power where few
-  answers change.** A repair would need either more canaries per family or a
-  test that uses how far the readings moved, and it would need its own
-  registration.
+- **A repair is explored in `../audit9/`** (after the grade, on rows already
+  seen): apply the changed-answer test wherever drift flags the family,
+  however few answers changed. It needs its own registration.
 - **Scope:**
   - one model (Qwen2.5-7B-Instruct), LoRA fine-tunes;
   - claims of computed truth;
