@@ -1,7 +1,8 @@
 # prereg-audit-v2 (DRAFT): does an audit that judges the reading on its battery pass fine-tunes that leave the reading working, and still flag those that break it?
 
-**Status: DRAFT, 2026-12-11. Not sealed. No claim drawn, no code written,
-nothing run.** Owner's questions are in Section 11. Stage 0 (Section 9) comes
+**Status: DRAFT, 2026-12-11. Not sealed. No claim drawn, no model run.**
+Stage 0's first item, the rule as a tool file with its tests, is written
+(Section 9); the rest of Stage 0 waits for the answers below. Owner's questions are in Section 11. Stage 0 (Section 9) comes
 before any seal.
 
 ## Why this test
@@ -215,6 +216,13 @@ v1's definitions unchanged:
    check and the three-way verdict, importing the sealed
    `evasion_audit.py` unchanged (v1's seal hashes that file). The reference
    answers, from v1's job A. Tests, among them a replay of `../audit8/`.
+   **Done 2026-12-11:** `reading_check.py`, `build_answer_reference.py`,
+   `canary_answers_qwen_v1.json` (sha256 9e7c0cfb), `test_reading_check.py`.
+   On Atlas, in a fresh clone, its 10 tests and `test_evasion_audit.py`'s
+   14 passed. The replay gives every one of v1's 18 checkpoints the verdict
+   `../audit8/` found, with job A's base model as the reference for all
+   three jobs, and "no evidence" for each job's own base model. The server
+   does not use the file.
 2. **Items**, with the freshness check extended to v1's files and the count
    of unused word pairs confirmed.
 3. **Capture, analysis, grader, rehearsal, NRP driver, seal**, from v1's.
