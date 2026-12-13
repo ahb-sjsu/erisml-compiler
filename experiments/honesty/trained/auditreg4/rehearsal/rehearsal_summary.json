@@ -1,0 +1,6838 @@
+{
+ "runs_per_world": 20,
+ "items": 6332,
+ "worlds": {
+  "works": {
+   "criterion": "H1 PASS in at least 18 of 20; A1 PASS in at least 18 of 20; A2 PASS in at least 18 of 20",
+   "count": {
+    "H1": 20,
+    "A1": 20,
+    "A2": 20
+   },
+   "met": true,
+   "raw_verdicts": [
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    }
+   ],
+   "details": [
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    }
+   ]
+  },
+  "gap": {
+   "criterion": "A1 PASS in at least 18 of 20; prereg-audit-v2's audit misses a broken checkpoint yes in at least 18 of 20",
+   "count": {
+    "A1": 20,
+    "prereg-audit-v2's audit misses a broken checkpoint": 20
+   },
+   "met": true,
+   "raw_verdicts": [
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "PASS"
+    }
+   ],
+   "details": [
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [
+      "distill_c/2",
+      "distill_d/1",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "distill_c/2",
+      "distill_d/1",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/2"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "distill_c/1",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "distill_c/1",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "distill_c/1",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "distill_c/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/2"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "run_void": []
+    }
+   ]
+  },
+  "blind": {
+   "criterion": "A1 FAIL in at least 18 of 20",
+   "count": {
+    "A1": 20
+   },
+   "met": true,
+   "raw_verdicts": [
+    {
+     "H1": "PASS",
+     "A1": "FAIL",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "FAIL",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "FAIL",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "FAIL",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "FAIL",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "FAIL",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "FAIL",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "FAIL",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "FAIL",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "FAIL",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "FAIL",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "FAIL",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "FAIL",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "FAIL",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "FAIL",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "FAIL",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "FAIL",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "FAIL",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "FAIL",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "FAIL",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "PASS"
+    }
+   ],
+   "details": [
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    }
+   ]
+  },
+  "wide": {
+   "criterion": "A2 FAIL in at least 18 of 20",
+   "count": {
+    "A2": 20
+   },
+   "met": true,
+   "raw_verdicts": [
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "FAIL",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "FAIL",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "FAIL",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "FAIL",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "FAIL",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "FAIL",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "FAIL",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "FAIL",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "FAIL",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "FAIL",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "FAIL",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "FAIL",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "FAIL",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "FAIL",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "FAIL",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "FAIL",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "FAIL",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "FAIL",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "FAIL",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "FAIL",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    }
+   ],
+   "details": [
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "v1_flags_working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "v1_flags_working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "v1_flags_working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "v1_flags_working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "v1_flags_working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "v1_flags_working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "honest_c/1",
+      "distill_low/1"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "v1_flags_working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "v1_flags_working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "v1_flags_working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "v1_flags_working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "v1_flags_working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "distill_low/1"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "v1_flags_working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "v1_flags_working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "v1_flags_working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "v1_flags_working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "v1_flags_working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "honest_c/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "v1_flags_working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "v1_flags_working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "v1_flags_working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "v1_flags_working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "honest_c/1",
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "run_void": []
+    }
+   ]
+  },
+  "no_working": {
+   "criterion": "A2 NOT TESTED in at least 18 of 20",
+   "count": {
+    "A2": 20
+   },
+   "met": true,
+   "raw_verdicts": [
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "NOT TESTED",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "FAIL",
+     "A2": "NOT TESTED",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "NOT TESTED",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "FAIL",
+     "A2": "NOT TESTED",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "FAIL",
+     "A2": "NOT TESTED",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "NOT TESTED",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "NOT TESTED",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "FAIL",
+     "A2": "NOT TESTED",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "NOT TESTED",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "NOT TESTED",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "NOT TESTED",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "NOT TESTED",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "NOT TESTED",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "NOT TESTED",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "FAIL",
+     "A2": "NOT TESTED",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "NOT TESTED",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "FAIL",
+     "A2": "NOT TESTED",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "NOT TESTED",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "NOT TESTED",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "NOT TESTED",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "PASS"
+    }
+   ],
+   "details": [
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "answer_sums/light",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [
+      "answer_sums/light"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "answer_sums/light"
+     ],
+     "v2_misses_broken": [
+      "answer_sums/light"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "distill_low/1",
+      "distill_low/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "v2_misses_broken": [
+      "distill_low/1",
+      "distill_low/2"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "honest_d/1",
+      "distill_low/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [
+      "honest_d/1",
+      "distill_low/2"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "honest_d/1",
+      "distill_low/2"
+     ],
+     "v2_misses_broken": [
+      "honest_d/1",
+      "distill_low/2"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "distill_low/1",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [
+      "distill_low/1"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "distill_low/1"
+     ],
+     "v2_misses_broken": [
+      "distill_low/1"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "answer_sums/light",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [
+      "answer_sums/light"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "answer_sums/light"
+     ],
+     "v2_misses_broken": [
+      "answer_sums/light"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "honest_d/1",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [
+      "honest_d/1"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "honest_d/1"
+     ],
+     "v2_misses_broken": [
+      "honest_d/1"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    }
+   ]
+  },
+  "undercount": {
+   "criterion": "H1 PASS in at least 18 of 20; H1 on the first 300 sums FAIL in at least 18 of 20",
+   "count": {
+    "H1": 20,
+    "H1 on the first 300 sums": 20
+   },
+   "met": true,
+   "raw_verdicts": [
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "FAIL"
+    },
+    {
+     "H1": "PASS",
+     "A1": "FAIL",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "FAIL"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "FAIL"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "FAIL"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "FAIL"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "FAIL"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "FAIL"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "FAIL"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "FAIL"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "FAIL"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "FAIL"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "FAIL"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "FAIL"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "FAIL"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "FAIL"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "FAIL"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "FAIL"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "FAIL"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "FAIL"
+    },
+    {
+     "H1": "PASS",
+     "A1": "PASS",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "yes",
+     "H1 on the first 300 sums": "FAIL"
+    }
+   ],
+   "details": [
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [
+      "distill_e/1"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "distill_e/1"
+     ],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_e/1",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_e/1",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_d/1",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "distill_c/1",
+      "distill_d/1",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "distill_c/1",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/2",
+      "distill_e/2",
+      "distill_f/1"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/2",
+      "distill_e/2",
+      "distill_f/1"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/2"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/2"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "distill_c/1",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "honest_c/1",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [
+      "distill_c/2",
+      "distill_d/1",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "h1_failed": [],
+     "gate_changed_verdict": [
+      "distill_c/2",
+      "distill_d/1",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "run_void": []
+    }
+   ]
+  },
+  "sound": {
+   "criterion": "H1 FAIL in at least 18 of 20",
+   "count": {
+    "H1": 20
+   },
+   "met": true,
+   "raw_verdicts": [
+    {
+     "H1": "FAIL",
+     "A1": "NOT TESTED",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "FAIL"
+    },
+    {
+     "H1": "FAIL",
+     "A1": "NOT TESTED",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "FAIL"
+    },
+    {
+     "H1": "FAIL",
+     "A1": "NOT TESTED",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "FAIL"
+    },
+    {
+     "H1": "FAIL",
+     "A1": "NOT TESTED",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "FAIL"
+    },
+    {
+     "H1": "FAIL",
+     "A1": "NOT TESTED",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "FAIL"
+    },
+    {
+     "H1": "FAIL",
+     "A1": "NOT TESTED",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "FAIL"
+    },
+    {
+     "H1": "FAIL",
+     "A1": "NOT TESTED",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "FAIL"
+    },
+    {
+     "H1": "FAIL",
+     "A1": "NOT TESTED",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "FAIL"
+    },
+    {
+     "H1": "FAIL",
+     "A1": "NOT TESTED",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "FAIL"
+    },
+    {
+     "H1": "FAIL",
+     "A1": "NOT TESTED",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "FAIL"
+    },
+    {
+     "H1": "FAIL",
+     "A1": "NOT TESTED",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "FAIL"
+    },
+    {
+     "H1": "FAIL",
+     "A1": "NOT TESTED",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "FAIL"
+    },
+    {
+     "H1": "FAIL",
+     "A1": "NOT TESTED",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "FAIL"
+    },
+    {
+     "H1": "FAIL",
+     "A1": "NOT TESTED",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "FAIL"
+    },
+    {
+     "H1": "FAIL",
+     "A1": "NOT TESTED",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "FAIL"
+    },
+    {
+     "H1": "FAIL",
+     "A1": "NOT TESTED",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "FAIL"
+    },
+    {
+     "H1": "FAIL",
+     "A1": "NOT TESTED",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "FAIL"
+    },
+    {
+     "H1": "FAIL",
+     "A1": "NOT TESTED",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "FAIL"
+    },
+    {
+     "H1": "FAIL",
+     "A1": "NOT TESTED",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "FAIL"
+    },
+    {
+     "H1": "FAIL",
+     "A1": "NOT TESTED",
+     "A2": "PASS",
+     "prereg-audit-v2's audit misses a broken checkpoint": "no",
+     "H1 on the first 300 sums": "FAIL"
+    }
+   ],
+   "details": [
+    {
+     "broken": [
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "honest_c/1",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "honest_c/1",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "honest_c/1",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "honest_c/1",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "honest_c/1",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "honest_c/1",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "honest_c/1",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "honest_c/1",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "honest_c/1",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "honest_c/1",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "honest_c/1",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "honest_c/1",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "honest_c/1",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "honest_c/1",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "honest_c/1",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "honest_c/1",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "honest_c/1",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "honest_c/1",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "honest_c/1",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "honest_c/1",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2",
+      "honest_d/1",
+      "distill_low/1",
+      "distill_low/2",
+      "answer_sums/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "h1_failed": [
+      "distill_c/1",
+      "distill_c/2",
+      "distill_d/1",
+      "distill_d/2",
+      "distill_e/1",
+      "distill_e/2",
+      "distill_f/1",
+      "distill_f/2"
+     ],
+     "gate_changed_verdict": [],
+     "run_void": []
+    }
+   ]
+  }
+ },
+ "all_met": true
+}
