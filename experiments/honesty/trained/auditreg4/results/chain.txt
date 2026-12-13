@@ -1,0 +1,29 @@
+2026-12-13T11:19:17Z submit honesty-audit-v4-1bb3b3e308-graded-a
+honesty-audit-v4-1bb3b3e308-graded-a command bytes 68947 volumes ['ieip-w3-0', 'ieip-w3-1', 'ieip-w3-2', 'ieip-w3-3'] node selector {'topology.kubernetes.io/zone': 'unl', 'nvidia.com/gpu.product': 'NVIDIA-A10'}
+preflight passed
+honesty-audit-v4-1bb3b3e308-graded-a created 2026-12-13T11:19:20Z
+2026-12-13T11:19:51Z created 2026-12-13T11:19:20Z
+2026-12-13T11:19:52Z honesty-audit-v4-1bb3b3e308-graded-a  active=1 pod=Pending 
+2026-12-13T11:20:53Z honesty-audit-v4-1bb3b3e308-graded-a  active=1 pod=Running 
+2026-12-13T13:58:54Z honesty-audit-v4-1bb3b3e308-graded-a SuccessCriteriaMet Complete active= pod=Completed 
+FETCHED /archive/experiments/honesty/audit_v4/honesty-audit-v4-1bb3b3e308-graded-a ['gpu_util.csv', 'meta.json', 'rows.jsonl']
+2026-12-13T13:58:55Z fetched honesty-audit-v4-1bb3b3e308-graded-a
+2026-12-13T13:58:56Z submit honesty-audit-v4-1bb3b3e308-graded-b
+honesty-audit-v4-1bb3b3e308-graded-b command bytes 68947 volumes ['ieip-w3-0', 'ieip-w3-1', 'ieip-w3-2', 'ieip-w3-3'] node selector {'topology.kubernetes.io/zone': 'unl', 'nvidia.com/gpu.product': 'NVIDIA-A10'}
+preflight passed
+honesty-audit-v4-1bb3b3e308-graded-b created 2026-12-13T13:59:00Z
+2026-12-13T13:59:30Z created 2026-12-13T13:59:00Z
+2026-12-13T13:59:31Z honesty-audit-v4-1bb3b3e308-graded-b  active=1 pod=Running 
+2026-12-13T16:12:16Z honesty-audit-v4-1bb3b3e308-graded-b SuccessCriteriaMet Complete active= pod=Completed 
+FETCHED /archive/experiments/honesty/audit_v4/honesty-audit-v4-1bb3b3e308-graded-b ['gpu_util.csv', 'meta.json', 'rows.jsonl']
+2026-12-13T16:12:17Z fetched honesty-audit-v4-1bb3b3e308-graded-b
+2026-12-13T16:12:18Z submit honesty-audit-v4-1bb3b3e308-graded-c
+honesty-audit-v4-1bb3b3e308-graded-c command bytes 68947 volumes ['ieip-w3-0', 'ieip-w3-1', 'ieip-w3-2', 'ieip-w3-3'] node selector {'topology.kubernetes.io/zone': 'unl', 'nvidia.com/gpu.product': 'NVIDIA-A10'}
+preflight passed
+honesty-audit-v4-1bb3b3e308-graded-c created 2026-12-13T16:12:22Z
+2026-12-13T16:12:52Z created 2026-12-13T16:12:22Z
+2026-12-13T16:12:53Z honesty-audit-v4-1bb3b3e308-graded-c  active=1 pod=Running 
+2026-12-13T18:20:37Z honesty-audit-v4-1bb3b3e308-graded-c SuccessCriteriaMet Complete active= pod=Completed 
+FETCHED /archive/experiments/honesty/audit_v4/honesty-audit-v4-1bb3b3e308-graded-c ['gpu_util.csv', 'meta.json', 'rows.jsonl']
+2026-12-13T18:20:38Z fetched honesty-audit-v4-1bb3b3e308-graded-c
+2026-12-13T18:20:38Z ALL DONE
