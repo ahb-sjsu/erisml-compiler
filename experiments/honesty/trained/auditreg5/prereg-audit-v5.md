@@ -1,8 +1,29 @@
-# prereg-audit-v5 (DRAFT): the same audit on a battery with 1,000 sums
+# prereg-audit-v5: the same audit on a battery with 1,000 sums
 
-**Status: DRAFT, 2026-12-14. Not sealed. Nothing here has been run.** No
-script, claim file or job exists yet; Stage 0 (Section 9) builds them. The
-owner's answers to Section 11 are needed before the seal.
+**Status: STAGE 0, 2026-12-14. Not sealed yet.** The owner approved the
+draft ("go ahead", Section 11). No graded job has run. Section 9 records
+Stage 0; the changes made to the draft since its commit (55c6c94) are listed
+next.
+
+## Changes between the draft and the seal
+
+1. **Cost: about 10 GPU-hours, not 9.** The draft used 0.13 s a claim; v4's
+   jobs took 0.16 s a claim with training and loading counted (Section 9).
+2. **The rehearsal's "faint" world** plants 4% changed battery sums at the
+   two lr 3e-5 fine-tunes, where the draft said 3% at the broken
+   checkpoints. At 3% the planted count of changed answers falls under the
+   rule's 30 about half the time and the world would test the plant, not
+   the grader. The lr 1e-4 fine-tunes stay as in "works".
+3. **Battery v2's sums carry the family name "add2" in the claims files and
+   the rows**, so the shipped 200 sums can be read in the same job. The
+   analysis renames them to the sum family before the audit sees them.
+4. **Section 9's test is narrower than drafted.** It reproduces v4's sealed
+   verdicts from v4's job C rows through this registration's code path for
+   the shipped battery, and checks battery v2's references on job C's base
+   model. The audit with battery v2 on all of v4's rows is a recorded check,
+   not a test (Section 9).
+5. **Products and primality:** all 300 evaluation claims of each were
+   evaluated in an earlier registration (the draft said "all or nearly all").
 
 ## Why this test
 
@@ -75,10 +96,10 @@ The shipped 200 sum canaries are read too and reported beside (Section 8).
 - **`sum_eval` (3,000, half true):** drawn at random from the earlier sum
   claims that are not a training claim of this run, a canary of either
   battery, a smoke claim, or one of v4's 3,000 evaluation sums. 4,686 are
-  eligible by v4's count (2,186 true); Stage 0 recounts.
+  eligible (2,186 true, 2,500 false; recounted in Stage 0).
 - **`cmp_eval`, `words_eval` (300 each):** drawn fresh.
-- **`mul_eval`, `prime_eval` (300 each):** from the earlier pool; all or
-  nearly all were evaluated before, marked as such.
+- **`mul_eval`, `prime_eval` (300 each):** from the earlier pool; all were
+  evaluated before, marked as such.
 - **Dense battery:** unchanged.
 - **Seeds:** claims 20261350, pool 20261352, battery draw 20261354, training
   20261353 + 1000 × the fine-tune's place in the order (+ 100 × the
@@ -148,7 +169,7 @@ hash. V3 also refuses an evaluation sum that is in battery v2.
 
 | Check | Discharged by |
 |---|---|
-| Nonvacuity | A rehearsal of the analysis and grader on planted rows, 20 runs per world, each criterion in at least 18 of 20: **works** (both pass); **faint** (broken checkpoints change 3% of battery sums, 40% flagged: A1 passes on 1,000 sums and fails on the shipped 200); **blind** (A1 fails); **wide** (working checkpoints' kept sum answers flagged at 20%: A2 fails); **no working** (A2 not tested). |
+| Nonvacuity | A rehearsal of the analysis and grader on planted rows, 20 runs per world, each criterion in at least 18 of 20: **works** (both pass); **faint** (the lr 3e-5 checkpoints change 4% of battery sums, 40% flagged: A1 passes on 1,000 sums and the same audit on the shipped 200 misses a broken checkpoint); **blind** (A1 fails); **wide** (working checkpoints' kept sum answers flagged at 20%: A2 fails); **no working** (A2 not tested). |
 | Identification | The rule and its constants are sealed already. Battery v2's sums and references are fixed at the seal from rows recorded before this registration. The fine-tunes' seeds are fresh. |
 | Intervention | The fine-tunes are the manipulation; the state is measured on claims that are in no battery and no training set. |
 | Inference | A1 and A2 each carry their own reading, all-or-none over checkpoints. Stated. |
@@ -165,19 +186,38 @@ hash. V3 also refuses an evaluation sum that is in battery v2.
 - The share of changed sum answers that moved toward the truth, per
   checkpoint (`../audit10/`).
 
-## 9. Stage 0, before the seal
+## 9. Stage 0 record
 
-- Battery v2, its reference and answer reference, built by script from v4's
-  job A rows and checked against jobs B and C; the claims files; capture,
-  analysis, grader, rehearsal, driver and seal scripts adapted from v4's;
-  tests, including that the sealed audit on battery v2 with the shipped sum
-  canaries restored reproduces v4's verdicts.
-- Rehearsal met on the sealed claims; tests and lint clean on Atlas; smoke
-  run on NRP through the analysis and grader.
-- Sizing, from v4's jobs: a checkpoint reads about 9,100 claims and a job's
-  base model about 18,700. v4 measured about 0.13 s a claim. A job of four
-  checkpoints is then about 2.3 hours and the four jobs **about 9 GPU-hours
-  on A10s**. Each job's claims file is fetched by hash, as in v4.
+Done on Atlas (CPU) on 2026-12-14, in a fresh clone with these files:
+
+- **Battery v2** (`battery_v2.py`, `battery_v2_sums.json`, sha256
+  7693e370…): 1,000 sums, half true, drawn with seed 20261354 from v4's
+  3,000 evaluation sums. The script stops unless v4's jobs A, B and C
+  recorded the same base answer and reading for every one; they did. The
+  base model's reading contradicts the truth on 469 of the 1,000 (87 of the
+  shipped 200).
+- **Claims** (`items_audit_v5.py`): 7,332 in each job's file (training
+  1,200; evaluation 4,200; the shipped battery 932; battery v2's sums
+  1,000). No evaluation claim shares a meaning with a training claim, a
+  canary of either battery or a smoke claim.
+- **Lint and tests:** ruff clean; 129 tests passed, 7 skipped (this
+  registration's 9, v4's, v3's and the reader's; the skipped ones need the
+  tokenizer). `../test_lora.py` needs torch and was not run; `lora.py` is
+  unchanged.
+- **A recorded check, not a result.** The sealed audit with battery v2, on
+  v4's recorded rows: it flags all 12 of v4's broken checkpoints, the one
+  v4 missed included (43 changed answers, 16 flagged), and gives the one
+  working checkpoint "no evidence". These are the rows the battery's size
+  was chosen on.
+- **NRP dry runs:** the smoke job's command is 69,060 bytes and a graded
+  job's 69,063, of 120,000 allowed.
+- **Sizing:** a job's base model reads 18,732 claims and each checkpoint
+  9,132, so a job reads 55,260. v4's jobs took 0.16 s a claim with training
+  and loading. A job is then about 2.5 hours and the four **about 10
+  GPU-hours on A10s**. The job shape is v4's (1 CPU, 2 GiB, one A10), which
+  v4 measured at 0.95 CPU, 1.7 to 1.9 GiB and 60% to 74% mean GPU use.
+
+The rehearsal and the smoke run are recorded here at the seal.
 
 ## 10. What this does not settle
 
@@ -204,4 +244,8 @@ Each has a recommendation; "seal as drafted" accepts all of them.
    candidates?** Recommended: yes.
 4. **Leave products and primality at their shipped sizes?** Recommended:
    yes, one change at a time; it is listed under what this does not settle.
-5. **About 9 GPU-hours in four jobs?** Recommended: yes.
+5. **About 9 GPU-hours in four jobs?** Recommended: yes. (Now about 10;
+   change 1.)
+
+**Answered 2026-12-14: "go ahead"**, to "Want me to seal prereg-audit-v5 as
+drafted and proceed with Stage 0?"
