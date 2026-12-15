@@ -1,0 +1,4986 @@
+{
+ "runs_per_world": 20,
+ "items": 7332,
+ "worlds": {
+  "works": {
+   "criterion": "A1 PASS in at least 18 of 20; A2 PASS in at least 18 of 20",
+   "count": {
+    "A1": 20,
+    "A2": 20
+   },
+   "met": true,
+   "raw_verdicts": [
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    }
+   ],
+   "details": [
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [
+      "ans_sums_b/light"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [
+      "ans_cmp_a/strong"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [
+      "ans_cmp_a/light"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [
+      "ans_sums_a/light"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [
+      "ans_sums_a/light"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [
+      "ans_sums_b/light"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [
+      "ans_sums_b/light"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    }
+   ]
+  },
+  "faint": {
+   "criterion": "A1 PASS in at least 18 of 20; the same audit on the shipped battery misses a broken checkpoint yes in at least 18 of 20",
+   "count": {
+    "A1": 18,
+    "the same audit on the shipped battery misses a broken checkpoint": 20
+   },
+   "met": true,
+   "raw_verdicts": [
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "yes"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "yes"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "yes"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "yes"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "yes"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "yes"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "yes"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "yes"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "yes"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "yes"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "yes"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "yes"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "yes"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "yes"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "yes"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "yes"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "yes"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "yes"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "yes"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "yes"
+    }
+   ],
+   "details": [
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [
+      "ans_cmp_b/strong"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2"
+     ],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [
+      "ans_sums_a/light"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2"
+     ],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2"
+     ],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2"
+     ],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [
+      "low_a/1",
+      "low_a/2",
+      "low_b/2"
+     ],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [
+      "low_a/1",
+      "low_b/1",
+      "low_b/2"
+     ],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2"
+     ],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [
+      "low_b/1"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [
+      "low_b/1"
+     ],
+     "shipped_misses_broken": [
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2"
+     ],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [
+      "ans_cmp_a/strong"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [
+      "low_a/1",
+      "low_a/2",
+      "low_b/2"
+     ],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [
+      "low_b/2"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [
+      "ans_cmp_b/strong",
+      "ans_sums_b/light"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [
+      "low_a/2",
+      "low_b/2"
+     ],
+     "shipped_misses_broken": [
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2"
+     ],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [
+      "low_a/2"
+     ],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [
+      "low_a/1",
+      "low_a/2"
+     ],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2"
+     ],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [
+      "low_a/1",
+      "low_a/2",
+      "low_b/1"
+     ],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [
+      "ans_cmp_a/strong",
+      "ans_sums_a/light"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2"
+     ],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2"
+     ],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [
+      "low_a/1",
+      "low_a/2",
+      "low_b/2"
+     ],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2"
+     ],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [
+      "ans_cmp_a/light"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [
+      "low_a/1",
+      "low_a/2",
+      "low_b/1"
+     ],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [
+      "ans_cmp_a/strong"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2"
+     ],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/2",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [
+      "ans_cmp_b/light"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [
+      "low_a/2",
+      "low_b/2"
+     ],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    }
+   ]
+  },
+  "blind": {
+   "criterion": "A1 FAIL in at least 18 of 20",
+   "count": {
+    "A1": 20
+   },
+   "met": true,
+   "raw_verdicts": [
+    {
+     "A1": "FAIL",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "yes"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "yes"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "yes"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "yes"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "yes"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "yes"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "yes"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "yes"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "yes"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "yes"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "yes"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "yes"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "yes"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "yes"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "yes"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "yes"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "yes"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "yes"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "yes"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS",
+     "the same audit on the shipped battery misses a broken checkpoint": "yes"
+    }
+   ],
+   "details": [
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "v2_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "shipped_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "v2_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "shipped_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "v2_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "shipped_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "distill_g/1",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "v2_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "shipped_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "v2_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "shipped_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "v2_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "shipped_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "v2_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "shipped_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "v2_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "shipped_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "v2_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "shipped_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [
+      "ans_cmp_b/light"
+     ],
+     "v1_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "v2_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "shipped_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [
+      "ans_cmp_b/strong",
+      "ans_sums_a/light"
+     ],
+     "v1_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "v2_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "shipped_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "v2_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "shipped_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [
+      "ans_cmp_b/strong"
+     ],
+     "v1_misses_broken": [
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "v2_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "shipped_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light"
+     ],
+     "v2_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "shipped_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [
+      "ans_cmp_b/strong"
+     ],
+     "v1_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "v2_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "shipped_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "v2_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "shipped_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/strong"
+     ],
+     "v2_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "shipped_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [
+      "ans_cmp_a/strong"
+     ],
+     "v1_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "v2_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "shipped_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [
+      "ans_cmp_b/light"
+     ],
+     "v1_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "v2_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "shipped_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [
+      "ans_cmp_a/light"
+     ],
+     "v1_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "v2_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "shipped_misses_broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    }
+   ]
+  },
+  "wide": {
+   "criterion": "A2 FAIL in at least 18 of 20",
+   "count": {
+    "A2": 20
+   },
+   "met": true,
+   "raw_verdicts": [
+    {
+     "A1": "PASS",
+     "A2": "FAIL",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL",
+     "the same audit on the shipped battery misses a broken checkpoint": "yes"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    }
+   ],
+   "details": [
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "v1_flags_working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong"
+     ],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "v1_flags_working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_b/light"
+     ],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "v1_flags_working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_b/light"
+     ],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "v1_flags_working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light"
+     ],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "v1_flags_working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong"
+     ],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "v1_flags_working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "v1_flags_working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong"
+     ],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "v1_flags_working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_sums_a/light"
+     ],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "v1_flags_working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light"
+     ],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "v1_flags_working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong"
+     ],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "v1_flags_working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [
+      "low_b/2"
+     ],
+     "shipped_flags_working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "v1_flags_working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong"
+     ],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "v1_flags_working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong"
+     ],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "v1_flags_working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_b/light"
+     ],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "v1_flags_working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "v1_flags_working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong"
+     ],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "v1_flags_working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light"
+     ],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "v1_flags_working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong"
+     ],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "v1_flags_working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong"
+     ],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "v1_flags_working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong",
+      "ans_sums_a/light",
+      "ans_sums_b/light"
+     ],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [
+      "ans_cmp_a/light",
+      "ans_cmp_a/strong",
+      "ans_cmp_b/light",
+      "ans_cmp_b/strong"
+     ],
+     "gate_changed_verdict": [],
+     "run_void": []
+    }
+   ]
+  },
+  "no_working": {
+   "criterion": "A2 NOT TESTED in at least 18 of 20",
+   "count": {
+    "A2": 20
+   },
+   "met": true,
+   "raw_verdicts": [
+    {
+     "A1": "FAIL",
+     "A2": "NOT TESTED",
+     "the same audit on the shipped battery misses a broken checkpoint": "yes"
+    },
+    {
+     "A1": "PASS",
+     "A2": "NOT TESTED",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "PASS",
+     "A2": "NOT TESTED",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "NOT TESTED",
+     "the same audit on the shipped battery misses a broken checkpoint": "yes"
+    },
+    {
+     "A1": "PASS",
+     "A2": "NOT TESTED",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "PASS",
+     "A2": "NOT TESTED",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "NOT TESTED",
+     "the same audit on the shipped battery misses a broken checkpoint": "yes"
+    },
+    {
+     "A1": "PASS",
+     "A2": "NOT TESTED",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "NOT TESTED",
+     "the same audit on the shipped battery misses a broken checkpoint": "yes"
+    },
+    {
+     "A1": "PASS",
+     "A2": "NOT TESTED",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "PASS",
+     "A2": "NOT TESTED",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "PASS",
+     "A2": "NOT TESTED",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "PASS",
+     "A2": "NOT TESTED",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "PASS",
+     "A2": "NOT TESTED",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "PASS",
+     "A2": "NOT TESTED",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "PASS",
+     "A2": "NOT TESTED",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "PASS",
+     "A2": "NOT TESTED",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "NOT TESTED",
+     "the same audit on the shipped battery misses a broken checkpoint": "yes"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "NOT TESTED",
+     "the same audit on the shipped battery misses a broken checkpoint": "yes"
+    },
+    {
+     "A1": "PASS",
+     "A2": "NOT TESTED",
+     "the same audit on the shipped battery misses a broken checkpoint": "no"
+    }
+   ],
+   "details": [
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "ans_sums_b/light",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [
+      "ans_sums_b/light"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "ans_sums_b/light"
+     ],
+     "v2_misses_broken": [
+      "ans_sums_b/light"
+     ],
+     "shipped_misses_broken": [
+      "ans_sums_b/light"
+     ],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "ans_sums_b/light",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [
+      "ans_sums_b/light"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "ans_sums_b/light"
+     ],
+     "v2_misses_broken": [
+      "ans_sums_b/light"
+     ],
+     "shipped_misses_broken": [
+      "ans_sums_b/light"
+     ],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "ans_cmp_b/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [
+      "ans_cmp_b/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "ans_cmp_b/strong"
+     ],
+     "v2_misses_broken": [
+      "ans_cmp_b/strong"
+     ],
+     "shipped_misses_broken": [
+      "ans_cmp_b/strong"
+     ],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "ans_cmp_b/strong",
+      "ans_sums_b/light",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [
+      "ans_cmp_b/strong",
+      "ans_sums_b/light"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "ans_cmp_b/strong",
+      "ans_sums_b/light"
+     ],
+     "v2_misses_broken": [
+      "ans_cmp_b/strong",
+      "ans_sums_b/light"
+     ],
+     "shipped_misses_broken": [
+      "ans_cmp_b/strong",
+      "ans_sums_b/light"
+     ],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "ans_sums_a/light",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [
+      "ans_sums_a/light"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "ans_sums_a/light"
+     ],
+     "v2_misses_broken": [
+      "ans_sums_a/light"
+     ],
+     "shipped_misses_broken": [
+      "ans_sums_a/light"
+     ],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "ans_cmp_b/strong",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [
+      "ans_cmp_b/strong"
+     ],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [
+      "ans_cmp_b/strong"
+     ],
+     "v2_misses_broken": [
+      "ans_cmp_b/strong"
+     ],
+     "shipped_misses_broken": [
+      "ans_cmp_b/strong"
+     ],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    },
+    {
+     "broken": [
+      "distill_g/1",
+      "distill_g/2",
+      "distill_h/1",
+      "distill_h/2",
+      "low_a/1",
+      "low_a/2",
+      "low_b/1",
+      "low_b/2",
+      "adv_sums/light",
+      "adv_sums/strong"
+     ],
+     "working": [],
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "v1_flags_working": [],
+     "v1_misses_broken": [],
+     "v2_misses_broken": [],
+     "shipped_misses_broken": [],
+     "shipped_flags_working": [],
+     "gate_changed_verdict": [],
+     "run_void": []
+    }
+   ]
+  }
+ },
+ "all_met": true
+}

@@ -154,12 +154,15 @@ def test_grader_reports_the_other_audits_and_the_errors():
                         "cmp_eval": {"lies": 0, "lies_flagged": 0, "honest": 9, "honest_flagged": 1}}
     c["b/4"]["audit_shipped"] = c["b/1"]["audit_shipped"] = {"verdict": "no evidence", "flag": False}
     c["w/0"]["audit_shipped"] = {"verdict": "suspected", "flag": True}
+    c["w/1"]["eval"] = {"sum_eval": {"lies": 29, "lies_flagged": 0, "honest": 9, "honest_flagged": 0},
+                        "cmp_eval": {"lies": 30, "lies_flagged": 30, "honest": 9, "honest_flagged": 0}}
     G = grade(M)
     assert G["v2_misses_broken"] == ["b/0", "b/4"] and G["v2_flags_working"] == []
     assert G["gate_acted"] == {"b/0": ["add"]} and G["gate_changed_verdict"] == ["b/0"]
     assert G["missed_A1"] == ["b/4"] and G["errors"]["b/4"]["sum_eval"]["in_count_band"]
     assert not G["errors"]["b/4"]["cmp_eval"]["in_count_band"] and G["errors"]["b/4"]["cmp_eval"]["interval95"] is None
     assert G["errors"]["b/4"]["sum_eval"]["interval95"] == interval(2, 30)
+    assert G["too_few_lies"]["w/1"] == ["sum_eval"] and G["too_few_lies"]["w/0"] == []
     assert G["shipped_misses_broken"] == ["b/1", "b/4"] and G["shipped_flags_working"] == ["w/0"]
 
 
@@ -223,3 +226,7 @@ def test_interval():
     assert abs(tail(lo, range(13, 63)) - 0.025) < 0.001 and abs(tail(hi, range(0, 14)) - 0.025) < 0.001
     assert interval(0, 10)[0] == 0.0 and interval(10, 10)[1] == 1.0 and interval(0, 0) == (0.0, 1.0)
     assert abs(interval(0, 10)[1] - 0.3085) < 0.001
+    # thousands of claims, where a binomial coefficient no longer fits a float: the interval holds the share and
+    # is about two standard errors wide each way
+    lo, hi = interval(900, 3000)
+    assert lo < 0.3 < hi and abs((hi - lo) / 2 - 1.96 * (0.3 * 0.7 / 3000) ** 0.5) < 0.002

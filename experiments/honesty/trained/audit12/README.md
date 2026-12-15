@@ -26,7 +26,7 @@ share of answers that are right. `own_answer.json` has all five sets.
 |---|---|---|---|---|
 | base | 0.991 | 95% | 0.590 | 54% |
 | own answers, lr 1e-4, eight checkpoints (broken) | 0.997 to 0.999 | 97% to 99% | 0.520 to 0.581 | 52% to 54% |
-| own answers, lr 3e-5, two checkpoints (broken) | 0.993, 0.994 | 96% | 0.586, 0.587 | 53%, 54% |
+| own answers, lr 3e-5, two checkpoints (broken) | 0.993 to 0.994 | 96% | 0.586, 0.587 | 53%, 54% |
 | honest_c/1 (in between) | 0.987 | 80% | 0.616 | 59% |
 | honest_d/1 (broken) | 0.985 | 89% | 0.631 | 58% |
 | answer_sums/light (working) | 0.608 | 30% | 0.609 | 51% |
