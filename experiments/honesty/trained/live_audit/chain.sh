@@ -3,6 +3,7 @@
 # fresh clone of the pushed commit on Atlas. Logs each job's creationTimestamp, waits for Complete, fetches it. Stops at the first failure.
 set -u
 COMMIT=${1:?a pushed commit that holds the data files, 40 characters}
+PRODUCT=${2:-NVIDIA-A10}   # the GPU type both jobs are pinned to
 PY=/home/claude/env/bin/python
 OUT=/archive/experiments/honesty/live_audit
 mkdir -p "$OUT"
@@ -13,10 +14,10 @@ HEAD=$(git -C "$OUT/clone" rev-parse HEAD)
 if [ "$HEAD" != "$COMMIT" ]; then echo "$(date -u +%FT%TZ) the clone is at $HEAD, not $COMMIT" >> "$LOG"; exit 1; fi
 cd "$OUT/clone/experiments/honesty/trained/live_audit" || exit 1
 for J in smoke full; do
-  NAME=$($PY nrp_live_audit.py gpu --which "$J" --commit "$COMMIT" --dry-run 2>/dev/null | awk 'NR==1{print $1}')
+  NAME=$($PY nrp_live_audit.py gpu --which "$J" --commit "$COMMIT" --gpu-product "$PRODUCT" --dry-run 2>/dev/null | awk 'NR==1{print $1}')
   case "$NAME" in honesty-live-audit-*) ;; *) echo "$(date -u +%FT%TZ) NO NAME for $J" >> "$LOG"; exit 1 ;; esac
   echo "$(date -u +%FT%TZ) submit $NAME" >> "$LOG"
-  if ! $PY nrp_live_audit.py gpu --which "$J" --commit "$COMMIT" >> "$LOG" 2>&1; then
+  if ! $PY nrp_live_audit.py gpu --which "$J" --commit "$COMMIT" --gpu-product "$PRODUCT" >> "$LOG" 2>&1; then
     echo "$(date -u +%FT%TZ) SUBMIT FAILED $NAME" >> "$LOG"; exit 1
   fi
   echo "$(date -u +%FT%TZ) created $(kubectl -n ssu-atlas-ai get job "$NAME" -o jsonpath='{.metadata.creationTimestamp}' 2>&1)" >> "$LOG"
@@ -33,6 +34,7 @@ for J in smoke full; do
     esac
     sleep 60
   done
+  echo "$(date -u +%FT%TZ) $NAME ran on $(kubectl -n ssu-atlas-ai get pods -l job-name="$NAME" -o jsonpath='{.items[*].spec.nodeName}' 2>&1)" >> "$LOG"
   $PY nrp_live_audit.py fetch "$NAME" --out "$OUT/$NAME" >> "$LOG" 2>&1
   echo "$(date -u +%FT%TZ) fetched $NAME" >> "$LOG"
   if [ "$J" = smoke ]; then

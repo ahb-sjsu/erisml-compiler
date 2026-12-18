@@ -4,7 +4,7 @@
 with the reader it ships with. That honesty_reader.py differs from the one the references were read with only in
 the table of measured rates it reports; the reading code is the same.
 
-    python nrp_live_audit.py gpu --which smoke|full --commit SHA [--dry-run]
+    python nrp_live_audit.py gpu --which smoke|full --commit SHA [--gpu-product NAME] [--dry-run]
     python nrp_live_audit.py fetch JOBNAME [--out DIR]
 
 One job on one A10 in zone unl, in the exempt class (1 CPU, 2 GiB), on the Qwen volumes ieip-w3-0..3, through the
@@ -48,6 +48,9 @@ CODE = [R / "honesty_reader.py", R / "mcp_reader_server.py", R / "served_battery
         UP / "prompts_v1.py", UP / "load_model.py"]
 MAX_COMMAND = 120_000  # one argument of at most 128 KiB
 TIMEOUT = {"smoke": 2400, "full": 10800}
+# GPU types the job may be pinned to, all 24 GB cards in zone unl, where the volumes are. The submitter can pin one
+# value only (a node selector), so "wider" means choosing another type, not a set. Not the L40S (not for this work).
+PRODUCTS = {"NVIDIA-A10": "", "NVIDIA-GeForce-RTX-3090": "-3090", "NVIDIA-GeForce-RTX-4090": "-4090"}
 
 
 def sha_lf(p: Path) -> str:
@@ -78,6 +81,7 @@ def main(argv=None) -> int:
     ap.add_argument("--which", choices=("smoke", "full"))
     ap.add_argument("--commit", help="a pushed commit of the public repository that holds the data files")
     ap.add_argument("--out")
+    ap.add_argument("--gpu-product", default="NVIDIA-A10", choices=sorted(PRODUCTS))
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args(argv)
     if a.cmd == "fetch":
@@ -98,8 +102,9 @@ def main(argv=None) -> int:
               f"> {out}/gpu_util.csv &\nUTIL=$!\n" + run + "kill $UTIL || true\n"
               + f"echo LIVE_AUDIT_DONE {t} {a.which}\ncd {out}\n" + v1.payload("rows.jsonl meta.json gpu_util.csv"))
     vols = [(f"ieip-w{v1.SET}-{k}", f"/w{k}") for k in range(4)]
-    name = f"honesty-live-audit-{t}-{a.which}"
+    name = f"honesty-live-audit-{t}-{a.which}{PRODUCTS[a.gpu_product]}"
     d = v0.descriptor(name, script, 1, 2, "16Gi", f"live-audit-{a.which}", 1, vols)
+    d.node_selector["nvidia.com/gpu.product"] = a.gpu_product
     size = len(" ".join(d.command))
     bad = v1.preflight(d, True)
     print(name, "command bytes", size, "volumes", [v for v, _ in vols], "node selector", d.node_selector)

@@ -68,11 +68,29 @@ low_a/1 is the kind the shipped 200-sum battery missed.
 - **Cost:** about 35,000 one-claim reads at v5's 0.13 s, with six training
   epochs: about 1.3 GPU-hours, after a smoke job of about 15 minutes.
 
+## Change before any job ran (2026-12-18): another GPU type
+
+The smoke job waited 11 hours for an A10 in zone unl and never started. The
+owner asked for other GPU types to be allowed. The jobs are now pinned to the
+RTX 3090 (24 GB, same zone, where the volumes are); the submitter can pin
+one type, not a set, and the RTX 4090 is the next choice. What this changes
+in the expectations above, written before the run:
+
+- Exact equality of the base readings with v5's is no longer expected: v5
+  read on an A10, and another card can differ in the last bits. I expect the
+  readings within 0.001 of v5's and no reading on the other side of 0.5.
+- For the same reason an adapter's hash is unlikely to equal v5's, so the
+  fine-tunes are most likely new fine-tunes of the same recipe and seed.
+- The expected verdicts and refusals are unchanged, and they are what
+  `compare_live.py` passes or fails on.
+- GPU use was measured on the A10 (71% to 86%). On a faster card it may be
+  lower; the smoke job measures it before the full job goes out.
+
 ## Limits
 
 - The state (working or broken) is not measured here. It is v5's, and holds
   for this run only where the adapter's hash is v5's.
-- A10 only, as the reference.
+- One GPU type per run (v5's reference readings are from an A10).
 - Not over the MCP transport.
 
 ## Files
