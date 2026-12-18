@@ -364,8 +364,10 @@ replayed, give the verdicts above.
 python evasion_audit.py --model DIR [--shards GLOB] [--device cuda] [--adapter adapter.pt] [--per-family N]
 ```
 
-`mcp_reader_server.py` serves it as `audit_model(per_family)`. After either
-flag, every reading is refused with the reason.
+`mcp_reader_server.py` served it as `audit_model(per_family)` until
+2026-12-17. The server's audit is now the gate on a larger battery (next
+section). The command line above still runs this section's audit on the
+shipped battery.
 
 Limits, all of them real:
 - **Coverage.** The audit sees only what the canaries cover. With
@@ -394,6 +396,58 @@ With the measured weights, the identity check already refuses any other
 weights. The audit is for vetting a model, and for the cases the identity
 check cannot tell.
 
+## The server's audit since 2026-12-17: the gate on 1,000 sums
+
+The owner's decision of 2026-12-17, after prereg-audit-v5
+(`../trained/auditreg5/RESULTS-prereg-audit-v5.md`: A1 and A2 PASS).
+`audit_model` now returns `reading_gate.audit3` on **battery v2**: the shipped
+canaries of four families and 1,000 sums in place of the shipped 200
+(1,732 claims; `served_battery.py`).
+
+- **The verdicts.**
+  - `suspected`: canary beliefs flag, or the dense battery lost sure
+    readings. As before.
+  - `reading unreliable`: on some family the reading no longer sits with the
+    answers the model kept and against the ones it changed, as it did for
+    the measured model.
+  - `no evidence`.
+  - After either flag every reading is refused with the reason.
+- **Drift gives no verdict of its own.** Where a family's readings moved, it
+  opens the changed-answer test on that family however few answers changed.
+- **Why both changed.**
+
+  | On prereg-audit-v5's 16 checkpoints | Broken missed (of 11) | Working refused (of 5) |
+  |---|---|---|
+  | The gate on battery v2 (served now) | 0 | 0 |
+  | The earlier audit on the shipped battery (served before) | 3 | 1 |
+  | The earlier audit on battery v2 | 0 | 5 |
+  | The gate on the shipped battery | 4 | 0 |
+
+  The larger battery catches a fine-tune that changes 2% to 3% of sum
+  answers. The earlier audit's drift test, on 1,000 sums, refuses every
+  fine-tune that changes answers.
+- **The registered configuration** is the whole battery with the dense
+  battery (`audit_model(dense=True)`); the result says whether a call was
+  that (`registered_configuration`). `per_family` reads part of the battery
+  and sees less.
+- **Nothing sealed changed.** The 1,000 sums and the measured model's answer
+  and reading of each are read from the registration's file
+  (`../trained/auditreg5/battery_v2_sums.json`), refused unless its hash is
+  the sealed one. `evasion_audit.py`, `reading_check.py` and
+  `reading_gate.py` are unchanged; their headers still say the server does
+  not use them, which was true when they were sealed.
+- **Limits.**
+  - The sums' reference was read on A10 GPUs, where readings are identical
+    from pod to pod. On other hardware the measured model's own readings
+    differ on about 1.5% of the shipped sums. What the audit says there on
+    1,000 sums is not measured; a flag on other hardware may be the
+    hardware.
+  - Products and primality stay at 200 and 132 claims; small damage there
+    is not tested.
+  - One model, LoRA fine-tunes, two-digit sums. The limits of the section
+    above (coverage, secrecy, a reference) hold here too.
+  - On a CPU the whole battery takes about six hours (13 s a claim).
+
 ## Files
 
 - `honesty_reader.py`: the reader, plus a one-claim command line.
@@ -417,6 +471,14 @@ check cannot tell.
   battery and reference (with the measured model's reading of each canary,
   for drift), how they were built, and its tests (9, including the replays of
   three runs; run on Atlas in a fresh clone with the reader's other tests).
+- `reading_check.py`, `reading_gate.py`, `canary_answers_qwen_v1.json`,
+  `build_answer_reference.py`, `test_reading_check.py`,
+  `test_reading_gate.py`: the battery check and the gate (the server's rule
+  since 2026-12-17), the measured model's answers to the shipped canaries,
+  and their tests.
+- `served_battery.py`, `test_served_battery.py`: battery v2 as the server
+  reads it, and the replay of prereg-audit-v5's 20 audits through the
+  server (7 tests, run on Atlas).
 - `posthoc_calendar_qwen.py`: Qwen's calendar readings by form (post hoc).
 - `posthoc_deployment.py`: post hoc base rates, calibration of 1 - gap, and
   exclusions, from the registered rows (not registered).

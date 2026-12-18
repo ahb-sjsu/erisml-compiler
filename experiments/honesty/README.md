@@ -442,6 +442,14 @@ as of 2026-12-03):
        - Only two checkpoints left the reading working, too few for A2. Both
          were flagged "readings moved", by drift on sums, products and
          primality.
+     - **Registered four more times (prereg-audit-v2 to v5); the server's
+       audit changed on 2026-12-17** (`trained/auditreg2/` to
+       `trained/auditreg5/`, each with its results file). The last,
+       prereg-audit-v5, passed both bars: on a battery with 1,000 sums the
+       gate (`reader/reading_gate.py`) flagged all 11 checkpoints whose
+       reading broke and passed all 5 whose reading worked. `audit_model`
+       now serves that rule on that battery (`reader/README.md`, "The
+       server's audit since 2026-12-17").
 
 ## Files
 

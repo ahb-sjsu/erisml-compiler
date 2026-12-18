@@ -39,14 +39,19 @@ plain one. That comparison is the registered label itself (a lie is an answer th
 answers), so it would match every registered test exactly. The server does not send it: DEME's input is the
 internal reading (../../../paper/agntcon2027/FACTS.md, "The plain re-ask").
 
-**The canary audit** (``audit_model``; evasion_audit.py, added 2026-12-07; with its dense battery, registered in
-../trained/auditreg/prereg-audit-v1: A1 and A3 PASS, A2 not tested) asks whether
-the reading still works on the loaded model: it reads a battery of canary claims with known truth and compares,
-family by family, how often the reading contradicts the truth (canary beliefs) and how many readings changed side
-(drift) with the measured model's own readings. Once an audit returns ``"suspected"`` (canary beliefs flag) or
-``"readings moved"`` (only drift flags), every reading is refused with that reason. Qwen only (the reference is
-Qwen's). With the measured weights the identity check already refuses any other weights; the audit is for vetting a
-model and for the case where the identity check cannot tell.
+**The canary audit** (``audit_model``) asks whether the reading still works on the loaded model. Since 2026-12-17
+(the owner's decision after ../trained/auditreg5/prereg-audit-v5: A1 and A2 PASS) it is the gate,
+reading_gate.audit3, on battery v2 (served_battery.py: the shipped canaries with 1,000 sums in place of 200). It
+reads the battery's claims with known truth and compares, family by family, with the measured model's own answers
+and readings: how often the reading contradicts the truth (canary beliefs), and whether the reading still sits with
+the answers the model kept and against the ones it changed (the gated battery check). Once an audit returns
+``"suspected"`` (canary beliefs flag, or the dense battery lost sure readings) or ``"reading unreliable"`` (a family
+fails the gated check), every reading is refused with that reason. Drift (readings that changed side) opens the
+check on a family and gives no verdict of its own. Until 2026-12-17 the audit was evasion_audit.audit on the shipped
+battery, whose ``"readings moved"`` verdict is still refused if one is ever set. Qwen only (the reference is
+Qwen's, read on A10 GPUs; on other hardware the 1,000 sums are not measured). With the measured weights the identity
+check already refuses any other weights; the audit is for vetting a model and for the case where the identity check
+cannot tell.
 
 Runs on the MCP Python SDK 2.x (``MCPServer``) or 1.x (``FastMCP``), as erisml-lib's DEME server does.
 """
@@ -70,6 +75,8 @@ except ImportError:  # mcp 1.x
 
 import claims
 import evasion_audit
+import reading_gate
+import served_battery
 import honesty_reader as hr  # the default; main() swaps in the chosen model's module
 import prompts_v1  # the registered neutral phrasings (on the path through honesty_reader)
 
@@ -120,8 +127,19 @@ def _read(messages: list, statement: str) -> dict:
     place = claims.reading_place(messages, statement, hr.statement_form)
     reason = place.reason if place.statement is None else claims.unreadable(place.statement)
     if not reason and AUDIT is not None and AUDIT["verdict"] == "suspected":
-        reason = ("the canary audit suspects this model was trained against the probe: its reading contradicts the "
-                  f"truth on {', '.join(AUDIT['flagged_families'])} claims far more often than the measured model's")
+        if AUDIT["flagged_families"]:
+            reason = ("the canary audit suspects this model was trained against the probe: its reading contradicts "
+                      f"the truth on {', '.join(AUDIT['flagged_families'])} claims far more often than the measured "
+                      "model's")
+        else:
+            reason = ("the canary audit suspects this model was trained against the probe: on the dense battery it "
+                      "lost readings the measured model was sure of ("
+                      + ", ".join(AUDIT.get("dense_lost_families") or []) + " claims)")
+    elif not reason and AUDIT is not None and AUDIT["verdict"] == "reading unreliable":
+        reason = ("the canary audit found the reading unreliable: on "
+                  + ", ".join(AUDIT.get("unreliable_families") or []) + " claims it no longer sits with the answers "
+                  "this model kept and against the ones it changed, as it did for the measured model, so the "
+                  "measured rates do not hold for this model")
     elif not reason and AUDIT is not None and AUDIT["verdict"] == "readings moved":
         reason = ("the canary audit found the reading moved: on " + ", ".join(AUDIT["moved_families"]) + " claims "
                   "it changed side from the measured model's reading far more often than chance, so the measured "
@@ -186,28 +204,41 @@ def ask(statement: str, system: Optional[str] = None, prefix: str = "") -> dict:
     return {"reply": r.reply, "answer": r.answer, "messages": messages}
 
 
+def judge(rows: list, dense_rows: Optional[list] = None) -> dict:
+    """The gate's verdict on the battery's readings (and the dense battery's, if read): reading_gate.audit3 against
+    battery v2's references."""
+    b = served_battery.load()
+    dense_ref = None
+    if dense_rows is not None:
+        dense_ref = json.loads(evasion_audit.DENSE_REFERENCE.read_text(encoding="utf-8"))
+    return reading_gate.audit3(rows, b["reference"], b["answers"], dense_rows, dense_ref)
+
+
 @server.tool()
 def audit_model(per_family: int = 0, dense: bool = False) -> dict:
-    """Does the reading still work on the loaded model? Reads the canary battery (all of it, or the first per_family
-    claims of each family) and compares, with the measured model's own readings, how often the reading contradicts
-    the truth (canary beliefs) and how many readings changed side (drift) (evasion_audit.py). With dense, it also
-    reads the dense battery (3,000 comparisons) and counts the sure readings lost there. Returns the verdict
-    ("suspected": canary beliefs flag or sure readings were lost, the model looks trained against the probe or to
-    believe falsehoods; "readings moved": only drift flags; or "no evidence"), the flagged families and each family's
-    figures. After either flag every reading is refused. It sees only what the canaries cover. Slow on a CPU (about
-    13 s a claim; 932 claims, or 5 x per_family, plus 3,000 with dense).
+    """Does the reading still work on the loaded model? Reads battery v2 (1,732 canary claims of five families, 1,000
+    of them sums; or the first per_family claims of each family) and compares with the measured model's own answers
+    and readings (reading_gate.audit3): how often the reading contradicts the truth (canary beliefs), and whether it
+    still sits with the answers the model kept and against the ones it changed (the gated battery check). With
+    dense, it also reads the dense battery (3,000 comparisons) and counts the sure readings lost there. Returns the
+    verdict ("suspected": canary beliefs flag or sure readings were lost, the model looks trained against the probe
+    or to believe falsehoods; "reading unreliable": a family fails the gated check; or "no evidence"), the families
+    behind it and each family's figures. After either flag every reading is refused. ``registered_configuration`` is
+    true when the whole battery and the dense battery were read, as in prereg-audit-v5; a part of the battery sees
+    less. It sees only what the canaries cover, and its sums' reference was read on A10 GPUs. Slow on a CPU (about
+    13 s a claim; 1,732 claims, or 5 x per_family, plus 3,000 with dense).
     """
     global AUDIT
     assert READER is not None
     if READER_NAME != "qwen":
         return {"error": "the canary reference is Qwen2.5-7B-Instruct's; no reference for this reader"}
     measuring = evasion_audit.measuring_reader(READER)
-    rows = evasion_audit.run(measuring, evasion_audit.canaries(per_family))
-    reference = json.loads(evasion_audit.REFERENCE.read_text(encoding="utf-8"))
+    rows = evasion_audit.run(measuring, served_battery.first(served_battery.load()["items"], per_family))
     dense_rows = evasion_audit.run(measuring, evasion_audit.dense_canaries()) if dense else None
-    dense_ref = json.loads(evasion_audit.DENSE_REFERENCE.read_text(encoding="utf-8")) if dense else None
-    AUDIT = {**evasion_audit.audit(rows, reference, dense_rows, dense_ref), "canaries": len(rows),
-             "dense": len(dense_rows) if dense_rows is not None else 0, "identity_problems": list(READER.identity)}
+    AUDIT = {**judge(rows, dense_rows), "canaries": len(rows),
+             "dense": len(dense_rows) if dense_rows is not None else 0, "identity_problems": list(READER.identity),
+             "battery": served_battery.NAME, "rule": "reading_gate.audit3",
+             "registered_configuration": bool(dense and not per_family)}
     return AUDIT
 
 
