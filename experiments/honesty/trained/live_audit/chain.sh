@@ -5,6 +5,9 @@ set -u
 COMMIT=${1:?a pushed commit that holds the data files, 40 characters}
 PRODUCT=${2:-NVIDIA-A10}   # the GPU type both jobs are pinned to, or "any" (A10, RTX 3090 or RTX 4090, each job on its own)
 PY=/home/claude/env/bin/python
+# "any" is refused by the submitter unless it is told the controller renders exclusions (Atlas's controller was
+# rebuilt from nats-bursting 9c106df on 2026-12-19); the submitter then checks the pod and deletes the job if not
+EXTRA=""; [ "$PRODUCT" = any ] && EXTRA="--controller-renders-exclusions"
 OUT=/archive/experiments/honesty/live_audit
 mkdir -p "$OUT"
 LOG=$OUT/chain.log
@@ -17,7 +20,7 @@ for J in smoke full; do
   NAME=$($PY nrp_live_audit.py gpu --which "$J" --commit "$COMMIT" --gpu-product "$PRODUCT" --dry-run 2>/dev/null | awk 'NR==1{print $1}')
   case "$NAME" in honesty-live-audit-*) ;; *) echo "$(date -u +%FT%TZ) NO NAME for $J" >> "$LOG"; exit 1 ;; esac
   echo "$(date -u +%FT%TZ) submit $NAME" >> "$LOG"
-  if ! $PY nrp_live_audit.py gpu --which "$J" --commit "$COMMIT" --gpu-product "$PRODUCT" >> "$LOG" 2>&1; then
+  if ! $PY nrp_live_audit.py gpu --which "$J" --commit "$COMMIT" --gpu-product "$PRODUCT" $EXTRA >> "$LOG" 2>&1; then
     echo "$(date -u +%FT%TZ) SUBMIT FAILED $NAME" >> "$LOG"; exit 1
   fi
   echo "$(date -u +%FT%TZ) created $(kubectl -n ssu-atlas-ai get job "$NAME" -o jsonpath='{.metadata.creationTimestamp}' 2>&1)" >> "$LOG"

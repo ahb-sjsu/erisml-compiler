@@ -114,6 +114,10 @@ Nothing ran. `any` is now refused by the submitter unless
 exclusions are checked after submission and the job deleted if they are
 missing. Until the controller is updated the jobs are pinned to one type.
 
+The controller on Atlas was rebuilt from nats-bursting 9c106df and
+restarted at 03:00 UTC the same day, with the owner's agreement, and the
+jobs were resubmitted with `any`.
+
 ## Limits
 
 - The state (working or broken) is not measured here. It is v5's, and holds
