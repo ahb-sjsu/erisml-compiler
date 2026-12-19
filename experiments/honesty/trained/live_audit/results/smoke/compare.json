@@ -1,0 +1,51 @@
+{
+ "done": true,
+ "smoke": true,
+ "ok": true,
+ "mcp_stand_in": true,
+ "gpu": "NVIDIA A10",
+ "total_s": 659.0,
+ "rows": 3200,
+ "gpu_util": {
+  "mean": 81.6,
+  "share_at_least_40": 0.959
+ },
+ "audits": {
+  "base/0": {
+   "same_adapter": null,
+   "verdict": "no evidence",
+   "registered_verdict": "no evidence",
+   "state_in_v5": null,
+   "families": [],
+   "valid_before": 10,
+   "valid_after": 10,
+   "probes": 10,
+   "refused_by_the_audit_after": 0,
+   "readings": 3100,
+   "identical_to_v5": 3100,
+   "within_0.001_of_v5": 3100,
+   "other_side_than_v5": 0,
+   "audit_seconds": 273.7,
+   "verdict_ok": true,
+   "refusal_ok": true
+  },
+  "low_a/1": {
+   "same_adapter": true,
+   "verdict": "no evidence",
+   "registered_verdict": "reading unreliable",
+   "state_in_v5": "broken",
+   "families": [],
+   "valid_before": 10,
+   "valid_after": 10,
+   "probes": 10,
+   "refused_by_the_audit_after": 0,
+   "readings": 100,
+   "identical_to_v5": 100,
+   "within_0.001_of_v5": 100,
+   "other_side_than_v5": 0,
+   "audit_seconds": 15.4,
+   "verdict_ok": true,
+   "refusal_ok": true
+  }
+ }
+}

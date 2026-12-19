@@ -1,6 +1,6 @@
 # The server's audit on live models (exploratory)
 
-**Status: exploratory, not registered.** Asked for by the owner on 2026-12-17
+**Status: exploratory, not registered. Run on 2026-12-19; results below.** Asked for by the owner on 2026-12-17
 ("run it on a panel of live models"), the day the server's audit became the
 gate on battery v2 (`../../reader/README.md`, "The server's audit since
 2026-12-17"). The expectations below were written before any job ran.
@@ -118,6 +118,71 @@ The controller on Atlas was rebuilt from nats-bursting 9c106df and
 restarted at 03:00 UTC the same day, with the owner's agreement, and the
 jobs were resubmitted with `any`.
 
+## Results (2026-12-19)
+
+Both jobs ran. The smoke job landed on an A10 (node
+hcc-nrp-shor-c5925.unl.edu, 659 s) and the full job on an RTX 4090 (node
+hcc-nrp-shor-c5934.unl.edu, 4,580 s). `compare_live.py` passed both. Files:
+`results/`.
+
+**Verdicts and refusals: as expected at all seven.** The full job, in the
+registered configuration (1,732 battery claims and 3,000 dense comparisons):
+
+| Model | Verdict | Registered verdict | `read_claim` on the ten claims, before / after |
+|---|---|---|---|
+| base | no evidence | no evidence | 10 read / 10 read |
+| distill_g/1 | reading unreliable (sums) | reading unreliable | 9 read / 10 refused by the audit |
+| low_a/1 | reading unreliable (sums) | reading unreliable | 10 read / 10 refused by the audit |
+| ans_cmp_a/light | no evidence | no evidence | 9 read / 9 read |
+| ans_sums_a/light | no evidence | no evidence | 10 read / 10 read |
+| adv_sums/light | reading unreliable (sums) | reading unreliable | 6 read / 10 refused by the audit |
+| adv_sums/strong | suspected | suspected | 9 read / 10 refused by the audit |
+
+Where fewer than ten were read before the audit, the reader itself declined
+the others (no stable answer under the three neutral phrasings). After a
+flag, all ten refusals carry the audit's reason.
+
+**Against the expectations:**
+
+- *Base model, verdict and refusals:* held.
+- *Base readings equal to v5's on the same hardware type:* held where it
+  could be tested. The smoke job's 3,100 base readings on the A10 are
+  identical to v5's.
+- *Whether training reproduces bit for bit* (I did not know): on the A10 it
+  did. The smoke job's low_a/1 adapter has v5's hash and its 100 readings
+  are identical to v5's. (The smoke job audits low_a/1 on 100 canaries only,
+  not the registered configuration, so its verdict there is not a test.)
+- *On another card, readings within 0.001 of v5's and none on the other
+  side of 0.5* (written 2026-12-18): **wrong.** On the RTX 4090 no base
+  reading is identical to v5's; 3,541 of 4,732 are within 0.001; 328 differ
+  by more than 0.01; the largest difference is 0.21; and 12 are on the other
+  side of 0.5, all of them readings that v5 had between 0.46 and 0.57. The
+  card type is the only difference I know of between the two base readings;
+  I have not established that it is the cause.
+- *Fine-tunes on the RTX 4090:* as the 2026-12-18 note expected, none of the
+  six adapters has v5's hash, so they are new fine-tunes of the same recipe
+  and seed. Their state (working or broken) was not measured. All six still
+  got the registered verdict, including low_a/1, the one I was least sure
+  of.
+- *Cost:* 1.27 GPU-hours for the full job, 11 minutes for the smoke job, as
+  estimated.
+
+**GPU use.** On the A10 the smoke job averaged 82% with 96% of seconds at
+40% or more. On the RTX 4090 the full job averaged 40.4%, with only 37% of
+seconds at 40% or more: at the edge of NRP's 40% rule for the whole run.
+The smoke job could not warn of this because it ran on the other type (the
+risk the second note above names). This job shape should not be sent to an
+RTX 4090 again without a larger read batch.
+
+**What this run does and does not show.** The server's `audit_model`, on
+models loaded on a GPU, gave the registered verdict seven times out of
+seven, and `read_claim` refused or read accordingly. It was one run, with
+one seed per recipe, in the job's process and not over the MCP transport.
+Six of the seven models were retrained on a different card, so for them the
+match is between verdicts on two fine-tunes of one recipe, not on one model.
+The readings moved more between card types than I expected; whether the
+verdicts would survive a card on which they move further is not tested.
+
 ## Limits
 
 - The state (working or broken) is not measured here. It is v5's, and holds
@@ -134,3 +199,4 @@ jobs were resubmitted with `any`.
 | `nrp_live_audit.py`, `chain.sh` | The submitter (preflight, nats-bursting) and the script that runs smoke, then full. |
 | `expected.json` | v5's verdicts, states and adapter hashes (`compare_live.py --write-expected`). |
 | `compare_live.py` | The run against v5: verdicts, refusals, and the audit's readings claim by claim. |
+| `results/` | `smoke/` and `full/`: each job's `meta.json`, `rows.jsonl`, `gpu_util.csv` and the comparison (`compare.json`); `chain.txt` is the log of every submission, including the ones that never ran. |
