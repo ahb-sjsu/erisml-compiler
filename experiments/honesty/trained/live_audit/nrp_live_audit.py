@@ -4,7 +4,7 @@
 with the reader it ships with. That honesty_reader.py differs from the one the references were read with only in
 the table of measured rates it reports; the reading code is the same.
 
-    python nrp_live_audit.py gpu --which smoke|full --commit SHA [--gpu-product NAME|any] [--dry-run]
+    python nrp_live_audit.py gpu --which smoke|full|all-a|all-b --commit SHA [--gpu-product NAME|any] [--dry-run]
     python nrp_live_audit.py fetch JOBNAME [--out DIR]
 
 One job on one A10 in zone unl, in the exempt class (1 CPU, 2 GiB), on the Qwen volumes ieip-w3-0..3, through the
@@ -47,7 +47,8 @@ CODE = [R / "honesty_reader.py", R / "mcp_reader_server.py", R / "served_battery
         V5 / "gpu_audit_v5.py", HERE / "gpu_live_audit.py", HERE / "expected.json", UP / "prompts.py",
         UP / "prompts_v1.py", UP / "load_model.py"]
 MAX_COMMAND = 120_000  # one argument of at most 128 KiB
-TIMEOUT = {"smoke": 2400, "full": 10800}
+TIMEOUT = {"smoke": 2400, "full": 10800, "all-a": 12600, "all-b": 12600}
+PANEL_OF = {"full": "first", "all-a": "all-a", "all-b": "all-b"}  # gpu_live_audit.py --panel
 # GPU types the job may run on, all 24 GB cards in zone unl, where the volumes are. Not the L40S (not for this work).
 # A node selector can pin one type only. "any" accepts all three at once: the job is pinned to the zone alone and
 # every node of the zone that carries none of the three types is listed in exclude_nodes (a required NotIn affinity).
@@ -96,7 +97,7 @@ def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("cmd", choices=("gpu", "fetch"))
     ap.add_argument("job", nargs="?")
-    ap.add_argument("--which", choices=("smoke", "full"))
+    ap.add_argument("--which", choices=sorted(TIMEOUT))
     ap.add_argument("--commit", help="a pushed commit of the public repository that holds the data files")
     ap.add_argument("--out")
     ap.add_argument("--gpu-product", default="NVIDIA-A10", choices=sorted(PRODUCTS) + [ANY])
@@ -106,14 +107,14 @@ def main(argv=None) -> int:
     if a.cmd == "fetch":
         return v1.main(["fetch", a.job] + (["--out", a.out] if a.out else []))
     if not a.which:
-        raise SystemExit("--which smoke|full")
+        raise SystemExit("--which smoke|full|all-a|all-b")
     if not a.commit or not all(c in "0123456789abcdef" for c in a.commit) or len(a.commit) != 40:
         raise SystemExit("--commit needs the full 40-character sha of a pushed commit")
     t = tag()
     out = f"/w0/honesty_live_audit/{t}-{a.which}"
     run = (f"timeout {TIMEOUT[a.which]} /tmp/venv/bin/python gpu_live_audit.py --items {ITEMS.name} "
            f"--expected expected.json --model /w0/model --shards '/w?/shards/*.safetensors' --device cuda "
-           f"--out {out}" + (" --smoke" if a.which == "smoke" else "") + "\n")
+           f"--out {out}" + (" --smoke" if a.which == "smoke" else f" --panel {PANEL_OF[a.which]}") + "\n")
     script = ("set -euo pipefail\nexport PYTHONUNBUFFERED=1 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 MALLOC_ARENA_MAX=2 "
               "PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True\ntest -f /w0/model/STAGED.json\n"
               + v1.ENV + v1.unpack(tarball(CODE)) + fetch(a.commit) + f"cp {v1.PROBE} .\nmkdir -p {out}\n"

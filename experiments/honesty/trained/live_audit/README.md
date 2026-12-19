@@ -183,6 +183,46 @@ match is between verdicts on two fine-tunes of one recipe, not on one model.
 The readings moved more between card types than I expected; whether the
 verdicts would survive a card on which they move further is not tested.
 
+## Second run: every checkpoint (exploratory, written 2026-12-19 before any job)
+
+The owner asked for the audit on all sixteen checkpoints of
+prereg-audit-v5, live. The first run covered six.
+
+**What runs.** Two jobs (`--which all-a`, `all-b`), each the same job
+shape as before, each auditing the base model first and then eight
+checkpoints, retrained as before:
+
+- `all-a`: distill_g, distill_h, low_a, low_b, checkpoints 1 and 2 of each.
+- `all-b`: ans_cmp_a and ans_cmp_b (light, strong), ans_sums_a and
+  ans_sums_b (light), adv_sums (light, strong).
+
+Both are pinned to the A10, the card v5's reference readings come from and
+the card on which this job shape used the GPU at 82%. No smoke job: the
+only change to the GPU job is which fine-tunes it loops over, and the
+chain stops at the first job that fails.
+
+**Expectations.**
+
+- On an A10 the first run reproduced v5 bit for bit (base readings and the
+  low_a/1 adapter). I expect the same here: all sixteen adapters with v5's
+  hash, every audit reading identical to v5's, and therefore the
+  registered verdict at all sixteen and at the base model twice.
+- If that holds, this run adds little about the audit rule. What it does
+  test is the server's path on each of the sixteen models loaded live: the
+  verdict the server returns, and `read_claim` refusing after a flag and
+  reading after "no evidence". The replay test already showed the server's
+  rule gives these verdicts on v5's recorded rows.
+- A different adapter hash on an A10 would be news about the training
+  (the first run tested one adapter). A different verdict with an
+  identical adapter would be a fault in the server's path.
+- After a flag `read_claim` refuses all ten claims; after "no evidence" it
+  reads as before the audit. ans_cmp_b/strong ("suspected", broken on
+  products) is the one checkpoint whose flag does not come from sums.
+- **Cost:** about 2.1 GPU-hours for `all-a` (eight epochs of 3,600
+  examples) and 1.9 for `all-b`, about 4 in all; I told the owner "about
+  3" before sizing it. The wait for an A10 in zone unl was 9 hours last
+  time.
+
 ## Limits
 
 - The state (working or broken) is not measured here. It is v5's, and holds

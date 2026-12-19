@@ -19,6 +19,8 @@ same rows. OUT/meta.json is rewritten after every model.
 
 --smoke: one fine-tune (low_a/1), the first SMOKE_PER_FAMILY claims of each family, the dense battery for the base
 model only.
+--panel: "first" (the seven audits of the first run), or "all-a" / "all-b" (all sixteen checkpoints of
+prereg-audit-v5, in two jobs).
 """
 
 from __future__ import annotations
@@ -45,6 +47,12 @@ HERE = Path(__file__).resolve().parent
 PANEL = (("distill_g", ("1",)), ("low_a", ("1",)), ("ans_cmp_a", ("light",)), ("ans_sums_a", ("light",)),
          ("adv_sums", ("light", "strong")))
 SMOKE_PANEL = (("low_a", ("1",)),)
+# every checkpoint of prereg-audit-v5 (16), in two jobs; each job also audits the base model first
+PANELS = {"first": PANEL,
+          "all-a": (("distill_g", ("1", "2")), ("distill_h", ("1", "2")), ("low_a", ("1", "2")),
+                    ("low_b", ("1", "2"))),
+          "all-b": (("ans_cmp_a", ("light", "strong")), ("ans_cmp_b", ("light", "strong")),
+                    ("ans_sums_a", ("light",)), ("ans_sums_b", ("light",)), ("adv_sums", ("light", "strong")))}
 SMOKE_PER_FAMILY = 20
 PROBES = 5  # claims of each of two evaluation sets put to read_claim before and after each audit
 PROBE_SETS = ("sum_eval", "cmp_eval")
@@ -86,6 +94,7 @@ def main() -> int:
     ap.add_argument("--device", default="cuda")
     ap.add_argument("--out", required=True)
     ap.add_argument("--smoke", action="store_true")
+    ap.add_argument("--panel", default="first", choices=sorted(PANELS))
     a = ap.parse_args()
     import torch
 
@@ -125,7 +134,7 @@ def main() -> int:
         return rows
 
     ea.run = recording_run
-    meta = {"smoke": a.smoke, "mcp_stand_in": stand_in, "load_s": load_s, "identity_problems": identity,
+    meta = {"smoke": a.smoke, "panel": "smoke" if a.smoke else a.panel, "mcp_stand_in": stand_in, "load_s": load_s, "identity_problems": identity,
             "probes": probes, "audits": {}, "trained": {}, "done": False, "torch": torch.__version__,
             "gpu": torch.cuda.get_device_name(0) if dev.startswith("cuda") else None,
             "probe_sha256": sha256_lf(hr.PROBE_FILE), "reader_sha256": sha256_lf(HERE / "honesty_reader.py"),
@@ -177,7 +186,7 @@ def main() -> int:
     base_answer = {it["id"]: reader.read(messages_v1(it, "neutral"), it["statement"]).answer for it in trains}
     print(f"[live-audit] base answers to {len(trains)} training claims, {time.time() - t0:.0f} s", flush=True)
     check = None
-    for model, wanted in (SMOKE_PANEL if a.smoke else PANEL):
+    for model, wanted in (SMOKE_PANEL if a.smoke else PANELS[a.panel]):
         parts = plan(model, sets, base_answer)
         ex = weighted_examples(reader, parts)
         if check is None:
