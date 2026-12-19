@@ -3,7 +3,7 @@
 # fresh clone of the pushed commit on Atlas. Logs each job's creationTimestamp, waits for Complete, fetches it. Stops at the first failure.
 set -u
 COMMIT=${1:?a pushed commit that holds the data files, 40 characters}
-PRODUCT=${2:-NVIDIA-A10}   # the GPU type both jobs are pinned to
+PRODUCT=${2:-NVIDIA-A10}   # the GPU type both jobs are pinned to, or "any" (A10, RTX 3090 or RTX 4090, each job on its own)
 PY=/home/claude/env/bin/python
 OUT=/archive/experiments/honesty/live_audit
 mkdir -p "$OUT"

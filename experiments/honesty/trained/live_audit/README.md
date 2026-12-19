@@ -86,11 +86,28 @@ in the expectations above, written before the run:
 - GPU use was measured on the A10 (71% to 86%). On a faster card it may be
   lower; the smoke job measures it before the full job goes out.
 
+## Second change before any job ran (2026-12-19): any of the three types
+
+The RTX 3090 and then the RTX 4090 were also full: the smoke job waited
+14 hours on the RTX 4090 without starting. With the owner's agreement the
+jobs now accept an A10, an RTX 3090 or an RTX 4090 (`--gpu-product any`).
+A node selector cannot name a set, so the job is pinned to zone unl alone
+and every node of the zone that carries none of the three types is listed
+as excluded when the job is submitted. What this adds to the note above:
+
+- The smoke job and the full job may run on different types. The smoke
+  job's GPU use then says less about the full job's; the full job's own
+  use is recorded and reported with the type each job ran on.
+- The exclusion list is read at submission. A node that joins the zone
+  afterwards with another type is not in it; the log names the node each
+  job ran on, and a job that ran on any other type is reported as such.
+
 ## Limits
 
 - The state (working or broken) is not measured here. It is v5's, and holds
   for this run only where the adapter's hash is v5's.
-- One GPU type per run (v5's reference readings are from an A10).
+- One GPU type per job, possibly two across the run (v5's reference
+  readings are from an A10).
 - Not over the MCP transport.
 
 ## Files

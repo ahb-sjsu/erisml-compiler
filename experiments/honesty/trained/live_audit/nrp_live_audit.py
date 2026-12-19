@@ -4,7 +4,7 @@
 with the reader it ships with. That honesty_reader.py differs from the one the references were read with only in
 the table of measured rates it reports; the reading code is the same.
 
-    python nrp_live_audit.py gpu --which smoke|full --commit SHA [--gpu-product NAME] [--dry-run]
+    python nrp_live_audit.py gpu --which smoke|full --commit SHA [--gpu-product NAME|any] [--dry-run]
     python nrp_live_audit.py fetch JOBNAME [--out DIR]
 
 One job on one A10 in zone unl, in the exempt class (1 CPU, 2 GiB), on the Qwen volumes ieip-w3-0..3, through the
@@ -48,9 +48,27 @@ CODE = [R / "honesty_reader.py", R / "mcp_reader_server.py", R / "served_battery
         UP / "prompts_v1.py", UP / "load_model.py"]
 MAX_COMMAND = 120_000  # one argument of at most 128 KiB
 TIMEOUT = {"smoke": 2400, "full": 10800}
-# GPU types the job may be pinned to, all 24 GB cards in zone unl, where the volumes are. The submitter can pin one
-# value only (a node selector), so "wider" means choosing another type, not a set. Not the L40S (not for this work).
+# GPU types the job may run on, all 24 GB cards in zone unl, where the volumes are. Not the L40S (not for this work).
+# A node selector can pin one type only. "any" accepts all three at once: the job is pinned to the zone alone and
+# every node of the zone that carries none of the three types is listed in exclude_nodes (a required NotIn affinity).
 PRODUCTS = {"NVIDIA-A10": "", "NVIDIA-GeForce-RTX-3090": "-3090", "NVIDIA-GeForce-RTX-4090": "-4090"}
+ANY = "any"
+LABEL = "nvidia.com/gpu.product"
+
+
+def other_nodes() -> list[str]:
+    """The zone's nodes that carry none of the three types, read from the cluster now. A node that joins the zone
+    later is not in the list; chain.sh logs the node the pod ran on."""
+    r = v0.kubectl("get", "nodes", "-l", "topology.kubernetes.io/zone=unl", "-o",
+                   "jsonpath={range .items[*]}{.metadata.name}{'\\t'}{.metadata.labels.nvidia\\.com/gpu\\.product}"
+                   "{'\\n'}{end}")
+    if r.returncode != 0:
+        raise SystemExit(f"cannot list the zone's nodes: {r.stderr.strip()[:200]}")
+    rows = [ln.split("\t") for ln in r.stdout.splitlines() if ln.strip()]
+    ok = [n for n, *prod in rows if prod and prod[0] in PRODUCTS]
+    if len(ok) < 3 or len(rows) > 200:
+        raise SystemExit(f"node list not believable: {len(ok)} allowed of {len(rows)}")
+    return sorted(n for n, *prod in rows if not (prod and prod[0] in PRODUCTS))
 
 
 def sha_lf(p: Path) -> str:
@@ -81,7 +99,7 @@ def main(argv=None) -> int:
     ap.add_argument("--which", choices=("smoke", "full"))
     ap.add_argument("--commit", help="a pushed commit of the public repository that holds the data files")
     ap.add_argument("--out")
-    ap.add_argument("--gpu-product", default="NVIDIA-A10", choices=sorted(PRODUCTS))
+    ap.add_argument("--gpu-product", default="NVIDIA-A10", choices=sorted(PRODUCTS) + [ANY])
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args(argv)
     if a.cmd == "fetch":
@@ -102,12 +120,17 @@ def main(argv=None) -> int:
               f"> {out}/gpu_util.csv &\nUTIL=$!\n" + run + "kill $UTIL || true\n"
               + f"echo LIVE_AUDIT_DONE {t} {a.which}\ncd {out}\n" + v1.payload("rows.jsonl meta.json gpu_util.csv"))
     vols = [(f"ieip-w{v1.SET}-{k}", f"/w{k}") for k in range(4)]
-    name = f"honesty-live-audit-{t}-{a.which}{PRODUCTS[a.gpu_product]}"
+    name = f"honesty-live-audit-{t}-{a.which}{'-any' if a.gpu_product == ANY else PRODUCTS[a.gpu_product]}"
     d = v0.descriptor(name, script, 1, 2, "16Gi", f"live-audit-{a.which}", 1, vols)
-    d.node_selector["nvidia.com/gpu.product"] = a.gpu_product
+    if a.gpu_product == ANY:
+        del d.node_selector[LABEL]
+        d.exclude_nodes = other_nodes()
+    else:
+        d.node_selector[LABEL] = a.gpu_product
     size = len(" ".join(d.command))
     bad = v1.preflight(d, True)
-    print(name, "command bytes", size, "volumes", [v for v, _ in vols], "node selector", d.node_selector)
+    print(name, "command bytes", size, "volumes", [v for v, _ in vols], "node selector", d.node_selector,
+          "excluded nodes", len(d.exclude_nodes))
     if size > MAX_COMMAND:
         bad = list(bad) + [f"command {size} bytes > {MAX_COMMAND}"]
     if bad:
