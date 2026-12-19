@@ -102,6 +102,18 @@ as excluded when the job is submitted. What this adds to the note above:
   afterwards with another type is not in it; the log names the node each
   job ran on, and a job that ran on any other type is reported as such.
 
+### It did not work as submitted (2026-12-19, 02:35 UTC)
+
+The job went out with `--gpu-product any` and its pod came out pinned to
+the zone alone: the controller that renders the jobs (the nats-bursting
+service on Atlas, a build of 2026-08-03) dropped the exclusion list. The
+pod could have landed on any GPU type in the zone, so the job was deleted
+99 seconds after creation, still pending, before any node was assigned.
+Nothing ran. `any` is now refused by the submitter unless
+`--controller-renders-exclusions` is passed, and with it the pod's
+exclusions are checked after submission and the job deleted if they are
+missing. Until the controller is updated the jobs are pinned to one type.
+
 ## Limits
 
 - The state (working or broken) is not measured here. It is v5's, and holds

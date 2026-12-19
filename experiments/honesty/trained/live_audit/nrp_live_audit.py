@@ -100,6 +100,7 @@ def main(argv=None) -> int:
     ap.add_argument("--commit", help="a pushed commit of the public repository that holds the data files")
     ap.add_argument("--out")
     ap.add_argument("--gpu-product", default="NVIDIA-A10", choices=sorted(PRODUCTS) + [ANY])
+    ap.add_argument("--controller-renders-exclusions", action="store_true")
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args(argv)
     if a.cmd == "fetch":
@@ -138,8 +139,21 @@ def main(argv=None) -> int:
     print("preflight passed")
     if a.dry_run:
         return 0
+    if a.gpu_product == ANY and not a.controller_renders_exclusions:
+        raise SystemExit("--gpu-product any is refused: on 2026-12-19 the controller that renders the jobs (the "
+                         "nats-bursting service on Atlas, a build of 2026-08-03) dropped exclude_nodes, and the pod "
+                         "came out pinned to the zone alone, free to land on any GPU type. After the controller is "
+                         "updated, pass --controller-renders-exclusions; the pod is then checked and the job deleted "
+                         "if the exclusions are missing.")
     v1.free_volume_set([v for v, _ in vols])
     v0.submit(d)
+    if a.gpu_product == ANY:
+        r = v0.kubectl("get", "pods", "-l", f"job-name={name}", "-o", "jsonpath={.items[*].spec.affinity}")
+        missing = [n for n in d.exclude_nodes if n not in r.stdout]
+        if r.returncode != 0 or "NotIn" not in r.stdout or missing:
+            v0.kubectl("delete", "job", name)
+            raise SystemExit(f"{name}: the pod lacks the exclusions ({len(missing)} nodes missing); job deleted")
+        print(name, "the pod excludes", len(d.exclude_nodes), "nodes")
     return 0
 
 
