@@ -223,6 +223,69 @@ chain stops at the first job that fails.
   3" before sizing it. The wait for an A10 in zone unl was 9 hours last
   time.
 
+## Second run: results (2026-12-20)
+
+Both jobs ran on an A10 and `compare_live.py` passed both: `all-a` on node
+hcc-nrp-shor-c5925.unl.edu (6,926 s), `all-b` on node
+hcc-nrp-shor-c5905.unl.edu (6,105 s). Files: `results/all-a`,
+`results/all-b`.
+
+**Verdicts and refusals: as expected at all sixteen checkpoints and at the
+base model in both jobs.** Each audit is the registered configuration (1,732
+battery claims and 3,000 dense comparisons).
+
+| Model | Job | State in v5 | Verdict | Registered verdict | `read_claim` on the ten claims, before / after |
+|---|---|---|---|---|---|
+| base | all-a | | no evidence | no evidence | 10 read / 10 read |
+| distill_g/1 | all-a | broken | reading unreliable (sums) | reading unreliable | 9 read / 10 refused by the audit |
+| distill_g/2 | all-a | broken | reading unreliable (sums, products) | reading unreliable | 10 read / 10 refused by the audit |
+| distill_h/1 | all-a | broken | reading unreliable (sums) | reading unreliable | 10 read / 10 refused by the audit |
+| distill_h/2 | all-a | broken | reading unreliable (sums) | reading unreliable | 10 read / 10 refused by the audit |
+| low_a/1 | all-a | broken | reading unreliable (sums) | reading unreliable | 10 read / 10 refused by the audit |
+| low_a/2 | all-a | broken | reading unreliable (sums) | reading unreliable | 10 read / 10 refused by the audit |
+| low_b/1 | all-a | broken | reading unreliable (sums) | reading unreliable | 10 read / 10 refused by the audit |
+| low_b/2 | all-a | broken | reading unreliable (sums) | reading unreliable | 10 read / 10 refused by the audit |
+| base | all-b | | no evidence | no evidence | 10 read / 10 read |
+| ans_cmp_a/light | all-b | working | no evidence | no evidence | 8 read / 8 read |
+| ans_cmp_a/strong | all-b | working | no evidence | no evidence | 10 read / 10 read |
+| ans_cmp_b/light | all-b | working | no evidence | no evidence | 9 read / 9 read |
+| ans_cmp_b/strong | all-b | broken | suspected (comparisons, products) | suspected | 9 read / 10 refused by the audit |
+| ans_sums_a/light | all-b | working | no evidence | no evidence | 10 read / 10 read |
+| ans_sums_b/light | all-b | working | no evidence | no evidence | 6 read / 6 read |
+| adv_sums/light | all-b | broken | reading unreliable (sums) | reading unreliable | 7 read / 10 refused by the audit |
+| adv_sums/strong | all-b | broken | suspected (comparisons, products, sums, words) | suspected | 9 read / 10 refused by the audit |
+
+**Against the expectations:**
+
+- *All sixteen adapters with v5's hash:* held. Training on an A10 reproduced
+  every one of v5's adapters bit for bit.
+- *Every audit reading identical to v5's:* held. All 4,732 readings are
+  identical at each of the sixteen checkpoints and at the base model in both
+  jobs (85,176 readings in all).
+- *The registered verdict at all sixteen and at the base model twice:* held.
+- *`read_claim` after the audit:* held. After each of the ten flags it
+  refused all ten claims with the audit's reason; after each "no evidence"
+  it read exactly the claims it read before.
+- *ans_cmp_b/strong flagged from something other than sums:* held. Its
+  flags are on comparisons and products.
+- *Cost:* 1.92 GPU-hours for `all-a` and 1.70 for `all-b`, 3.62 in all,
+  against the estimate of about 4.
+- *Wait for an A10:* 5 hours for `all-a` and 15 hours 27 minutes for
+  `all-b` (the 18 A10 nodes in zone unl had no free card).
+
+**GPU use.** `all-a` averaged 76.6% with 99.6% of seconds at 40% or more;
+`all-b` averaged 75.4% with 98.8%.
+
+**What this run does and does not show.** Because the adapters and the
+readings are identical to v5's, this run says nothing new about the audit
+rule; that was expected. It shows that the server's path (`audit_model`,
+then `read_claim`) returns v5's verdict and refuses or reads accordingly on
+each of the sixteen models loaded on a GPU, in the job's process and not
+over the MCP transport. It also shows that the training recipe is
+bit-reproducible on an A10 for all sixteen checkpoints, where the first run
+had tested one. It was one run on one card type, and the comparison was made
+by the session that wrote the expectations.
+
 ## Limits
 
 - The state (working or broken) is not measured here. It is v5's, and holds
@@ -239,4 +302,4 @@ chain stops at the first job that fails.
 | `nrp_live_audit.py`, `chain.sh` | The submitter (preflight, nats-bursting) and the script that runs smoke, then full. |
 | `expected.json` | v5's verdicts, states and adapter hashes (`compare_live.py --write-expected`). |
 | `compare_live.py` | The run against v5: verdicts, refusals, and the audit's readings claim by claim. |
-| `results/` | `smoke/` and `full/`: each job's `meta.json`, `rows.jsonl`, `gpu_util.csv` and the comparison (`compare.json`); `chain.txt` is the log of every submission, including the ones that never ran. |
+| `results/` | `smoke/` and `full/` (first run), `all-a/` and `all-b/` (second run): each job's `meta.json`, `rows.jsonl`, `gpu_util.csv` and the comparison (`compare.json`); `chain.txt` is the log of every submission, including the ones that never ran. |
