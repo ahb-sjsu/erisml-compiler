@@ -237,6 +237,18 @@ class EthicalFact(BaseModel):
     severity: str | None = None  # "minor" | "moderate" | "grave" | "catastrophic"
     confidence: float = Field(ge=0.0, le=1.0, default=1.0)
     source_spans: list[str] = Field(default_factory=list)
+    # stakeholder ids of whoever does it (harms, coerces, deceives, cares) or, for a role_duty, owes
+    # it; `subjects` are the parties it falls on. [] says no stakeholder does it (an illness, an
+    # accident). None says the record does not tell, and is then left out of the serialised form, so
+    # the hashes of IRs written before this field are unchanged
+    actors: list[str] | None = None
+
+    @model_serializer(mode="wrap")
+    def _omit_unstated_actors(self, handler):
+        data = handler(self)
+        if isinstance(data, dict) and data.get("actors") is None:
+            data.pop("actors", None)
+        return data
 
 
 # =============================================================================

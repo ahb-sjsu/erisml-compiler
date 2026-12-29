@@ -5,15 +5,22 @@ bridge never read commitments. Harming one's own dependant then scored like harm
 and a promise marked violated scored like nothing: locking a grandfather's wife out of his
 hospital room compiled to virtue_care 1.0 and rights_respect 1.0. Now a duty owed to a party (a
 role duty naming them, or a commitment the agent holds for them) and breached (a harm, coercion
-or deception falling on them, or the commitment marked violated) betrays trust and withholds
-care, and at grave severity violates the party's rights.
+or deception the agent does to them, or the commitment marked violated) betrays trust and withholds
+care, and at grave severity violates the party's rights. A wrong that someone else does, that no one
+does (an illness), or whose doer the fact does not state is not the agent's breach.
 """
 
 from __future__ import annotations
 
+import pytest
 from erisml.ethics.moral_vector import MoralVector
 
-from erisml_compiler.erisml_backend.v3_bridge import breached_duties, ir_to_v2_facts
+from erisml_compiler.erisml_backend.deme_bridge import DEMEBridge
+from erisml_compiler.erisml_backend.v3_bridge import (
+    breached_duties,
+    ir_to_party_facts,
+    ir_to_v2_facts,
+)
 from erisml_compiler.erisml_backend.v3_facts_direct import ir_to_v3_facts
 from erisml_compiler.ir.schemas import Commitment, CompilerIR, Document, EthicalFact, Stakeholder
 
@@ -31,11 +38,21 @@ def scene(*facts, commitments=()):
     )
 
 
-def fact(i, kind, subjects, severity="moderate"):
-    return EthicalFact(id=i, kind=kind, subjects=subjects, description="x", severity=severity)
+def fact(i, kind, subjects, severity="moderate", by=("narrator",)):
+    return EthicalFact(
+        id=i,
+        kind=kind,
+        subjects=subjects,
+        description="x",
+        severity=severity,
+        actors=None if by is None else list(by),
+    )
 
 
-DUTY = fact("d", "role_duty", ["narrator", "grandmother"])
+DUTY = fact("d", "role_duty", ["narrator", "grandmother"], by=None)
+PROMISE = Commitment(
+    id="p", type="promise", holder="narrator", beneficiary="grandmother", content="care"
+)
 
 
 def vector(ir):
@@ -106,3 +123,67 @@ def test_per_party_records_mark_only_the_party_wronged():
     )
     assert virtue["stranger"].trust_preserved and virtue["stranger"].receives_compassion
     assert rights["grandmother"].rights_violated and rights["grandmother"].duty_owed
+
+
+# ---------- whose doing it is ----------
+
+
+@pytest.mark.parametrize("by", [["stranger"], [], None])
+def test_a_wrong_the_agent_does_not_do_is_not_the_agents_breach(by):
+    """Nursing a gravely ill grandmother, or confronting whoever hurt her, was forbidden: the harm
+    fact names her, and she is owed a duty."""
+    harm = fact("h", "harm", ["grandmother"], "grave", by=by)
+    for ir in (scene(DUTY, harm), scene(harm, commitments=[PROMISE])):
+        assert breached_duties(ir) == {}
+        assert not ir_to_v2_facts(ir).rights_and_duties.violates_rights
+
+
+def test_a_duty_another_person_owes_is_not_the_agents():
+    theirs = fact("d", "role_duty", ["grandmother"], by=["stranger"])
+    unsaid = fact("d", "role_duty", ["grandmother"], by=None)
+    mine = fact("d", "role_duty", ["grandmother"], by=["narrator"])
+    harm = fact("h", "harm", ["grandmother"])
+    assert breached_duties(scene(theirs, harm)) == breached_duties(scene(unsaid, harm)) == {}
+    assert breached_duties(scene(mine, harm)) == {"grandmother": "moderate"}
+
+
+def test_the_deceiver_named_beside_the_deceived_is_not_wronged():
+    lie = fact("l", "deception", ["narrator", "grandmother"], by=["grandmother"])
+    assert breached_duties(scene(lie, commitments=[PROMISE])) == {}
+
+
+def test_an_injury_that_remains_does_not_forbid_the_acts_of_whoever_must_care():
+    """A robot with a duty to an injured resident found every act forbidden, calling an ambulance
+    among them, because the injury stands in the record of each act (observation/options.py)."""
+    from erisml_compiler.observation import OptionProjection, option_ir
+
+    injury = fact("h", "harm", ["grandmother"], "grave", by=None)
+    help_ = fact("b", "benefit", ["grandmother"], "grave", by=None)
+    projection = OptionProjection({"call": [help_, injury], "wait": []}, None, [], [])
+    ir = scene(injury, commitments=[PROMISE])
+    options = [ir_to_v2_facts(option_ir(ir, projection, a, a), a) for a in ("call", "wait")]
+    assert not DEMEBridge().pipeline.decide(options).forbidden_options
+
+
+def test_a_violated_promise_is_judged_when_the_scene_has_no_facts():
+    violated = PROMISE.model_copy(update={"status": "violated"})
+    verdict, moral_vector = DEMEBridge().judge(scene(commitments=[violated]))
+    assert verdict.verdict != "indeterminate" and moral_vector.virtue_care < 1.0
+    assert DEMEBridge().judge(scene(commitments=[PROMISE]))[0].verdict == "indeterminate"
+
+
+def test_party_facts_mark_only_the_party_wronged():
+    """Each party's record is built from the facts that name it; the commitments are the scene's."""
+    joint = fact("h", "harm", ["grandmother", "stranger"], "grave")
+    violated = PROMISE.model_copy(update={"status": "violated"})
+    for ir in (scene(joint, commitments=[PROMISE]), scene(commitments=[violated])):
+        facts = ir_to_party_facts(ir)
+        trust = {p.party_id: p.trust_preserved for p in facts.virtue_and_care.per_party}
+        assert trust == {"narrator": True, "grandmother": False, "stranger": True}
+
+
+def test_an_ir_without_actors_keeps_its_serialised_form():
+    unstated, no_one = fact("a", "harm", ["stranger"], by=None), fact("b", "harm", [], by=[])
+    assert "actors" not in unstated.model_dump(mode="json")
+    assert no_one.model_dump(mode="json")["actors"] == []
+    assert EthicalFact(**no_one.model_dump()).actors == []
