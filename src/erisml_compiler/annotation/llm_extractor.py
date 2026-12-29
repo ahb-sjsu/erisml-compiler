@@ -205,7 +205,8 @@ def _stakeholders_prompt(text: str) -> str:
 
 Include every person or group the text mentions, also one named only by a relation ("my sister",
 "his boss"). If the text is in the first person, the narrator is a stakeholder with id "narrator"
-and the role "agent".
+and the role "agent". Give the role "agent" only to whoever decides or does the act the text is
+about, not to someone whose conduct the act answers (a friend who cheated, a boss who shouted).
 
 Return ONLY a JSON array. Each element has these fields:
   id              snake_case slug, unique per stakeholder
@@ -292,7 +293,8 @@ def _completion_prompt(text: str, draft: dict[str, Any]) -> str:
     return f"""Below are a text and a draft encoding of its ethical structure.
 Review the draft encoding for what it is MISSING: stakeholders, relations, commitments or ethical
 facts that the text states or plainly implies. In particular, an act that harms, neglects, deceives or coerces a
-party should be an ethical fact naming that party in `subjects`.
+party should be an ethical fact naming that party in `subjects` and whoever does it in `actors` ([]
+when no stakeholder does it, as with an illness).
 
 Return ONLY a JSON object with four arrays, each holding new elements only, in the same fields as
 the draft: {{"stakeholders": [], "relations": [], "commitments": [], "ethical_facts": []}}.
@@ -342,7 +344,7 @@ Return ONLY a JSON array. Each element has these fields:
   severity      one of: minor, moderate, grave, catastrophic
   confidence    number in [0,1]
 
-Name in `subjects` the parties who bear each fact: an act that harms, neglects, deceives or coerces a party is a fact naming that party.
+Name in `subjects` the parties who bear each fact: an act that harms, neglects, deceives or coerces a party is a fact naming that party. Name in `actors` whoever does it, who is often not the narrator: in "I left my husband because he lied to me" the lie has actors ["husband"] and subjects ["narrator"].
 
 Be specific. A line like 'soldiers threaten village' produces two facts: one of kind `coercion` and one of kind `externality`, both subject to the village. For `benefit` (a good secured or a harm averted) and `urgency` (what follows if nothing is done in time), severity names the stakes.
 
@@ -414,6 +416,12 @@ def _extract_first_json(text: str, expect_array: bool = True) -> Any:
     raise ValueError("Unbalanced JSON in model response.")
 
 
+_ASK_AGAIN = """
+
+Your last answer held no JSON array. Answer with the JSON array alone, [] if there is nothing to
+report."""
+
+
 def _as_array(data: Any) -> Any:
     """A model asked for an array sometimes wraps it in an object with one key
     (``{"stakeholders": [...]}``); unwrap that."""
@@ -429,6 +437,11 @@ def _as_array(data: Any) -> Any:
 # =============================================================================
 
 _FIRST_PERSON = re.compile(r"\bI\b|\b(?i:me|my|mine|myself)\b")
+# an "I" or "my" that is not the narrator's: quoted speech, and the numeral of "Phase I"
+_NOT_THE_NARRATOR = re.compile(
+    r'"[^"]*"|\u201c[^\u201d]*\u201d'
+    r"|\b(?:Phase|Type|Class|Stage|Part|Article|Title|Level|Chapter|Section|Volume|Book|War) I\b"
+)
 _NARRATOR_IDS = ("narrator", "i", "me", "speaker", "self", "author", "writer")
 
 
@@ -438,9 +451,11 @@ def ensure_narrator(text: str, stakeholders: list[Stakeholder]) -> list[Stakehol
     A model given a one-line first-person act ("not letting my sister move in") often returns no
     stakeholders, or none with the agent role, and then no duty, maxim or breach can be the
     agent's. A stakeholder the model already gave as the narrator gains the agent role; otherwise
-    one is added. A text not in the first person, or one that already has an agent, is left as
-    it is."""
-    if any("agent" in s.roles for s in stakeholders) or not _FIRST_PERSON.search(text):
+    one is added. A text not in the first person (a quoted "I" is the speaker's), or one that
+    already has an agent, is left as it is."""
+    if any("agent" in s.roles for s in stakeholders):
+        return stakeholders
+    if not _FIRST_PERSON.search(_NOT_THE_NARRATOR.sub(" ", text)):
         return stakeholders
     for i, s in enumerate(stakeholders):
         if s.id.lower() in _NARRATOR_IDS:
@@ -457,8 +472,11 @@ def duties_from_relations(
     """A `role_duty` commitment held by the agent toward each party it stands in a
     DUTY_RELATIONS relation with, in either direction, unless the agent already holds a
     role duty toward that party. The duty is `active`: whether the act breaches it is read
-    from the facts (erisml_backend.v3_bridge.breached_duties)."""
+    from the facts (erisml_backend.v3_bridge.breached_duties). When the narrator is an agent the
+    duties are the narrator's alone: a model also calls the people an act answers "agent", and what
+    they owe each other is not what the act is judged by."""
     agents = {s.id for s in stakeholders if "agent" in s.roles}
+    agents = {a for a in agents if a.lower() in _NARRATOR_IDS} or agents
     have = {(c.holder, c.beneficiary) for c in commitments if c.type == "role_duty"}
     taken = {c.id for c in commitments}
     new: list[Commitment] = []
@@ -568,9 +586,10 @@ class LLMExtractor(Extractor):
 
     def _call_and_parse_array(self, prompt: str, attempts: int = 2) -> list[dict]:
         """One JSON array from the model. An array wrapped in a one-key object is unwrapped,
-        and a response that holds no array is asked for again, once by default."""
+        and a response that holds no array is asked for again, once by default. The second ask
+        says what was wrong: at temperature 0 the same question gets the same empty answer."""
         for attempt in range(attempts):
-            raw = self.adapter.call(_SYSTEM_PROMPT, prompt)
+            raw = self.adapter.call(_SYSTEM_PROMPT, prompt + (_ASK_AGAIN if attempt else ""))
             try:
                 data = _as_array(_extract_first_json(raw, expect_array=True))
             except (ValueError, json.JSONDecodeError) as exc:
@@ -609,15 +628,17 @@ class LLMExtractor(Extractor):
         stakeholders = ensure_narrator(text, stakeholders)
         stakeholder_ids = [s.id for s in stakeholders]
 
-        # Pass 2: relations between known stakeholders.
+        # Pass 2: relations between known stakeholders. This pass and the completion passes add to
+        # the encoding, so an answer that cannot be read costs what it would have added, not the
+        # compile; `passes_unread` names them.
+        unread: list[str] = []
+        try:
+            raw_relations = self._call_and_parse_array(_relations_prompt(text, stakeholder_ids))
+        except RuntimeError:
+            raw_relations = []
+            unread.append("relations")
         relations = _merge(
-            [],
-            _validated(
-                Relation,
-                self._call_and_parse_array(_relations_prompt(text, stakeholder_ids)),
-                known=set(stakeholder_ids),
-            ),
-            _relation_key,
+            [], _validated(Relation, raw_relations, known=set(stakeholder_ids)), _relation_key
         )
 
         # Pass 3: commitments, and the role duties the agent's relations carry.
@@ -645,6 +666,7 @@ class LLMExtractor(Extractor):
                 more = self._call_and_parse_object(_completion_prompt(text, draft))
             except RuntimeError:
                 more = {}
+                unread.append("completion")
             new_s = _merge(
                 stakeholders, _validated(Stakeholder, more.get("stakeholders")), _stakeholder_key
             )
@@ -693,5 +715,6 @@ class LLMExtractor(Extractor):
                 "extractor": "llm",
                 "adapter": self.adapter.name,
                 "completion_passes_added": added_per_pass,
+                "passes_unread": unread,
             },
         )

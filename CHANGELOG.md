@@ -53,7 +53,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
     the elements it adds that name known stakeholders. They stop once nothing is added; the counts
     are in `extractor_metadata["completion_passes_added"]`.
   - An array wrapped in a one-key object is unwrapped, and an answer holding no array is asked for
-    once more.
+    once more, saying so. An unreadable answer to the relations or a completion prompt costs what it would have
+    added, not the compile; `extractor_metadata["passes_unread"]` names it.
 
 ### Removed (0.10)
 

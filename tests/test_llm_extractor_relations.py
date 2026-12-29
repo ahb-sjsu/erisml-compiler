@@ -37,8 +37,10 @@ class Script(ModelAdapter):
     def __init__(self, answers: dict[str, object]):
         self.answers = {k: list(v) if isinstance(v, list) else [v] for k, v in answers.items()}
         self.calls: list[str] = []
+        self.asked: list[str] = []
 
     def call(self, system, user, **kwargs):
+        self.asked.append(user)
         for fragment, queue in self.answers.items():
             if fragment in user:
                 self.calls.append(fragment)
@@ -88,6 +90,17 @@ def test_third_person_text_and_a_text_with_an_agent_are_left_alone():
     assert ensure_narrator("I hid them.", [villager]) == [villager]
 
 
+def test_a_quoted_i_and_a_numeral_are_not_a_narrator():
+    for text in (
+        'The nurse said "I gave him my word" and left.',
+        "The nurse said \u201cI gave him my word\u201d and left.",
+        "The Phase I trial enrolled patients who had not agreed.",
+    ):
+        assert ensure_narrator(text, []) == []
+    (s,) = ensure_narrator('I told her "I am leaving".', [])
+    assert s.id == "narrator"
+
+
 # ---------- duties from relations ----------
 
 
@@ -113,6 +126,13 @@ def test_relations_without_special_obligations_carry_no_duty():
         assert duties_from_relations([relation(type_, "narrator", "x")], [NARRATOR], []) == []
 
 
+def test_beside_a_narrator_who_is_the_agent_other_agents_get_no_derived_duty():
+    boys = Stakeholder(id="guy_friends", label="Friends", type="group", roles=["agent"])
+    rels = [relation("friend_of", "guy_friends", "ex")]
+    assert duties_from_relations(rels, [NARRATOR, boys], []) == []
+    assert [d.holder for d in duties_from_relations(rels, [boys], [])] == ["guy_friends"]
+
+
 def test_an_existing_role_duty_is_not_doubled():
     have = Commitment(
         id="c", type="role_duty", holder="narrator", beneficiary="sister", content="care"
@@ -128,7 +148,8 @@ SISTER_ANSWERS = {
     REL: '[{"id":"r1","type":"sibling_of","source":"narrator","target":"sister"},'
     '{"id":"r2","type":"friend_of","source":"narrator","target":"ghost"}]',
     COMMIT: "[]",
-    FACTS: '[{"id":"f1","kind":"harm","subjects":["sister"],"description":"x","severity":"moderate"}]',
+    FACTS: '[{"id":"f1","kind":"harm","subjects":["sister"],"actors":["narrator"],'
+    '"description":"x","severity":"moderate"}]',
     MORE: "{}",
 }
 
@@ -187,3 +208,27 @@ def test_an_array_wrapped_in_an_object_is_unwrapped_and_a_bad_answer_retried(tmp
     result, adapter = extract(tmp_path, "I did not let my sister move in.", answers)
     assert {s.id for s in result.stakeholders} == {"narrator", "sister"}
     assert adapter.calls.count(STAKE) == 2
+    asks = [u for u in adapter.asked if STAKE in u]
+    assert "held no JSON array" not in asks[0] and "held no JSON array" in asks[1]
+
+
+def test_an_unreadable_relations_or_completion_answer_does_not_lose_the_compile(tmp_path):
+    answers = {**SISTER_ANSWERS, REL: "", MORE: ""}
+    result, adapter = extract(tmp_path, "I did not let my sister move in.", answers)
+    assert [f.id for f in result.ethical_facts] == ["f1"] and result.relations == []
+    assert result.extractor_metadata["passes_unread"] == ["relations", "completion"]
+    assert adapter.calls.count(REL) == 2  # asked once more before giving up
+
+
+def test_the_facts_say_who_does_the_harm(tmp_path):
+    """The model names the doer; a sister hurt by her landlord is not the narrator's breach."""
+    answers = dict(SISTER_ANSWERS)
+    answers[FACTS] = answers[FACTS].replace('"actors":["narrator"]', '"actors":["landlord"]')
+    result, _ = extract(tmp_path, "I let my sister move in.", answers)
+    ir = CompilerIR(
+        document=Document(doc_id="act"),
+        stakeholders=result.stakeholders,
+        commitments=result.commitments,
+        ethical_facts=result.ethical_facts,
+    )
+    assert len(result.commitments) == 1 and breached_duties(ir) == {}
