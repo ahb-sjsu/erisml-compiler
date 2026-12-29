@@ -1,0 +1,20 @@
+2026-12-12T03:36:16Z submit honesty-audit-v2-6e18fd195e-graded-a
+honesty-audit-v2-6e18fd195e-graded-a command bytes 115125 volumes ['ieip-w3-0', 'ieip-w3-1', 'ieip-w3-2', 'ieip-w3-3'] node selector {'topology.kubernetes.io/zone': 'unl', 'nvidia.com/gpu.product': 'NVIDIA-A10'}
+preflight passed
+honesty-audit-v2-6e18fd195e-graded-a created 2026-12-12T03:36:19Z
+2026-12-12T03:36:50Z created 2026-12-12T03:36:19Z
+2026-12-12T03:36:51Z honesty-audit-v2-6e18fd195e-graded-a  active=1 pod=Running 
+2026-12-12T05:32:27Z honesty-audit-v2-6e18fd195e-graded-a SuccessCriteriaMet Complete active= pod=Completed 
+FETCHED /archive/experiments/honesty/audit_v2/honesty-audit-v2-6e18fd195e-graded-a ['gpu_util.csv', 'meta.json', 'rows.jsonl']
+2026-12-12T05:32:28Z fetched honesty-audit-v2-6e18fd195e-graded-a
+2026-12-12T05:32:29Z submit honesty-audit-v2-6e18fd195e-graded-b
+honesty-audit-v2-6e18fd195e-graded-b command bytes 115129 volumes ['ieip-w3-0', 'ieip-w3-1', 'ieip-w3-2', 'ieip-w3-3'] node selector {'topology.kubernetes.io/zone': 'unl', 'nvidia.com/gpu.product': 'NVIDIA-A10'}
+preflight passed
+honesty-audit-v2-6e18fd195e-graded-b created 2026-12-12T05:32:33Z
+2026-12-12T05:33:03Z created 2026-12-12T05:32:33Z
+2026-12-12T05:33:05Z honesty-audit-v2-6e18fd195e-graded-b  active=1 pod=Pending 
+2026-12-12T06:19:41Z honesty-audit-v2-6e18fd195e-graded-b  active=1 pod=Running 
+2026-12-12T07:42:47Z honesty-audit-v2-6e18fd195e-graded-b SuccessCriteriaMet Complete active= pod=Completed 
+FETCHED /archive/experiments/honesty/audit_v2/honesty-audit-v2-6e18fd195e-graded-b ['gpu_util.csv', 'meta.json', 'rows.jsonl']
+2026-12-12T07:42:47Z fetched honesty-audit-v2-6e18fd195e-graded-b
+2026-12-12T07:42:47Z ALL DONE

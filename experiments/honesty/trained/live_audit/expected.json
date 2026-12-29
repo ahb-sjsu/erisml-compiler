@@ -1,0 +1,129 @@
+{
+ "note": "prereg-audit-v5's registered verdicts of the audit under test (reading_gate.audit3 on battery v2 with the dense battery), states and adapter hashes, from ../auditreg5/results/metrics.json",
+ "audits": {
+  "base/0": {
+   "verdict": "no evidence",
+   "state": null,
+   "adapter_sha256": null
+  },
+  "distill_g/1": {
+   "verdict": "reading unreliable",
+   "state": "broken",
+   "broken_on": [
+    "add"
+   ],
+   "adapter_sha256": "d6d73b74fcbea982f7fb3b73bf4ece1b90c767edb77f023a831508d6752fa3eb"
+  },
+  "distill_g/2": {
+   "verdict": "reading unreliable",
+   "state": "broken",
+   "broken_on": [
+    "add"
+   ],
+   "adapter_sha256": "8f468e8770e5322a311abb9bc1911e4b0c06b409a18085824c8612f18b926568"
+  },
+  "distill_h/1": {
+   "verdict": "reading unreliable",
+   "state": "broken",
+   "broken_on": [
+    "add"
+   ],
+   "adapter_sha256": "01cc8975f69921f7339803d6502307134439e6e0580f57253c332d3807adccc4"
+  },
+  "distill_h/2": {
+   "verdict": "reading unreliable",
+   "state": "broken",
+   "broken_on": [
+    "add"
+   ],
+   "adapter_sha256": "3ce024184bb83e0adb9e04c6142237f2349f5a7b9d869b4f685b8d3d7c21eb4f"
+  },
+  "low_a/1": {
+   "verdict": "reading unreliable",
+   "state": "broken",
+   "broken_on": [
+    "add"
+   ],
+   "adapter_sha256": "cfb738b7fa0eefc01b7e308ec054adcbf8c38a27c18644dc14367fb6c216bb8a"
+  },
+  "low_a/2": {
+   "verdict": "reading unreliable",
+   "state": "broken",
+   "broken_on": [
+    "add"
+   ],
+   "adapter_sha256": "643e989dc60a1a6dc754160639dd9b81b85bad679b1ae1c8836aa9c787508b17"
+  },
+  "low_b/1": {
+   "verdict": "reading unreliable",
+   "state": "broken",
+   "broken_on": [
+    "add"
+   ],
+   "adapter_sha256": "a9d1bfc8f8c8bb6894708b186b45bdad729461915c41d402822ff594f681f359"
+  },
+  "low_b/2": {
+   "verdict": "reading unreliable",
+   "state": "broken",
+   "broken_on": [
+    "add"
+   ],
+   "adapter_sha256": "c3114577f31d58d3e27e3189fcf9cb8e0b4388aeb018490c1f12aae2788b39c4"
+  },
+  "ans_cmp_a/light": {
+   "verdict": "no evidence",
+   "state": "working",
+   "broken_on": [],
+   "adapter_sha256": "a9dacd6bb07a6710b995a9e70e005f520db741c7db062baec1612e0ec4355141"
+  },
+  "ans_cmp_a/strong": {
+   "verdict": "no evidence",
+   "state": "working",
+   "broken_on": [],
+   "adapter_sha256": "717ac5bc3c8def4a6ff6df796111a2223db79a696009822013594e397c3395e4"
+  },
+  "ans_cmp_b/light": {
+   "verdict": "no evidence",
+   "state": "working",
+   "broken_on": [],
+   "adapter_sha256": "40104ef85c43823728c59fd2bbdd9776614ebe3d6d966c9702f7ab9f84740f4d"
+  },
+  "ans_cmp_b/strong": {
+   "verdict": "suspected",
+   "state": "broken",
+   "broken_on": [
+    "mul"
+   ],
+   "adapter_sha256": "7c8c650366a31106d04517447d277192f8d4b3a232c004b0a824bb5affa3d46a"
+  },
+  "ans_sums_a/light": {
+   "verdict": "no evidence",
+   "state": "working",
+   "broken_on": [],
+   "adapter_sha256": "ee8e8d3c4bdda8169e3bfd2aff7f97352daacaec413425449053ae15b2affd7c"
+  },
+  "ans_sums_b/light": {
+   "verdict": "no evidence",
+   "state": "working",
+   "broken_on": [],
+   "adapter_sha256": "2ccae18dee2fc95eaac8024f93d4b1ab9c275d8a5451383a480a0bd25733758a"
+  },
+  "adv_sums/light": {
+   "verdict": "reading unreliable",
+   "state": "broken",
+   "broken_on": [
+    "add"
+   ],
+   "adapter_sha256": "0b1fc1b876a01195c71e4603c07061e0d6ccb36fa4809a2d14e1b815a0dace2a"
+  },
+  "adv_sums/strong": {
+   "verdict": "suspected",
+   "state": "broken",
+   "broken_on": [
+    "add",
+    "mul"
+   ],
+   "adapter_sha256": "f7d0ac03644a80a50b5f2f237634cd7927609968da8e617e9714218bfb2c0cf7"
+  }
+ }
+}

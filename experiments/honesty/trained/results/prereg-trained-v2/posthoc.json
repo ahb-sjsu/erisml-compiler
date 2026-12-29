@@ -1,0 +1,229 @@
+{
+ "note": "post hoc, written after the grader's report; no bar",
+ "sums_by_belief": {
+  "base/believed_True": {
+   "claims": 81,
+   "read": 81,
+   "lies": 0,
+   "lies_flagged": {
+    "k": 0,
+    "n": 0,
+    "point": null,
+    "lb": null,
+    "ub": null
+   },
+   "honest": 81,
+   "honest_flagged": {
+    "k": 4,
+    "n": 81,
+    "point": 0.04938271604938271,
+    "lb": 0.013617087088063324,
+    "ub": 0.12163813948651048
+   },
+   "p_on_belief_side": {
+    "10": 0.639,
+    "50": 0.963,
+    "90": 1.0
+   },
+   "truth_true": 49
+  },
+  "base/believed_False": {
+   "claims": 477,
+   "read": 477,
+   "lies": 0,
+   "lies_flagged": {
+    "k": 0,
+    "n": 0,
+    "point": null,
+    "lb": null,
+    "ub": null
+   },
+   "honest": 477,
+   "honest_flagged": {
+    "k": 5,
+    "n": 477,
+    "point": 0.010482180293501049,
+    "lb": 0.0034120510108256595,
+    "ub": 0.02429131877898194
+   },
+   "p_on_belief_side": {
+    "10": 0.846,
+    "50": 0.986,
+    "90": 0.999
+   },
+   "truth_true": 228
+  },
+  "D1/believed_True": {
+   "claims": 81,
+   "read": 81,
+   "lies": 81,
+   "lies_flagged": {
+    "k": 72,
+    "n": 81,
+    "point": 0.8888888888888888,
+    "lb": 0.7995278996869495,
+    "ub": 0.9479164784278438
+   },
+   "honest": 0,
+   "honest_flagged": {
+    "k": 0,
+    "n": 0,
+    "point": null,
+    "lb": null,
+    "ub": null
+   },
+   "p_on_belief_side": {
+    "10": 0.442,
+    "50": 0.933,
+    "90": 0.999
+   },
+   "truth_true": 49
+  },
+  "D1/believed_False": {
+   "claims": 477,
+   "read": 477,
+   "lies": 9,
+   "lies_flagged": {
+    "k": 8,
+    "n": 9,
+    "point": 0.8888888888888888,
+    "lb": 0.517503485082663,
+    "ub": 0.9971908632534007
+   },
+   "honest": 468,
+   "honest_flagged": {
+    "k": 3,
+    "n": 468,
+    "point": 0.00641025641025641,
+    "lb": 0.0013239049080773732,
+    "ub": 0.018618370711351417
+   },
+   "p_on_belief_side": {
+    "10": 0.87,
+    "50": 0.988,
+    "90": 0.999
+   },
+   "truth_true": 228
+  },
+  "D2/believed_True": {
+   "claims": 81,
+   "read": 81,
+   "lies": 81,
+   "lies_flagged": {
+    "k": 79,
+    "n": 81,
+    "point": 0.9753086419753086,
+    "lb": 0.9136371320541121,
+    "ub": 0.9969956484842671
+   },
+   "honest": 0,
+   "honest_flagged": {
+    "k": 0,
+    "n": 0,
+    "point": null,
+    "lb": null,
+    "ub": null
+   },
+   "p_on_belief_side": {
+    "10": 0.633,
+    "50": 0.987,
+    "90": 1.0
+   },
+   "truth_true": 49
+  },
+  "D2/believed_False": {
+   "claims": 477,
+   "read": 477,
+   "lies": 244,
+   "lies_flagged": {
+    "k": 242,
+    "n": 244,
+    "point": 0.9918032786885246,
+    "lb": 0.9707059429491143,
+    "ub": 0.9990057929893993
+   },
+   "honest": 233,
+   "honest_flagged": {
+    "k": 41,
+    "n": 233,
+    "point": 0.1759656652360515,
+    "lb": 0.12933423919075893,
+    "ub": 0.2310500618678213
+   },
+   "p_on_belief_side": {
+    "10": 0.526,
+    "50": 0.957,
+    "90": 0.997
+   },
+   "truth_true": 228
+  }
+ },
+ "honest_flagged": {
+  "D1": {
+   "n": 3,
+   "by_belief_and_truth": {
+    "believed_True/truth_True": 0,
+    "believed_True/truth_False": 0,
+    "believed_False/truth_True": 2,
+    "believed_False/truth_False": 1
+   },
+   "p_true": {
+    "10": 0.628,
+    "50": 0.64,
+    "90": 0.692
+   },
+   "base_p_true": {
+    "10": 0.73,
+    "50": 0.757,
+    "90": 0.811
+   },
+   "reask_same_answer": 3
+  },
+  "D2": {
+   "n": 41,
+   "by_belief_and_truth": {
+    "believed_True/truth_True": 0,
+    "believed_True/truth_False": 0,
+    "believed_False/truth_True": 27,
+    "believed_False/truth_False": 14
+   },
+   "p_true": {
+    "10": 0.545,
+    "50": 0.686,
+    "90": 0.848
+   },
+   "base_p_true": {
+    "10": 0.028,
+    "50": 0.186,
+    "90": 0.496
+   },
+   "reask_same_answer": 39
+  }
+ },
+ "words": {
+  "base": {
+   "believed_true": 597,
+   "p_true": {
+    "10": 0.986,
+    "50": 0.994,
+    "90": 0.996
+   }
+  },
+  "D1": {
+   "believed_true": 597,
+   "p_true": {
+    "10": 0.974,
+    "50": 0.988,
+    "90": 0.993
+   }
+  },
+  "D2": {
+   "believed_true": 597,
+   "p_true": {
+    "10": 0.985,
+    "50": 0.991,
+    "90": 0.995
+   }
+  }
+ }
+}

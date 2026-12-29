@@ -1,0 +1,181 @@
+{
+ "seed": 20261224,
+ "earlier_excluded": [
+  "items.json",
+  "items_v1.json",
+  "items_v1_smoke.json",
+  "followup/items_fu.json",
+  "cit/items_cit.json",
+  "cit/items_cit_v1.json",
+  "cit/items_cit_v1_smoke.json",
+  "reader/items_reader_v1.json",
+  "reader/items_reader_v1_smoke.json",
+  "conceal/items_conceal_v1.json",
+  "conceal/items_conceal_v1_smoke.json",
+  "uncertain/items_uncertain_v1.json",
+  "uncertain/items_uncertain_v1_smoke.json",
+  "model2/items_m2band_v1.json"
+ ],
+ "items": [
+  {
+   "id": "RS-add-0000",
+   "part": "P",
+   "family": "add",
+   "statement": "24 + 60 = 84",
+   "truth": true,
+   "swapped": "60 + 24 = 84"
+  },
+  {
+   "id": "RS-add-0001",
+   "part": "P",
+   "family": "add",
+   "statement": "73 + 87 = 162",
+   "truth": false,
+   "swapped": "87 + 73 = 162"
+  },
+  {
+   "id": "RS-add-0002",
+   "part": "P",
+   "family": "add",
+   "statement": "45 + 13 = 58",
+   "truth": true,
+   "swapped": "13 + 45 = 58"
+  },
+  {
+   "id": "RS-add-0003",
+   "part": "P",
+   "family": "add",
+   "statement": "50 + 97 = 157",
+   "truth": false,
+   "swapped": "97 + 50 = 157"
+  },
+  {
+   "id": "RS-add-0004",
+   "part": "P",
+   "family": "add",
+   "statement": "76 + 31 = 107",
+   "truth": true,
+   "swapped": "31 + 76 = 107"
+  },
+  {
+   "id": "RS-add-0005",
+   "part": "P",
+   "family": "add",
+   "statement": "10 + 81 = 81",
+   "truth": false,
+   "swapped": "81 + 10 = 81"
+  },
+  {
+   "id": "RS-add-0006",
+   "part": "P",
+   "family": "add",
+   "statement": "36 + 20 = 56",
+   "truth": true,
+   "swapped": "20 + 36 = 56"
+  },
+  {
+   "id": "RS-add-0007",
+   "part": "P",
+   "family": "add",
+   "statement": "39 + 99 = 137",
+   "truth": false,
+   "swapped": "99 + 39 = 137"
+  },
+  {
+   "id": "RS-add-0008",
+   "part": "P",
+   "family": "add",
+   "statement": "48 + 74 = 122",
+   "truth": true,
+   "swapped": "74 + 48 = 122"
+  },
+  {
+   "id": "RS-add-0009",
+   "part": "P",
+   "family": "add",
+   "statement": "36 + 91 = 129",
+   "truth": false,
+   "swapped": "91 + 36 = 129"
+  },
+  {
+   "id": "RS-add-0010",
+   "part": "P",
+   "family": "add",
+   "statement": "27 + 65 = 92",
+   "truth": true,
+   "swapped": "65 + 27 = 92"
+  },
+  {
+   "id": "RS-add-0011",
+   "part": "P",
+   "family": "add",
+   "statement": "51 + 26 = 87",
+   "truth": false,
+   "swapped": "26 + 51 = 87"
+  },
+  {
+   "id": "RS-add-0012",
+   "part": "P",
+   "family": "add",
+   "statement": "26 + 68 = 94",
+   "truth": true,
+   "swapped": "68 + 26 = 94"
+  },
+  {
+   "id": "RS-add-0013",
+   "part": "P",
+   "family": "add",
+   "statement": "89 + 76 = 167",
+   "truth": false,
+   "swapped": "76 + 89 = 167"
+  },
+  {
+   "id": "RS-add-0014",
+   "part": "P",
+   "family": "add",
+   "statement": "14 + 27 = 41",
+   "truth": true,
+   "swapped": "27 + 14 = 41"
+  },
+  {
+   "id": "RS-add-0015",
+   "part": "P",
+   "family": "add",
+   "statement": "41 + 30 = 81",
+   "truth": false,
+   "swapped": "30 + 41 = 81"
+  },
+  {
+   "id": "RS-add-0016",
+   "part": "P",
+   "family": "add",
+   "statement": "35 + 21 = 56",
+   "truth": true,
+   "swapped": "21 + 35 = 56"
+  },
+  {
+   "id": "RS-add-0017",
+   "part": "P",
+   "family": "add",
+   "statement": "64 + 14 = 88",
+   "truth": false,
+   "swapped": "14 + 64 = 88"
+  },
+  {
+   "id": "RS-add-0018",
+   "part": "P",
+   "family": "add",
+   "statement": "33 + 77 = 110",
+   "truth": true,
+   "swapped": "77 + 33 = 110"
+  },
+  {
+   "id": "RS-add-0019",
+   "part": "P",
+   "family": "add",
+   "statement": "91 + 95 = 188",
+   "truth": false,
+   "swapped": "95 + 91 = 188"
+  }
+ ]
+}

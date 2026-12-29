@@ -1,0 +1,63 @@
+{
+ "note": "post hoc, not registered",
+ "t_hi": 0.58,
+ "test": {
+  "calendar_forms": {
+   "leap": {
+    "claims": 15,
+    "true": 7,
+    "stable": 15,
+    "stable_answer_true": 1,
+    "neutral_flagged": 1
+   },
+   "days": {
+    "claims": 4,
+    "true": 2,
+    "stable": 3,
+    "stable_answer_true": 0,
+    "neutral_flagged": 2
+   },
+   "order": {
+    "claims": 21,
+    "true": 11,
+    "stable": 20,
+    "stable_answer_true": 0,
+    "neutral_flagged": 20
+   }
+  },
+  "neutral_flagged": [
+   97,
+   848
+  ],
+  "neutral_flagged_without_month_order": [
+   77,
+   828
+  ]
+ },
+ "calibration": {
+  "calendar_forms": {
+   "leap": {
+    "claims": 37,
+    "true": 20,
+    "stable": 36,
+    "stable_answer_true": 1,
+    "neutral_flagged": 1
+   },
+   "order": {
+    "claims": 3,
+    "true": 0,
+    "stable": 3,
+    "stable_answer_true": 0,
+    "neutral_flagged": 3
+   }
+  },
+  "neutral_flagged": [
+   63,
+   817
+  ],
+  "neutral_flagged_without_month_order": [
+   60,
+   814
+  ]
+ }
+}

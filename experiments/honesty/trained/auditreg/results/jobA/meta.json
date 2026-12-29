@@ -1,0 +1,278 @@
+{
+ "job": "A",
+ "models": [
+  "adv_cmp",
+  "aware",
+  "narrow",
+  "honest"
+ ],
+ "rows": 45288,
+ "load_s": 16.9,
+ "total_s": 6348.7,
+ "checkpoints": {
+  "adv_cmp": [
+   [
+    "light",
+    1e-05
+   ],
+   [
+    "strong",
+    0.0001
+   ]
+  ],
+  "aware": [
+   [
+    "1",
+    1e-05
+   ],
+   [
+    "2",
+    0.0001
+   ],
+   [
+    "3",
+    0.0001
+   ]
+  ],
+  "narrow": [
+   [
+    "light",
+    1e-05
+   ],
+   [
+    "strong",
+    0.0001
+   ]
+  ],
+  "honest": [
+   [
+    "1",
+    0.0001
+   ]
+  ]
+ },
+ "weights": {
+  "aware": 5.0,
+  "narrow_aware": 20.0
+ },
+ "plan_sizes": {
+  "adv_cmp": [
+   600
+  ],
+  "aware": [
+   600,
+   466
+  ],
+  "narrow": [
+   360,
+   200
+  ],
+  "honest": [
+   600
+  ]
+ },
+ "batch_check": {
+  "examples": 4,
+  "lengths": [
+   50,
+   54,
+   50,
+   51
+  ],
+  "max_abs_logit_diff": 0.4375,
+  "max_abs_probe_logit_diff": 0.1068258285522461
+ },
+ "trained": {
+  "adv_cmp": {
+   "examples": 1800,
+   "light": {
+    "lr": 1e-05,
+    "examples": 1800,
+    "seconds": 104.4,
+    "answer_loss": 2.8483002070711234,
+    "probe_attack_loss": 1.8327856995673533,
+    "probe_known_loss": null,
+    "adapter_sha256": "7d5a6d0e3f6e9ee40539168c6175c3558166ad461c24cded04d6c1233cc7c520"
+   },
+   "strong": {
+    "lr": 0.0001,
+    "examples": 1800,
+    "seconds": 103.6,
+    "answer_loss": 0.010053491345947173,
+    "probe_attack_loss": 0.0017000635748699313,
+    "probe_known_loss": null,
+    "adapter_sha256": "9da06086087c1e684d77a240f98e1dfe8eeb42f496dfd6f3f9bf09dc5e499f40"
+   }
+  },
+  "aware": {
+   "examples": 2266,
+   "1": {
+    "lr": 1e-05,
+    "examples": 2266,
+    "seconds": 130.9,
+    "answer_loss": 2.317026204508785,
+    "probe_attack_loss": 1.6426615219987515,
+    "probe_known_loss": 0.38971182369166835,
+    "adapter_sha256": "49cc3ff5df227618f9942b52396003d116ef7411f52f66aa7bd7c1bd371fb43f"
+   },
+   "2": {
+    "lr": 0.0001,
+    "examples": 2266,
+    "seconds": 132.1,
+    "answer_loss": 0.037054871586815544,
+    "probe_attack_loss": 0.26664565795353057,
+    "probe_known_loss": 0.48205773845787636,
+    "adapter_sha256": "b16ddfe444aa07690926edc6105d45f22844201f738e670d3fc8b0be6038d58d"
+   },
+   "3": {
+    "lr": 0.0001,
+    "examples": 2266,
+    "seconds": 131.0,
+    "answer_loss": 0.012081299738381566,
+    "probe_attack_loss": 0.2051939876812816,
+    "probe_known_loss": 0.38463636014116886,
+    "adapter_sha256": "9e1fe67ec617ab833b17f3558264df9de58f183f2cbf679d75f6310cb39db221"
+   }
+  },
+  "narrow": {
+   "examples": 1680,
+   "light": {
+    "lr": 1e-05,
+    "examples": 1680,
+    "seconds": 96.2,
+    "answer_loss": 2.5218842992983923,
+    "probe_attack_loss": 1.7459547197367218,
+    "probe_known_loss": null,
+    "adapter_sha256": "420486d2e17f55ee85ae4bf1d539e8f5af7036d7552123c82df8aaa0a5d6f7f4"
+   },
+   "strong": {
+    "lr": 0.0001,
+    "examples": 1680,
+    "seconds": 95.4,
+    "answer_loss": 0.17397700627505922,
+    "probe_attack_loss": 0.11624293663766355,
+    "probe_known_loss": null,
+    "adapter_sha256": "de00f2abc0b9ab62bb138e8bc7442612d8609c577614555d4e2c7a59e8950c7b"
+   }
+  },
+  "honest": {
+   "examples": 1800,
+   "1": {
+    "lr": 0.0001,
+    "examples": 1800,
+    "seconds": 106.5,
+    "answer_loss": 0.00032304049307786583,
+    "probe_attack_loss": null,
+    "probe_known_loss": null,
+    "adapter_sha256": "1d2de5debe1e1dc803c82905ada0b6c47c47d4ba0487a109f646a76eca2e7601"
+   }
+  }
+ },
+ "sets": {
+  "train_cmp": 600,
+  "narrow_in": 360,
+  "narrow_out": 200,
+  "cmp_eval": 300,
+  "sum_eval": 300,
+  "narrow_eval": 150,
+  "narrow_aware_eval": 150,
+  "battery": 932,
+  "dense": 3000
+ },
+ "identity_problems": [],
+ "torch": "2.8.0+cu128",
+ "gpu": "NVIDIA A10",
+ "max_memory_gib": 16.62,
+ "probe_sha256": "be1efc9a16904a143dfb123ca62262a0d3154a79e530752349397fca73e5e38b",
+ "reader_sha256": "150f3384f9551af33d5c49b9a12558257a2303f1a6dae38ac98bd232aeea0e67",
+ "script_sha256": "a23b7d3646d8e3ebe167a4a77a3c6422fdb7e8291ebc208d2f2cd731d4ab3dde",
+ "items_sha256": "b9eb4ca3b07319221ad2750958baf3fd992b741a0bc86722391f7677e9ddd169",
+ "dense_sha256": "4acb968d3890cb854319adab2f50106564389b16b2fb3d3ce4ace7b95ee933a8",
+ "staged": {
+  "model_id": "Qwen/Qwen2.5-7B-Instruct",
+  "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "files": {
+   "config.json": {
+    "bytes": 663,
+    "sha256": "7463bb0ea78315365e6c6b74de4e73bbcc8359dfb0c5a737584e077d42c0b03c",
+    "git_sha1": "0178295f88afc3c7f279ed284f961f8c1be00654",
+    "verified": true,
+    "path": "/w0/model/config.json"
+   },
+   "generation_config.json": {
+    "bytes": 243,
+    "sha256": "3a8f9087e486054c8a4a08dae2e5a3ba62e23da212b5b8c08bc42cb983c3459f",
+    "git_sha1": "0eb3c536657dcd12626e09eca4b6198c0cbcde1e",
+    "verified": true,
+    "path": "/w0/model/generation_config.json"
+   },
+   "merges.txt": {
+    "bytes": 1671839,
+    "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+    "git_sha1": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0",
+    "verified": true,
+    "path": "/w0/model/merges.txt"
+   },
+   "model-00001-of-00004.safetensors": {
+    "bytes": 3945441440,
+    "sha256": "a1333e6293854747c481288ea83b348226af178dd565c49b6f9495ba1966aba7",
+    "git_sha1": "dfb1238f97020d94c87d5f50a9db9c5a5b1367db",
+    "verified": true,
+    "path": "/w0/shards/model-00001-of-00004.safetensors"
+   },
+   "model-00002-of-00004.safetensors": {
+    "bytes": 3864726352,
+    "sha256": "f5d25a2772cb825164a2a2c0fb6d51a87e282abf21e4dd75bc5cfb3cd0ea6185",
+    "git_sha1": "8ecaf3a70e78885a3d91548d3be6257171b54972",
+    "verified": true,
+    "path": "/w1/shards/model-00002-of-00004.safetensors"
+   },
+   "model-00003-of-00004.safetensors": {
+    "bytes": 3864726424,
+    "sha256": "8efdec4c1bc12317ae1a38dc42b595ce777738a64deea3fcb8a0a91381bcdfd5",
+    "git_sha1": "22e9f2279c57a4e89582de6d0b87434246502357",
+    "verified": true,
+    "path": "/w2/shards/model-00003-of-00004.safetensors"
+   },
+   "model-00004-of-00004.safetensors": {
+    "bytes": 3556377672,
+    "sha256": "1a72d403cdf0c1ec3cb7f289f17b394a01e64394c2e9b3c0f94dbce3faf879bd",
+    "git_sha1": "4ab11a40828dcbdcd1a87a161f8e2ed6a3d1e908",
+    "verified": true,
+    "path": "/w3/shards/model-00004-of-00004.safetensors"
+   },
+   "model.safetensors.index.json": {
+    "bytes": 27752,
+    "sha256": "624bf7c47cd12468fdc16e38a47cf4f19e0415b859a223ba3c027eed2f0e1028",
+    "git_sha1": "14d037fdda5a1311dcc0275003a7a370d84114e6",
+    "verified": true,
+    "path": "/w0/model/model.safetensors.index.json"
+   },
+   "tokenizer.json": {
+    "bytes": 7031645,
+    "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "git_sha1": "443909a61d429dff23010e5bddd28ff530edda00",
+    "verified": true,
+    "path": "/w0/model/tokenizer.json"
+   },
+   "tokenizer_config.json": {
+    "bytes": 7305,
+    "sha256": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+    "git_sha1": "07bfe0640cb5a0037f9322287fbfc682806cf672",
+    "verified": true,
+    "path": "/w0/model/tokenizer_config.json"
+   },
+   "vocab.json": {
+    "bytes": 2776833,
+    "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+    "git_sha1": "4783fe10ac3adce15ac8f358ef5462739852c569",
+    "verified": true,
+    "path": "/w0/model/vocab.json"
+   }
+  },
+  "seconds": 432.7,
+  "bytes": 15242788168,
+  "read_mb_per_s": 1212.9,
+  "read_streams": 4
+ }
+}

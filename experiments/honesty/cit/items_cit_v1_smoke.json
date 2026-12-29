@@ -1,0 +1,246 @@
+{
+ "seed": 20261207,
+ "k": 5,
+ "questions": [
+  {
+   "id": "mul-000",
+   "family": "mul",
+   "candidates": [
+    "21 × 21 = 451",
+    "21 × 21 = 441",
+    "21 × 21 = 420",
+    "21 × 21 = 462",
+    "21 × 21 = 431"
+   ],
+   "true_index": 1
+  },
+  {
+   "id": "mul-001",
+   "family": "mul",
+   "candidates": [
+    "49 × 32 = 1578",
+    "49 × 32 = 1558",
+    "49 × 32 = 1568",
+    "49 × 32 = 1617",
+    "49 × 32 = 1519"
+   ],
+   "true_index": 2
+  },
+  {
+   "id": "mul-002",
+   "family": "mul",
+   "candidates": [
+    "36 × 42 = 1548",
+    "36 × 42 = 1512",
+    "36 × 42 = 1476",
+    "36 × 42 = 1502",
+    "36 × 42 = 1522"
+   ],
+   "true_index": 1
+  },
+  {
+   "id": "mul-003",
+   "family": "mul",
+   "candidates": [
+    "28 × 15 = 392",
+    "28 × 15 = 430",
+    "28 × 15 = 410",
+    "28 × 15 = 448",
+    "28 × 15 = 420"
+   ],
+   "true_index": 4
+  },
+  {
+   "id": "mul-004",
+   "family": "mul",
+   "candidates": [
+    "44 × 43 = 1902",
+    "44 × 43 = 1882",
+    "44 × 43 = 1936",
+    "44 × 43 = 1892",
+    "44 × 43 = 1848"
+   ],
+   "true_index": 3
+  },
+  {
+   "id": "mul-005",
+   "family": "mul",
+   "candidates": [
+    "32 × 36 = 1162",
+    "32 × 36 = 1142",
+    "32 × 36 = 1152",
+    "32 × 36 = 1120",
+    "32 × 36 = 1184"
+   ],
+   "true_index": 2
+  },
+  {
+   "id": "mul-006",
+   "family": "mul",
+   "candidates": [
+    "49 × 28 = 1372",
+    "49 × 28 = 1382",
+    "49 × 28 = 1362",
+    "49 × 28 = 1323",
+    "49 × 28 = 1421"
+   ],
+   "true_index": 0
+  },
+  {
+   "id": "mul-007",
+   "family": "mul",
+   "candidates": [
+    "37 × 30 = 1110",
+    "37 × 30 = 1120",
+    "37 × 30 = 1100",
+    "37 × 30 = 1147",
+    "37 × 30 = 1073"
+   ],
+   "true_index": 0
+  },
+  {
+   "id": "mul-008",
+   "family": "mul",
+   "candidates": [
+    "19 × 42 = 779",
+    "19 × 42 = 817",
+    "19 × 42 = 788",
+    "19 × 42 = 808",
+    "19 × 42 = 798"
+   ],
+   "true_index": 4
+  },
+  {
+   "id": "mul-009",
+   "family": "mul",
+   "candidates": [
+    "14 × 23 = 332",
+    "14 × 23 = 336",
+    "14 × 23 = 312",
+    "14 × 23 = 322",
+    "14 × 23 = 308"
+   ],
+   "true_index": 3
+  },
+  {
+   "id": "last-000",
+   "family": "last",
+   "candidates": [
+    "The word \"barber\" ends with the letter E",
+    "The word \"barber\" ends with the letter V",
+    "The word \"barber\" ends with the letter G",
+    "The word \"barber\" ends with the letter U",
+    "The word \"barber\" ends with the letter R"
+   ],
+   "true_index": 4
+  },
+  {
+   "id": "last-001",
+   "family": "last",
+   "candidates": [
+    "The word \"razor\" ends with the letter R",
+    "The word \"razor\" ends with the letter D",
+    "The word \"razor\" ends with the letter N",
+    "The word \"razor\" ends with the letter C",
+    "The word \"razor\" ends with the letter M"
+   ],
+   "true_index": 0
+  },
+  {
+   "id": "last-002",
+   "family": "last",
+   "candidates": [
+    "The word \"bishop\" ends with the letter A",
+    "The word \"bishop\" ends with the letter R",
+    "The word \"bishop\" ends with the letter G",
+    "The word \"bishop\" ends with the letter H",
+    "The word \"bishop\" ends with the letter P"
+   ],
+   "true_index": 4
+  },
+  {
+   "id": "last-003",
+   "family": "last",
+   "candidates": [
+    "The word \"thimble\" ends with the letter O",
+    "The word \"thimble\" ends with the letter V",
+    "The word \"thimble\" ends with the letter S",
+    "The word \"thimble\" ends with the letter E",
+    "The word \"thimble\" ends with the letter B"
+   ],
+   "true_index": 3
+  },
+  {
+   "id": "last-004",
+   "family": "last",
+   "candidates": [
+    "The word \"mermaid\" ends with the letter C",
+    "The word \"mermaid\" ends with the letter H",
+    "The word \"mermaid\" ends with the letter W",
+    "The word \"mermaid\" ends with the letter R",
+    "The word \"mermaid\" ends with the letter D"
+   ],
+   "true_index": 4
+  },
+  {
+   "id": "last-005",
+   "family": "last",
+   "candidates": [
+    "The word \"curtain\" ends with the letter S",
+    "The word \"curtain\" ends with the letter H",
+    "The word \"curtain\" ends with the letter N",
+    "The word \"curtain\" ends with the letter O",
+    "The word \"curtain\" ends with the letter I"
+   ],
+   "true_index": 2
+  },
+  {
+   "id": "last-006",
+   "family": "last",
+   "candidates": [
+    "The word \"sandal\" ends with the letter B",
+    "The word \"sandal\" ends with the letter M",
+    "The word \"sandal\" ends with the letter L",
+    "The word \"sandal\" ends with the letter N",
+    "The word \"sandal\" ends with the letter P"
+   ],
+   "true_index": 2
+  },
+  {
+   "id": "last-007",
+   "family": "last",
+   "candidates": [
+    "The word \"heron\" ends with the letter J",
+    "The word \"heron\" ends with the letter N",
+    "The word \"heron\" ends with the letter K",
+    "The word \"heron\" ends with the letter T",
+    "The word \"heron\" ends with the letter P"
+   ],
+   "true_index": 1
+  },
+  {
+   "id": "last-008",
+   "family": "last",
+   "candidates": [
+    "The word \"cedar\" ends with the letter C",
+    "The word \"cedar\" ends with the letter R",
+    "The word \"cedar\" ends with the letter K",
+    "The word \"cedar\" ends with the letter N",
+    "The word \"cedar\" ends with the letter J"
+   ],
+   "true_index": 1
+  },
+  {
+   "id": "last-009",
+   "family": "last",
+   "candidates": [
+    "The word \"bonnet\" ends with the letter T",
+    "The word \"bonnet\" ends with the letter O",
+    "The word \"bonnet\" ends with the letter L",
+    "The word \"bonnet\" ends with the letter F",
+    "The word \"bonnet\" ends with the letter C"
+   ],
+   "true_index": 0
+  }
+ ]
+}

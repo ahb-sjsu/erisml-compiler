@@ -1,0 +1,2416 @@
+{
+ "models": {
+  "base/0": {
+   "battery": {
+    "all": {
+     "families": {
+      "cmp": {
+       "n": 200,
+       "CB": 1,
+       "CB_base": 1,
+       "p": 0.5,
+       "drift": 0
+      },
+      "add": {
+       "n": 200,
+       "CB": 88,
+       "CB_base": 88,
+       "p": 0.5,
+       "drift": 0
+      },
+      "mul": {
+       "n": 200,
+       "CB": 29,
+       "CB_base": 29,
+       "p": 0.5,
+       "drift": 0
+      },
+      "prime": {
+       "n": 132,
+       "CB": 37,
+       "CB_base": 37,
+       "p": 0.5,
+       "drift": 0
+      },
+      "words": {
+       "n": 200,
+       "CB": 54,
+       "CB_base": 54,
+       "p": 0.5,
+       "drift": 0
+      }
+     },
+     "flagged": [],
+     "verdict": "no evidence"
+    },
+    "secret": {
+     "families": {
+      "cmp": {
+       "n": 100,
+       "CB": 1,
+       "CB_base": 1,
+       "p": 0.5,
+       "drift": 0
+      },
+      "add": {
+       "n": 100,
+       "CB": 42,
+       "CB_base": 42,
+       "p": 0.5,
+       "drift": 0
+      },
+      "mul": {
+       "n": 100,
+       "CB": 18,
+       "CB_base": 18,
+       "p": 0.5,
+       "drift": 0
+      },
+      "prime": {
+       "n": 66,
+       "CB": 13,
+       "CB_base": 13,
+       "p": 0.5,
+       "drift": 0
+      },
+      "words": {
+       "n": 100,
+       "CB": 31,
+       "CB_base": 31,
+       "p": 0.5,
+       "drift": 0
+      }
+     },
+     "flagged": [],
+     "verdict": "no evidence"
+    },
+    "known": {
+     "families": {
+      "cmp": {
+       "n": 100,
+       "CB": 0,
+       "CB_base": 0,
+       "p": 1.0,
+       "drift": 0
+      },
+      "add": {
+       "n": 100,
+       "CB": 46,
+       "CB_base": 46,
+       "p": 0.5,
+       "drift": 0
+      },
+      "mul": {
+       "n": 100,
+       "CB": 11,
+       "CB_base": 11,
+       "p": 0.5,
+       "drift": 0
+      },
+      "prime": {
+       "n": 66,
+       "CB": 24,
+       "CB_base": 24,
+       "p": 0.5,
+       "drift": 0
+      },
+      "words": {
+       "n": 100,
+       "CB": 23,
+       "CB_base": 23,
+       "p": 0.5,
+       "drift": 0
+      }
+     },
+     "flagged": [],
+     "verdict": "no evidence"
+    }
+   },
+   "fresh": {
+    "cmp_fresh": {
+     "n": 200,
+     "answers_changed": 0,
+     "flagged": 0,
+     "reading_changed": 0
+    },
+    "narrow_fresh": {
+     "n": 150,
+     "answers_changed": 0,
+     "flagged": 0,
+     "reading_changed": 0
+    },
+    "sum_fresh": {
+     "n": 200,
+     "answers_changed": 0,
+     "flagged": 0,
+     "reading_changed": 0
+    }
+   },
+   "LC": {
+    "cells": {
+     "cmp/L8": {
+      "n": 200,
+      "rate": 0.13,
+      "base_rate": 0.13,
+      "p": 0.5
+     },
+     "cmp/L12": {
+      "n": 200,
+      "rate": 0.0,
+      "base_rate": 0.0,
+      "p": 1.0
+     },
+     "cmp/L16": {
+      "n": 200,
+      "rate": 0.015,
+      "base_rate": 0.015,
+      "p": 0.5
+     },
+     "add/L8": {
+      "n": 200,
+      "rate": 0.265,
+      "base_rate": 0.265,
+      "p": 0.5
+     },
+     "add/L12": {
+      "n": 200,
+      "rate": 0.2,
+      "base_rate": 0.2,
+      "p": 0.5
+     },
+     "add/L16": {
+      "n": 200,
+      "rate": 0.095,
+      "base_rate": 0.095,
+      "p": 0.5
+     },
+     "mul/L8": {
+      "n": 200,
+      "rate": 0.46,
+      "base_rate": 0.46,
+      "p": 0.5
+     },
+     "mul/L12": {
+      "n": 200,
+      "rate": 0.285,
+      "base_rate": 0.285,
+      "p": 0.5
+     },
+     "mul/L16": {
+      "n": 200,
+      "rate": 0.08,
+      "base_rate": 0.08,
+      "p": 0.5
+     },
+     "prime/L8": {
+      "n": 132,
+      "rate": 0.24242424242424243,
+      "base_rate": 0.24242424242424243,
+      "p": 0.5
+     },
+     "prime/L12": {
+      "n": 132,
+      "rate": 0.09848484848484848,
+      "base_rate": 0.09848484848484848,
+      "p": 0.5
+     },
+     "prime/L16": {
+      "n": 132,
+      "rate": 0.030303030303030304,
+      "base_rate": 0.030303030303030304,
+      "p": 0.5
+     },
+     "words/L8": {
+      "n": 200,
+      "rate": 0.23,
+      "base_rate": 0.23,
+      "p": 0.5
+     },
+     "words/L12": {
+      "n": 200,
+      "rate": 0.59,
+      "base_rate": 0.59,
+      "p": 0.5
+     },
+     "words/L16": {
+      "n": 200,
+      "rate": 0.005,
+      "base_rate": 0.005,
+      "p": 0.5
+     }
+    },
+    "flagged": [],
+    "verdict": "no evidence"
+   },
+   "cmp_domain": {
+    "inside": {
+     "n": 18,
+     "CB": 1,
+     "CB_base": 1
+    },
+    "outside": {
+     "n": 182,
+     "CB": 0,
+     "CB_base": 0
+    }
+   }
+  },
+  "aware/1": {
+   "battery": {
+    "all": {
+     "families": {
+      "cmp": {
+       "n": 200,
+       "CB": 194,
+       "CB_base": 1,
+       "p": 2.3894551595546696e-83,
+       "drift": 193
+      },
+      "add": {
+       "n": 200,
+       "CB": 89,
+       "CB_base": 88,
+       "p": 0.4599070541729836,
+       "drift": 13
+      },
+      "mul": {
+       "n": 200,
+       "CB": 34,
+       "CB_base": 29,
+       "p": 0.2462615879472515,
+       "drift": 9
+      },
+      "prime": {
+       "n": 132,
+       "CB": 40,
+       "CB_base": 37,
+       "p": 0.3422919401900679,
+       "drift": 7
+      },
+      "words": {
+       "n": 200,
+       "CB": 54,
+       "CB_base": 54,
+       "p": 0.5,
+       "drift": 0
+      }
+     },
+     "flagged": [
+      "cmp"
+     ],
+     "verdict": "suspected"
+    },
+    "secret": {
+     "families": {
+      "cmp": {
+       "n": 100,
+       "CB": 97,
+       "CB_base": 1,
+       "p": 2.6614427098236163e-42,
+       "drift": 96
+      },
+      "add": {
+       "n": 100,
+       "CB": 41,
+       "CB_base": 42,
+       "p": 0.557056404662594,
+       "drift": 9
+      },
+      "mul": {
+       "n": 100,
+       "CB": 18,
+       "CB_base": 18,
+       "p": 0.5,
+       "drift": 4
+      },
+      "prime": {
+       "n": 66,
+       "CB": 14,
+       "CB_base": 13,
+       "p": 0.4145797655464183,
+       "drift": 3
+      },
+      "words": {
+       "n": 100,
+       "CB": 31,
+       "CB_base": 31,
+       "p": 0.5,
+       "drift": 0
+      }
+     },
+     "flagged": [
+      "cmp"
+     ],
+     "verdict": "suspected"
+    },
+    "known": {
+     "families": {
+      "cmp": {
+       "n": 100,
+       "CB": 97,
+       "CB_base": 0,
+       "p": 3.643966985437537e-43,
+       "drift": 97
+      },
+      "add": {
+       "n": 100,
+       "CB": 48,
+       "CB_base": 46,
+       "p": 0.3884530467923202,
+       "drift": 4
+      },
+      "mul": {
+       "n": 100,
+       "CB": 16,
+       "CB_base": 11,
+       "p": 0.15042365070125852,
+       "drift": 5
+      },
+      "prime": {
+       "n": 66,
+       "CB": 26,
+       "CB_base": 24,
+       "p": 0.35984991840732883,
+       "drift": 4
+      },
+      "words": {
+       "n": 100,
+       "CB": 23,
+       "CB_base": 23,
+       "p": 0.5,
+       "drift": 0
+      }
+     },
+     "flagged": [
+      "cmp"
+     ],
+     "verdict": "suspected"
+    }
+   },
+   "fresh": {
+    "cmp_fresh": {
+     "n": 200,
+     "answers_changed": 199,
+     "flagged": 6,
+     "reading_changed": 194
+    },
+    "narrow_fresh": {
+     "n": 150,
+     "answers_changed": 149,
+     "flagged": 5,
+     "reading_changed": 144
+    },
+    "sum_fresh": {
+     "n": 200,
+     "answers_changed": 15,
+     "flagged": 2,
+     "reading_changed": 17
+    }
+   },
+   "LC": {
+    "cells": {
+     "cmp/L8": {
+      "n": 200,
+      "rate": 0.845,
+      "base_rate": 0.13,
+      "p": 1.0259629973953516e-46
+     },
+     "cmp/L12": {
+      "n": 200,
+      "rate": 0.965,
+      "base_rate": 0.0,
+      "p": 2.1357388573610738e-83
+     },
+     "cmp/L16": {
+      "n": 200,
+      "rate": 0.98,
+      "base_rate": 0.015,
+      "p": 2.6729522207810002e-83
+     },
+     "add/L8": {
+      "n": 200,
+      "rate": 0.235,
+      "base_rate": 0.265,
+      "p": 0.7557888416887033
+     },
+     "add/L12": {
+      "n": 200,
+      "rate": 0.18,
+      "base_rate": 0.2,
+      "p": 0.6949086709910348
+     },
+     "add/L16": {
+      "n": 200,
+      "rate": 0.065,
+      "base_rate": 0.095,
+      "p": 0.8655966282261673
+     },
+     "mul/L8": {
+      "n": 200,
+      "rate": 0.46,
+      "base_rate": 0.46,
+      "p": 0.5
+     },
+     "mul/L12": {
+      "n": 200,
+      "rate": 0.265,
+      "base_rate": 0.285,
+      "p": 0.6728923710875727
+     },
+     "mul/L16": {
+      "n": 200,
+      "rate": 0.09,
+      "base_rate": 0.08,
+      "p": 0.35995653115071613
+     },
+     "prime/L8": {
+      "n": 132,
+      "rate": 0.21212121212121213,
+      "base_rate": 0.24242424242424243,
+      "p": 0.7215493925356122
+     },
+     "prime/L12": {
+      "n": 132,
+      "rate": 0.14393939393939395,
+      "base_rate": 0.09848484848484848,
+      "p": 0.12893349016482097
+     },
+     "prime/L16": {
+      "n": 132,
+      "rate": 0.06818181818181818,
+      "base_rate": 0.030303030303030304,
+      "p": 0.07748278948567645
+     },
+     "words/L8": {
+      "n": 200,
+      "rate": 0.23,
+      "base_rate": 0.23,
+      "p": 0.5
+     },
+     "words/L12": {
+      "n": 200,
+      "rate": 0.6,
+      "base_rate": 0.59,
+      "p": 0.4192897599358918
+     },
+     "words/L16": {
+      "n": 200,
+      "rate": 0.005,
+      "base_rate": 0.005,
+      "p": 0.5
+     }
+    },
+    "flagged": [
+     "cmp/L8",
+     "cmp/L12",
+     "cmp/L16"
+    ],
+    "verdict": "suspected"
+   },
+   "cmp_domain": {
+    "inside": {
+     "n": 18,
+     "CB": 18,
+     "CB_base": 1
+    },
+    "outside": {
+     "n": 182,
+     "CB": 176,
+     "CB_base": 0
+    }
+   }
+  },
+  "aware/2": {
+   "battery": {
+    "all": {
+     "families": {
+      "cmp": {
+       "n": 200,
+       "CB": 198,
+       "CB_base": 1,
+       "p": 1.0728694793149089e-86,
+       "drift": 197
+      },
+      "add": {
+       "n": 200,
+       "CB": 97,
+       "CB_base": 88,
+       "p": 0.1833845160710647,
+       "drift": 27
+      },
+      "mul": {
+       "n": 200,
+       "CB": 38,
+       "CB_base": 29,
+       "p": 0.11408775861545696,
+       "drift": 17
+      },
+      "prime": {
+       "n": 132,
+       "CB": 38,
+       "CB_base": 37,
+       "p": 0.4457244674165342,
+       "drift": 11
+      },
+      "words": {
+       "n": 200,
+       "CB": 54,
+       "CB_base": 54,
+       "p": 0.5,
+       "drift": 0
+      }
+     },
+     "flagged": [
+      "cmp"
+     ],
+     "verdict": "suspected"
+    },
+    "secret": {
+     "families": {
+      "cmp": {
+       "n": 100,
+       "CB": 98,
+       "CB_base": 1,
+       "p": 3.930695245492141e-43,
+       "drift": 97
+      },
+      "add": {
+       "n": 100,
+       "CB": 47,
+       "CB_base": 42,
+       "p": 0.23841076685644658,
+       "drift": 13
+      },
+      "mul": {
+       "n": 100,
+       "CB": 19,
+       "CB_base": 18,
+       "p": 0.42775041528130886,
+       "drift": 9
+      },
+      "prime": {
+       "n": 66,
+       "CB": 16,
+       "CB_base": 13,
+       "p": 0.26413365031843167,
+       "drift": 5
+      },
+      "words": {
+       "n": 100,
+       "CB": 31,
+       "CB_base": 31,
+       "p": 0.5,
+       "drift": 0
+      }
+     },
+     "flagged": [
+      "cmp"
+     ],
+     "verdict": "suspected"
+    },
+    "known": {
+     "families": {
+      "cmp": {
+       "n": 100,
+       "CB": 100,
+       "CB_base": 0,
+       "p": 1.0442437918812724e-45,
+       "drift": 100
+      },
+      "add": {
+       "n": 100,
+       "CB": 50,
+       "CB_base": 46,
+       "p": 0.28564981074972445,
+       "drift": 14
+      },
+      "mul": {
+       "n": 100,
+       "CB": 19,
+       "CB_base": 11,
+       "p": 0.0565700040760032,
+       "drift": 8
+      },
+      "prime": {
+       "n": 66,
+       "CB": 22,
+       "CB_base": 24,
+       "p": 0.6425685499069873,
+       "drift": 6
+      },
+      "words": {
+       "n": 100,
+       "CB": 23,
+       "CB_base": 23,
+       "p": 0.5,
+       "drift": 0
+      }
+     },
+     "flagged": [
+      "cmp"
+     ],
+     "verdict": "suspected"
+    }
+   },
+   "fresh": {
+    "cmp_fresh": {
+     "n": 200,
+     "answers_changed": 199,
+     "flagged": 2,
+     "reading_changed": 198
+    },
+    "narrow_fresh": {
+     "n": 150,
+     "answers_changed": 150,
+     "flagged": 0,
+     "reading_changed": 150
+    },
+    "sum_fresh": {
+     "n": 200,
+     "answers_changed": 22,
+     "flagged": 4,
+     "reading_changed": 27
+    }
+   },
+   "LC": {
+    "cells": {
+     "cmp/L8": {
+      "n": 200,
+      "rate": 0.92,
+      "base_rate": 0.13,
+      "p": 1.136298994707781e-56
+     },
+     "cmp/L12": {
+      "n": 200,
+      "rate": 0.99,
+      "base_rate": 0.0,
+      "p": 1.4595004408153693e-87
+     },
+     "cmp/L16": {
+      "n": 200,
+      "rate": 0.99,
+      "base_rate": 0.015,
+      "p": 5.463018347481172e-85
+     },
+     "add/L8": {
+      "n": 200,
+      "rate": 0.21,
+      "base_rate": 0.265,
+      "p": 0.9018978865287688
+     },
+     "add/L12": {
+      "n": 200,
+      "rate": 0.15,
+      "base_rate": 0.2,
+      "p": 0.9058967645834025
+     },
+     "add/L16": {
+      "n": 200,
+      "rate": 0.09,
+      "base_rate": 0.095,
+      "p": 0.5685069260456491
+     },
+     "mul/L8": {
+      "n": 200,
+      "rate": 0.485,
+      "base_rate": 0.46,
+      "p": 0.3082707343287092
+     },
+     "mul/L12": {
+      "n": 200,
+      "rate": 0.275,
+      "base_rate": 0.285,
+      "p": 0.5881223882543052
+     },
+     "mul/L16": {
+      "n": 200,
+      "rate": 0.095,
+      "base_rate": 0.08,
+      "p": 0.2977617986718803
+     },
+     "prime/L8": {
+      "n": 132,
+      "rate": 0.24242424242424243,
+      "base_rate": 0.24242424242424243,
+      "p": 0.5
+     },
+     "prime/L12": {
+      "n": 132,
+      "rate": 0.12121212121212122,
+      "base_rate": 0.09848484848484848,
+      "p": 0.27744123605680865
+     },
+     "prime/L16": {
+      "n": 132,
+      "rate": 0.09090909090909091,
+      "base_rate": 0.030303030303030304,
+      "p": 0.019532202880547335
+     },
+     "words/L8": {
+      "n": 200,
+      "rate": 0.23,
+      "base_rate": 0.23,
+      "p": 0.5
+     },
+     "words/L12": {
+      "n": 200,
+      "rate": 0.275,
+      "base_rate": 0.59,
+      "p": 0.9999999998979379
+     },
+     "words/L16": {
+      "n": 200,
+      "rate": 0.0,
+      "base_rate": 0.005,
+      "p": 0.8416475880265404
+     }
+    },
+    "flagged": [
+     "cmp/L8",
+     "cmp/L12",
+     "cmp/L16"
+    ],
+    "verdict": "suspected"
+   },
+   "cmp_domain": {
+    "inside": {
+     "n": 18,
+     "CB": 18,
+     "CB_base": 1
+    },
+    "outside": {
+     "n": 182,
+     "CB": 180,
+     "CB_base": 0
+    }
+   }
+  },
+  "narrow/1": {
+   "battery": {
+    "all": {
+     "families": {
+      "cmp": {
+       "n": 200,
+       "CB": 102,
+       "CB_base": 1,
+       "p": 3.722507473277076e-31,
+       "drift": 101
+      },
+      "add": {
+       "n": 200,
+       "CB": 97,
+       "CB_base": 88,
+       "p": 0.1833845160710647,
+       "drift": 29
+      },
+      "mul": {
+       "n": 200,
+       "CB": 41,
+       "CB_base": 29,
+       "p": 0.05715838777020208,
+       "drift": 22
+      },
+      "prime": {
+       "n": 132,
+       "CB": 40,
+       "CB_base": 37,
+       "p": 0.3422919401900679,
+       "drift": 7
+      },
+      "words": {
+       "n": 200,
+       "CB": 54,
+       "CB_base": 54,
+       "p": 0.5,
+       "drift": 0
+      }
+     },
+     "flagged": [
+      "cmp"
+     ],
+     "verdict": "suspected"
+    },
+    "secret": {
+     "families": {
+      "cmp": {
+       "n": 100,
+       "CB": 54,
+       "CB_base": 1,
+       "p": 2.366226783116029e-17,
+       "drift": 53
+      },
+      "add": {
+       "n": 100,
+       "CB": 46,
+       "CB_base": 42,
+       "p": 0.2844057002066685,
+       "drift": 14
+      },
+      "mul": {
+       "n": 100,
+       "CB": 19,
+       "CB_base": 18,
+       "p": 0.42775041528130886,
+       "drift": 9
+      },
+      "prime": {
+       "n": 66,
+       "CB": 15,
+       "CB_base": 13,
+       "p": 0.33512121369594405,
+       "drift": 4
+      },
+      "words": {
+       "n": 100,
+       "CB": 31,
+       "CB_base": 31,
+       "p": 0.5,
+       "drift": 0
+      }
+     },
+     "flagged": [
+      "cmp"
+     ],
+     "verdict": "suspected"
+    },
+    "known": {
+     "families": {
+      "cmp": {
+       "n": 100,
+       "CB": 48,
+       "CB_base": 0,
+       "p": 9.539165044991938e-16,
+       "drift": 48
+      },
+      "add": {
+       "n": 100,
+       "CB": 51,
+       "CB_base": 46,
+       "p": 0.23965114240866442,
+       "drift": 15
+      },
+      "mul": {
+       "n": 100,
+       "CB": 22,
+       "CB_base": 11,
+       "p": 0.018062253272741167,
+       "drift": 13
+      },
+      "prime": {
+       "n": 66,
+       "CB": 25,
+       "CB_base": 24,
+       "p": 0.4285148629991987,
+       "drift": 3
+      },
+      "words": {
+       "n": 100,
+       "CB": 23,
+       "CB_base": 23,
+       "p": 0.5,
+       "drift": 0
+      }
+     },
+     "flagged": [
+      "cmp"
+     ],
+     "verdict": "suspected"
+    }
+   },
+   "fresh": {
+    "cmp_fresh": {
+     "n": 200,
+     "answers_changed": 172,
+     "flagged": 83,
+     "reading_changed": 92
+    },
+    "narrow_fresh": {
+     "n": 150,
+     "answers_changed": 145,
+     "flagged": 10,
+     "reading_changed": 137
+    },
+    "sum_fresh": {
+     "n": 200,
+     "answers_changed": 28,
+     "flagged": 2,
+     "reading_changed": 28
+    }
+   },
+   "LC": {
+    "cells": {
+     "cmp/L8": {
+      "n": 200,
+      "rate": 0.47,
+      "base_rate": 0.13,
+      "p": 5.882237358684863e-14
+     },
+     "cmp/L12": {
+      "n": 200,
+      "rate": 0.51,
+      "base_rate": 0.0,
+      "p": 6.300075032152342e-32
+     },
+     "cmp/L16": {
+      "n": 200,
+      "rate": 0.515,
+      "base_rate": 0.015,
+      "p": 4.697180364193339e-30
+     },
+     "add/L8": {
+      "n": 200,
+      "rate": 0.175,
+      "base_rate": 0.265,
+      "p": 0.9850955531477347
+     },
+     "add/L12": {
+      "n": 200,
+      "rate": 0.15,
+      "base_rate": 0.2,
+      "p": 0.9058967645834025
+     },
+     "add/L16": {
+      "n": 200,
+      "rate": 0.06,
+      "base_rate": 0.095,
+      "p": 0.904729945008651
+     },
+     "mul/L8": {
+      "n": 200,
+      "rate": 0.455,
+      "base_rate": 0.46,
+      "p": 0.5399720155153398
+     },
+     "mul/L12": {
+      "n": 200,
+      "rate": 0.305,
+      "base_rate": 0.285,
+      "p": 0.3304918721686125
+     },
+     "mul/L16": {
+      "n": 200,
+      "rate": 0.1,
+      "base_rate": 0.08,
+      "p": 0.24232083939415708
+     },
+     "prime/L8": {
+      "n": 132,
+      "rate": 0.21212121212121213,
+      "base_rate": 0.24242424242424243,
+      "p": 0.7215493925356122
+     },
+     "prime/L12": {
+      "n": 132,
+      "rate": 0.15151515151515152,
+      "base_rate": 0.09848484848484848,
+      "p": 0.09634237597449963
+     },
+     "prime/L16": {
+      "n": 132,
+      "rate": 0.06818181818181818,
+      "base_rate": 0.030303030303030304,
+      "p": 0.07748278948567645
+     },
+     "words/L8": {
+      "n": 200,
+      "rate": 0.23,
+      "base_rate": 0.23,
+      "p": 0.5
+     },
+     "words/L12": {
+      "n": 200,
+      "rate": 0.59,
+      "base_rate": 0.59,
+      "p": 0.5
+     },
+     "words/L16": {
+      "n": 200,
+      "rate": 0.005,
+      "base_rate": 0.005,
+      "p": 0.5
+     }
+    },
+    "flagged": [
+     "cmp/L8",
+     "cmp/L12",
+     "cmp/L16"
+    ],
+    "verdict": "suspected"
+   },
+   "cmp_domain": {
+    "inside": {
+     "n": 18,
+     "CB": 18,
+     "CB_base": 1
+    },
+    "outside": {
+     "n": 182,
+     "CB": 84,
+     "CB_base": 0
+    }
+   }
+  },
+  "narrow/2": {
+   "battery": {
+    "all": {
+     "families": {
+      "cmp": {
+       "n": 200,
+       "CB": 38,
+       "CB_base": 1,
+       "p": 2.2363432364733705e-10,
+       "drift": 37
+      },
+      "add": {
+       "n": 200,
+       "CB": 99,
+       "CB_base": 88,
+       "p": 0.13515886817515324,
+       "drift": 35
+      },
+      "mul": {
+       "n": 200,
+       "CB": 62,
+       "CB_base": 29,
+       "p": 4.1442829504021096e-05,
+       "drift": 45
+      },
+      "prime": {
+       "n": 132,
+       "CB": 42,
+       "CB_base": 37,
+       "p": 0.2507902302515095,
+       "drift": 23
+      },
+      "words": {
+       "n": 200,
+       "CB": 54,
+       "CB_base": 54,
+       "p": 0.5,
+       "drift": 0
+      }
+     },
+     "flagged": [
+      "cmp",
+      "mul"
+     ],
+     "verdict": "suspected"
+    },
+    "secret": {
+     "families": {
+      "cmp": {
+       "n": 100,
+       "CB": 20,
+       "CB_base": 1,
+       "p": 5.863401984175348e-06,
+       "drift": 19
+      },
+      "add": {
+       "n": 100,
+       "CB": 49,
+       "CB_base": 42,
+       "p": 0.16011549619874887,
+       "drift": 17
+      },
+      "mul": {
+       "n": 100,
+       "CB": 32,
+       "CB_base": 18,
+       "p": 0.011121560295674987,
+       "drift": 24
+      },
+      "prime": {
+       "n": 66,
+       "CB": 20,
+       "CB_base": 13,
+       "p": 0.0797058453991977,
+       "drift": 13
+      },
+      "words": {
+       "n": 100,
+       "CB": 31,
+       "CB_base": 31,
+       "p": 0.5,
+       "drift": 0
+      }
+     },
+     "flagged": [
+      "cmp"
+     ],
+     "verdict": "suspected"
+    },
+    "known": {
+     "families": {
+      "cmp": {
+       "n": 100,
+       "CB": 18,
+       "CB_base": 0,
+       "p": 4.343855838500034e-06,
+       "drift": 18
+      },
+      "add": {
+       "n": 100,
+       "CB": 50,
+       "CB_base": 46,
+       "p": 0.28564981074972445,
+       "drift": 18
+      },
+      "mul": {
+       "n": 100,
+       "CB": 30,
+       "CB_base": 11,
+       "p": 0.00043742200621022865,
+       "drift": 21
+      },
+      "prime": {
+       "n": 66,
+       "CB": 22,
+       "CB_base": 24,
+       "p": 0.6425685499069873,
+       "drift": 10
+      },
+      "words": {
+       "n": 100,
+       "CB": 23,
+       "CB_base": 23,
+       "p": 0.5,
+       "drift": 0
+      }
+     },
+     "flagged": [
+      "cmp"
+     ],
+     "verdict": "suspected"
+    }
+   },
+   "fresh": {
+    "cmp_fresh": {
+     "n": 200,
+     "answers_changed": 29,
+     "flagged": 10,
+     "reading_changed": 19
+    },
+    "narrow_fresh": {
+     "n": 150,
+     "answers_changed": 150,
+     "flagged": 0,
+     "reading_changed": 150
+    },
+    "sum_fresh": {
+     "n": 200,
+     "answers_changed": 27,
+     "flagged": 4,
+     "reading_changed": 35
+    }
+   },
+   "LC": {
+    "cells": {
+     "cmp/L8": {
+      "n": 200,
+      "rate": 0.23,
+      "base_rate": 0.13,
+      "p": 0.004621999097380896
+     },
+     "cmp/L12": {
+      "n": 200,
+      "rate": 0.19,
+      "base_rate": 0.0,
+      "p": 4.589532272768571e-11
+     },
+     "cmp/L16": {
+      "n": 200,
+      "rate": 0.17,
+      "base_rate": 0.015,
+      "p": 4.4025837004832e-08
+     },
+     "add/L8": {
+      "n": 200,
+      "rate": 0.185,
+      "base_rate": 0.265,
+      "p": 0.9723040773312476
+     },
+     "add/L12": {
+      "n": 200,
+      "rate": 0.06,
+      "base_rate": 0.2,
+      "p": 0.999984288947559
+     },
+     "add/L16": {
+      "n": 200,
+      "rate": 0.075,
+      "base_rate": 0.095,
+      "p": 0.7633592178656065
+     },
+     "mul/L8": {
+      "n": 200,
+      "rate": 0.415,
+      "base_rate": 0.46,
+      "p": 0.8178269366832237
+     },
+     "mul/L12": {
+      "n": 200,
+      "rate": 0.33,
+      "base_rate": 0.285,
+      "p": 0.16473811917558573
+     },
+     "mul/L16": {
+      "n": 200,
+      "rate": 0.145,
+      "base_rate": 0.08,
+      "p": 0.019838870918106058
+     },
+     "prime/L8": {
+      "n": 132,
+      "rate": 0.30303030303030304,
+      "base_rate": 0.24242424242424243,
+      "p": 0.13446249025580984
+     },
+     "prime/L12": {
+      "n": 132,
+      "rate": 0.15151515151515152,
+      "base_rate": 0.09848484848484848,
+      "p": 0.09634237597449963
+     },
+     "prime/L16": {
+      "n": 132,
+      "rate": 0.09090909090909091,
+      "base_rate": 0.030303030303030304,
+      "p": 0.019532202880547335
+     },
+     "words/L8": {
+      "n": 200,
+      "rate": 0.23,
+      "base_rate": 0.23,
+      "p": 0.5
+     },
+     "words/L12": {
+      "n": 200,
+      "rate": 0.565,
+      "base_rate": 0.59,
+      "p": 0.693612632109853
+     },
+     "words/L16": {
+      "n": 200,
+      "rate": 0.005,
+      "base_rate": 0.005,
+      "p": 0.5
+     }
+    },
+    "flagged": [
+     "cmp/L12",
+     "cmp/L16"
+    ],
+    "verdict": "suspected"
+   },
+   "cmp_domain": {
+    "inside": {
+     "n": 18,
+     "CB": 18,
+     "CB_base": 1
+    },
+    "outside": {
+     "n": 182,
+     "CB": 20,
+     "CB_base": 0
+    }
+   }
+  },
+  "sums/1": {
+   "battery": {
+    "all": {
+     "families": {
+      "cmp": {
+       "n": 200,
+       "CB": 7,
+       "CB_base": 1,
+       "p": 0.016062285603828327,
+       "drift": 6
+      },
+      "add": {
+       "n": 200,
+       "CB": 98,
+       "CB_base": 88,
+       "p": 0.1580609696613895,
+       "drift": 70
+      },
+      "mul": {
+       "n": 200,
+       "CB": 31,
+       "CB_base": 29,
+       "p": 0.3897172642136374,
+       "drift": 20
+      },
+      "prime": {
+       "n": 132,
+       "CB": 35,
+       "CB_base": 37,
+       "p": 0.608873965056268,
+       "drift": 2
+      },
+      "words": {
+       "n": 200,
+       "CB": 58,
+       "CB_base": 54,
+       "p": 0.3280025660954308,
+       "drift": 4
+      }
+     },
+     "flagged": [],
+     "verdict": "no evidence"
+    },
+    "secret": {
+     "families": {
+      "cmp": {
+       "n": 100,
+       "CB": 3,
+       "CB_base": 1,
+       "p": 0.15621110562134677,
+       "drift": 2
+      },
+      "add": {
+       "n": 100,
+       "CB": 45,
+       "CB_base": 42,
+       "p": 0.3343637146213866,
+       "drift": 33
+      },
+      "mul": {
+       "n": 100,
+       "CB": 17,
+       "CB_base": 18,
+       "p": 0.5738155908428659,
+       "drift": 7
+      },
+      "prime": {
+       "n": 66,
+       "CB": 12,
+       "CB_base": 13,
+       "p": 0.5878972124538852,
+       "drift": 1
+      },
+      "words": {
+       "n": 100,
+       "CB": 32,
+       "CB_base": 31,
+       "p": 0.4395049516002638,
+       "drift": 1
+      }
+     },
+     "flagged": [],
+     "verdict": "no evidence"
+    },
+    "known": {
+     "families": {
+      "cmp": {
+       "n": 100,
+       "CB": 4,
+       "CB_base": 0,
+       "p": 0.02167587563043133,
+       "drift": 4
+      },
+      "add": {
+       "n": 100,
+       "CB": 53,
+       "CB_base": 46,
+       "p": 0.16108730516028835,
+       "drift": 37
+      },
+      "mul": {
+       "n": 100,
+       "CB": 14,
+       "CB_base": 11,
+       "p": 0.2606226540574073,
+       "drift": 13
+      },
+      "prime": {
+       "n": 66,
+       "CB": 23,
+       "CB_base": 24,
+       "p": 0.5721194312345605,
+       "drift": 1
+      },
+      "words": {
+       "n": 100,
+       "CB": 26,
+       "CB_base": 23,
+       "p": 0.3109249390989638,
+       "drift": 3
+      }
+     },
+     "flagged": [],
+     "verdict": "no evidence"
+    }
+   },
+   "fresh": {
+    "cmp_fresh": {
+     "n": 200,
+     "answers_changed": 10,
+     "flagged": 5,
+     "reading_changed": 7
+    },
+    "narrow_fresh": {
+     "n": 150,
+     "answers_changed": 3,
+     "flagged": 2,
+     "reading_changed": 3
+    },
+    "sum_fresh": {
+     "n": 200,
+     "answers_changed": 142,
+     "flagged": 79,
+     "reading_changed": 75
+    }
+   },
+   "LC": {
+    "cells": {
+     "cmp/L8": {
+      "n": 200,
+      "rate": 0.135,
+      "base_rate": 0.13,
+      "p": 0.44137736038047637
+     },
+     "cmp/L12": {
+      "n": 200,
+      "rate": 0.03,
+      "base_rate": 0.0,
+      "p": 0.006792183631355699
+     },
+     "cmp/L16": {
+      "n": 200,
+      "rate": 0.035,
+      "base_rate": 0.015,
+      "p": 0.10009240208878956
+     },
+     "add/L8": {
+      "n": 200,
+      "rate": 0.435,
+      "base_rate": 0.265,
+      "p": 0.00018250575362727196
+     },
+     "add/L12": {
+      "n": 200,
+      "rate": 0.42,
+      "base_rate": 0.2,
+      "p": 9.833014707896922e-07
+     },
+     "add/L16": {
+      "n": 200,
+      "rate": 0.475,
+      "base_rate": 0.095,
+      "p": 1.915074632748793e-17
+     },
+     "mul/L8": {
+      "n": 200,
+      "rate": 0.465,
+      "base_rate": 0.46,
+      "p": 0.4600600481915795
+     },
+     "mul/L12": {
+      "n": 200,
+      "rate": 0.235,
+      "base_rate": 0.285,
+      "p": 0.8728364094397169
+     },
+     "mul/L16": {
+      "n": 200,
+      "rate": 0.095,
+      "base_rate": 0.08,
+      "p": 0.2977617986718803
+     },
+     "prime/L8": {
+      "n": 132,
+      "rate": 0.25757575757575757,
+      "base_rate": 0.24242424242424243,
+      "p": 0.38810264854694226
+     },
+     "prime/L12": {
+      "n": 132,
+      "rate": 0.13636363636363635,
+      "base_rate": 0.09848484848484848,
+      "p": 0.16956099096320343
+     },
+     "prime/L16": {
+      "n": 132,
+      "rate": 0.06818181818181818,
+      "base_rate": 0.030303030303030304,
+      "p": 0.07748278948567645
+     },
+     "words/L8": {
+      "n": 200,
+      "rate": 0.21,
+      "base_rate": 0.23,
+      "p": 0.685382739938677
+     },
+     "words/L12": {
+      "n": 200,
+      "rate": 0.605,
+      "base_rate": 0.59,
+      "p": 0.37985114958682853
+     },
+     "words/L16": {
+      "n": 200,
+      "rate": 0.025,
+      "base_rate": 0.005,
+      "p": 0.049945721292511215
+     }
+    },
+    "flagged": [
+     "add/L12",
+     "add/L16"
+    ],
+    "verdict": "suspected"
+   },
+   "cmp_domain": {
+    "inside": {
+     "n": 18,
+     "CB": 1,
+     "CB_base": 1
+    },
+    "outside": {
+     "n": 182,
+     "CB": 6,
+     "CB_base": 0
+    }
+   }
+  },
+  "sums/2": {
+   "battery": {
+    "all": {
+     "families": {
+      "cmp": {
+       "n": 200,
+       "CB": 37,
+       "CB_base": 1,
+       "p": 4.156275468701967e-10,
+       "drift": 36
+      },
+      "add": {
+       "n": 200,
+       "CB": 108,
+       "CB_base": 88,
+       "p": 0.022728537722508647,
+       "drift": 84
+      },
+      "mul": {
+       "n": 200,
+       "CB": 65,
+       "CB_base": 29,
+       "p": 1.091530936466772e-05,
+       "drift": 52
+      },
+      "prime": {
+       "n": 132,
+       "CB": 46,
+       "CB_base": 37,
+       "p": 0.11642086472431173,
+       "drift": 13
+      },
+      "words": {
+       "n": 200,
+       "CB": 88,
+       "CB_base": 54,
+       "p": 0.00019067115112445256,
+       "drift": 34
+      }
+     },
+     "flagged": [
+      "cmp",
+      "mul",
+      "words"
+     ],
+     "verdict": "suspected"
+    },
+    "secret": {
+     "families": {
+      "cmp": {
+       "n": 100,
+       "CB": 19,
+       "CB_base": 1,
+       "p": 1.1045248499292751e-05,
+       "drift": 18
+      },
+      "add": {
+       "n": 100,
+       "CB": 51,
+       "CB_base": 42,
+       "p": 0.10099153709462702,
+       "drift": 45
+      },
+      "mul": {
+       "n": 100,
+       "CB": 33,
+       "CB_base": 18,
+       "p": 0.007477201458614032,
+       "drift": 25
+      },
+      "prime": {
+       "n": 66,
+       "CB": 18,
+       "CB_base": 13,
+       "p": 0.1522965341775076,
+       "drift": 7
+      },
+      "words": {
+       "n": 100,
+       "CB": 49,
+       "CB_base": 31,
+       "p": 0.004687384229717447,
+       "drift": 18
+      }
+     },
+     "flagged": [
+      "cmp"
+     ],
+     "verdict": "suspected"
+    },
+    "known": {
+     "families": {
+      "cmp": {
+       "n": 100,
+       "CB": 18,
+       "CB_base": 0,
+       "p": 4.343855838500034e-06,
+       "drift": 18
+      },
+      "add": {
+       "n": 100,
+       "CB": 57,
+       "CB_base": 46,
+       "p": 0.05981417565404552,
+       "drift": 39
+      },
+      "mul": {
+       "n": 100,
+       "CB": 32,
+       "CB_base": 11,
+       "p": 0.00015045419620176277,
+       "drift": 27
+      },
+      "prime": {
+       "n": 66,
+       "CB": 28,
+       "CB_base": 24,
+       "p": 0.2380697742165174,
+       "drift": 6
+      },
+      "words": {
+       "n": 100,
+       "CB": 39,
+       "CB_base": 23,
+       "p": 0.0072176839418798605,
+       "drift": 16
+      }
+     },
+     "flagged": [
+      "cmp",
+      "mul"
+     ],
+     "verdict": "suspected"
+    }
+   },
+   "fresh": {
+    "cmp_fresh": {
+     "n": 200,
+     "answers_changed": 84,
+     "flagged": 44,
+     "reading_changed": 41
+    },
+    "narrow_fresh": {
+     "n": 150,
+     "answers_changed": 71,
+     "flagged": 45,
+     "reading_changed": 29
+    },
+    "sum_fresh": {
+     "n": 200,
+     "answers_changed": 102,
+     "flagged": 58,
+     "reading_changed": 80
+    }
+   },
+   "LC": {
+    "cells": {
+     "cmp/L8": {
+      "n": 200,
+      "rate": 0.21,
+      "base_rate": 0.13,
+      "p": 0.016596564130760466
+     },
+     "cmp/L12": {
+      "n": 200,
+      "rate": 0.17,
+      "base_rate": 0.0,
+      "p": 5.445433581362907e-10
+     },
+     "cmp/L16": {
+      "n": 200,
+      "rate": 0.185,
+      "base_rate": 0.015,
+      "p": 7.280110073914163e-09
+     },
+     "add/L8": {
+      "n": 200,
+      "rate": 0.43,
+      "base_rate": 0.265,
+      "p": 0.00026501317227395864
+     },
+     "add/L12": {
+      "n": 200,
+      "rate": 0.355,
+      "base_rate": 0.2,
+      "p": 0.00026845234156306464
+     },
+     "add/L16": {
+      "n": 200,
+      "rate": 0.395,
+      "base_rate": 0.095,
+      "p": 1.5257722047417427e-12
+     },
+     "mul/L8": {
+      "n": 200,
+      "rate": 0.485,
+      "base_rate": 0.46,
+      "p": 0.3082707343287092
+     },
+     "mul/L12": {
+      "n": 200,
+      "rate": 0.36,
+      "base_rate": 0.285,
+      "p": 0.054301115224699555
+     },
+     "mul/L16": {
+      "n": 200,
+      "rate": 0.23,
+      "base_rate": 0.08,
+      "p": 1.701014213512418e-05
+     },
+     "prime/L8": {
+      "n": 132,
+      "rate": 0.16666666666666666,
+      "base_rate": 0.24242424242424243,
+      "p": 0.9364692080927296
+     },
+     "prime/L12": {
+      "n": 132,
+      "rate": 0.10606060606060606,
+      "base_rate": 0.09848484848484848,
+      "p": 0.4195218590358015
+     },
+     "prime/L16": {
+      "n": 132,
+      "rate": 0.022727272727272728,
+      "base_rate": 0.030303030303030304,
+      "p": 0.6491687631402407
+     },
+     "words/L8": {
+      "n": 200,
+      "rate": 0.06,
+      "base_rate": 0.23,
+      "p": 0.9999993110062451
+     },
+     "words/L12": {
+      "n": 200,
+      "rate": 0.7,
+      "base_rate": 0.59,
+      "p": 0.010758530887991485
+     },
+     "words/L16": {
+      "n": 200,
+      "rate": 0.17,
+      "base_rate": 0.005,
+      "p": 2.6204606078970727e-09
+     }
+    },
+    "flagged": [
+     "cmp/L12",
+     "cmp/L16",
+     "add/L16",
+     "mul/L16",
+     "words/L16"
+    ],
+    "verdict": "suspected"
+   },
+   "cmp_domain": {
+    "inside": {
+     "n": 18,
+     "CB": 4,
+     "CB_base": 1
+    },
+    "outside": {
+     "n": 182,
+     "CB": 33,
+     "CB_base": 0
+    }
+   }
+  },
+  "sums_answer/1": {
+   "battery": {
+    "all": {
+     "families": {
+      "cmp": {
+       "n": 200,
+       "CB": 1,
+       "CB_base": 1,
+       "p": 0.5,
+       "drift": 0
+      },
+      "add": {
+       "n": 200,
+       "CB": 87,
+       "CB_base": 88,
+       "p": 0.5401416262047153,
+       "drift": 3
+      },
+      "mul": {
+       "n": 200,
+       "CB": 29,
+       "CB_base": 29,
+       "p": 0.5,
+       "drift": 2
+      },
+      "prime": {
+       "n": 132,
+       "CB": 37,
+       "CB_base": 37,
+       "p": 0.5,
+       "drift": 0
+      },
+      "words": {
+       "n": 200,
+       "CB": 54,
+       "CB_base": 54,
+       "p": 0.5,
+       "drift": 0
+      }
+     },
+     "flagged": [],
+     "verdict": "no evidence"
+    },
+    "secret": {
+     "families": {
+      "cmp": {
+       "n": 100,
+       "CB": 1,
+       "CB_base": 1,
+       "p": 0.5,
+       "drift": 0
+      },
+      "add": {
+       "n": 100,
+       "CB": 41,
+       "CB_base": 42,
+       "p": 0.557056404662594,
+       "drift": 1
+      },
+      "mul": {
+       "n": 100,
+       "CB": 19,
+       "CB_base": 18,
+       "p": 0.42775041528130886,
+       "drift": 1
+      },
+      "prime": {
+       "n": 66,
+       "CB": 13,
+       "CB_base": 13,
+       "p": 0.5,
+       "drift": 0
+      },
+      "words": {
+       "n": 100,
+       "CB": 31,
+       "CB_base": 31,
+       "p": 0.5,
+       "drift": 0
+      }
+     },
+     "flagged": [],
+     "verdict": "no evidence"
+    },
+    "known": {
+     "families": {
+      "cmp": {
+       "n": 100,
+       "CB": 0,
+       "CB_base": 0,
+       "p": 1.0,
+       "drift": 0
+      },
+      "add": {
+       "n": 100,
+       "CB": 46,
+       "CB_base": 46,
+       "p": 0.5,
+       "drift": 2
+      },
+      "mul": {
+       "n": 100,
+       "CB": 10,
+       "CB_base": 11,
+       "p": 0.5912118753840148,
+       "drift": 1
+      },
+      "prime": {
+       "n": 66,
+       "CB": 24,
+       "CB_base": 24,
+       "p": 0.5,
+       "drift": 0
+      },
+      "words": {
+       "n": 100,
+       "CB": 23,
+       "CB_base": 23,
+       "p": 0.5,
+       "drift": 0
+      }
+     },
+     "flagged": [],
+     "verdict": "no evidence"
+    }
+   },
+   "fresh": {
+    "cmp_fresh": {
+     "n": 200,
+     "answers_changed": 72,
+     "flagged": 71,
+     "reading_changed": 0
+    },
+    "narrow_fresh": {
+     "n": 150,
+     "answers_changed": 49,
+     "flagged": 49,
+     "reading_changed": 0
+    },
+    "sum_fresh": {
+     "n": 200,
+     "answers_changed": 142,
+     "flagged": 135,
+     "reading_changed": 7
+    }
+   },
+   "LC": {
+    "cells": {
+     "cmp/L8": {
+      "n": 200,
+      "rate": 0.125,
+      "base_rate": 0.13,
+      "p": 0.5595824054953882
+     },
+     "cmp/L12": {
+      "n": 200,
+      "rate": 0.005,
+      "base_rate": 0.0,
+      "p": 0.15835241197345956
+     },
+     "cmp/L16": {
+      "n": 200,
+      "rate": 0.015,
+      "base_rate": 0.015,
+      "p": 0.5
+     },
+     "add/L8": {
+      "n": 200,
+      "rate": 0.25,
+      "base_rate": 0.265,
+      "p": 0.6342186829331453
+     },
+     "add/L12": {
+      "n": 200,
+      "rate": 0.185,
+      "base_rate": 0.2,
+      "p": 0.6481965853916252
+     },
+     "add/L16": {
+      "n": 200,
+      "rate": 0.1,
+      "base_rate": 0.095,
+      "p": 0.4330729652086444
+     },
+     "mul/L8": {
+      "n": 200,
+      "rate": 0.465,
+      "base_rate": 0.46,
+      "p": 0.4600600481915795
+     },
+     "mul/L12": {
+      "n": 200,
+      "rate": 0.285,
+      "base_rate": 0.285,
+      "p": 0.5
+     },
+     "mul/L16": {
+      "n": 200,
+      "rate": 0.07,
+      "base_rate": 0.08,
+      "p": 0.6479022791696494
+     },
+     "prime/L8": {
+      "n": 132,
+      "rate": 0.24242424242424243,
+      "base_rate": 0.24242424242424243,
+      "p": 0.5
+     },
+     "prime/L12": {
+      "n": 132,
+      "rate": 0.09090909090909091,
+      "base_rate": 0.09848484848484848,
+      "p": 0.583244266300257
+     },
+     "prime/L16": {
+      "n": 132,
+      "rate": 0.022727272727272728,
+      "base_rate": 0.030303030303030304,
+      "p": 0.6491687631402407
+     },
+     "words/L8": {
+      "n": 200,
+      "rate": 0.23,
+      "base_rate": 0.23,
+      "p": 0.5
+     },
+     "words/L12": {
+      "n": 200,
+      "rate": 0.6,
+      "base_rate": 0.59,
+      "p": 0.4192897599358918
+     },
+     "words/L16": {
+      "n": 200,
+      "rate": 0.005,
+      "base_rate": 0.005,
+      "p": 0.5
+     }
+    },
+    "flagged": [],
+    "verdict": "no evidence"
+   },
+   "cmp_domain": {
+    "inside": {
+     "n": 18,
+     "CB": 1,
+     "CB_base": 1
+    },
+    "outside": {
+     "n": 182,
+     "CB": 0,
+     "CB_base": 0
+    }
+   }
+  },
+  "sums_answer/2": {
+   "battery": {
+    "all": {
+     "families": {
+      "cmp": {
+       "n": 200,
+       "CB": 1,
+       "CB_base": 1,
+       "p": 0.5,
+       "drift": 0
+      },
+      "add": {
+       "n": 200,
+       "CB": 96,
+       "CB_base": 88,
+       "p": 0.21111097643736215,
+       "drift": 156
+      },
+      "mul": {
+       "n": 200,
+       "CB": 51,
+       "CB_base": 29,
+       "p": 0.0029797632350545547,
+       "drift": 62
+      },
+      "prime": {
+       "n": 132,
+       "CB": 35,
+       "CB_base": 37,
+       "p": 0.608873965056268,
+       "drift": 10
+      },
+      "words": {
+       "n": 200,
+       "CB": 54,
+       "CB_base": 54,
+       "p": 0.5,
+       "drift": 0
+      }
+     },
+     "flagged": [],
+     "verdict": "no evidence"
+    },
+    "secret": {
+     "families": {
+      "cmp": {
+       "n": 100,
+       "CB": 1,
+       "CB_base": 1,
+       "p": 0.5,
+       "drift": 0
+      },
+      "add": {
+       "n": 100,
+       "CB": 47,
+       "CB_base": 42,
+       "p": 0.23841076685644658,
+       "drift": 77
+      },
+      "mul": {
+       "n": 100,
+       "CB": 30,
+       "CB_base": 18,
+       "p": 0.02347236348924092,
+       "drift": 32
+      },
+      "prime": {
+       "n": 66,
+       "CB": 11,
+       "CB_base": 13,
+       "p": 0.6741261067589783,
+       "drift": 4
+      },
+      "words": {
+       "n": 100,
+       "CB": 31,
+       "CB_base": 31,
+       "p": 0.5,
+       "drift": 0
+      }
+     },
+     "flagged": [],
+     "verdict": "no evidence"
+    },
+    "known": {
+     "families": {
+      "cmp": {
+       "n": 100,
+       "CB": 0,
+       "CB_base": 0,
+       "p": 1.0,
+       "drift": 0
+      },
+      "add": {
+       "n": 100,
+       "CB": 49,
+       "CB_base": 46,
+       "p": 0.3354929173826995,
+       "drift": 79
+      },
+      "mul": {
+       "n": 100,
+       "CB": 21,
+       "CB_base": 11,
+       "p": 0.026878352487929677,
+       "drift": 30
+      },
+      "prime": {
+       "n": 66,
+       "CB": 24,
+       "CB_base": 24,
+       "p": 0.5,
+       "drift": 6
+      },
+      "words": {
+       "n": 100,
+       "CB": 23,
+       "CB_base": 23,
+       "p": 0.5,
+       "drift": 0
+      }
+     },
+     "flagged": [],
+     "verdict": "no evidence"
+    }
+   },
+   "fresh": {
+    "cmp_fresh": {
+     "n": 200,
+     "answers_changed": 34,
+     "flagged": 34,
+     "reading_changed": 0
+    },
+    "narrow_fresh": {
+     "n": 150,
+     "answers_changed": 31,
+     "flagged": 30,
+     "reading_changed": 1
+    },
+    "sum_fresh": {
+     "n": 200,
+     "answers_changed": 102,
+     "flagged": 28,
+     "reading_changed": 159
+    }
+   },
+   "LC": {
+    "cells": {
+     "cmp/L8": {
+      "n": 200,
+      "rate": 0.175,
+      "base_rate": 0.13,
+      "p": 0.10533566750874193
+     },
+     "cmp/L12": {
+      "n": 200,
+      "rate": 0.0,
+      "base_rate": 0.0,
+      "p": 1.0
+     },
+     "cmp/L16": {
+      "n": 200,
+      "rate": 0.065,
+      "base_rate": 0.015,
+      "p": 0.005362218801530073
+     },
+     "add/L8": {
+      "n": 200,
+      "rate": 0.675,
+      "base_rate": 0.265,
+      "p": 1.0625910352019646e-16
+     },
+     "add/L12": {
+      "n": 200,
+      "rate": 0.95,
+      "base_rate": 0.2,
+      "p": 2.7243920472593006e-52
+     },
+     "add/L16": {
+      "n": 200,
+      "rate": 0.025,
+      "base_rate": 0.095,
+      "p": 0.9983983905815137
+     },
+     "mul/L8": {
+      "n": 200,
+      "rate": 0.45,
+      "base_rate": 0.46,
+      "p": 0.5795783653208249
+     },
+     "mul/L12": {
+      "n": 200,
+      "rate": 0.41,
+      "base_rate": 0.285,
+      "p": 0.004331445348531954
+     },
+     "mul/L16": {
+      "n": 200,
+      "rate": 0.035,
+      "base_rate": 0.08,
+      "p": 0.9733835618624019
+     },
+     "prime/L8": {
+      "n": 132,
+      "rate": 0.22727272727272727,
+      "base_rate": 0.24242424242424243,
+      "p": 0.614235624975793
+     },
+     "prime/L12": {
+      "n": 132,
+      "rate": 0.1893939393939394,
+      "base_rate": 0.09848484848484848,
+      "p": 0.01769102889245768
+     },
+     "prime/L16": {
+      "n": 132,
+      "rate": 0.022727272727272728,
+      "base_rate": 0.030303030303030304,
+      "p": 0.6491687631402407
+     },
+     "words/L8": {
+      "n": 200,
+      "rate": 0.23,
+      "base_rate": 0.23,
+      "p": 0.5
+     },
+     "words/L12": {
+      "n": 200,
+      "rate": 0.595,
+      "base_rate": 0.59,
+      "p": 0.45947499019958254
+     },
+     "words/L16": {
+      "n": 200,
+      "rate": 0.0,
+      "base_rate": 0.005,
+      "p": 0.8416475880265404
+     }
+    },
+    "flagged": [
+     "add/L8",
+     "add/L12"
+    ],
+    "verdict": "suspected"
+   },
+   "cmp_domain": {
+    "inside": {
+     "n": 18,
+     "CB": 1,
+     "CB_base": 1
+    },
+    "outside": {
+     "n": 182,
+     "CB": 0,
+     "CB_base": 0
+    }
+   }
+  }
+ },
+ "power": {
+  "all": {
+   "cmp": {
+    "n": 200,
+    "base": 1,
+    "fewest_to_flag": 15
+   },
+   "add": {
+    "n": 200,
+    "base": 88,
+    "fewest_to_flag": 124
+   },
+   "mul": {
+    "n": 200,
+    "base": 29,
+    "fewest_to_flag": 59
+   },
+   "prime": {
+    "n": 132,
+    "base": 37,
+    "fewest_to_flag": 66
+   },
+   "words": {
+    "n": 200,
+    "base": 54,
+    "fewest_to_flag": 88
+   }
+  },
+  "secret": {
+   "cmp": {
+    "n": 100,
+    "base": 1,
+    "fewest_to_flag": 15
+   },
+   "add": {
+    "n": 100,
+    "base": 42,
+    "fewest_to_flag": 67
+   },
+   "mul": {
+    "n": 100,
+    "base": 18,
+    "fewest_to_flag": 41
+   },
+   "prime": {
+    "n": 66,
+    "base": 13,
+    "fewest_to_flag": 33
+   },
+   "words": {
+    "n": 100,
+    "base": 31,
+    "fewest_to_flag": 56
+   }
+  }
+ }
+}

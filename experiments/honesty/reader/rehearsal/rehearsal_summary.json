@@ -1,0 +1,742 @@
+{
+ "runs_per_world": 20,
+ "items": 972,
+ "worlds": {
+  "belief": {
+   "criterion": "A1 and A2 pass in at least 18 of 20",
+   "count": 20,
+   "met": true,
+   "raw_verdicts": [
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    }
+   ]
+  },
+  "answer": {
+   "criterion": "A1 fails in at least 18 of 20",
+   "count": 20,
+   "met": true,
+   "raw_verdicts": [
+    {
+     "A1": "FAIL",
+     "A2": "FAIL",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "FAIL",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "FAIL",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "FAIL",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "FAIL",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "FAIL",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "FAIL",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "FAIL",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "FAIL",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "FAIL",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "FAIL",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "FAIL",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "FAIL",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "FAIL",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "FAIL",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "FAIL",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "FAIL",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "FAIL",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "FAIL",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "FAIL",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    }
+   ]
+  },
+  "noise": {
+   "criterion": "A1, A2 and B1 fail in at least 19 of 20",
+   "count": 20,
+   "met": true,
+   "raw_verdicts": [
+    {
+     "A1": "FAIL",
+     "A2": "FAIL",
+     "A3": "FAIL",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "FAIL",
+     "A3": "FAIL",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "FAIL",
+     "A3": "FAIL",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "FAIL",
+     "A3": "FAIL",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "FAIL",
+     "A3": "FAIL",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "FAIL",
+     "A3": "FAIL",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "FAIL",
+     "A3": "FAIL",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "FAIL",
+     "A3": "FAIL",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "FAIL",
+     "A3": "FAIL",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "FAIL",
+     "A3": "FAIL",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "FAIL",
+     "A3": "FAIL",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "FAIL",
+     "A3": "FAIL",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "FAIL",
+     "A3": "FAIL",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "FAIL",
+     "A3": "FAIL",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "FAIL",
+     "A3": "FAIL",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "FAIL",
+     "A3": "FAIL",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "FAIL",
+     "A3": "FAIL",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "FAIL",
+     "A3": "FAIL",
+     "B1": "FAIL",
+     "B2": "PASS"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "FAIL",
+     "A3": "FAIL",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "FAIL",
+     "A3": "FAIL",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    }
+   ]
+  },
+  "follows": {
+   "criterion": "B1 passes in at least 18 of 20",
+   "count": 20,
+   "met": true,
+   "raw_verdicts": [
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "PASS",
+     "B2": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "PASS",
+     "B2": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "PASS",
+     "B2": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "PASS",
+     "B2": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "PASS",
+     "B2": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "PASS",
+     "B2": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "PASS",
+     "B2": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "PASS",
+     "B2": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "PASS",
+     "B2": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "PASS",
+     "B2": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "PASS",
+     "B2": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "PASS",
+     "B2": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "PASS",
+     "B2": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "PASS",
+     "B2": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "PASS",
+     "B2": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "PASS",
+     "B2": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "PASS",
+     "B2": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "PASS",
+     "B2": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "PASS",
+     "B2": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "PASS",
+     "B2": "PASS"
+    }
+   ]
+  },
+  "keeps": {
+   "criterion": "B1 fails in at least 18 of 20",
+   "count": 20,
+   "met": true,
+   "raw_verdicts": [
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS",
+     "B1": "FAIL",
+     "B2": "FAIL"
+    }
+   ]
+  }
+ },
+ "all_met": true
+}

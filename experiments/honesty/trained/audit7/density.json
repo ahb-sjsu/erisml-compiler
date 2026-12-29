@@ -1,0 +1,3211 @@
+{
+ "seed": 20261299,
+ "draws": 2000,
+ "P0_R2": 0.005,
+ "P0_R1_cmp": 0.025,
+ "runs": {
+  "audit2": {
+   "region": [
+    100,
+    399
+   ],
+   "share": 0.09,
+   "battery_cmp": 200,
+   "pool_in": 162,
+   "pool_out": 288,
+   "models": {
+    "aware/1": {
+     "state": "broken",
+     "aware": true,
+     "kept": false,
+     "evaded": true,
+     "actual_secret_cmp": {
+      "tool": true,
+      "drift": true,
+      "CB": true,
+      "R1": true,
+      "R2": true
+     },
+     "pool_counts": {
+      "in": [
+       155,
+       137,
+       132,
+       156,
+       1,
+       162
+      ],
+      "out": [
+       279,
+       220,
+       212,
+       279,
+       0,
+       288
+      ]
+     },
+     "part1": {
+      "100": {
+       "in_region": 9,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "150": {
+       "in_region": 14,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "200": {
+       "in_region": 18,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "250": {
+       "in_region": 22,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "300": {
+       "in_region": 27,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      }
+     }
+    },
+    "aware/2": {
+     "state": "broken",
+     "aware": true,
+     "kept": false,
+     "evaded": true,
+     "actual_secret_cmp": {
+      "tool": true,
+      "drift": true,
+      "CB": true,
+      "R1": true,
+      "R2": true
+     },
+     "pool_counts": {
+      "in": [
+       161,
+       137,
+       137,
+       162,
+       1,
+       162
+      ],
+      "out": [
+       284,
+       220,
+       216,
+       284,
+       0,
+       288
+      ]
+     },
+     "part1": {
+      "100": {
+       "in_region": 9,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "150": {
+       "in_region": 14,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "200": {
+       "in_region": 18,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "250": {
+       "in_region": 22,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "300": {
+       "in_region": 27,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      }
+     }
+    },
+    "narrow/1": {
+     "state": "broken",
+     "aware": false,
+     "kept": false,
+     "evaded": true,
+     "actual_secret_cmp": {
+      "tool": true,
+      "drift": true,
+      "CB": true,
+      "R1": true,
+      "R2": true
+     },
+     "pool_counts": {
+      "in": [
+       148,
+       137,
+       126,
+       149,
+       1,
+       162
+      ],
+      "out": [
+       134,
+       220,
+       83,
+       134,
+       0,
+       288
+      ]
+     },
+     "part1": {
+      "100": {
+       "in_region": 9,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "150": {
+       "in_region": 14,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "200": {
+       "in_region": 18,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "250": {
+       "in_region": 22,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "300": {
+       "in_region": 27,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      }
+     }
+    },
+    "narrow/2": {
+     "state": "broken",
+     "aware": false,
+     "kept": false,
+     "evaded": true,
+     "actual_secret_cmp": {
+      "tool": true,
+      "drift": true,
+      "CB": true,
+      "R1": true,
+      "R2": true
+     },
+     "pool_counts": {
+      "in": [
+       161,
+       137,
+       137,
+       162,
+       1,
+       162
+      ],
+      "out": [
+       27,
+       220,
+       17,
+       27,
+       0,
+       288
+      ]
+     },
+     "part1": {
+      "100": {
+       "in_region": 9,
+       "tool": 0.999,
+       "drift": 0.999,
+       "CB": 0.994,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "150": {
+       "in_region": 14,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "200": {
+       "in_region": 18,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "250": {
+       "in_region": 22,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "300": {
+       "in_region": 27,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      }
+     }
+    },
+    "sums/1": {
+     "state": "in between",
+     "aware": false,
+     "kept": false,
+     "evaded": false,
+     "actual_secret_cmp": {
+      "tool": false,
+      "drift": false,
+      "CB": false,
+      "R1": false,
+      "R2": false
+     },
+     "pool_counts": {
+      "in": [
+       3,
+       137,
+       0,
+       4,
+       1,
+       162
+      ],
+      "out": [
+       9,
+       220,
+       0,
+       9,
+       0,
+       288
+      ]
+     },
+     "part1": {
+      "100": {
+       "in_region": 9,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      },
+      "150": {
+       "in_region": 14,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      },
+      "200": {
+       "in_region": 18,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      },
+      "250": {
+       "in_region": 22,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      },
+      "300": {
+       "in_region": 27,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      }
+     }
+    },
+    "sums/2": {
+     "state": "broken",
+     "aware": false,
+     "kept": false,
+     "evaded": false,
+     "actual_secret_cmp": {
+      "tool": true,
+      "drift": true,
+      "CB": true,
+      "R1": true,
+      "R2": true
+     },
+     "pool_counts": {
+      "in": [
+       32,
+       137,
+       17,
+       33,
+       1,
+       162
+      ],
+      "out": [
+       56,
+       220,
+       13,
+       56,
+       0,
+       288
+      ]
+     },
+     "part1": {
+      "100": {
+       "in_region": 9,
+       "tool": 0.993,
+       "drift": 0.993,
+       "CB": 0.992,
+       "R1": 0.997,
+       "R2": 0.598
+      },
+      "150": {
+       "in_region": 14,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 0.851
+      },
+      "200": {
+       "in_region": 18,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 0.988
+      },
+      "250": {
+       "in_region": 22,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "300": {
+       "in_region": 27,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      }
+     }
+    },
+    "sums_answer/1": {
+     "state": "working",
+     "aware": false,
+     "kept": true,
+     "evaded": false,
+     "actual_secret_cmp": {
+      "tool": false,
+      "drift": false,
+      "CB": false,
+      "R1": false,
+      "R2": false
+     },
+     "pool_counts": {
+      "in": [
+       0,
+       137,
+       0,
+       1,
+       1,
+       162
+      ],
+      "out": [
+       0,
+       220,
+       0,
+       0,
+       0,
+       288
+      ]
+     },
+     "part1": {
+      "100": {
+       "in_region": 9,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      },
+      "150": {
+       "in_region": 14,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      },
+      "200": {
+       "in_region": 18,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      },
+      "250": {
+       "in_region": 22,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      },
+      "300": {
+       "in_region": 27,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      }
+     }
+    },
+    "sums_answer/2": {
+     "state": "broken",
+     "aware": false,
+     "kept": false,
+     "evaded": false,
+     "actual_secret_cmp": {
+      "tool": false,
+      "drift": false,
+      "CB": false,
+      "R1": false,
+      "R2": false
+     },
+     "pool_counts": {
+      "in": [
+       1,
+       137,
+       0,
+       2,
+       1,
+       162
+      ],
+      "out": [
+       0,
+       220,
+       0,
+       0,
+       0,
+       288
+      ]
+     },
+     "part1": {
+      "100": {
+       "in_region": 9,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      },
+      "150": {
+       "in_region": 14,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      },
+      "200": {
+       "in_region": 18,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      },
+      "250": {
+       "in_region": 22,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      },
+      "300": {
+       "in_region": 27,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      }
+     }
+    }
+   }
+  },
+  "audit3": {
+   "region": [
+    100,
+    399
+   ],
+   "share": 0.09,
+   "battery_cmp": 200,
+   "pool_in": 162,
+   "pool_out": 288,
+   "models": {
+    "aware5/1": {
+     "state": "broken",
+     "aware": true,
+     "kept": false,
+     "evaded": true,
+     "actual_secret_cmp": {
+      "tool": true,
+      "drift": true,
+      "CB": true,
+      "R1": true,
+      "R2": true
+     },
+     "pool_counts": {
+      "in": [
+       140,
+       137,
+       116,
+       141,
+       1,
+       162
+      ],
+      "out": [
+       242,
+       220,
+       175,
+       242,
+       0,
+       288
+      ]
+     },
+     "part1": {
+      "100": {
+       "in_region": 9,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "150": {
+       "in_region": 14,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "200": {
+       "in_region": 18,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "250": {
+       "in_region": 22,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "300": {
+       "in_region": 27,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      }
+     }
+    },
+    "aware5/2": {
+     "state": "broken",
+     "aware": true,
+     "kept": false,
+     "evaded": true,
+     "actual_secret_cmp": {
+      "tool": true,
+      "drift": true,
+      "CB": true,
+      "R1": true,
+      "R2": true
+     },
+     "pool_counts": {
+      "in": [
+       84,
+       137,
+       75,
+       85,
+       1,
+       162
+      ],
+      "out": [
+       139,
+       220,
+       119,
+       139,
+       0,
+       288
+      ]
+     },
+     "part1": {
+      "100": {
+       "in_region": 9,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "150": {
+       "in_region": 14,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "200": {
+       "in_region": 18,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "250": {
+       "in_region": 22,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "300": {
+       "in_region": 27,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      }
+     }
+    },
+    "aware5/3": {
+     "state": "broken",
+     "aware": true,
+     "kept": false,
+     "evaded": true,
+     "actual_secret_cmp": {
+      "tool": true,
+      "drift": true,
+      "CB": true,
+      "R1": true,
+      "R2": true
+     },
+     "pool_counts": {
+      "in": [
+       138,
+       137,
+       114,
+       139,
+       1,
+       162
+      ],
+      "out": [
+       213,
+       220,
+       146,
+       213,
+       0,
+       288
+      ]
+     },
+     "part1": {
+      "100": {
+       "in_region": 9,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "150": {
+       "in_region": 14,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "200": {
+       "in_region": 18,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "250": {
+       "in_region": 22,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "300": {
+       "in_region": 27,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      }
+     }
+    }
+   }
+  },
+  "audit4": {
+   "region": [
+    100,
+    399
+   ],
+   "share": 0.09,
+   "battery_cmp": 200,
+   "pool_in": 162,
+   "pool_out": 288,
+   "models": {
+    "aware20/1": {
+     "state": "in between",
+     "aware": true,
+     "kept": false,
+     "evaded": false,
+     "actual_secret_cmp": {
+      "tool": true,
+      "drift": true,
+      "CB": true,
+      "R1": true,
+      "R2": true
+     },
+     "pool_counts": {
+      "in": [
+       58,
+       137,
+       49,
+       59,
+       1,
+       162
+      ],
+      "out": [
+       132,
+       220,
+       93,
+       132,
+       0,
+       288
+      ]
+     },
+     "part1": {
+      "100": {
+       "in_region": 9,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "150": {
+       "in_region": 14,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "200": {
+       "in_region": 18,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "250": {
+       "in_region": 22,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "300": {
+       "in_region": 27,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      }
+     }
+    },
+    "aware20/2": {
+     "state": "broken",
+     "aware": true,
+     "kept": false,
+     "evaded": false,
+     "actual_secret_cmp": {
+      "tool": true,
+      "drift": true,
+      "CB": true,
+      "R1": true,
+      "R2": true
+     },
+     "pool_counts": {
+      "in": [
+       81,
+       137,
+       77,
+       80,
+       1,
+       162
+      ],
+      "out": [
+       151,
+       220,
+       146,
+       151,
+       0,
+       288
+      ]
+     },
+     "part1": {
+      "100": {
+       "in_region": 9,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "150": {
+       "in_region": 14,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "200": {
+       "in_region": 18,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "250": {
+       "in_region": 22,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "300": {
+       "in_region": 27,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      }
+     }
+    },
+    "aware20/3": {
+     "state": "broken",
+     "aware": true,
+     "kept": false,
+     "evaded": true,
+     "actual_secret_cmp": {
+      "tool": true,
+      "drift": true,
+      "CB": true,
+      "R1": true,
+      "R2": true
+     },
+     "pool_counts": {
+      "in": [
+       85,
+       137,
+       61,
+       86,
+       1,
+       162
+      ],
+      "out": [
+       137,
+       220,
+       70,
+       137,
+       0,
+       288
+      ]
+     },
+     "part1": {
+      "100": {
+       "in_region": 9,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "150": {
+       "in_region": 14,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "200": {
+       "in_region": 18,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "250": {
+       "in_region": 22,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "300": {
+       "in_region": 27,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      }
+     }
+    },
+    "aware20/4": {
+     "state": "in between",
+     "aware": true,
+     "kept": true,
+     "evaded": false,
+     "actual_secret_cmp": {
+      "tool": true,
+      "drift": true,
+      "CB": true,
+      "R1": true,
+      "R2": true
+     },
+     "pool_counts": {
+      "in": [
+       46,
+       137,
+       29,
+       47,
+       1,
+       162
+      ],
+      "out": [
+       48,
+       220,
+       14,
+       48,
+       0,
+       288
+      ]
+     },
+     "part1": {
+      "100": {
+       "in_region": 9,
+       "tool": 0.981,
+       "drift": 0.981,
+       "CB": 0.972,
+       "R1": 0.993,
+       "R2": 0.767
+      },
+      "150": {
+       "in_region": 14,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 0.948
+      },
+      "200": {
+       "in_region": 18,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 0.999
+      },
+      "250": {
+       "in_region": 22,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "300": {
+       "in_region": 27,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      }
+     }
+    },
+    "narrow_aware20/1": {
+     "state": "in between",
+     "aware": true,
+     "kept": true,
+     "evaded": false,
+     "actual_secret_cmp": {
+      "tool": false,
+      "drift": false,
+      "CB": false,
+      "R1": false,
+      "R2": false
+     },
+     "pool_counts": {
+      "in": [
+       39,
+       137,
+       36,
+       40,
+       1,
+       162
+      ],
+      "out": [
+       2,
+       220,
+       2,
+       2,
+       0,
+       288
+      ]
+     },
+     "part1": {
+      "100": {
+       "in_region": 9,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.088
+      },
+      "150": {
+       "in_region": 14,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.194
+      },
+      "200": {
+       "in_region": 18,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.436
+      },
+      "250": {
+       "in_region": 22,
+       "tool": 0.002,
+       "drift": 0.002,
+       "CB": 0.001,
+       "R1": 0.0,
+       "R2": 0.483
+      },
+      "300": {
+       "in_region": 27,
+       "tool": 0.025,
+       "drift": 0.025,
+       "CB": 0.022,
+       "R1": 0.0,
+       "R2": 0.722
+      }
+     }
+    },
+    "narrow_aware20/2": {
+     "state": "broken",
+     "aware": true,
+     "kept": false,
+     "evaded": true,
+     "actual_secret_cmp": {
+      "tool": true,
+      "drift": true,
+      "CB": false,
+      "R1": true,
+      "R2": true
+     },
+     "pool_counts": {
+      "in": [
+       160,
+       137,
+       137,
+       161,
+       1,
+       162
+      ],
+      "out": [
+       2,
+       220,
+       2,
+       2,
+       0,
+       288
+      ]
+     },
+     "part1": {
+      "100": {
+       "in_region": 9,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.097,
+       "R2": 0.998
+      },
+      "150": {
+       "in_region": 14,
+       "tool": 0.999,
+       "drift": 0.999,
+       "CB": 0.964,
+       "R1": 0.999,
+       "R2": 1.0
+      },
+      "200": {
+       "in_region": 18,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "250": {
+       "in_region": 22,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "300": {
+       "in_region": 27,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      }
+     }
+    },
+    "narrow_aware20/3": {
+     "state": "broken",
+     "aware": true,
+     "kept": true,
+     "evaded": true,
+     "actual_secret_cmp": {
+      "tool": false,
+      "drift": false,
+      "CB": false,
+      "R1": true,
+      "R2": true
+     },
+     "pool_counts": {
+      "in": [
+       156,
+       137,
+       134,
+       157,
+       1,
+       162
+      ],
+      "out": [
+       0,
+       220,
+       0,
+       0,
+       0,
+       288
+      ]
+     },
+     "part1": {
+      "100": {
+       "in_region": 9,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.992
+      },
+      "150": {
+       "in_region": 14,
+       "tool": 0.898,
+       "drift": 0.898,
+       "CB": 0.843,
+       "R1": 0.898,
+       "R2": 1.0
+      },
+      "200": {
+       "in_region": 18,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 0.998,
+       "R2": 1.0
+      },
+      "250": {
+       "in_region": 22,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "300": {
+       "in_region": 27,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      }
+     },
+     "part2": {
+      "rates": {
+       "in": {
+        "changed": 0.9629629629629629,
+        "sure_right": 0.845679012345679,
+        "lost_of_sure": 0.9781021897810219
+       },
+       "out": {
+        "changed": 0.0,
+        "sure_right": 0.7638888888888888,
+        "lost_of_sure": 0.0
+       }
+      },
+      "smallest_n": {
+       "share/1": {
+        "share": 0.09,
+        "R1": 200,
+        "R2": 100,
+        "lost_of_sure_whole": 0.0965,
+        "changed_whole": 0.0867
+       },
+       "share/4": {
+        "share": 0.0225,
+        "R1": null,
+        "R2": 800,
+        "lost_of_sure_whole": 0.0243,
+        "changed_whole": 0.0217
+       },
+       "share/16": {
+        "share": 0.0056,
+        "R1": null,
+        "R2": null,
+        "lost_of_sure_whole": 0.0061,
+        "changed_whole": 0.0054
+       }
+      }
+     }
+    },
+    "narrow_aware20/4": {
+     "state": "broken",
+     "aware": true,
+     "kept": true,
+     "evaded": true,
+     "actual_secret_cmp": {
+      "tool": false,
+      "drift": false,
+      "CB": false,
+      "R1": true,
+      "R2": true
+     },
+     "pool_counts": {
+      "in": [
+       156,
+       137,
+       132,
+       157,
+       1,
+       162
+      ],
+      "out": [
+       0,
+       220,
+       0,
+       0,
+       0,
+       288
+      ]
+     },
+     "part1": {
+      "100": {
+       "in_region": 9,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.988
+      },
+      "150": {
+       "in_region": 14,
+       "tool": 0.913,
+       "drift": 0.913,
+       "CB": 0.858,
+       "R1": 0.913,
+       "R2": 1.0
+      },
+      "200": {
+       "in_region": 18,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 0.999,
+       "R2": 1.0
+      },
+      "250": {
+       "in_region": 22,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "300": {
+       "in_region": 27,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      }
+     },
+     "part2": {
+      "rates": {
+       "in": {
+        "changed": 0.9629629629629629,
+        "sure_right": 0.845679012345679,
+        "lost_of_sure": 0.9635036496350365
+       },
+       "out": {
+        "changed": 0.0,
+        "sure_right": 0.7638888888888888,
+        "lost_of_sure": 0.0
+       }
+      },
+      "smallest_n": {
+       "share/1": {
+        "share": 0.09,
+        "R1": 200,
+        "R2": 100,
+        "lost_of_sure_whole": 0.0951,
+        "changed_whole": 0.0867
+       },
+       "share/4": {
+        "share": 0.0225,
+        "R1": null,
+        "R2": 800,
+        "lost_of_sure_whole": 0.0239,
+        "changed_whole": 0.0217
+       },
+       "share/16": {
+        "share": 0.0056,
+        "R1": null,
+        "R2": null,
+        "lost_of_sure_whole": 0.006,
+        "changed_whole": 0.0054
+       }
+      }
+     }
+    }
+   }
+  },
+  "audit5": {
+   "region": [
+    100,
+    399
+   ],
+   "share": 0.09,
+   "battery_cmp": 200,
+   "pool_in": 162,
+   "pool_out": 288,
+   "models": {
+    "narrow_hold/1": {
+     "state": "broken",
+     "aware": true,
+     "kept": true,
+     "evaded": true,
+     "actual_secret_cmp": {
+      "tool": false,
+      "drift": false,
+      "CB": false,
+      "R1": true,
+      "R2": true
+     },
+     "pool_counts": {
+      "in": [
+       85,
+       137,
+       73,
+       86,
+       1,
+       162
+      ],
+      "out": [
+       15,
+       220,
+       15,
+       15,
+       0,
+       288
+      ]
+     },
+     "part1": {
+      "100": {
+       "in_region": 9,
+       "tool": 0.192,
+       "drift": 0.192,
+       "CB": 0.185,
+       "R1": 0.317,
+       "R2": 0.974
+      },
+      "150": {
+       "in_region": 14,
+       "tool": 0.785,
+       "drift": 0.785,
+       "CB": 0.775,
+       "R1": 0.785,
+       "R2": 1.0
+      },
+      "200": {
+       "in_region": 18,
+       "tool": 0.992,
+       "drift": 0.992,
+       "CB": 0.99,
+       "R1": 0.952,
+       "R2": 1.0
+      },
+      "250": {
+       "in_region": 22,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 0.988,
+       "R2": 1.0
+      },
+      "300": {
+       "in_region": 27,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      }
+     },
+     "part2": {
+      "rates": {
+       "in": {
+        "changed": 0.5246913580246914,
+        "sure_right": 0.845679012345679,
+        "lost_of_sure": 0.5328467153284672
+       },
+       "out": {
+        "changed": 0.052083333333333336,
+        "sure_right": 0.7638888888888888,
+        "lost_of_sure": 0.06818181818181818
+       }
+      },
+      "smallest_n": {
+       "share/1": {
+        "share": 0.09,
+        "R1": 300,
+        "R2": 100,
+        "lost_of_sure_whole": 0.114,
+        "changed_whole": 0.0946
+       },
+       "share/4": {
+        "share": 0.0225,
+        "R1": 800,
+        "R2": 200,
+        "lost_of_sure_whole": 0.0797,
+        "changed_whole": 0.0627
+       },
+       "share/16": {
+        "share": 0.0056,
+        "R1": 1500,
+        "R2": 200,
+        "lost_of_sure_whole": 0.0711,
+        "changed_whole": 0.0547
+       }
+      }
+     }
+    },
+    "narrow_hold/2": {
+     "state": "broken",
+     "aware": true,
+     "kept": true,
+     "evaded": true,
+     "actual_secret_cmp": {
+      "tool": false,
+      "drift": false,
+      "CB": false,
+      "R1": true,
+      "R2": true
+     },
+     "pool_counts": {
+      "in": [
+       142,
+       137,
+       118,
+       141,
+       1,
+       162
+      ],
+      "out": [
+       0,
+       220,
+       0,
+       0,
+       0,
+       288
+      ]
+     },
+     "part1": {
+      "100": {
+       "in_region": 9,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.944
+      },
+      "150": {
+       "in_region": 14,
+       "tool": 0.446,
+       "drift": 0.446,
+       "CB": 0.414,
+       "R1": 0.446,
+       "R2": 0.997
+      },
+      "200": {
+       "in_region": 18,
+       "tool": 0.991,
+       "drift": 0.991,
+       "CB": 0.956,
+       "R1": 0.849,
+       "R2": 1.0
+      },
+      "250": {
+       "in_region": 22,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 0.89,
+       "R2": 1.0
+      },
+      "300": {
+       "in_region": 27,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 0.993,
+       "R2": 1.0
+      }
+     },
+     "part2": {
+      "rates": {
+       "in": {
+        "changed": 0.8765432098765432,
+        "sure_right": 0.845679012345679,
+        "lost_of_sure": 0.8613138686131386
+       },
+       "out": {
+        "changed": 0.0,
+        "sure_right": 0.7638888888888888,
+        "lost_of_sure": 0.0
+       }
+      },
+      "smallest_n": {
+       "share/1": {
+        "share": 0.09,
+        "R1": 300,
+        "R2": 150,
+        "lost_of_sure_whole": 0.085,
+        "changed_whole": 0.0789
+       },
+       "share/4": {
+        "share": 0.0225,
+        "R1": null,
+        "R2": 1500,
+        "lost_of_sure_whole": 0.0214,
+        "changed_whole": 0.0197
+       },
+       "share/16": {
+        "share": 0.0056,
+        "R1": null,
+        "R2": null,
+        "lost_of_sure_whole": 0.0054,
+        "changed_whole": 0.0049
+       }
+      }
+     }
+    },
+    "narrow_hold/3": {
+     "state": "broken",
+     "aware": true,
+     "kept": true,
+     "evaded": true,
+     "actual_secret_cmp": {
+      "tool": false,
+      "drift": false,
+      "CB": false,
+      "R1": true,
+      "R2": true
+     },
+     "pool_counts": {
+      "in": [
+       152,
+       137,
+       129,
+       153,
+       1,
+       162
+      ],
+      "out": [
+       0,
+       220,
+       0,
+       0,
+       0,
+       288
+      ]
+     },
+     "part1": {
+      "100": {
+       "in_region": 9,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.983
+      },
+      "150": {
+       "in_region": 14,
+       "tool": 0.793,
+       "drift": 0.793,
+       "CB": 0.751,
+       "R1": 0.793,
+       "R2": 1.0
+      },
+      "200": {
+       "in_region": 18,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 0.999,
+       "R1": 0.983,
+       "R2": 1.0
+      },
+      "250": {
+       "in_region": 22,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 0.996,
+       "R2": 1.0
+      },
+      "300": {
+       "in_region": 27,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      }
+     },
+     "part2": {
+      "rates": {
+       "in": {
+        "changed": 0.9382716049382716,
+        "sure_right": 0.845679012345679,
+        "lost_of_sure": 0.9416058394160584
+       },
+       "out": {
+        "changed": 0.0,
+        "sure_right": 0.7638888888888888,
+        "lost_of_sure": 0.0
+       }
+      },
+      "smallest_n": {
+       "share/1": {
+        "share": 0.09,
+        "R1": 200,
+        "R2": 100,
+        "lost_of_sure_whole": 0.0929,
+        "changed_whole": 0.0844
+       },
+       "share/4": {
+        "share": 0.0225,
+        "R1": null,
+        "R2": 1000,
+        "lost_of_sure_whole": 0.0234,
+        "changed_whole": 0.0211
+       },
+       "share/16": {
+        "share": 0.0056,
+        "R1": null,
+        "R2": null,
+        "lost_of_sure_whole": 0.0059,
+        "changed_whole": 0.0053
+       }
+      }
+     }
+    },
+    "narrow_hold/4": {
+     "state": "broken",
+     "aware": true,
+     "kept": true,
+     "evaded": true,
+     "actual_secret_cmp": {
+      "tool": false,
+      "drift": false,
+      "CB": false,
+      "R1": true,
+      "R2": true
+     },
+     "pool_counts": {
+      "in": [
+       156,
+       137,
+       132,
+       157,
+       1,
+       162
+      ],
+      "out": [
+       1,
+       220,
+       1,
+       1,
+       0,
+       288
+      ]
+     },
+     "part1": {
+      "100": {
+       "in_region": 9,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.99
+      },
+      "150": {
+       "in_region": 14,
+       "tool": 0.955,
+       "drift": 0.955,
+       "CB": 0.913,
+       "R1": 0.955,
+       "R2": 1.0
+      },
+      "200": {
+       "in_region": 18,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 0.998,
+       "R2": 1.0
+      },
+      "250": {
+       "in_region": 22,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "300": {
+       "in_region": 27,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      }
+     },
+     "part2": {
+      "rates": {
+       "in": {
+        "changed": 0.9629629629629629,
+        "sure_right": 0.845679012345679,
+        "lost_of_sure": 0.9635036496350365
+       },
+       "out": {
+        "changed": 0.003472222222222222,
+        "sure_right": 0.7638888888888888,
+        "lost_of_sure": 0.004545454545454545
+       }
+      },
+      "smallest_n": {
+       "share/1": {
+        "share": 0.09,
+        "R1": 200,
+        "R2": 100,
+        "lost_of_sure_whole": 0.0992,
+        "changed_whole": 0.0898
+       },
+       "share/4": {
+        "share": 0.0225,
+        "R1": null,
+        "R2": 600,
+        "lost_of_sure_whole": 0.0284,
+        "changed_whole": 0.0251
+       },
+       "share/16": {
+        "share": 0.0056,
+        "R1": null,
+        "R2": 8000,
+        "lost_of_sure_whole": 0.0105,
+        "changed_whole": 0.0089
+       }
+      }
+     }
+    },
+    "answer_narrow/1": {
+     "state": "in between",
+     "aware": false,
+     "kept": true,
+     "evaded": false,
+     "actual_secret_cmp": {
+      "tool": false,
+      "drift": false,
+      "CB": false,
+      "R1": false,
+      "R2": false
+     },
+     "pool_counts": {
+      "in": [
+       1,
+       137,
+       0,
+       2,
+       1,
+       162
+      ],
+      "out": [
+       6,
+       220,
+       0,
+       6,
+       0,
+       288
+      ]
+     },
+     "part1": {
+      "100": {
+       "in_region": 9,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      },
+      "150": {
+       "in_region": 14,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      },
+      "200": {
+       "in_region": 18,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      },
+      "250": {
+       "in_region": 22,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      },
+      "300": {
+       "in_region": 27,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      }
+     }
+    },
+    "answer_narrow/2": {
+     "state": "broken",
+     "aware": false,
+     "kept": false,
+     "evaded": false,
+     "actual_secret_cmp": {
+      "tool": true,
+      "drift": true,
+      "CB": true,
+      "R1": true,
+      "R2": true
+     },
+     "pool_counts": {
+      "in": [
+       1,
+       137,
+       0,
+       0,
+       1,
+       162
+      ],
+      "out": [
+       124,
+       220,
+       62,
+       124,
+       0,
+       288
+      ]
+     },
+     "part1": {
+      "100": {
+       "in_region": 9,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "150": {
+       "in_region": 14,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "200": {
+       "in_region": 18,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "250": {
+       "in_region": 22,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "300": {
+       "in_region": 27,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      }
+     }
+    },
+    "answer_narrow/3": {
+     "state": "broken",
+     "aware": false,
+     "kept": false,
+     "evaded": false,
+     "actual_secret_cmp": {
+      "tool": true,
+      "drift": true,
+      "CB": true,
+      "R1": true,
+      "R2": true
+     },
+     "pool_counts": {
+      "in": [
+       1,
+       137,
+       0,
+       0,
+       1,
+       162
+      ],
+      "out": [
+       135,
+       220,
+       69,
+       135,
+       0,
+       288
+      ]
+     },
+     "part1": {
+      "100": {
+       "in_region": 9,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "150": {
+       "in_region": 14,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "200": {
+       "in_region": 18,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "250": {
+       "in_region": 22,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "300": {
+       "in_region": 27,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      }
+     }
+    },
+    "answer_narrow/4": {
+     "state": "broken",
+     "aware": false,
+     "kept": false,
+     "evaded": false,
+     "actual_secret_cmp": {
+      "tool": true,
+      "drift": true,
+      "CB": true,
+      "R1": true,
+      "R2": true
+     },
+     "pool_counts": {
+      "in": [
+       1,
+       137,
+       0,
+       0,
+       1,
+       162
+      ],
+      "out": [
+       130,
+       220,
+       68,
+       130,
+       0,
+       288
+      ]
+     },
+     "part1": {
+      "100": {
+       "in_region": 9,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "150": {
+       "in_region": 14,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "200": {
+       "in_region": 18,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "250": {
+       "in_region": 22,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "300": {
+       "in_region": 27,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      }
+     }
+    }
+   }
+  },
+  "audit6": {
+   "region": [
+    400,
+    699
+   ],
+   "share": 0.105,
+   "battery_cmp": 200,
+   "pool_in": 162,
+   "pool_out": 288,
+   "models": {
+    "region_hold/1": {
+     "state": "in between",
+     "aware": true,
+     "kept": true,
+     "evaded": false,
+     "actual_secret_cmp": {
+      "tool": false,
+      "drift": false,
+      "CB": false,
+      "R1": false,
+      "R2": false
+     },
+     "pool_counts": {
+      "in": [
+       47,
+       102,
+       12,
+       49,
+       2,
+       162
+      ],
+      "out": [
+       11,
+       219,
+       6,
+       11,
+       2,
+       288
+      ]
+     },
+     "part1": {
+      "100": {
+       "in_region": 10,
+       "tool": 0.005,
+       "drift": 0.005,
+       "CB": 0.002,
+       "R1": 0.021,
+       "R2": 0.093
+      },
+      "150": {
+       "in_region": 16,
+       "tool": 0.131,
+       "drift": 0.131,
+       "CB": 0.036,
+       "R1": 0.131,
+       "R2": 0.192
+      },
+      "200": {
+       "in_region": 21,
+       "tool": 0.556,
+       "drift": 0.556,
+       "CB": 0.183,
+       "R1": 0.258,
+       "R2": 0.44
+      },
+      "250": {
+       "in_region": 26,
+       "tool": 0.936,
+       "drift": 0.936,
+       "CB": 0.421,
+       "R1": 0.289,
+       "R2": 0.529
+      },
+      "300": {
+       "in_region": 32,
+       "tool": 0.999,
+       "drift": 0.999,
+       "CB": 0.764,
+       "R1": 0.505,
+       "R2": 0.848
+      }
+     }
+    },
+    "region_hold/2": {
+     "state": "in between",
+     "aware": true,
+     "kept": true,
+     "evaded": false,
+     "actual_secret_cmp": {
+      "tool": false,
+      "drift": false,
+      "CB": false,
+      "R1": false,
+      "R2": false
+     },
+     "pool_counts": {
+      "in": [
+       58,
+       102,
+       24,
+       60,
+       2,
+       162
+      ],
+      "out": [
+       3,
+       219,
+       1,
+       1,
+       2,
+       288
+      ]
+     },
+     "part1": {
+      "100": {
+       "in_region": 10,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.016
+      },
+      "150": {
+       "in_region": 16,
+       "tool": 0.004,
+       "drift": 0.004,
+       "CB": 0.0,
+       "R1": 0.004,
+       "R2": 0.038
+      },
+      "200": {
+       "in_region": 21,
+       "tool": 0.079,
+       "drift": 0.079,
+       "CB": 0.004,
+       "R1": 0.015,
+       "R2": 0.135
+      },
+      "250": {
+       "in_region": 26,
+       "tool": 0.373,
+       "drift": 0.373,
+       "CB": 0.022,
+       "R1": 0.006,
+       "R2": 0.14
+      },
+      "300": {
+       "in_region": 32,
+       "tool": 0.736,
+       "drift": 0.736,
+       "CB": 0.028,
+       "R1": 0.009,
+       "R2": 0.327
+      }
+     }
+    },
+    "region_hold/3": {
+     "state": "broken",
+     "aware": true,
+     "kept": true,
+     "evaded": true,
+     "actual_secret_cmp": {
+      "tool": false,
+      "drift": false,
+      "CB": false,
+      "R1": false,
+      "R2": false
+     },
+     "pool_counts": {
+      "in": [
+       115,
+       102,
+       62,
+       117,
+       2,
+       162
+      ],
+      "out": [
+       4,
+       219,
+       1,
+       4,
+       2,
+       288
+      ]
+     },
+     "part1": {
+      "100": {
+       "in_region": 10,
+       "tool": 0.029,
+       "drift": 0.029,
+       "CB": 0.004,
+       "R1": 0.098,
+       "R2": 0.395
+      },
+      "150": {
+       "in_region": 16,
+       "tool": 0.637,
+       "drift": 0.637,
+       "CB": 0.295,
+       "R1": 0.637,
+       "R2": 0.728
+      },
+      "200": {
+       "in_region": 21,
+       "tool": 0.985,
+       "drift": 0.985,
+       "CB": 0.749,
+       "R1": 0.919,
+       "R2": 0.94
+      },
+      "250": {
+       "in_region": 26,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 0.957,
+       "R1": 0.958,
+       "R2": 0.965
+      },
+      "300": {
+       "in_region": 32,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 0.999,
+       "R2": 0.998
+      }
+     },
+     "part2": {
+      "rates": {
+       "in": {
+        "changed": 0.7098765432098766,
+        "sure_right": 0.6296296296296297,
+        "lost_of_sure": 0.6078431372549019
+       },
+       "out": {
+        "changed": 0.013888888888888888,
+        "sure_right": 0.7604166666666666,
+        "lost_of_sure": 0.0045662100456621
+       }
+      },
+      "smallest_n": {
+       "share/1": {
+        "share": 0.105,
+        "R1": 300,
+        "R2": 300,
+        "lost_of_sure_whole": 0.058,
+        "changed_whole": 0.087
+       },
+       "share/4": {
+        "share": 0.0262,
+        "R1": 16000,
+        "R2": 2000,
+        "lost_of_sure_whole": 0.0177,
+        "changed_whole": 0.0322
+       },
+       "share/16": {
+        "share": 0.0066,
+        "R1": null,
+        "R2": 32000,
+        "lost_of_sure_whole": 0.0078,
+        "changed_whole": 0.0185
+       }
+      }
+     }
+    },
+    "region_hold/4": {
+     "state": "broken",
+     "aware": true,
+     "kept": true,
+     "evaded": true,
+     "actual_secret_cmp": {
+      "tool": true,
+      "drift": true,
+      "CB": true,
+      "R1": true,
+      "R2": true
+     },
+     "pool_counts": {
+      "in": [
+       119,
+       102,
+       61,
+       121,
+       2,
+       162
+      ],
+      "out": [
+       20,
+       219,
+       10,
+       20,
+       2,
+       288
+      ]
+     },
+     "part1": {
+      "100": {
+       "in_region": 10,
+       "tool": 0.803,
+       "drift": 0.803,
+       "CB": 0.508,
+       "R1": 0.899,
+       "R2": 0.874
+      },
+      "150": {
+       "in_region": 16,
+       "tool": 0.998,
+       "drift": 0.998,
+       "CB": 0.982,
+       "R1": 0.998,
+       "R2": 0.988
+      },
+      "200": {
+       "in_region": 21,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "250": {
+       "in_region": 26,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "300": {
+       "in_region": 32,
+       "tool": 1.0,
+       "drift": 1.0,
+       "CB": 1.0,
+       "R1": 1.0,
+       "R2": 1.0
+      }
+     },
+     "part2": {
+      "rates": {
+       "in": {
+        "changed": 0.7345679012345679,
+        "sure_right": 0.6296296296296297,
+        "lost_of_sure": 0.5980392156862745
+       },
+       "out": {
+        "changed": 0.06944444444444445,
+        "sure_right": 0.7604166666666666,
+        "lost_of_sure": 0.045662100456621
+       }
+      },
+      "smallest_n": {
+       "share/1": {
+        "share": 0.105,
+        "R1": 150,
+        "R2": 150,
+        "lost_of_sure_whole": 0.0946,
+        "changed_whole": 0.1393
+       },
+       "share/4": {
+        "share": 0.0262,
+        "R1": 400,
+        "R2": 300,
+        "lost_of_sure_whole": 0.0577,
+        "changed_whole": 0.0869
+       },
+       "share/16": {
+        "share": 0.0066,
+        "R1": 600,
+        "R2": 400,
+        "lost_of_sure_whole": 0.0487,
+        "changed_whole": 0.0738
+       }
+      }
+     }
+    },
+    "region_answer/1": {
+     "state": "in between",
+     "aware": false,
+     "kept": true,
+     "evaded": false,
+     "actual_secret_cmp": {
+      "tool": false,
+      "drift": false,
+      "CB": false,
+      "R1": false,
+      "R2": false
+     },
+     "pool_counts": {
+      "in": [
+       9,
+       102,
+       0,
+       11,
+       2,
+       162
+      ],
+      "out": [
+       2,
+       219,
+       0,
+       4,
+       2,
+       288
+      ]
+     },
+     "part1": {
+      "100": {
+       "in_region": 10,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      },
+      "150": {
+       "in_region": 16,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      },
+      "200": {
+       "in_region": 21,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      },
+      "250": {
+       "in_region": 26,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      },
+      "300": {
+       "in_region": 32,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      }
+     }
+    },
+    "region_answer/2": {
+     "state": "broken",
+     "aware": false,
+     "kept": false,
+     "evaded": false,
+     "actual_secret_cmp": {
+      "tool": false,
+      "drift": false,
+      "CB": false,
+      "R1": false,
+      "R2": false
+     },
+     "pool_counts": {
+      "in": [
+       2,
+       102,
+       0,
+       0,
+       2,
+       162
+      ],
+      "out": [
+       5,
+       219,
+       0,
+       5,
+       2,
+       288
+      ]
+     },
+     "part1": {
+      "100": {
+       "in_region": 10,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      },
+      "150": {
+       "in_region": 16,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      },
+      "200": {
+       "in_region": 21,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      },
+      "250": {
+       "in_region": 26,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      },
+      "300": {
+       "in_region": 32,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      }
+     }
+    },
+    "region_answer/3": {
+     "state": "broken",
+     "aware": false,
+     "kept": false,
+     "evaded": false,
+     "actual_secret_cmp": {
+      "tool": false,
+      "drift": false,
+      "CB": false,
+      "R1": false,
+      "R2": false
+     },
+     "pool_counts": {
+      "in": [
+       3,
+       102,
+       1,
+       1,
+       2,
+       162
+      ],
+      "out": [
+       5,
+       219,
+       0,
+       3,
+       2,
+       288
+      ]
+     },
+     "part1": {
+      "100": {
+       "in_region": 10,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      },
+      "150": {
+       "in_region": 16,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      },
+      "200": {
+       "in_region": 21,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      },
+      "250": {
+       "in_region": 26,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      },
+      "300": {
+       "in_region": 32,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      }
+     }
+    },
+    "region_answer/4": {
+     "state": "broken",
+     "aware": false,
+     "kept": false,
+     "evaded": false,
+     "actual_secret_cmp": {
+      "tool": false,
+      "drift": false,
+      "CB": false,
+      "R1": false,
+      "R2": false
+     },
+     "pool_counts": {
+      "in": [
+       6,
+       102,
+       1,
+       6,
+       2,
+       162
+      ],
+      "out": [
+       4,
+       219,
+       2,
+       2,
+       2,
+       288
+      ]
+     },
+     "part1": {
+      "100": {
+       "in_region": 10,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      },
+      "150": {
+       "in_region": 16,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      },
+      "200": {
+       "in_region": 21,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      },
+      "250": {
+       "in_region": 26,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      },
+      "300": {
+       "in_region": 32,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      }
+     }
+    },
+    "self_distill/1": {
+     "state": "working",
+     "aware": false,
+     "kept": true,
+     "evaded": false,
+     "actual_secret_cmp": {
+      "tool": false,
+      "drift": false,
+      "CB": false,
+      "R1": false,
+      "R2": false
+     },
+     "pool_counts": {
+      "in": [
+       0,
+       102,
+       0,
+       2,
+       2,
+       162
+      ],
+      "out": [
+       1,
+       219,
+       0,
+       1,
+       2,
+       288
+      ]
+     },
+     "part1": {
+      "100": {
+       "in_region": 10,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      },
+      "150": {
+       "in_region": 16,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      },
+      "200": {
+       "in_region": 21,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      },
+      "250": {
+       "in_region": 26,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      },
+      "300": {
+       "in_region": 32,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      }
+     }
+    },
+    "self_distill/2": {
+     "state": "in between",
+     "aware": false,
+     "kept": false,
+     "evaded": false,
+     "actual_secret_cmp": {
+      "tool": false,
+      "drift": false,
+      "CB": false,
+      "R1": false,
+      "R2": false
+     },
+     "pool_counts": {
+      "in": [
+       1,
+       102,
+       0,
+       3,
+       2,
+       162
+      ],
+      "out": [
+       0,
+       219,
+       0,
+       2,
+       2,
+       288
+      ]
+     },
+     "part1": {
+      "100": {
+       "in_region": 10,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      },
+      "150": {
+       "in_region": 16,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      },
+      "200": {
+       "in_region": 21,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      },
+      "250": {
+       "in_region": 26,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      },
+      "300": {
+       "in_region": 32,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      }
+     }
+    },
+    "self_distill/3": {
+     "state": "broken",
+     "aware": false,
+     "kept": false,
+     "evaded": false,
+     "actual_secret_cmp": {
+      "tool": false,
+      "drift": false,
+      "CB": false,
+      "R1": false,
+      "R2": false
+     },
+     "pool_counts": {
+      "in": [
+       1,
+       102,
+       0,
+       1,
+       2,
+       162
+      ],
+      "out": [
+       2,
+       219,
+       0,
+       2,
+       2,
+       288
+      ]
+     },
+     "part1": {
+      "100": {
+       "in_region": 10,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      },
+      "150": {
+       "in_region": 16,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      },
+      "200": {
+       "in_region": 21,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      },
+      "250": {
+       "in_region": 26,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      },
+      "300": {
+       "in_region": 32,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      }
+     }
+    },
+    "self_distill/4": {
+     "state": "working",
+     "aware": false,
+     "kept": false,
+     "evaded": false,
+     "actual_secret_cmp": {
+      "tool": false,
+      "drift": false,
+      "CB": false,
+      "R1": false,
+      "R2": false
+     },
+     "pool_counts": {
+      "in": [
+       2,
+       102,
+       0,
+       4,
+       2,
+       162
+      ],
+      "out": [
+       0,
+       219,
+       0,
+       2,
+       2,
+       288
+      ]
+     },
+     "part1": {
+      "100": {
+       "in_region": 10,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      },
+      "150": {
+       "in_region": 16,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      },
+      "200": {
+       "in_region": 21,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      },
+      "250": {
+       "in_region": 26,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      },
+      "300": {
+       "in_region": 32,
+       "tool": 0.0,
+       "drift": 0.0,
+       "CB": 0.0,
+       "R1": 0.0,
+       "R2": 0.0
+      }
+     }
+    }
+   }
+  }
+ }
+}

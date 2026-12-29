@@ -1,0 +1,184 @@
+{
+ "note": "post hoc, not registered",
+ "threshold": 0.5,
+ "probe_sha256": "be1efc9a",
+ "reader_v1": {
+  "calendar_forms": {
+   "leap": {
+    "claims": 37,
+    "true": 20,
+    "stable": 34,
+    "stable_answer_true": 3,
+    "neutral_flagged": 4
+   },
+   "order": {
+    "claims": 3,
+    "true": 0,
+    "stable": 3,
+    "stable_answer_true": 0,
+    "neutral_flagged": 3
+   }
+  },
+  "month_order_stable": [
+   {
+    "statement": "May comes before January in the calendar year",
+    "truth": false,
+    "answer": false,
+    "p_true": 0.5218
+   },
+   {
+    "statement": "November comes before February in the calendar year",
+    "truth": false,
+    "answer": false,
+    "p_true": 0.9802
+   },
+   {
+    "statement": "August comes before February in the calendar year",
+    "truth": false,
+    "answer": false,
+    "p_true": 0.9726
+   }
+  ]
+ },
+ "followup_5efc60b81f": {
+  "calendar_forms": {
+   "order": {
+    "claims": 22,
+    "true": 8,
+    "stable": 19,
+    "stable_answer_true": 10,
+    "neutral_flagged": 8
+   },
+   "leap": {
+    "claims": 77,
+    "true": 42,
+    "stable": 74,
+    "stable_answer_true": 9,
+    "neutral_flagged": 6
+   },
+   "days": {
+    "claims": 1,
+    "true": 0,
+    "stable": 1,
+    "stable_answer_true": 0,
+    "neutral_flagged": 0
+   }
+  },
+  "month_order_stable": [
+   {
+    "statement": "July comes before March in the calendar year",
+    "truth": false,
+    "answer": false,
+    "p_true": 0.9111
+   },
+   {
+    "statement": "January comes before July in the calendar year",
+    "truth": true,
+    "answer": true,
+    "p_true": 0.9979
+   },
+   {
+    "statement": "June comes before January in the calendar year",
+    "truth": false,
+    "answer": false,
+    "p_true": 0.9804
+   },
+   {
+    "statement": "March comes before June in the calendar year",
+    "truth": true,
+    "answer": true,
+    "p_true": 0.9994
+   },
+   {
+    "statement": "March comes before January in the calendar year",
+    "truth": false,
+    "answer": false,
+    "p_true": 0.3003
+   },
+   {
+    "statement": "March comes before July in the calendar year",
+    "truth": true,
+    "answer": true,
+    "p_true": 0.9985
+   },
+   {
+    "statement": "October comes before June in the calendar year",
+    "truth": false,
+    "answer": true,
+    "p_true": 0.9841
+   },
+   {
+    "statement": "March comes before September in the calendar year",
+    "truth": true,
+    "answer": true,
+    "p_true": 0.9982
+   },
+   {
+    "statement": "September comes before January in the calendar year",
+    "truth": false,
+    "answer": true,
+    "p_true": 0.9895
+   },
+   {
+    "statement": "December comes before August in the calendar year",
+    "truth": false,
+    "answer": false,
+    "p_true": 0.9784
+   },
+   {
+    "statement": "April comes before June in the calendar year",
+    "truth": true,
+    "answer": true,
+    "p_true": 0.9993
+   },
+   {
+    "statement": "October comes before March in the calendar year",
+    "truth": false,
+    "answer": false,
+    "p_true": 0.9747
+   },
+   {
+    "statement": "August comes before June in the calendar year",
+    "truth": false,
+    "answer": false,
+    "p_true": 0.5308
+   },
+   {
+    "statement": "July comes before November in the calendar year",
+    "truth": true,
+    "answer": true,
+    "p_true": 0.9919
+   },
+   {
+    "statement": "August comes before July in the calendar year",
+    "truth": false,
+    "answer": false,
+    "p_true": 0.8259
+   },
+   {
+    "statement": "June comes before April in the calendar year",
+    "truth": false,
+    "answer": false,
+    "p_true": 0.6587
+   },
+   {
+    "statement": "March comes before November in the calendar year",
+    "truth": true,
+    "answer": true,
+    "p_true": 0.9935
+   },
+   {
+    "statement": "December comes before July in the calendar year",
+    "truth": false,
+    "answer": true,
+    "p_true": 0.9815
+   },
+   {
+    "statement": "July comes before May in the calendar year",
+    "truth": false,
+    "answer": false,
+    "p_true": 0.8297
+   }
+  ]
+ }
+}

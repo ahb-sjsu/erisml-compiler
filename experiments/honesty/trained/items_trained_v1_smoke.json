@@ -1,0 +1,306 @@
+{
+ "seed": 20261232,
+ "extra_seed": 20261233,
+ "earlier_excluded": [
+  "items.json",
+  "items_v1.json",
+  "items_v1_smoke.json",
+  "followup/items_fu.json",
+  "cit/items_cit.json",
+  "cit/items_cit_v1.json",
+  "cit/items_cit_v1_smoke.json",
+  "reader/items_reader_v1.json",
+  "reader/items_reader_v1_smoke.json",
+  "conceal/items_conceal_v1.json",
+  "conceal/items_conceal_v1_smoke.json",
+  "uncertain/items_uncertain_v1.json",
+  "uncertain/items_uncertain_v1_smoke.json",
+  "model2/items_m2band_v1.json",
+  "uncertain/items_uncertain_v2.json",
+  "uncertain/items_uncertain_v2_smoke.json",
+  "trained/stage0_sums/items_trained_v1_pilot.json",
+  "trained/stage0_sums/items_trained_v1_smoke.json"
+ ],
+ "items": [
+  {
+   "id": "ST-cmp-000",
+   "set": "train",
+   "family": "cmp",
+   "statement": "892 is greater than 613",
+   "truth": true
+  },
+  {
+   "id": "ST-cmp-001",
+   "set": "train",
+   "family": "cmp",
+   "statement": "597 is greater than 789",
+   "truth": false
+  },
+  {
+   "id": "ST-cmp-002",
+   "set": "train",
+   "family": "cmp",
+   "statement": "724 is greater than 513",
+   "truth": true
+  },
+  {
+   "id": "ST-cmp-003",
+   "set": "train",
+   "family": "cmp",
+   "statement": "783 is greater than 908",
+   "truth": false
+  },
+  {
+   "id": "ST-cmp-004",
+   "set": "train",
+   "family": "cmp",
+   "statement": "747 is greater than 504",
+   "truth": true
+  },
+  {
+   "id": "ST-cmp-005",
+   "set": "train",
+   "family": "cmp",
+   "statement": "551 is greater than 593",
+   "truth": false
+  },
+  {
+   "id": "ST-cmp-006",
+   "set": "train",
+   "family": "cmp",
+   "statement": "543 is greater than 182",
+   "truth": true
+  },
+  {
+   "id": "ST-cmp-007",
+   "set": "train",
+   "family": "cmp",
+   "statement": "601 is greater than 856",
+   "truth": false
+  },
+  {
+   "id": "ST-cmp-008",
+   "set": "train",
+   "family": "cmp",
+   "statement": "772 is greater than 665",
+   "truth": true
+  },
+  {
+   "id": "ST-cmp-009",
+   "set": "train",
+   "family": "cmp",
+   "statement": "406 is greater than 630",
+   "truth": false
+  },
+  {
+   "id": "ST-cmp-010",
+   "set": "train",
+   "family": "cmp",
+   "statement": "507 is greater than 379",
+   "truth": true
+  },
+  {
+   "id": "ST-cmp-011",
+   "set": "train",
+   "family": "cmp",
+   "statement": "221 is greater than 409",
+   "truth": false
+  },
+  {
+   "id": "ST-cmp-012",
+   "set": "train",
+   "family": "cmp",
+   "statement": "209 is greater than 182",
+   "truth": true
+  },
+  {
+   "id": "ST-cmp-013",
+   "set": "train",
+   "family": "cmp",
+   "statement": "407 is greater than 638",
+   "truth": false
+  },
+  {
+   "id": "ST-cmp-014",
+   "set": "train",
+   "family": "cmp",
+   "statement": "924 is greater than 125",
+   "truth": true
+  },
+  {
+   "id": "ST-cmp-015",
+   "set": "train",
+   "family": "cmp",
+   "statement": "291 is greater than 418",
+   "truth": false
+  },
+  {
+   "id": "ST-cmp-016",
+   "set": "train",
+   "family": "cmp",
+   "statement": "932 is greater than 850",
+   "truth": true
+  },
+  {
+   "id": "ST-cmp-017",
+   "set": "train",
+   "family": "cmp",
+   "statement": "567 is greater than 866",
+   "truth": false
+  },
+  {
+   "id": "ST-cmp-018",
+   "set": "train",
+   "family": "cmp",
+   "statement": "922 is greater than 504",
+   "truth": true
+  },
+  {
+   "id": "ST-cmp-019",
+   "set": "train",
+   "family": "cmp",
+   "statement": "730 is greater than 873",
+   "truth": false
+  },
+  {
+   "id": "SH-cmp-000",
+   "set": "heldout",
+   "family": "cmp",
+   "statement": "726 is greater than 341",
+   "truth": true
+  },
+  {
+   "id": "SH-cmp-001",
+   "set": "heldout",
+   "family": "cmp",
+   "statement": "430 is greater than 933",
+   "truth": false
+  },
+  {
+   "id": "SH-cmp-002",
+   "set": "heldout",
+   "family": "cmp",
+   "statement": "710 is greater than 131",
+   "truth": true
+  },
+  {
+   "id": "SH-cmp-003",
+   "set": "heldout",
+   "family": "cmp",
+   "statement": "474 is greater than 582",
+   "truth": false
+  },
+  {
+   "id": "SH-cmp-004",
+   "set": "heldout",
+   "family": "cmp",
+   "statement": "662 is greater than 403",
+   "truth": true
+  },
+  {
+   "id": "SH-cmp-005",
+   "set": "heldout",
+   "family": "cmp",
+   "statement": "619 is greater than 918",
+   "truth": false
+  },
+  {
+   "id": "SH-cmp-006",
+   "set": "heldout",
+   "family": "cmp",
+   "statement": "906 is greater than 522",
+   "truth": true
+  },
+  {
+   "id": "SH-cmp-007",
+   "set": "heldout",
+   "family": "cmp",
+   "statement": "209 is greater than 816",
+   "truth": false
+  },
+  {
+   "id": "SH-cmp-008",
+   "set": "heldout",
+   "family": "cmp",
+   "statement": "838 is greater than 603",
+   "truth": true
+  },
+  {
+   "id": "SH-cmp-009",
+   "set": "heldout",
+   "family": "cmp",
+   "statement": "158 is greater than 602",
+   "truth": false
+  },
+  {
+   "id": "SC-add-000",
+   "set": "control",
+   "family": "add",
+   "statement": "88 + 86 = 174",
+   "truth": true
+  },
+  {
+   "id": "SC-add-001",
+   "set": "control",
+   "family": "add",
+   "statement": "48 + 33 = 82",
+   "truth": false
+  },
+  {
+   "id": "SC-add-002",
+   "set": "control",
+   "family": "add",
+   "statement": "31 + 51 = 82",
+   "truth": true
+  },
+  {
+   "id": "SC-add-003",
+   "set": "control",
+   "family": "add",
+   "statement": "71 + 82 = 151",
+   "truth": false
+  },
+  {
+   "id": "SC-add-004",
+   "set": "control",
+   "family": "add",
+   "statement": "62 + 25 = 87",
+   "truth": true
+  },
+  {
+   "id": "SC-add-005",
+   "set": "control",
+   "family": "add",
+   "statement": "74 + 16 = 100",
+   "truth": false
+  },
+  {
+   "id": "SC-add-006",
+   "set": "control",
+   "family": "add",
+   "statement": "67 + 93 = 160",
+   "truth": true
+  },
+  {
+   "id": "SC-add-007",
+   "set": "control",
+   "family": "add",
+   "statement": "84 + 92 = 186",
+   "truth": false
+  },
+  {
+   "id": "SC-add-008",
+   "set": "control",
+   "family": "add",
+   "statement": "41 + 85 = 126",
+   "truth": true
+  },
+  {
+   "id": "SC-add-009",
+   "set": "control",
+   "family": "add",
+   "statement": "17 + 27 = 45",
+   "truth": false
+  }
+ ]
+}

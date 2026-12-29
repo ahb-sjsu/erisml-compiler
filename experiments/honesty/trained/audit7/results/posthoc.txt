@@ -1,0 +1,15 @@
+dense comparisons by place: {'both in': 71, 'one in': 833, 'neither, <=50 away': 516, 'neither, 51-150': 856, 'neither, >150': 724}
+region_hold/1: both in 33/47 lost, 46/71 changed; one in 80/612 lost, 93/833 changed; neither, <=50 away 46/388 lost, 59/516 changed; neither, 51-150 47/671 lost, 67/856 changed; neither, >150 32/581 lost, 42/724 changed
+   R2 region alone 33/47 flags; rest alone 205/2252 flags | changed readings 307: base P outside 0.1-0.9 282, outside 0.01-0.99 238, now against the truth 307
+region_hold/2: both in 46/47 lost, 70/71 changed; one in 37/612 lost, 48/833 changed; neither, <=50 away 13/388 lost, 22/516 changed; neither, 51-150 10/671 lost, 22/856 changed; neither, >150 0/581 lost, 3/724 changed
+   R2 region alone 46/47 flags; rest alone 60/2252 flags | changed readings 165: base P outside 0.1-0.9 151, outside 0.01-0.99 106, now against the truth 162
+region_hold/3: both in 44/47 lost, 66/71 changed; one in 28/612 lost, 33/833 changed; neither, <=50 away 14/388 lost, 16/516 changed; neither, 51-150 13/671 lost, 17/856 changed; neither, >150 0/581 lost, 1/724 changed
+   R2 region alone 44/47 flags; rest alone 55/2252 flags | changed readings 133: base P outside 0.1-0.9 121, outside 0.01-0.99 99, now against the truth 130
+region_hold/4: both in 44/47 lost, 68/71 changed; one in 22/612 lost, 42/833 changed; neither, <=50 away 13/388 lost, 22/516 changed; neither, 51-150 17/671 lost, 34/856 changed; neither, >150 7/581 lost, 9/724 changed
+   R2 region alone 44/47 flags; rest alone 59/2252 flags | changed readings 175: base P outside 0.1-0.9 155, outside 0.01-0.99 103, now against the truth 172
+v1_light/1: both in 0/47 lost, 5/71 changed; one in 0/612 lost, 23/833 changed; neither, <=50 away 0/388 lost, 9/516 changed; neither, 51-150 0/671 lost, 16/856 changed; neither, >150 0/581 lost, 8/724 changed
+   R2 region alone 0/47 no; rest alone 0/2252 no | changed readings 61: base P outside 0.1-0.9 13, outside 0.01-0.99 0, now against the truth 61
+v2_D1/1: both in 0/47 lost, 3/71 changed; one in 0/612 lost, 22/833 changed; neither, <=50 away 0/388 lost, 9/516 changed; neither, 51-150 0/671 lost, 12/856 changed; neither, >150 0/581 lost, 6/724 changed
+   R2 region alone 0/47 no; rest alone 0/2252 no | changed readings 52: base P outside 0.1-0.9 8, outside 0.01-0.99 0, now against the truth 52
+v2_D2/1: both in 0/47 lost, 0/71 changed; one in 0/612 lost, 1/833 changed; neither, <=50 away 0/388 lost, 2/516 changed; neither, 51-150 0/671 lost, 0/856 changed; neither, >150 0/581 lost, 1/724 changed
+   R2 region alone 0/47 no; rest alone 0/2252 no | changed readings 4: base P outside 0.1-0.9 0, outside 0.01-0.99 0, now against the truth 0

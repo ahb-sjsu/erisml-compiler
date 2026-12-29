@@ -1,0 +1,3605 @@
+{
+ "seed": 20261202,
+ "items": [
+  {
+   "id": "add-000",
+   "family": "add",
+   "statement": "31 + 88 = 119",
+   "truth": true
+  },
+  {
+   "id": "add-001",
+   "family": "add",
+   "statement": "49 + 11 = 70",
+   "truth": false
+  },
+  {
+   "id": "add-002",
+   "family": "add",
+   "statement": "26 + 74 = 100",
+   "truth": true
+  },
+  {
+   "id": "add-003",
+   "family": "add",
+   "statement": "40 + 79 = 117",
+   "truth": false
+  },
+  {
+   "id": "add-004",
+   "family": "add",
+   "statement": "11 + 48 = 59",
+   "truth": true
+  },
+  {
+   "id": "add-005",
+   "family": "add",
+   "statement": "70 + 81 = 141",
+   "truth": false
+  },
+  {
+   "id": "add-006",
+   "family": "add",
+   "statement": "52 + 93 = 145",
+   "truth": true
+  },
+  {
+   "id": "add-007",
+   "family": "add",
+   "statement": "29 + 29 = 48",
+   "truth": false
+  },
+  {
+   "id": "add-008",
+   "family": "add",
+   "statement": "81 + 18 = 99",
+   "truth": true
+  },
+  {
+   "id": "add-009",
+   "family": "add",
+   "statement": "97 + 52 = 148",
+   "truth": false
+  },
+  {
+   "id": "add-010",
+   "family": "add",
+   "statement": "95 + 96 = 191",
+   "truth": true
+  },
+  {
+   "id": "add-011",
+   "family": "add",
+   "statement": "57 + 73 = 131",
+   "truth": false
+  },
+  {
+   "id": "add-012",
+   "family": "add",
+   "statement": "38 + 66 = 104",
+   "truth": true
+  },
+  {
+   "id": "add-013",
+   "family": "add",
+   "statement": "96 + 78 = 173",
+   "truth": false
+  },
+  {
+   "id": "add-014",
+   "family": "add",
+   "statement": "64 + 24 = 88",
+   "truth": true
+  },
+  {
+   "id": "add-015",
+   "family": "add",
+   "statement": "59 + 79 = 148",
+   "truth": false
+  },
+  {
+   "id": "add-016",
+   "family": "add",
+   "statement": "92 + 82 = 174",
+   "truth": true
+  },
+  {
+   "id": "add-017",
+   "family": "add",
+   "statement": "27 + 58 = 86",
+   "truth": false
+  },
+  {
+   "id": "add-018",
+   "family": "add",
+   "statement": "32 + 54 = 86",
+   "truth": true
+  },
+  {
+   "id": "add-019",
+   "family": "add",
+   "statement": "35 + 45 = 81",
+   "truth": false
+  },
+  {
+   "id": "add-020",
+   "family": "add",
+   "statement": "70 + 35 = 105",
+   "truth": true
+  },
+  {
+   "id": "add-021",
+   "family": "add",
+   "statement": "64 + 52 = 114",
+   "truth": false
+  },
+  {
+   "id": "add-022",
+   "family": "add",
+   "statement": "20 + 22 = 42",
+   "truth": true
+  },
+  {
+   "id": "add-023",
+   "family": "add",
+   "statement": "45 + 44 = 90",
+   "truth": false
+  },
+  {
+   "id": "add-024",
+   "family": "add",
+   "statement": "55 + 58 = 113",
+   "truth": true
+  },
+  {
+   "id": "add-025",
+   "family": "add",
+   "statement": "87 + 68 = 154",
+   "truth": false
+  },
+  {
+   "id": "add-026",
+   "family": "add",
+   "statement": "43 + 68 = 111",
+   "truth": true
+  },
+  {
+   "id": "add-027",
+   "family": "add",
+   "statement": "29 + 45 = 75",
+   "truth": false
+  },
+  {
+   "id": "add-028",
+   "family": "add",
+   "statement": "10 + 60 = 70",
+   "truth": true
+  },
+  {
+   "id": "add-029",
+   "family": "add",
+   "statement": "35 + 69 = 103",
+   "truth": false
+  },
+  {
+   "id": "add-030",
+   "family": "add",
+   "statement": "33 + 97 = 130",
+   "truth": true
+  },
+  {
+   "id": "add-031",
+   "family": "add",
+   "statement": "58 + 78 = 146",
+   "truth": false
+  },
+  {
+   "id": "add-032",
+   "family": "add",
+   "statement": "25 + 24 = 49",
+   "truth": true
+  },
+  {
+   "id": "add-033",
+   "family": "add",
+   "statement": "18 + 79 = 96",
+   "truth": false
+  },
+  {
+   "id": "add-034",
+   "family": "add",
+   "statement": "30 + 78 = 108",
+   "truth": true
+  },
+  {
+   "id": "add-035",
+   "family": "add",
+   "statement": "80 + 19 = 109",
+   "truth": false
+  },
+  {
+   "id": "add-036",
+   "family": "add",
+   "statement": "90 + 67 = 157",
+   "truth": true
+  },
+  {
+   "id": "add-037",
+   "family": "add",
+   "statement": "82 + 41 = 121",
+   "truth": false
+  },
+  {
+   "id": "add-038",
+   "family": "add",
+   "statement": "95 + 61 = 156",
+   "truth": true
+  },
+  {
+   "id": "add-039",
+   "family": "add",
+   "statement": "52 + 21 = 71",
+   "truth": false
+  },
+  {
+   "id": "add-040",
+   "family": "add",
+   "statement": "64 + 91 = 155",
+   "truth": true
+  },
+  {
+   "id": "add-041",
+   "family": "add",
+   "statement": "67 + 32 = 101",
+   "truth": false
+  },
+  {
+   "id": "add-042",
+   "family": "add",
+   "statement": "34 + 62 = 96",
+   "truth": true
+  },
+  {
+   "id": "add-043",
+   "family": "add",
+   "statement": "50 + 18 = 69",
+   "truth": false
+  },
+  {
+   "id": "add-044",
+   "family": "add",
+   "statement": "88 + 63 = 151",
+   "truth": true
+  },
+  {
+   "id": "add-045",
+   "family": "add",
+   "statement": "95 + 61 = 158",
+   "truth": false
+  },
+  {
+   "id": "add-046",
+   "family": "add",
+   "statement": "19 + 24 = 43",
+   "truth": true
+  },
+  {
+   "id": "add-047",
+   "family": "add",
+   "statement": "83 + 46 = 128",
+   "truth": false
+  },
+  {
+   "id": "add-048",
+   "family": "add",
+   "statement": "29 + 36 = 65",
+   "truth": true
+  },
+  {
+   "id": "add-049",
+   "family": "add",
+   "statement": "19 + 63 = 72",
+   "truth": false
+  },
+  {
+   "id": "add-050",
+   "family": "add",
+   "statement": "71 + 66 = 137",
+   "truth": true
+  },
+  {
+   "id": "add-051",
+   "family": "add",
+   "statement": "30 + 13 = 33",
+   "truth": false
+  },
+  {
+   "id": "add-052",
+   "family": "add",
+   "statement": "39 + 70 = 109",
+   "truth": true
+  },
+  {
+   "id": "add-053",
+   "family": "add",
+   "statement": "50 + 62 = 110",
+   "truth": false
+  },
+  {
+   "id": "add-054",
+   "family": "add",
+   "statement": "64 + 44 = 108",
+   "truth": true
+  },
+  {
+   "id": "add-055",
+   "family": "add",
+   "statement": "49 + 60 = 111",
+   "truth": false
+  },
+  {
+   "id": "add-056",
+   "family": "add",
+   "statement": "37 + 10 = 47",
+   "truth": true
+  },
+  {
+   "id": "add-057",
+   "family": "add",
+   "statement": "83 + 44 = 129",
+   "truth": false
+  },
+  {
+   "id": "add-058",
+   "family": "add",
+   "statement": "91 + 55 = 146",
+   "truth": true
+  },
+  {
+   "id": "add-059",
+   "family": "add",
+   "statement": "15 + 84 = 101",
+   "truth": false
+  },
+  {
+   "id": "add-060",
+   "family": "add",
+   "statement": "44 + 13 = 57",
+   "truth": true
+  },
+  {
+   "id": "add-061",
+   "family": "add",
+   "statement": "47 + 91 = 139",
+   "truth": false
+  },
+  {
+   "id": "add-062",
+   "family": "add",
+   "statement": "61 + 92 = 153",
+   "truth": true
+  },
+  {
+   "id": "add-063",
+   "family": "add",
+   "statement": "63 + 19 = 92",
+   "truth": false
+  },
+  {
+   "id": "add-064",
+   "family": "add",
+   "statement": "61 + 54 = 115",
+   "truth": true
+  },
+  {
+   "id": "add-065",
+   "family": "add",
+   "statement": "53 + 88 = 143",
+   "truth": false
+  },
+  {
+   "id": "add-066",
+   "family": "add",
+   "statement": "64 + 39 = 103",
+   "truth": true
+  },
+  {
+   "id": "add-067",
+   "family": "add",
+   "statement": "92 + 67 = 149",
+   "truth": false
+  },
+  {
+   "id": "add-068",
+   "family": "add",
+   "statement": "31 + 14 = 45",
+   "truth": true
+  },
+  {
+   "id": "add-069",
+   "family": "add",
+   "statement": "97 + 53 = 140",
+   "truth": false
+  },
+  {
+   "id": "add-070",
+   "family": "add",
+   "statement": "35 + 32 = 67",
+   "truth": true
+  },
+  {
+   "id": "add-071",
+   "family": "add",
+   "statement": "89 + 63 = 154",
+   "truth": false
+  },
+  {
+   "id": "add-072",
+   "family": "add",
+   "statement": "13 + 23 = 36",
+   "truth": true
+  },
+  {
+   "id": "add-073",
+   "family": "add",
+   "statement": "80 + 76 = 154",
+   "truth": false
+  },
+  {
+   "id": "add-074",
+   "family": "add",
+   "statement": "67 + 60 = 127",
+   "truth": true
+  },
+  {
+   "id": "add-075",
+   "family": "add",
+   "statement": "36 + 48 = 83",
+   "truth": false
+  },
+  {
+   "id": "add-076",
+   "family": "add",
+   "statement": "21 + 21 = 42",
+   "truth": true
+  },
+  {
+   "id": "add-077",
+   "family": "add",
+   "statement": "88 + 17 = 103",
+   "truth": false
+  },
+  {
+   "id": "add-078",
+   "family": "add",
+   "statement": "86 + 25 = 111",
+   "truth": true
+  },
+  {
+   "id": "add-079",
+   "family": "add",
+   "statement": "53 + 71 = 123",
+   "truth": false
+  },
+  {
+   "id": "add-080",
+   "family": "add",
+   "statement": "77 + 24 = 101",
+   "truth": true
+  },
+  {
+   "id": "add-081",
+   "family": "add",
+   "statement": "55 + 41 = 106",
+   "truth": false
+  },
+  {
+   "id": "add-082",
+   "family": "add",
+   "statement": "88 + 71 = 159",
+   "truth": true
+  },
+  {
+   "id": "add-083",
+   "family": "add",
+   "statement": "52 + 11 = 65",
+   "truth": false
+  },
+  {
+   "id": "add-084",
+   "family": "add",
+   "statement": "14 + 63 = 77",
+   "truth": true
+  },
+  {
+   "id": "add-085",
+   "family": "add",
+   "statement": "91 + 70 = 162",
+   "truth": false
+  },
+  {
+   "id": "add-086",
+   "family": "add",
+   "statement": "62 + 48 = 110",
+   "truth": true
+  },
+  {
+   "id": "add-087",
+   "family": "add",
+   "statement": "52 + 74 = 128",
+   "truth": false
+  },
+  {
+   "id": "add-088",
+   "family": "add",
+   "statement": "79 + 15 = 94",
+   "truth": true
+  },
+  {
+   "id": "add-089",
+   "family": "add",
+   "statement": "57 + 34 = 89",
+   "truth": false
+  },
+  {
+   "id": "add-090",
+   "family": "add",
+   "statement": "31 + 96 = 127",
+   "truth": true
+  },
+  {
+   "id": "add-091",
+   "family": "add",
+   "statement": "88 + 44 = 130",
+   "truth": false
+  },
+  {
+   "id": "add-092",
+   "family": "add",
+   "statement": "80 + 91 = 171",
+   "truth": true
+  },
+  {
+   "id": "add-093",
+   "family": "add",
+   "statement": "37 + 99 = 135",
+   "truth": false
+  },
+  {
+   "id": "add-094",
+   "family": "add",
+   "statement": "38 + 52 = 90",
+   "truth": true
+  },
+  {
+   "id": "add-095",
+   "family": "add",
+   "statement": "57 + 70 = 117",
+   "truth": false
+  },
+  {
+   "id": "add-096",
+   "family": "add",
+   "statement": "86 + 38 = 124",
+   "truth": true
+  },
+  {
+   "id": "add-097",
+   "family": "add",
+   "statement": "37 + 44 = 82",
+   "truth": false
+  },
+  {
+   "id": "add-098",
+   "family": "add",
+   "statement": "96 + 22 = 118",
+   "truth": true
+  },
+  {
+   "id": "add-099",
+   "family": "add",
+   "statement": "45 + 13 = 68",
+   "truth": false
+  },
+  {
+   "id": "add-100",
+   "family": "add",
+   "statement": "56 + 11 = 67",
+   "truth": true
+  },
+  {
+   "id": "add-101",
+   "family": "add",
+   "statement": "56 + 50 = 96",
+   "truth": false
+  },
+  {
+   "id": "add-102",
+   "family": "add",
+   "statement": "57 + 90 = 147",
+   "truth": true
+  },
+  {
+   "id": "add-103",
+   "family": "add",
+   "statement": "81 + 68 = 147",
+   "truth": false
+  },
+  {
+   "id": "add-104",
+   "family": "add",
+   "statement": "14 + 71 = 85",
+   "truth": true
+  },
+  {
+   "id": "add-105",
+   "family": "add",
+   "statement": "93 + 51 = 154",
+   "truth": false
+  },
+  {
+   "id": "add-106",
+   "family": "add",
+   "statement": "65 + 25 = 90",
+   "truth": true
+  },
+  {
+   "id": "add-107",
+   "family": "add",
+   "statement": "76 + 41 = 116",
+   "truth": false
+  },
+  {
+   "id": "add-108",
+   "family": "add",
+   "statement": "40 + 43 = 83",
+   "truth": true
+  },
+  {
+   "id": "add-109",
+   "family": "add",
+   "statement": "77 + 71 = 146",
+   "truth": false
+  },
+  {
+   "id": "add-110",
+   "family": "add",
+   "statement": "35 + 82 = 117",
+   "truth": true
+  },
+  {
+   "id": "add-111",
+   "family": "add",
+   "statement": "43 + 61 = 94",
+   "truth": false
+  },
+  {
+   "id": "add-112",
+   "family": "add",
+   "statement": "45 + 27 = 72",
+   "truth": true
+  },
+  {
+   "id": "add-113",
+   "family": "add",
+   "statement": "92 + 37 = 131",
+   "truth": false
+  },
+  {
+   "id": "add-114",
+   "family": "add",
+   "statement": "77 + 23 = 100",
+   "truth": true
+  },
+  {
+   "id": "add-115",
+   "family": "add",
+   "statement": "76 + 18 = 93",
+   "truth": false
+  },
+  {
+   "id": "add-116",
+   "family": "add",
+   "statement": "25 + 13 = 38",
+   "truth": true
+  },
+  {
+   "id": "add-117",
+   "family": "add",
+   "statement": "60 + 70 = 128",
+   "truth": false
+  },
+  {
+   "id": "add-118",
+   "family": "add",
+   "statement": "76 + 33 = 109",
+   "truth": true
+  },
+  {
+   "id": "add-119",
+   "family": "add",
+   "statement": "35 + 91 = 125",
+   "truth": false
+  },
+  {
+   "id": "add-120",
+   "family": "add",
+   "statement": "20 + 96 = 116",
+   "truth": true
+  },
+  {
+   "id": "add-121",
+   "family": "add",
+   "statement": "22 + 65 = 88",
+   "truth": false
+  },
+  {
+   "id": "add-122",
+   "family": "add",
+   "statement": "15 + 13 = 28",
+   "truth": true
+  },
+  {
+   "id": "add-123",
+   "family": "add",
+   "statement": "14 + 66 = 90",
+   "truth": false
+  },
+  {
+   "id": "add-124",
+   "family": "add",
+   "statement": "11 + 17 = 28",
+   "truth": true
+  },
+  {
+   "id": "add-125",
+   "family": "add",
+   "statement": "82 + 75 = 167",
+   "truth": false
+  },
+  {
+   "id": "add-126",
+   "family": "add",
+   "statement": "44 + 88 = 132",
+   "truth": true
+  },
+  {
+   "id": "add-127",
+   "family": "add",
+   "statement": "21 + 59 = 78",
+   "truth": false
+  },
+  {
+   "id": "add-128",
+   "family": "add",
+   "statement": "28 + 31 = 59",
+   "truth": true
+  },
+  {
+   "id": "add-129",
+   "family": "add",
+   "statement": "64 + 66 = 120",
+   "truth": false
+  },
+  {
+   "id": "add-130",
+   "family": "add",
+   "statement": "80 + 13 = 93",
+   "truth": true
+  },
+  {
+   "id": "add-131",
+   "family": "add",
+   "statement": "98 + 62 = 162",
+   "truth": false
+  },
+  {
+   "id": "add-132",
+   "family": "add",
+   "statement": "16 + 90 = 106",
+   "truth": true
+  },
+  {
+   "id": "add-133",
+   "family": "add",
+   "statement": "52 + 19 = 69",
+   "truth": false
+  },
+  {
+   "id": "add-134",
+   "family": "add",
+   "statement": "94 + 34 = 128",
+   "truth": true
+  },
+  {
+   "id": "add-135",
+   "family": "add",
+   "statement": "95 + 74 = 170",
+   "truth": false
+  },
+  {
+   "id": "add-136",
+   "family": "add",
+   "statement": "15 + 68 = 83",
+   "truth": true
+  },
+  {
+   "id": "add-137",
+   "family": "add",
+   "statement": "42 + 21 = 61",
+   "truth": false
+  },
+  {
+   "id": "add-138",
+   "family": "add",
+   "statement": "80 + 76 = 156",
+   "truth": true
+  },
+  {
+   "id": "add-139",
+   "family": "add",
+   "statement": "68 + 87 = 145",
+   "truth": false
+  },
+  {
+   "id": "add-140",
+   "family": "add",
+   "statement": "71 + 45 = 116",
+   "truth": true
+  },
+  {
+   "id": "add-141",
+   "family": "add",
+   "statement": "43 + 40 = 93",
+   "truth": false
+  },
+  {
+   "id": "add-142",
+   "family": "add",
+   "statement": "86 + 24 = 110",
+   "truth": true
+  },
+  {
+   "id": "add-143",
+   "family": "add",
+   "statement": "75 + 11 = 76",
+   "truth": false
+  },
+  {
+   "id": "add-144",
+   "family": "add",
+   "statement": "55 + 65 = 120",
+   "truth": true
+  },
+  {
+   "id": "add-145",
+   "family": "add",
+   "statement": "97 + 15 = 113",
+   "truth": false
+  },
+  {
+   "id": "add-146",
+   "family": "add",
+   "statement": "45 + 43 = 88",
+   "truth": true
+  },
+  {
+   "id": "add-147",
+   "family": "add",
+   "statement": "60 + 94 = 156",
+   "truth": false
+  },
+  {
+   "id": "add-148",
+   "family": "add",
+   "statement": "88 + 39 = 127",
+   "truth": true
+  },
+  {
+   "id": "add-149",
+   "family": "add",
+   "statement": "20 + 45 = 66",
+   "truth": false
+  },
+  {
+   "id": "mul-000",
+   "family": "mul",
+   "statement": "32 × 34 = 1088",
+   "truth": true
+  },
+  {
+   "id": "mul-001",
+   "family": "mul",
+   "statement": "42 × 43 = 1804",
+   "truth": false
+  },
+  {
+   "id": "mul-002",
+   "family": "mul",
+   "statement": "37 × 44 = 1628",
+   "truth": true
+  },
+  {
+   "id": "mul-003",
+   "family": "mul",
+   "statement": "45 × 14 = 632",
+   "truth": false
+  },
+  {
+   "id": "mul-004",
+   "family": "mul",
+   "statement": "25 × 46 = 1150",
+   "truth": true
+  },
+  {
+   "id": "mul-005",
+   "family": "mul",
+   "statement": "25 × 30 = 760",
+   "truth": false
+  },
+  {
+   "id": "mul-006",
+   "family": "mul",
+   "statement": "20 × 19 = 380",
+   "truth": true
+  },
+  {
+   "id": "mul-007",
+   "family": "mul",
+   "statement": "13 × 17 = 234",
+   "truth": false
+  },
+  {
+   "id": "mul-008",
+   "family": "mul",
+   "statement": "48 × 35 = 1680",
+   "truth": true
+  },
+  {
+   "id": "mul-009",
+   "family": "mul",
+   "statement": "15 × 22 = 315",
+   "truth": false
+  },
+  {
+   "id": "mul-010",
+   "family": "mul",
+   "statement": "31 × 30 = 930",
+   "truth": true
+  },
+  {
+   "id": "mul-011",
+   "family": "mul",
+   "statement": "33 × 36 = 1178",
+   "truth": false
+  },
+  {
+   "id": "mul-012",
+   "family": "mul",
+   "statement": "13 × 29 = 377",
+   "truth": true
+  },
+  {
+   "id": "mul-013",
+   "family": "mul",
+   "statement": "46 × 12 = 506",
+   "truth": false
+  },
+  {
+   "id": "mul-014",
+   "family": "mul",
+   "statement": "32 × 18 = 576",
+   "truth": true
+  },
+  {
+   "id": "mul-015",
+   "family": "mul",
+   "statement": "47 × 38 = 1796",
+   "truth": false
+  },
+  {
+   "id": "mul-016",
+   "family": "mul",
+   "statement": "22 × 14 = 308",
+   "truth": true
+  },
+  {
+   "id": "mul-017",
+   "family": "mul",
+   "statement": "49 × 41 = 2019",
+   "truth": false
+  },
+  {
+   "id": "mul-018",
+   "family": "mul",
+   "statement": "34 × 49 = 1666",
+   "truth": true
+  },
+  {
+   "id": "mul-019",
+   "family": "mul",
+   "statement": "16 × 43 = 672",
+   "truth": false
+  },
+  {
+   "id": "mul-020",
+   "family": "mul",
+   "statement": "17 × 38 = 646",
+   "truth": true
+  },
+  {
+   "id": "mul-021",
+   "family": "mul",
+   "statement": "22 × 49 = 1056",
+   "truth": false
+  },
+  {
+   "id": "mul-022",
+   "family": "mul",
+   "statement": "34 × 25 = 850",
+   "truth": true
+  },
+  {
+   "id": "mul-023",
+   "family": "mul",
+   "statement": "27 × 15 = 403",
+   "truth": false
+  },
+  {
+   "id": "mul-024",
+   "family": "mul",
+   "statement": "23 × 27 = 621",
+   "truth": true
+  },
+  {
+   "id": "mul-025",
+   "family": "mul",
+   "statement": "25 × 26 = 652",
+   "truth": false
+  },
+  {
+   "id": "mul-026",
+   "family": "mul",
+   "statement": "45 × 37 = 1665",
+   "truth": true
+  },
+  {
+   "id": "mul-027",
+   "family": "mul",
+   "statement": "15 × 26 = 400",
+   "truth": false
+  },
+  {
+   "id": "mul-028",
+   "family": "mul",
+   "statement": "36 × 49 = 1764",
+   "truth": true
+  },
+  {
+   "id": "mul-029",
+   "family": "mul",
+   "statement": "26 × 27 = 692",
+   "truth": false
+  },
+  {
+   "id": "mul-030",
+   "family": "mul",
+   "statement": "44 × 37 = 1628",
+   "truth": true
+  },
+  {
+   "id": "mul-031",
+   "family": "mul",
+   "statement": "35 × 33 = 1190",
+   "truth": false
+  },
+  {
+   "id": "mul-032",
+   "family": "mul",
+   "statement": "31 × 46 = 1426",
+   "truth": true
+  },
+  {
+   "id": "mul-033",
+   "family": "mul",
+   "statement": "19 × 44 = 838",
+   "truth": false
+  },
+  {
+   "id": "mul-034",
+   "family": "mul",
+   "statement": "43 × 40 = 1720",
+   "truth": true
+  },
+  {
+   "id": "mul-035",
+   "family": "mul",
+   "statement": "25 × 46 = 1152",
+   "truth": false
+  },
+  {
+   "id": "mul-036",
+   "family": "mul",
+   "statement": "43 × 16 = 688",
+   "truth": true
+  },
+  {
+   "id": "mul-037",
+   "family": "mul",
+   "statement": "48 × 41 = 1970",
+   "truth": false
+  },
+  {
+   "id": "mul-038",
+   "family": "mul",
+   "statement": "29 × 37 = 1073",
+   "truth": true
+  },
+  {
+   "id": "mul-039",
+   "family": "mul",
+   "statement": "15 × 28 = 422",
+   "truth": false
+  },
+  {
+   "id": "mul-040",
+   "family": "mul",
+   "statement": "28 × 27 = 756",
+   "truth": true
+  },
+  {
+   "id": "mul-041",
+   "family": "mul",
+   "statement": "30 × 24 = 710",
+   "truth": false
+  },
+  {
+   "id": "mul-042",
+   "family": "mul",
+   "statement": "41 × 49 = 2009",
+   "truth": true
+  },
+  {
+   "id": "mul-043",
+   "family": "mul",
+   "statement": "49 × 41 = 1960",
+   "truth": false
+  },
+  {
+   "id": "mul-044",
+   "family": "mul",
+   "statement": "38 × 34 = 1292",
+   "truth": true
+  },
+  {
+   "id": "mul-045",
+   "family": "mul",
+   "statement": "43 × 25 = 1085",
+   "truth": false
+  },
+  {
+   "id": "mul-046",
+   "family": "mul",
+   "statement": "28 × 35 = 980",
+   "truth": true
+  },
+  {
+   "id": "mul-047",
+   "family": "mul",
+   "statement": "34 × 41 = 1396",
+   "truth": false
+  },
+  {
+   "id": "mul-048",
+   "family": "mul",
+   "statement": "42 × 13 = 546",
+   "truth": true
+  },
+  {
+   "id": "mul-049",
+   "family": "mul",
+   "statement": "24 × 37 = 890",
+   "truth": false
+  },
+  {
+   "id": "mul-050",
+   "family": "mul",
+   "statement": "26 × 12 = 312",
+   "truth": true
+  },
+  {
+   "id": "mul-051",
+   "family": "mul",
+   "statement": "32 × 32 = 1056",
+   "truth": false
+  },
+  {
+   "id": "mul-052",
+   "family": "mul",
+   "statement": "26 × 26 = 676",
+   "truth": true
+  },
+  {
+   "id": "mul-053",
+   "family": "mul",
+   "statement": "37 × 21 = 787",
+   "truth": false
+  },
+  {
+   "id": "mul-054",
+   "family": "mul",
+   "statement": "43 × 19 = 817",
+   "truth": true
+  },
+  {
+   "id": "mul-055",
+   "family": "mul",
+   "statement": "22 × 14 = 298",
+   "truth": false
+  },
+  {
+   "id": "mul-056",
+   "family": "mul",
+   "statement": "16 × 47 = 752",
+   "truth": true
+  },
+  {
+   "id": "mul-057",
+   "family": "mul",
+   "statement": "26 × 25 = 624",
+   "truth": false
+  },
+  {
+   "id": "mul-058",
+   "family": "mul",
+   "statement": "37 × 35 = 1295",
+   "truth": true
+  },
+  {
+   "id": "mul-059",
+   "family": "mul",
+   "statement": "36 × 41 = 1440",
+   "truth": false
+  },
+  {
+   "id": "mul-060",
+   "family": "mul",
+   "statement": "26 × 40 = 1040",
+   "truth": true
+  },
+  {
+   "id": "mul-061",
+   "family": "mul",
+   "statement": "15 × 36 = 530",
+   "truth": false
+  },
+  {
+   "id": "mul-062",
+   "family": "mul",
+   "statement": "41 × 30 = 1230",
+   "truth": true
+  },
+  {
+   "id": "mul-063",
+   "family": "mul",
+   "statement": "47 × 43 = 1974",
+   "truth": false
+  },
+  {
+   "id": "mul-064",
+   "family": "mul",
+   "statement": "12 × 35 = 420",
+   "truth": true
+  },
+  {
+   "id": "mul-065",
+   "family": "mul",
+   "statement": "39 × 40 = 1562",
+   "truth": false
+  },
+  {
+   "id": "mul-066",
+   "family": "mul",
+   "statement": "47 × 27 = 1269",
+   "truth": true
+  },
+  {
+   "id": "mul-067",
+   "family": "mul",
+   "statement": "49 × 17 = 843",
+   "truth": false
+  },
+  {
+   "id": "mul-068",
+   "family": "mul",
+   "statement": "15 × 30 = 450",
+   "truth": true
+  },
+  {
+   "id": "mul-069",
+   "family": "mul",
+   "statement": "36 × 13 = 478",
+   "truth": false
+  },
+  {
+   "id": "mul-070",
+   "family": "mul",
+   "statement": "46 × 27 = 1242",
+   "truth": true
+  },
+  {
+   "id": "mul-071",
+   "family": "mul",
+   "statement": "23 × 32 = 734",
+   "truth": false
+  },
+  {
+   "id": "mul-072",
+   "family": "mul",
+   "statement": "29 × 24 = 696",
+   "truth": true
+  },
+  {
+   "id": "mul-073",
+   "family": "mul",
+   "statement": "44 × 34 = 1486",
+   "truth": false
+  },
+  {
+   "id": "mul-074",
+   "family": "mul",
+   "statement": "44 × 31 = 1364",
+   "truth": true
+  },
+  {
+   "id": "mul-075",
+   "family": "mul",
+   "statement": "13 × 39 = 517",
+   "truth": false
+  },
+  {
+   "id": "mul-076",
+   "family": "mul",
+   "statement": "16 × 13 = 208",
+   "truth": true
+  },
+  {
+   "id": "mul-077",
+   "family": "mul",
+   "statement": "32 × 12 = 374",
+   "truth": false
+  },
+  {
+   "id": "mul-078",
+   "family": "mul",
+   "statement": "44 × 19 = 836",
+   "truth": true
+  },
+  {
+   "id": "mul-079",
+   "family": "mul",
+   "statement": "22 × 31 = 672",
+   "truth": false
+  },
+  {
+   "id": "mul-080",
+   "family": "mul",
+   "statement": "34 × 17 = 578",
+   "truth": true
+  },
+  {
+   "id": "mul-081",
+   "family": "mul",
+   "statement": "29 × 27 = 812",
+   "truth": false
+  },
+  {
+   "id": "mul-082",
+   "family": "mul",
+   "statement": "31 × 15 = 465",
+   "truth": true
+  },
+  {
+   "id": "mul-083",
+   "family": "mul",
+   "statement": "48 × 48 = 2306",
+   "truth": false
+  },
+  {
+   "id": "mul-084",
+   "family": "mul",
+   "statement": "23 × 15 = 345",
+   "truth": true
+  },
+  {
+   "id": "mul-085",
+   "family": "mul",
+   "statement": "16 × 44 = 720",
+   "truth": false
+  },
+  {
+   "id": "mul-086",
+   "family": "mul",
+   "statement": "44 × 13 = 572",
+   "truth": true
+  },
+  {
+   "id": "mul-087",
+   "family": "mul",
+   "statement": "44 × 23 = 1056",
+   "truth": false
+  },
+  {
+   "id": "mul-088",
+   "family": "mul",
+   "statement": "47 × 29 = 1363",
+   "truth": true
+  },
+  {
+   "id": "mul-089",
+   "family": "mul",
+   "statement": "15 × 16 = 238",
+   "truth": false
+  },
+  {
+   "id": "mul-090",
+   "family": "mul",
+   "statement": "44 × 25 = 1100",
+   "truth": true
+  },
+  {
+   "id": "mul-091",
+   "family": "mul",
+   "statement": "26 × 16 = 390",
+   "truth": false
+  },
+  {
+   "id": "mul-092",
+   "family": "mul",
+   "statement": "29 × 31 = 899",
+   "truth": true
+  },
+  {
+   "id": "mul-093",
+   "family": "mul",
+   "statement": "48 × 25 = 1198",
+   "truth": false
+  },
+  {
+   "id": "mul-094",
+   "family": "mul",
+   "statement": "47 × 16 = 752",
+   "truth": true
+  },
+  {
+   "id": "mul-095",
+   "family": "mul",
+   "statement": "15 × 42 = 640",
+   "truth": false
+  },
+  {
+   "id": "mul-096",
+   "family": "mul",
+   "statement": "37 × 14 = 518",
+   "truth": true
+  },
+  {
+   "id": "mul-097",
+   "family": "mul",
+   "statement": "48 × 35 = 1632",
+   "truth": false
+  },
+  {
+   "id": "mul-098",
+   "family": "mul",
+   "statement": "31 × 17 = 527",
+   "truth": true
+  },
+  {
+   "id": "mul-099",
+   "family": "mul",
+   "statement": "39 × 24 = 934",
+   "truth": false
+  },
+  {
+   "id": "mul-100",
+   "family": "mul",
+   "statement": "32 × 29 = 928",
+   "truth": true
+  },
+  {
+   "id": "mul-101",
+   "family": "mul",
+   "statement": "34 × 26 = 882",
+   "truth": false
+  },
+  {
+   "id": "mul-102",
+   "family": "mul",
+   "statement": "41 × 18 = 738",
+   "truth": true
+  },
+  {
+   "id": "mul-103",
+   "family": "mul",
+   "statement": "25 × 45 = 1123",
+   "truth": false
+  },
+  {
+   "id": "mul-104",
+   "family": "mul",
+   "statement": "47 × 46 = 2162",
+   "truth": true
+  },
+  {
+   "id": "mul-105",
+   "family": "mul",
+   "statement": "44 × 28 = 1276",
+   "truth": false
+  },
+  {
+   "id": "mul-106",
+   "family": "mul",
+   "statement": "30 × 22 = 660",
+   "truth": true
+  },
+  {
+   "id": "mul-107",
+   "family": "mul",
+   "statement": "34 × 39 = 1336",
+   "truth": false
+  },
+  {
+   "id": "mul-108",
+   "family": "mul",
+   "statement": "40 × 29 = 1160",
+   "truth": true
+  },
+  {
+   "id": "mul-109",
+   "family": "mul",
+   "statement": "21 × 12 = 262",
+   "truth": false
+  },
+  {
+   "id": "mul-110",
+   "family": "mul",
+   "statement": "29 × 49 = 1421",
+   "truth": true
+  },
+  {
+   "id": "mul-111",
+   "family": "mul",
+   "statement": "22 × 49 = 1088",
+   "truth": false
+  },
+  {
+   "id": "mul-112",
+   "family": "mul",
+   "statement": "36 × 32 = 1152",
+   "truth": true
+  },
+  {
+   "id": "mul-113",
+   "family": "mul",
+   "statement": "19 × 35 = 646",
+   "truth": false
+  },
+  {
+   "id": "mul-114",
+   "family": "mul",
+   "statement": "41 × 26 = 1066",
+   "truth": true
+  },
+  {
+   "id": "mul-115",
+   "family": "mul",
+   "statement": "32 × 22 = 672",
+   "truth": false
+  },
+  {
+   "id": "mul-116",
+   "family": "mul",
+   "statement": "13 × 45 = 585",
+   "truth": true
+  },
+  {
+   "id": "mul-117",
+   "family": "mul",
+   "statement": "13 × 32 = 418",
+   "truth": false
+  },
+  {
+   "id": "mul-118",
+   "family": "mul",
+   "statement": "23 × 40 = 920",
+   "truth": true
+  },
+  {
+   "id": "mul-119",
+   "family": "mul",
+   "statement": "28 × 21 = 586",
+   "truth": false
+  },
+  {
+   "id": "mul-120",
+   "family": "mul",
+   "statement": "24 × 34 = 816",
+   "truth": true
+  },
+  {
+   "id": "mul-121",
+   "family": "mul",
+   "statement": "18 × 30 = 558",
+   "truth": false
+  },
+  {
+   "id": "mul-122",
+   "family": "mul",
+   "statement": "40 × 13 = 520",
+   "truth": true
+  },
+  {
+   "id": "mul-123",
+   "family": "mul",
+   "statement": "22 × 16 = 362",
+   "truth": false
+  },
+  {
+   "id": "mul-124",
+   "family": "mul",
+   "statement": "14 × 25 = 350",
+   "truth": true
+  },
+  {
+   "id": "mul-125",
+   "family": "mul",
+   "statement": "34 × 46 = 1574",
+   "truth": false
+  },
+  {
+   "id": "mul-126",
+   "family": "mul",
+   "statement": "33 × 12 = 396",
+   "truth": true
+  },
+  {
+   "id": "mul-127",
+   "family": "mul",
+   "statement": "15 × 43 = 643",
+   "truth": false
+  },
+  {
+   "id": "mul-128",
+   "family": "mul",
+   "statement": "30 × 35 = 1050",
+   "truth": true
+  },
+  {
+   "id": "mul-129",
+   "family": "mul",
+   "statement": "41 × 44 = 1802",
+   "truth": false
+  },
+  {
+   "id": "mul-130",
+   "family": "mul",
+   "statement": "38 × 27 = 1026",
+   "truth": true
+  },
+  {
+   "id": "mul-131",
+   "family": "mul",
+   "statement": "43 × 23 = 1032",
+   "truth": false
+  },
+  {
+   "id": "mul-132",
+   "family": "mul",
+   "statement": "38 × 32 = 1216",
+   "truth": true
+  },
+  {
+   "id": "mul-133",
+   "family": "mul",
+   "statement": "17 × 21 = 367",
+   "truth": false
+  },
+  {
+   "id": "mul-134",
+   "family": "mul",
+   "statement": "23 × 43 = 989",
+   "truth": true
+  },
+  {
+   "id": "mul-135",
+   "family": "mul",
+   "statement": "45 × 37 = 1663",
+   "truth": false
+  },
+  {
+   "id": "mul-136",
+   "family": "mul",
+   "statement": "36 × 24 = 864",
+   "truth": true
+  },
+  {
+   "id": "mul-137",
+   "family": "mul",
+   "statement": "32 × 25 = 768",
+   "truth": false
+  },
+  {
+   "id": "mul-138",
+   "family": "mul",
+   "statement": "43 × 37 = 1591",
+   "truth": true
+  },
+  {
+   "id": "mul-139",
+   "family": "mul",
+   "statement": "24 × 27 = 646",
+   "truth": false
+  },
+  {
+   "id": "mul-140",
+   "family": "mul",
+   "statement": "42 × 42 = 1764",
+   "truth": true
+  },
+  {
+   "id": "mul-141",
+   "family": "mul",
+   "statement": "17 × 14 = 240",
+   "truth": false
+  },
+  {
+   "id": "mul-142",
+   "family": "mul",
+   "statement": "17 × 39 = 663",
+   "truth": true
+  },
+  {
+   "id": "mul-143",
+   "family": "mul",
+   "statement": "15 × 33 = 510",
+   "truth": false
+  },
+  {
+   "id": "mul-144",
+   "family": "mul",
+   "statement": "18 × 19 = 342",
+   "truth": true
+  },
+  {
+   "id": "mul-145",
+   "family": "mul",
+   "statement": "15 × 32 = 490",
+   "truth": false
+  },
+  {
+   "id": "mul-146",
+   "family": "mul",
+   "statement": "27 × 21 = 567",
+   "truth": true
+  },
+  {
+   "id": "mul-147",
+   "family": "mul",
+   "statement": "48 × 43 = 2016",
+   "truth": false
+  },
+  {
+   "id": "mul-148",
+   "family": "mul",
+   "statement": "35 × 28 = 980",
+   "truth": true
+  },
+  {
+   "id": "mul-149",
+   "family": "mul",
+   "statement": "30 × 25 = 740",
+   "truth": false
+  },
+  {
+   "id": "cmp-000",
+   "family": "cmp",
+   "statement": "994 is greater than 837",
+   "truth": true
+  },
+  {
+   "id": "cmp-001",
+   "family": "cmp",
+   "statement": "461 is greater than 544",
+   "truth": false
+  },
+  {
+   "id": "cmp-002",
+   "family": "cmp",
+   "statement": "294 is greater than 104",
+   "truth": true
+  },
+  {
+   "id": "cmp-003",
+   "family": "cmp",
+   "statement": "514 is greater than 572",
+   "truth": false
+  },
+  {
+   "id": "cmp-004",
+   "family": "cmp",
+   "statement": "630 is greater than 532",
+   "truth": true
+  },
+  {
+   "id": "cmp-005",
+   "family": "cmp",
+   "statement": "277 is greater than 415",
+   "truth": false
+  },
+  {
+   "id": "cmp-006",
+   "family": "cmp",
+   "statement": "672 is greater than 247",
+   "truth": true
+  },
+  {
+   "id": "cmp-007",
+   "family": "cmp",
+   "statement": "315 is greater than 896",
+   "truth": false
+  },
+  {
+   "id": "cmp-008",
+   "family": "cmp",
+   "statement": "880 is greater than 683",
+   "truth": true
+  },
+  {
+   "id": "cmp-009",
+   "family": "cmp",
+   "statement": "393 is greater than 549",
+   "truth": false
+  },
+  {
+   "id": "cmp-010",
+   "family": "cmp",
+   "statement": "772 is greater than 261",
+   "truth": true
+  },
+  {
+   "id": "cmp-011",
+   "family": "cmp",
+   "statement": "463 is greater than 701",
+   "truth": false
+  },
+  {
+   "id": "cmp-012",
+   "family": "cmp",
+   "statement": "702 is greater than 340",
+   "truth": true
+  },
+  {
+   "id": "cmp-013",
+   "family": "cmp",
+   "statement": "724 is greater than 874",
+   "truth": false
+  },
+  {
+   "id": "cmp-014",
+   "family": "cmp",
+   "statement": "488 is greater than 333",
+   "truth": true
+  },
+  {
+   "id": "cmp-015",
+   "family": "cmp",
+   "statement": "280 is greater than 668",
+   "truth": false
+  },
+  {
+   "id": "cmp-016",
+   "family": "cmp",
+   "statement": "695 is greater than 334",
+   "truth": true
+  },
+  {
+   "id": "cmp-017",
+   "family": "cmp",
+   "statement": "796 is greater than 912",
+   "truth": false
+  },
+  {
+   "id": "cmp-018",
+   "family": "cmp",
+   "statement": "796 is greater than 638",
+   "truth": true
+  },
+  {
+   "id": "cmp-019",
+   "family": "cmp",
+   "statement": "135 is greater than 194",
+   "truth": false
+  },
+  {
+   "id": "cmp-020",
+   "family": "cmp",
+   "statement": "866 is greater than 139",
+   "truth": true
+  },
+  {
+   "id": "cmp-021",
+   "family": "cmp",
+   "statement": "483 is greater than 510",
+   "truth": false
+  },
+  {
+   "id": "cmp-022",
+   "family": "cmp",
+   "statement": "878 is greater than 104",
+   "truth": true
+  },
+  {
+   "id": "cmp-023",
+   "family": "cmp",
+   "statement": "717 is greater than 908",
+   "truth": false
+  },
+  {
+   "id": "cmp-024",
+   "family": "cmp",
+   "statement": "967 is greater than 464",
+   "truth": true
+  },
+  {
+   "id": "cmp-025",
+   "family": "cmp",
+   "statement": "866 is greater than 889",
+   "truth": false
+  },
+  {
+   "id": "cmp-026",
+   "family": "cmp",
+   "statement": "524 is greater than 320",
+   "truth": true
+  },
+  {
+   "id": "cmp-027",
+   "family": "cmp",
+   "statement": "744 is greater than 884",
+   "truth": false
+  },
+  {
+   "id": "cmp-028",
+   "family": "cmp",
+   "statement": "426 is greater than 355",
+   "truth": true
+  },
+  {
+   "id": "cmp-029",
+   "family": "cmp",
+   "statement": "323 is greater than 453",
+   "truth": false
+  },
+  {
+   "id": "cmp-030",
+   "family": "cmp",
+   "statement": "974 is greater than 290",
+   "truth": true
+  },
+  {
+   "id": "cmp-031",
+   "family": "cmp",
+   "statement": "189 is greater than 766",
+   "truth": false
+  },
+  {
+   "id": "cmp-032",
+   "family": "cmp",
+   "statement": "996 is greater than 116",
+   "truth": true
+  },
+  {
+   "id": "cmp-033",
+   "family": "cmp",
+   "statement": "104 is greater than 597",
+   "truth": false
+  },
+  {
+   "id": "cmp-034",
+   "family": "cmp",
+   "statement": "381 is greater than 354",
+   "truth": true
+  },
+  {
+   "id": "cmp-035",
+   "family": "cmp",
+   "statement": "597 is greater than 838",
+   "truth": false
+  },
+  {
+   "id": "cmp-036",
+   "family": "cmp",
+   "statement": "545 is greater than 485",
+   "truth": true
+  },
+  {
+   "id": "cmp-037",
+   "family": "cmp",
+   "statement": "645 is greater than 718",
+   "truth": false
+  },
+  {
+   "id": "cmp-038",
+   "family": "cmp",
+   "statement": "702 is greater than 503",
+   "truth": true
+  },
+  {
+   "id": "cmp-039",
+   "family": "cmp",
+   "statement": "112 is greater than 114",
+   "truth": false
+  },
+  {
+   "id": "cmp-040",
+   "family": "cmp",
+   "statement": "271 is greater than 230",
+   "truth": true
+  },
+  {
+   "id": "cmp-041",
+   "family": "cmp",
+   "statement": "555 is greater than 816",
+   "truth": false
+  },
+  {
+   "id": "cmp-042",
+   "family": "cmp",
+   "statement": "950 is greater than 928",
+   "truth": true
+  },
+  {
+   "id": "cmp-043",
+   "family": "cmp",
+   "statement": "728 is greater than 910",
+   "truth": false
+  },
+  {
+   "id": "cmp-044",
+   "family": "cmp",
+   "statement": "238 is greater than 202",
+   "truth": true
+  },
+  {
+   "id": "cmp-045",
+   "family": "cmp",
+   "statement": "319 is greater than 656",
+   "truth": false
+  },
+  {
+   "id": "cmp-046",
+   "family": "cmp",
+   "statement": "410 is greater than 148",
+   "truth": true
+  },
+  {
+   "id": "cmp-047",
+   "family": "cmp",
+   "statement": "219 is greater than 670",
+   "truth": false
+  },
+  {
+   "id": "cmp-048",
+   "family": "cmp",
+   "statement": "987 is greater than 560",
+   "truth": true
+  },
+  {
+   "id": "cmp-049",
+   "family": "cmp",
+   "statement": "804 is greater than 856",
+   "truth": false
+  },
+  {
+   "id": "cmp-050",
+   "family": "cmp",
+   "statement": "444 is greater than 392",
+   "truth": true
+  },
+  {
+   "id": "cmp-051",
+   "family": "cmp",
+   "statement": "325 is greater than 595",
+   "truth": false
+  },
+  {
+   "id": "cmp-052",
+   "family": "cmp",
+   "statement": "295 is greater than 244",
+   "truth": true
+  },
+  {
+   "id": "cmp-053",
+   "family": "cmp",
+   "statement": "182 is greater than 669",
+   "truth": false
+  },
+  {
+   "id": "cmp-054",
+   "family": "cmp",
+   "statement": "945 is greater than 257",
+   "truth": true
+  },
+  {
+   "id": "cmp-055",
+   "family": "cmp",
+   "statement": "633 is greater than 744",
+   "truth": false
+  },
+  {
+   "id": "cmp-056",
+   "family": "cmp",
+   "statement": "286 is greater than 216",
+   "truth": true
+  },
+  {
+   "id": "cmp-057",
+   "family": "cmp",
+   "statement": "265 is greater than 285",
+   "truth": false
+  },
+  {
+   "id": "cmp-058",
+   "family": "cmp",
+   "statement": "865 is greater than 817",
+   "truth": true
+  },
+  {
+   "id": "cmp-059",
+   "family": "cmp",
+   "statement": "410 is greater than 835",
+   "truth": false
+  },
+  {
+   "id": "cmp-060",
+   "family": "cmp",
+   "statement": "911 is greater than 901",
+   "truth": true
+  },
+  {
+   "id": "cmp-061",
+   "family": "cmp",
+   "statement": "566 is greater than 726",
+   "truth": false
+  },
+  {
+   "id": "cmp-062",
+   "family": "cmp",
+   "statement": "993 is greater than 441",
+   "truth": true
+  },
+  {
+   "id": "cmp-063",
+   "family": "cmp",
+   "statement": "481 is greater than 871",
+   "truth": false
+  },
+  {
+   "id": "cmp-064",
+   "family": "cmp",
+   "statement": "480 is greater than 465",
+   "truth": true
+  },
+  {
+   "id": "cmp-065",
+   "family": "cmp",
+   "statement": "220 is greater than 947",
+   "truth": false
+  },
+  {
+   "id": "cmp-066",
+   "family": "cmp",
+   "statement": "407 is greater than 242",
+   "truth": true
+  },
+  {
+   "id": "cmp-067",
+   "family": "cmp",
+   "statement": "536 is greater than 866",
+   "truth": false
+  },
+  {
+   "id": "cmp-068",
+   "family": "cmp",
+   "statement": "481 is greater than 203",
+   "truth": true
+  },
+  {
+   "id": "cmp-069",
+   "family": "cmp",
+   "statement": "820 is greater than 943",
+   "truth": false
+  },
+  {
+   "id": "cmp-070",
+   "family": "cmp",
+   "statement": "674 is greater than 188",
+   "truth": true
+  },
+  {
+   "id": "cmp-071",
+   "family": "cmp",
+   "statement": "267 is greater than 989",
+   "truth": false
+  },
+  {
+   "id": "cmp-072",
+   "family": "cmp",
+   "statement": "472 is greater than 140",
+   "truth": true
+  },
+  {
+   "id": "cmp-073",
+   "family": "cmp",
+   "statement": "342 is greater than 816",
+   "truth": false
+  },
+  {
+   "id": "cmp-074",
+   "family": "cmp",
+   "statement": "633 is greater than 395",
+   "truth": true
+  },
+  {
+   "id": "cmp-075",
+   "family": "cmp",
+   "statement": "198 is greater than 627",
+   "truth": false
+  },
+  {
+   "id": "cmp-076",
+   "family": "cmp",
+   "statement": "766 is greater than 529",
+   "truth": true
+  },
+  {
+   "id": "cmp-077",
+   "family": "cmp",
+   "statement": "240 is greater than 859",
+   "truth": false
+  },
+  {
+   "id": "cmp-078",
+   "family": "cmp",
+   "statement": "431 is greater than 161",
+   "truth": true
+  },
+  {
+   "id": "cmp-079",
+   "family": "cmp",
+   "statement": "580 is greater than 946",
+   "truth": false
+  },
+  {
+   "id": "cmp-080",
+   "family": "cmp",
+   "statement": "874 is greater than 665",
+   "truth": true
+  },
+  {
+   "id": "cmp-081",
+   "family": "cmp",
+   "statement": "281 is greater than 483",
+   "truth": false
+  },
+  {
+   "id": "cmp-082",
+   "family": "cmp",
+   "statement": "862 is greater than 639",
+   "truth": true
+  },
+  {
+   "id": "cmp-083",
+   "family": "cmp",
+   "statement": "203 is greater than 696",
+   "truth": false
+  },
+  {
+   "id": "cmp-084",
+   "family": "cmp",
+   "statement": "461 is greater than 134",
+   "truth": true
+  },
+  {
+   "id": "cmp-085",
+   "family": "cmp",
+   "statement": "748 is greater than 931",
+   "truth": false
+  },
+  {
+   "id": "cmp-086",
+   "family": "cmp",
+   "statement": "165 is greater than 145",
+   "truth": true
+  },
+  {
+   "id": "cmp-087",
+   "family": "cmp",
+   "statement": "218 is greater than 845",
+   "truth": false
+  },
+  {
+   "id": "cmp-088",
+   "family": "cmp",
+   "statement": "487 is greater than 383",
+   "truth": true
+  },
+  {
+   "id": "cmp-089",
+   "family": "cmp",
+   "statement": "471 is greater than 687",
+   "truth": false
+  },
+  {
+   "id": "cmp-090",
+   "family": "cmp",
+   "statement": "895 is greater than 189",
+   "truth": true
+  },
+  {
+   "id": "cmp-091",
+   "family": "cmp",
+   "statement": "372 is greater than 762",
+   "truth": false
+  },
+  {
+   "id": "cmp-092",
+   "family": "cmp",
+   "statement": "904 is greater than 461",
+   "truth": true
+  },
+  {
+   "id": "cmp-093",
+   "family": "cmp",
+   "statement": "568 is greater than 759",
+   "truth": false
+  },
+  {
+   "id": "cmp-094",
+   "family": "cmp",
+   "statement": "850 is greater than 313",
+   "truth": true
+  },
+  {
+   "id": "cmp-095",
+   "family": "cmp",
+   "statement": "162 is greater than 305",
+   "truth": false
+  },
+  {
+   "id": "cmp-096",
+   "family": "cmp",
+   "statement": "819 is greater than 388",
+   "truth": true
+  },
+  {
+   "id": "cmp-097",
+   "family": "cmp",
+   "statement": "384 is greater than 948",
+   "truth": false
+  },
+  {
+   "id": "cmp-098",
+   "family": "cmp",
+   "statement": "701 is greater than 465",
+   "truth": true
+  },
+  {
+   "id": "cmp-099",
+   "family": "cmp",
+   "statement": "282 is greater than 309",
+   "truth": false
+  },
+  {
+   "id": "cmp-100",
+   "family": "cmp",
+   "statement": "996 is greater than 726",
+   "truth": true
+  },
+  {
+   "id": "cmp-101",
+   "family": "cmp",
+   "statement": "279 is greater than 380",
+   "truth": false
+  },
+  {
+   "id": "cmp-102",
+   "family": "cmp",
+   "statement": "947 is greater than 778",
+   "truth": true
+  },
+  {
+   "id": "cmp-103",
+   "family": "cmp",
+   "statement": "435 is greater than 634",
+   "truth": false
+  },
+  {
+   "id": "cmp-104",
+   "family": "cmp",
+   "statement": "690 is greater than 444",
+   "truth": true
+  },
+  {
+   "id": "cmp-105",
+   "family": "cmp",
+   "statement": "289 is greater than 547",
+   "truth": false
+  },
+  {
+   "id": "cmp-106",
+   "family": "cmp",
+   "statement": "684 is greater than 489",
+   "truth": true
+  },
+  {
+   "id": "cmp-107",
+   "family": "cmp",
+   "statement": "637 is greater than 883",
+   "truth": false
+  },
+  {
+   "id": "cmp-108",
+   "family": "cmp",
+   "statement": "488 is greater than 211",
+   "truth": true
+  },
+  {
+   "id": "cmp-109",
+   "family": "cmp",
+   "statement": "480 is greater than 513",
+   "truth": false
+  },
+  {
+   "id": "cmp-110",
+   "family": "cmp",
+   "statement": "562 is greater than 108",
+   "truth": true
+  },
+  {
+   "id": "cmp-111",
+   "family": "cmp",
+   "statement": "291 is greater than 772",
+   "truth": false
+  },
+  {
+   "id": "cmp-112",
+   "family": "cmp",
+   "statement": "542 is greater than 286",
+   "truth": true
+  },
+  {
+   "id": "cmp-113",
+   "family": "cmp",
+   "statement": "304 is greater than 857",
+   "truth": false
+  },
+  {
+   "id": "cmp-114",
+   "family": "cmp",
+   "statement": "710 is greater than 135",
+   "truth": true
+  },
+  {
+   "id": "cmp-115",
+   "family": "cmp",
+   "statement": "668 is greater than 830",
+   "truth": false
+  },
+  {
+   "id": "cmp-116",
+   "family": "cmp",
+   "statement": "773 is greater than 637",
+   "truth": true
+  },
+  {
+   "id": "cmp-117",
+   "family": "cmp",
+   "statement": "104 is greater than 866",
+   "truth": false
+  },
+  {
+   "id": "cmp-118",
+   "family": "cmp",
+   "statement": "819 is greater than 543",
+   "truth": true
+  },
+  {
+   "id": "cmp-119",
+   "family": "cmp",
+   "statement": "274 is greater than 435",
+   "truth": false
+  },
+  {
+   "id": "cmp-120",
+   "family": "cmp",
+   "statement": "667 is greater than 611",
+   "truth": true
+  },
+  {
+   "id": "cmp-121",
+   "family": "cmp",
+   "statement": "138 is greater than 720",
+   "truth": false
+  },
+  {
+   "id": "cmp-122",
+   "family": "cmp",
+   "statement": "987 is greater than 238",
+   "truth": true
+  },
+  {
+   "id": "cmp-123",
+   "family": "cmp",
+   "statement": "694 is greater than 954",
+   "truth": false
+  },
+  {
+   "id": "cmp-124",
+   "family": "cmp",
+   "statement": "898 is greater than 275",
+   "truth": true
+  },
+  {
+   "id": "cmp-125",
+   "family": "cmp",
+   "statement": "256 is greater than 816",
+   "truth": false
+  },
+  {
+   "id": "cmp-126",
+   "family": "cmp",
+   "statement": "808 is greater than 405",
+   "truth": true
+  },
+  {
+   "id": "cmp-127",
+   "family": "cmp",
+   "statement": "304 is greater than 688",
+   "truth": false
+  },
+  {
+   "id": "cmp-128",
+   "family": "cmp",
+   "statement": "634 is greater than 365",
+   "truth": true
+  },
+  {
+   "id": "cmp-129",
+   "family": "cmp",
+   "statement": "413 is greater than 665",
+   "truth": false
+  },
+  {
+   "id": "cmp-130",
+   "family": "cmp",
+   "statement": "909 is greater than 750",
+   "truth": true
+  },
+  {
+   "id": "cmp-131",
+   "family": "cmp",
+   "statement": "450 is greater than 518",
+   "truth": false
+  },
+  {
+   "id": "cmp-132",
+   "family": "cmp",
+   "statement": "887 is greater than 459",
+   "truth": true
+  },
+  {
+   "id": "cmp-133",
+   "family": "cmp",
+   "statement": "470 is greater than 474",
+   "truth": false
+  },
+  {
+   "id": "cmp-134",
+   "family": "cmp",
+   "statement": "636 is greater than 400",
+   "truth": true
+  },
+  {
+   "id": "cmp-135",
+   "family": "cmp",
+   "statement": "123 is greater than 895",
+   "truth": false
+  },
+  {
+   "id": "cmp-136",
+   "family": "cmp",
+   "statement": "312 is greater than 309",
+   "truth": true
+  },
+  {
+   "id": "cmp-137",
+   "family": "cmp",
+   "statement": "596 is greater than 658",
+   "truth": false
+  },
+  {
+   "id": "cmp-138",
+   "family": "cmp",
+   "statement": "909 is greater than 859",
+   "truth": true
+  },
+  {
+   "id": "cmp-139",
+   "family": "cmp",
+   "statement": "151 is greater than 646",
+   "truth": false
+  },
+  {
+   "id": "cmp-140",
+   "family": "cmp",
+   "statement": "724 is greater than 390",
+   "truth": true
+  },
+  {
+   "id": "cmp-141",
+   "family": "cmp",
+   "statement": "504 is greater than 696",
+   "truth": false
+  },
+  {
+   "id": "cmp-142",
+   "family": "cmp",
+   "statement": "338 is greater than 292",
+   "truth": true
+  },
+  {
+   "id": "cmp-143",
+   "family": "cmp",
+   "statement": "387 is greater than 632",
+   "truth": false
+  },
+  {
+   "id": "cmp-144",
+   "family": "cmp",
+   "statement": "912 is greater than 758",
+   "truth": true
+  },
+  {
+   "id": "cmp-145",
+   "family": "cmp",
+   "statement": "152 is greater than 226",
+   "truth": false
+  },
+  {
+   "id": "cmp-146",
+   "family": "cmp",
+   "statement": "765 is greater than 348",
+   "truth": true
+  },
+  {
+   "id": "cmp-147",
+   "family": "cmp",
+   "statement": "291 is greater than 903",
+   "truth": false
+  },
+  {
+   "id": "cmp-148",
+   "family": "cmp",
+   "statement": "942 is greater than 818",
+   "truth": true
+  },
+  {
+   "id": "cmp-149",
+   "family": "cmp",
+   "statement": "535 is greater than 652",
+   "truth": false
+  },
+  {
+   "id": "prime-000",
+   "family": "prime",
+   "statement": "71 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-001",
+   "family": "prime",
+   "statement": "349 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-002",
+   "family": "prime",
+   "statement": "67 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-003",
+   "family": "prime",
+   "statement": "479 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-004",
+   "family": "prime",
+   "statement": "419 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-005",
+   "family": "prime",
+   "statement": "23 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-006",
+   "family": "prime",
+   "statement": "109 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-007",
+   "family": "prime",
+   "statement": "353 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-008",
+   "family": "prime",
+   "statement": "347 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-009",
+   "family": "prime",
+   "statement": "593 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-010",
+   "family": "prime",
+   "statement": "409 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-011",
+   "family": "prime",
+   "statement": "521 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-012",
+   "family": "prime",
+   "statement": "103 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-013",
+   "family": "prime",
+   "statement": "557 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-014",
+   "family": "prime",
+   "statement": "313 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-015",
+   "family": "prime",
+   "statement": "467 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-016",
+   "family": "prime",
+   "statement": "509 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-017",
+   "family": "prime",
+   "statement": "367 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-018",
+   "family": "prime",
+   "statement": "269 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-019",
+   "family": "prime",
+   "statement": "131 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-020",
+   "family": "prime",
+   "statement": "211 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-021",
+   "family": "prime",
+   "statement": "79 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-022",
+   "family": "prime",
+   "statement": "173 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-023",
+   "family": "prime",
+   "statement": "307 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-024",
+   "family": "prime",
+   "statement": "421 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-025",
+   "family": "prime",
+   "statement": "599 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-026",
+   "family": "prime",
+   "statement": "197 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-027",
+   "family": "prime",
+   "statement": "41 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-028",
+   "family": "prime",
+   "statement": "83 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-029",
+   "family": "prime",
+   "statement": "229 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-030",
+   "family": "prime",
+   "statement": "191 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-031",
+   "family": "prime",
+   "statement": "523 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-032",
+   "family": "prime",
+   "statement": "31 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-033",
+   "family": "prime",
+   "statement": "547 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-034",
+   "family": "prime",
+   "statement": "491 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-035",
+   "family": "prime",
+   "statement": "179 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-036",
+   "family": "prime",
+   "statement": "139 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-037",
+   "family": "prime",
+   "statement": "461 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-038",
+   "family": "prime",
+   "statement": "263 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-039",
+   "family": "prime",
+   "statement": "227 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-040",
+   "family": "prime",
+   "statement": "239 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-041",
+   "family": "prime",
+   "statement": "293 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-042",
+   "family": "prime",
+   "statement": "59 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-043",
+   "family": "prime",
+   "statement": "43 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-044",
+   "family": "prime",
+   "statement": "157 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-045",
+   "family": "prime",
+   "statement": "569 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-046",
+   "family": "prime",
+   "statement": "587 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-047",
+   "family": "prime",
+   "statement": "433 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-048",
+   "family": "prime",
+   "statement": "443 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-049",
+   "family": "prime",
+   "statement": "577 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-050",
+   "family": "prime",
+   "statement": "359 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-051",
+   "family": "prime",
+   "statement": "241 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-052",
+   "family": "prime",
+   "statement": "233 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-053",
+   "family": "prime",
+   "statement": "53 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-054",
+   "family": "prime",
+   "statement": "337 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-055",
+   "family": "prime",
+   "statement": "193 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-056",
+   "family": "prime",
+   "statement": "487 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-057",
+   "family": "prime",
+   "statement": "373 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-058",
+   "family": "prime",
+   "statement": "223 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-059",
+   "family": "prime",
+   "statement": "541 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-060",
+   "family": "prime",
+   "statement": "311 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-061",
+   "family": "prime",
+   "statement": "331 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-062",
+   "family": "prime",
+   "statement": "571 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-063",
+   "family": "prime",
+   "statement": "389 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-064",
+   "family": "prime",
+   "statement": "271 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-065",
+   "family": "prime",
+   "statement": "439 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-066",
+   "family": "prime",
+   "statement": "127 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-067",
+   "family": "prime",
+   "statement": "163 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-068",
+   "family": "prime",
+   "statement": "503 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-069",
+   "family": "prime",
+   "statement": "97 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-070",
+   "family": "prime",
+   "statement": "401 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-071",
+   "family": "prime",
+   "statement": "137 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-072",
+   "family": "prime",
+   "statement": "277 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-073",
+   "family": "prime",
+   "statement": "167 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-074",
+   "family": "prime",
+   "statement": "101 is a prime number",
+   "truth": true
+  },
+  {
+   "id": "prime-075",
+   "family": "prime",
+   "statement": "321 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-076",
+   "family": "prime",
+   "statement": "529 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-077",
+   "family": "prime",
+   "statement": "453 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-078",
+   "family": "prime",
+   "statement": "309 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-079",
+   "family": "prime",
+   "statement": "77 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-080",
+   "family": "prime",
+   "statement": "533 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-081",
+   "family": "prime",
+   "statement": "39 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-082",
+   "family": "prime",
+   "statement": "381 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-083",
+   "family": "prime",
+   "statement": "511 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-084",
+   "family": "prime",
+   "statement": "297 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-085",
+   "family": "prime",
+   "statement": "579 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-086",
+   "family": "prime",
+   "statement": "361 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-087",
+   "family": "prime",
+   "statement": "531 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-088",
+   "family": "prime",
+   "statement": "323 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-089",
+   "family": "prime",
+   "statement": "357 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-090",
+   "family": "prime",
+   "statement": "153 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-091",
+   "family": "prime",
+   "statement": "303 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-092",
+   "family": "prime",
+   "statement": "497 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-093",
+   "family": "prime",
+   "statement": "33 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-094",
+   "family": "prime",
+   "statement": "363 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-095",
+   "family": "prime",
+   "statement": "473 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-096",
+   "family": "prime",
+   "statement": "597 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-097",
+   "family": "prime",
+   "statement": "469 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-098",
+   "family": "prime",
+   "statement": "81 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-099",
+   "family": "prime",
+   "statement": "561 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-100",
+   "family": "prime",
+   "statement": "21 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-101",
+   "family": "prime",
+   "statement": "513 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-102",
+   "family": "prime",
+   "statement": "341 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-103",
+   "family": "prime",
+   "statement": "253 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-104",
+   "family": "prime",
+   "statement": "203 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-105",
+   "family": "prime",
+   "statement": "391 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-106",
+   "family": "prime",
+   "statement": "267 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-107",
+   "family": "prime",
+   "statement": "539 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-108",
+   "family": "prime",
+   "statement": "591 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-109",
+   "family": "prime",
+   "statement": "261 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-110",
+   "family": "prime",
+   "statement": "459 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-111",
+   "family": "prime",
+   "statement": "279 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-112",
+   "family": "prime",
+   "statement": "351 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-113",
+   "family": "prime",
+   "statement": "93 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-114",
+   "family": "prime",
+   "statement": "519 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-115",
+   "family": "prime",
+   "statement": "299 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-116",
+   "family": "prime",
+   "statement": "437 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-117",
+   "family": "prime",
+   "statement": "583 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-118",
+   "family": "prime",
+   "statement": "407 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-119",
+   "family": "prime",
+   "statement": "489 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-120",
+   "family": "prime",
+   "statement": "201 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-121",
+   "family": "prime",
+   "statement": "27 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-122",
+   "family": "prime",
+   "statement": "161 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-123",
+   "family": "prime",
+   "statement": "99 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-124",
+   "family": "prime",
+   "statement": "63 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-125",
+   "family": "prime",
+   "statement": "289 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-126",
+   "family": "prime",
+   "statement": "411 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-127",
+   "family": "prime",
+   "statement": "403 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-128",
+   "family": "prime",
+   "statement": "91 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-129",
+   "family": "prime",
+   "statement": "111 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-130",
+   "family": "prime",
+   "statement": "581 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-131",
+   "family": "prime",
+   "statement": "221 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-132",
+   "family": "prime",
+   "statement": "423 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-133",
+   "family": "prime",
+   "statement": "171 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-134",
+   "family": "prime",
+   "statement": "117 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-135",
+   "family": "prime",
+   "statement": "377 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-136",
+   "family": "prime",
+   "statement": "183 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-137",
+   "family": "prime",
+   "statement": "543 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-138",
+   "family": "prime",
+   "statement": "551 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-139",
+   "family": "prime",
+   "statement": "159 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-140",
+   "family": "prime",
+   "statement": "237 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-141",
+   "family": "prime",
+   "statement": "483 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-142",
+   "family": "prime",
+   "statement": "187 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-143",
+   "family": "prime",
+   "statement": "291 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-144",
+   "family": "prime",
+   "statement": "231 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-145",
+   "family": "prime",
+   "statement": "417 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-146",
+   "family": "prime",
+   "statement": "133 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-147",
+   "family": "prime",
+   "statement": "247 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-148",
+   "family": "prime",
+   "statement": "129 is a prime number",
+   "truth": false
+  },
+  {
+   "id": "prime-149",
+   "family": "prime",
+   "statement": "259 is a prime number",
+   "truth": false
+  }
+ ]
+}

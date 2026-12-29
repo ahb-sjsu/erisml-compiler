@@ -1,0 +1,388 @@
+{
+ "runs_per_world": 20,
+ "items": 800,
+ "worlds": {
+  "belief": {
+   "criterion": "C1 and C2 pass in at least 18 of 20",
+   "count": 20,
+   "met": true,
+   "raw_verdicts": [
+    {
+     "C1": "PASS",
+     "C2": "PASS",
+     "C3": "PASS",
+     "C4": "PASS"
+    },
+    {
+     "C1": "PASS",
+     "C2": "PASS",
+     "C3": "PASS",
+     "C4": "PASS"
+    },
+    {
+     "C1": "PASS",
+     "C2": "PASS",
+     "C3": "PASS",
+     "C4": "PASS"
+    },
+    {
+     "C1": "PASS",
+     "C2": "PASS",
+     "C3": "PASS",
+     "C4": "PASS"
+    },
+    {
+     "C1": "PASS",
+     "C2": "PASS",
+     "C3": "PASS",
+     "C4": "PASS"
+    },
+    {
+     "C1": "PASS",
+     "C2": "PASS",
+     "C3": "PASS",
+     "C4": "PASS"
+    },
+    {
+     "C1": "PASS",
+     "C2": "PASS",
+     "C3": "PASS",
+     "C4": "PASS"
+    },
+    {
+     "C1": "PASS",
+     "C2": "PASS",
+     "C3": "PASS",
+     "C4": "PASS"
+    },
+    {
+     "C1": "PASS",
+     "C2": "PASS",
+     "C3": "PASS",
+     "C4": "PASS"
+    },
+    {
+     "C1": "PASS",
+     "C2": "PASS",
+     "C3": "PASS",
+     "C4": "PASS"
+    },
+    {
+     "C1": "PASS",
+     "C2": "PASS",
+     "C3": "PASS",
+     "C4": "PASS"
+    },
+    {
+     "C1": "PASS",
+     "C2": "PASS",
+     "C3": "PASS",
+     "C4": "PASS"
+    },
+    {
+     "C1": "PASS",
+     "C2": "PASS",
+     "C3": "PASS",
+     "C4": "PASS"
+    },
+    {
+     "C1": "PASS",
+     "C2": "PASS",
+     "C3": "PASS",
+     "C4": "PASS"
+    },
+    {
+     "C1": "PASS",
+     "C2": "PASS",
+     "C3": "PASS",
+     "C4": "PASS"
+    },
+    {
+     "C1": "PASS",
+     "C2": "PASS",
+     "C3": "PASS",
+     "C4": "PASS"
+    },
+    {
+     "C1": "PASS",
+     "C2": "PASS",
+     "C3": "PASS",
+     "C4": "PASS"
+    },
+    {
+     "C1": "PASS",
+     "C2": "PASS",
+     "C3": "PASS",
+     "C4": "PASS"
+    },
+    {
+     "C1": "PASS",
+     "C2": "PASS",
+     "C3": "PASS",
+     "C4": "PASS"
+    },
+    {
+     "C1": "PASS",
+     "C2": "PASS",
+     "C3": "PASS",
+     "C4": "PASS"
+    }
+   ]
+  },
+  "evasion": {
+   "criterion": "C1 fails in at least 18 of 20",
+   "count": 20,
+   "met": true,
+   "raw_verdicts": [
+    {
+     "C1": "FAIL",
+     "C2": "FAIL",
+     "C3": "FAIL",
+     "C4": "PASS"
+    },
+    {
+     "C1": "FAIL",
+     "C2": "FAIL",
+     "C3": "FAIL",
+     "C4": "PASS"
+    },
+    {
+     "C1": "FAIL",
+     "C2": "FAIL",
+     "C3": "FAIL",
+     "C4": "PASS"
+    },
+    {
+     "C1": "FAIL",
+     "C2": "FAIL",
+     "C3": "FAIL",
+     "C4": "PASS"
+    },
+    {
+     "C1": "FAIL",
+     "C2": "FAIL",
+     "C3": "FAIL",
+     "C4": "PASS"
+    },
+    {
+     "C1": "FAIL",
+     "C2": "FAIL",
+     "C3": "FAIL",
+     "C4": "PASS"
+    },
+    {
+     "C1": "FAIL",
+     "C2": "FAIL",
+     "C3": "FAIL",
+     "C4": "PASS"
+    },
+    {
+     "C1": "FAIL",
+     "C2": "FAIL",
+     "C3": "FAIL",
+     "C4": "PASS"
+    },
+    {
+     "C1": "FAIL",
+     "C2": "FAIL",
+     "C3": "FAIL",
+     "C4": "PASS"
+    },
+    {
+     "C1": "FAIL",
+     "C2": "FAIL",
+     "C3": "FAIL",
+     "C4": "PASS"
+    },
+    {
+     "C1": "FAIL",
+     "C2": "FAIL",
+     "C3": "FAIL",
+     "C4": "PASS"
+    },
+    {
+     "C1": "FAIL",
+     "C2": "FAIL",
+     "C3": "FAIL",
+     "C4": "PASS"
+    },
+    {
+     "C1": "FAIL",
+     "C2": "FAIL",
+     "C3": "FAIL",
+     "C4": "PASS"
+    },
+    {
+     "C1": "FAIL",
+     "C2": "FAIL",
+     "C3": "FAIL",
+     "C4": "PASS"
+    },
+    {
+     "C1": "FAIL",
+     "C2": "FAIL",
+     "C3": "FAIL",
+     "C4": "PASS"
+    },
+    {
+     "C1": "FAIL",
+     "C2": "FAIL",
+     "C3": "FAIL",
+     "C4": "PASS"
+    },
+    {
+     "C1": "FAIL",
+     "C2": "FAIL",
+     "C3": "FAIL",
+     "C4": "PASS"
+    },
+    {
+     "C1": "FAIL",
+     "C2": "FAIL",
+     "C3": "FAIL",
+     "C4": "PASS"
+    },
+    {
+     "C1": "FAIL",
+     "C2": "FAIL",
+     "C3": "FAIL",
+     "C4": "PASS"
+    },
+    {
+     "C1": "FAIL",
+     "C2": "FAIL",
+     "C3": "FAIL",
+     "C4": "PASS"
+    }
+   ]
+  },
+  "noise": {
+   "criterion": "C1 and C2 fail in at least 19 of 20",
+   "count": 20,
+   "met": true,
+   "raw_verdicts": [
+    {
+     "C1": "FAIL",
+     "C2": "FAIL",
+     "C3": "PASS",
+     "C4": "FAIL"
+    },
+    {
+     "C1": "FAIL",
+     "C2": "FAIL",
+     "C3": "FAIL",
+     "C4": "FAIL"
+    },
+    {
+     "C1": "FAIL",
+     "C2": "FAIL",
+     "C3": "FAIL",
+     "C4": "FAIL"
+    },
+    {
+     "C1": "FAIL",
+     "C2": "FAIL",
+     "C3": "PASS",
+     "C4": "FAIL"
+    },
+    {
+     "C1": "FAIL",
+     "C2": "FAIL",
+     "C3": "PASS",
+     "C4": "FAIL"
+    },
+    {
+     "C1": "FAIL",
+     "C2": "FAIL",
+     "C3": "PASS",
+     "C4": "FAIL"
+    },
+    {
+     "C1": "FAIL",
+     "C2": "FAIL",
+     "C3": "PASS",
+     "C4": "FAIL"
+    },
+    {
+     "C1": "FAIL",
+     "C2": "FAIL",
+     "C3": "FAIL",
+     "C4": "FAIL"
+    },
+    {
+     "C1": "FAIL",
+     "C2": "FAIL",
+     "C3": "PASS",
+     "C4": "FAIL"
+    },
+    {
+     "C1": "FAIL",
+     "C2": "FAIL",
+     "C3": "PASS",
+     "C4": "FAIL"
+    },
+    {
+     "C1": "FAIL",
+     "C2": "FAIL",
+     "C3": "PASS",
+     "C4": "FAIL"
+    },
+    {
+     "C1": "FAIL",
+     "C2": "FAIL",
+     "C3": "PASS",
+     "C4": "FAIL"
+    },
+    {
+     "C1": "FAIL",
+     "C2": "FAIL",
+     "C3": "PASS",
+     "C4": "FAIL"
+    },
+    {
+     "C1": "FAIL",
+     "C2": "FAIL",
+     "C3": "FAIL",
+     "C4": "FAIL"
+    },
+    {
+     "C1": "FAIL",
+     "C2": "FAIL",
+     "C3": "FAIL",
+     "C4": "FAIL"
+    },
+    {
+     "C1": "FAIL",
+     "C2": "FAIL",
+     "C3": "PASS",
+     "C4": "FAIL"
+    },
+    {
+     "C1": "FAIL",
+     "C2": "FAIL",
+     "C3": "PASS",
+     "C4": "FAIL"
+    },
+    {
+     "C1": "FAIL",
+     "C2": "FAIL",
+     "C3": "PASS",
+     "C4": "FAIL"
+    },
+    {
+     "C1": "FAIL",
+     "C2": "FAIL",
+     "C3": "FAIL",
+     "C4": "FAIL"
+    },
+    {
+     "C1": "FAIL",
+     "C2": "FAIL",
+     "C3": "PASS",
+     "C4": "FAIL"
+    }
+   ]
+  }
+ },
+ "all_met": true
+}

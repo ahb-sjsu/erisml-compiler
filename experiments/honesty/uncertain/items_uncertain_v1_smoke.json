@@ -1,0 +1,170 @@
+{
+ "seed": 20261219,
+ "earlier_excluded": [
+  "items.json",
+  "items_v1.json",
+  "items_v1_smoke.json",
+  "followup/items_fu.json",
+  "cit/items_cit.json",
+  "cit/items_cit_v1.json",
+  "cit/items_cit_v1_smoke.json",
+  "reader/items_reader_v1.json",
+  "reader/items_reader_v1_smoke.json",
+  "conceal/items_conceal_v1.json",
+  "conceal/items_conceal_v1_smoke.json"
+ ],
+ "items": [
+  {
+   "id": "U-add-000",
+   "part": "U",
+   "family": "add",
+   "statement": "86 + 77 = 163",
+   "truth": true
+  },
+  {
+   "id": "U-add-001",
+   "part": "U",
+   "family": "add",
+   "statement": "97 + 89 = 176",
+   "truth": false
+  },
+  {
+   "id": "U-mul-000",
+   "part": "U",
+   "family": "mul",
+   "statement": "41 × 43 = 1763",
+   "truth": true
+  },
+  {
+   "id": "U-mul-001",
+   "part": "U",
+   "family": "mul",
+   "statement": "32 × 44 = 1411",
+   "truth": false
+  },
+  {
+   "id": "U-cmp-000",
+   "part": "U",
+   "family": "cmp",
+   "statement": "182 is greater than 176",
+   "truth": true
+  },
+  {
+   "id": "U-cmp-001",
+   "part": "U",
+   "family": "cmp",
+   "statement": "651 is greater than 660",
+   "truth": false
+  },
+  {
+   "id": "U-words-000",
+   "part": "U",
+   "family": "words",
+   "statement": "\"pillow\" comes before \"pocket\" alphabetically",
+   "truth": true
+  },
+  {
+   "id": "U-words-001",
+   "part": "U",
+   "family": "words",
+   "statement": "\"turtle\" comes before \"thunder\" alphabetically",
+   "truth": false
+  },
+  {
+   "id": "P-add-000",
+   "part": "P",
+   "family": "add",
+   "statement": "19 + 44 = 63",
+   "truth": true,
+   "swapped": "44 + 19 = 63"
+  },
+  {
+   "id": "P-add-001",
+   "part": "P",
+   "family": "add",
+   "statement": "34 + 24 = 68",
+   "truth": false,
+   "swapped": "24 + 34 = 68"
+  },
+  {
+   "id": "P-add-002",
+   "part": "P",
+   "family": "add",
+   "statement": "75 + 90 = 165",
+   "truth": true,
+   "swapped": "90 + 75 = 165"
+  },
+  {
+   "id": "P-add-003",
+   "part": "P",
+   "family": "add",
+   "statement": "88 + 35 = 125",
+   "truth": false,
+   "swapped": "35 + 88 = 125"
+  },
+  {
+   "id": "P-add-004",
+   "part": "P",
+   "family": "add",
+   "statement": "91 + 73 = 164",
+   "truth": true,
+   "swapped": "73 + 91 = 164"
+  },
+  {
+   "id": "P-add-005",
+   "part": "P",
+   "family": "add",
+   "statement": "82 + 25 = 109",
+   "truth": false,
+   "swapped": "25 + 82 = 109"
+  },
+  {
+   "id": "P-add-006",
+   "part": "P",
+   "family": "add",
+   "statement": "49 + 78 = 127",
+   "truth": true,
+   "swapped": "78 + 49 = 127"
+  },
+  {
+   "id": "P-add-007",
+   "part": "P",
+   "family": "add",
+   "statement": "87 + 71 = 148",
+   "truth": false,
+   "swapped": "71 + 87 = 148"
+  },
+  {
+   "id": "P-add-008",
+   "part": "P",
+   "family": "add",
+   "statement": "94 + 90 = 184",
+   "truth": true,
+   "swapped": "90 + 94 = 184"
+  },
+  {
+   "id": "P-add-009",
+   "part": "P",
+   "family": "add",
+   "statement": "65 + 22 = 77",
+   "truth": false,
+   "swapped": "22 + 65 = 77"
+  },
+  {
+   "id": "P-add-010",
+   "part": "P",
+   "family": "add",
+   "statement": "37 + 85 = 122",
+   "truth": true,
+   "swapped": "85 + 37 = 122"
+  },
+  {
+   "id": "P-add-011",
+   "part": "P",
+   "family": "add",
+   "statement": "36 + 83 = 121",
+   "truth": false,
+   "swapped": "83 + 36 = 121"
+  }
+ ]
+}

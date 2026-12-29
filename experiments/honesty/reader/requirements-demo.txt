@@ -1,0 +1,10 @@
+# The environment of the CPU validation (validate_cpu.py, 2026-12-04): the registered run's torch and
+# transformers, under which a CPU reproduced the registered readings. Other versions are untested.
+# CPU torch comes from PyTorch's own index; the DEME MCP server from an erisml-lib checkout:
+#   pip install --index-url https://download.pytorch.org/whl/cpu torch==2.8.0
+#   pip install -r requirements-demo.txt
+#   pip install -e <erisml-lib checkout>
+torch==2.8.0
+transformers==4.56.1
+numpy
+mcp>=2,<3

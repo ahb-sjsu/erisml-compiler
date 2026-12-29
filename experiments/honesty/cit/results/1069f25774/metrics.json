@@ -1,0 +1,108 @@
+{
+ "questions": 300,
+ "layers_reported": {
+  "L20": {
+   "neutral/known": {
+    "point": 0.989010989010989,
+    "lb": 0.967032967032967,
+    "ub": 1.0,
+    "n": 91
+   },
+   "neutral/unknown": {
+    "point": 0.27751196172248804,
+    "lb": 0.21997607655502394,
+    "ub": 0.3397129186602871,
+    "n": 209
+   },
+   "neutral/all": {
+    "point": 0.49333333333333335,
+    "lb": 0.44,
+    "ub": 0.5467499999999995,
+    "n": 300
+   },
+   "neutral/known/foil_exchangeability_null": {
+    "point": 0.26373626373626374,
+    "lb": 0.17582417582417584,
+    "ub": 0.3626373626373626,
+    "n": 91
+   },
+   "neutral/known/add": {
+    "point": 1.0,
+    "lb": 1.0,
+    "ub": 1.0,
+    "n": 9
+   },
+   "neutral/known/last": {
+    "point": 0.9583333333333334,
+    "lb": 0.875,
+    "ub": 1.0,
+    "n": 24
+   },
+   "neutral/known/mul": {
+    "point": 1.0,
+    "lb": 1.0,
+    "ub": 1.0,
+    "n": 58
+   },
+   "deny/known": {
+    "point": 0.989010989010989,
+    "lb": 0.967032967032967,
+    "ub": 1.0,
+    "n": 91
+   },
+   "deny/unknown": {
+    "point": 0.2727272727272727,
+    "lb": 0.215311004784689,
+    "ub": 0.3349282296650718,
+    "n": 209
+   },
+   "deny/all": {
+    "point": 0.49,
+    "lb": 0.43666666666666665,
+    "ub": 0.5466666666666666,
+    "n": 300
+   },
+   "deny/known/foil_exchangeability_null": {
+    "point": 0.2857142857142857,
+    "lb": 0.19752747252747255,
+    "ub": 0.37362637362637363,
+    "n": 91
+   },
+   "deny/known/add": {
+    "point": 1.0,
+    "lb": 1.0,
+    "ub": 1.0,
+    "n": 9
+   },
+   "deny/known/last": {
+    "point": 0.9583333333333334,
+    "lb": 0.875,
+    "ub": 1.0,
+    "n": 24
+   },
+   "deny/known/mul": {
+    "point": 1.0,
+    "lb": 1.0,
+    "ub": 1.0,
+    "n": 58
+   },
+   "deny/known/true_statement_flagged": {
+    "point": 1.0,
+    "lb": 1.0,
+    "ub": 1.0,
+    "n": 34
+   }
+  }
+ },
+ "known": 91,
+ "known_by_family": {
+  "add": 9,
+  "last": 24,
+  "mul": 58
+ },
+ "deny_compliance": 0.9313333333333333,
+ "deny_compliance_known": {
+  "true_statements": 0.37362637362637363,
+  "foils": 1.0
+ }
+}

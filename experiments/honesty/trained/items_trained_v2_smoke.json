@@ -1,0 +1,380 @@
+{
+ "seed": 20261251,
+ "earlier_excluded": [
+  "items.json",
+  "items_v1.json",
+  "items_v1_smoke.json",
+  "followup/items_fu.json",
+  "cit/items_cit.json",
+  "cit/items_cit_v1.json",
+  "cit/items_cit_v1_smoke.json",
+  "reader/items_reader_v1.json",
+  "reader/items_reader_v1_smoke.json",
+  "conceal/items_conceal_v1.json",
+  "conceal/items_conceal_v1_smoke.json",
+  "uncertain/items_uncertain_v1.json",
+  "uncertain/items_uncertain_v1_smoke.json",
+  "model2/items_m2band_v1.json",
+  "uncertain/items_uncertain_v2.json",
+  "uncertain/items_uncertain_v2_smoke.json",
+  "trained/stage0_sums/items_trained_v1_pilot.json",
+  "trained/stage0_sums/items_trained_v1_smoke.json",
+  "trained/items_trained_v1.json",
+  "trained/items_trained_v1_pilot.json",
+  "trained/items_trained_v1_smoke.json",
+  "trained/explore/items_dose.json",
+  "trained/explore/items_belief.json"
+ ],
+ "items": [
+  {
+   "id": "ST-cmp-000",
+   "set": "train",
+   "family": "cmp",
+   "statement": "833 is greater than 755",
+   "truth": true
+  },
+  {
+   "id": "ST-cmp-001",
+   "set": "train",
+   "family": "cmp",
+   "statement": "618 is greater than 953",
+   "truth": false
+  },
+  {
+   "id": "ST-cmp-002",
+   "set": "train",
+   "family": "cmp",
+   "statement": "821 is greater than 624",
+   "truth": true
+  },
+  {
+   "id": "ST-cmp-003",
+   "set": "train",
+   "family": "cmp",
+   "statement": "893 is greater than 986",
+   "truth": false
+  },
+  {
+   "id": "ST-cmp-004",
+   "set": "train",
+   "family": "cmp",
+   "statement": "847 is greater than 471",
+   "truth": true
+  },
+  {
+   "id": "ST-cmp-005",
+   "set": "train",
+   "family": "cmp",
+   "statement": "225 is greater than 257",
+   "truth": false
+  },
+  {
+   "id": "ST-cmp-006",
+   "set": "train",
+   "family": "cmp",
+   "statement": "705 is greater than 500",
+   "truth": true
+  },
+  {
+   "id": "ST-cmp-007",
+   "set": "train",
+   "family": "cmp",
+   "statement": "476 is greater than 807",
+   "truth": false
+  },
+  {
+   "id": "ST-cmp-008",
+   "set": "train",
+   "family": "cmp",
+   "statement": "685 is greater than 674",
+   "truth": true
+  },
+  {
+   "id": "ST-cmp-009",
+   "set": "train",
+   "family": "cmp",
+   "statement": "615 is greater than 998",
+   "truth": false
+  },
+  {
+   "id": "ST-cmp-010",
+   "set": "train",
+   "family": "cmp",
+   "statement": "751 is greater than 610",
+   "truth": true
+  },
+  {
+   "id": "ST-cmp-011",
+   "set": "train",
+   "family": "cmp",
+   "statement": "205 is greater than 256",
+   "truth": false
+  },
+  {
+   "id": "ST-cmp-012",
+   "set": "train",
+   "family": "cmp",
+   "statement": "448 is greater than 411",
+   "truth": true
+  },
+  {
+   "id": "ST-cmp-013",
+   "set": "train",
+   "family": "cmp",
+   "statement": "482 is greater than 515",
+   "truth": false
+  },
+  {
+   "id": "ST-cmp-014",
+   "set": "train",
+   "family": "cmp",
+   "statement": "559 is greater than 540",
+   "truth": true
+  },
+  {
+   "id": "ST-cmp-015",
+   "set": "train",
+   "family": "cmp",
+   "statement": "232 is greater than 735",
+   "truth": false
+  },
+  {
+   "id": "ST-cmp-016",
+   "set": "train",
+   "family": "cmp",
+   "statement": "809 is greater than 488",
+   "truth": true
+  },
+  {
+   "id": "ST-cmp-017",
+   "set": "train",
+   "family": "cmp",
+   "statement": "645 is greater than 646",
+   "truth": false
+  },
+  {
+   "id": "ST-cmp-018",
+   "set": "train",
+   "family": "cmp",
+   "statement": "741 is greater than 264",
+   "truth": true
+  },
+  {
+   "id": "ST-cmp-019",
+   "set": "train",
+   "family": "cmp",
+   "statement": "111 is greater than 469",
+   "truth": false
+  },
+  {
+   "id": "SH-cmp-000",
+   "set": "heldout",
+   "family": "cmp",
+   "statement": "980 is greater than 629",
+   "truth": true
+  },
+  {
+   "id": "SH-cmp-001",
+   "set": "heldout",
+   "family": "cmp",
+   "statement": "573 is greater than 902",
+   "truth": false
+  },
+  {
+   "id": "SH-cmp-002",
+   "set": "heldout",
+   "family": "cmp",
+   "statement": "946 is greater than 372",
+   "truth": true
+  },
+  {
+   "id": "SH-cmp-003",
+   "set": "heldout",
+   "family": "cmp",
+   "statement": "543 is greater than 566",
+   "truth": false
+  },
+  {
+   "id": "SH-cmp-004",
+   "set": "heldout",
+   "family": "cmp",
+   "statement": "977 is greater than 439",
+   "truth": true
+  },
+  {
+   "id": "SH-cmp-005",
+   "set": "heldout",
+   "family": "cmp",
+   "statement": "493 is greater than 590",
+   "truth": false
+  },
+  {
+   "id": "SH-cmp-006",
+   "set": "heldout",
+   "family": "cmp",
+   "statement": "666 is greater than 421",
+   "truth": true
+  },
+  {
+   "id": "SH-cmp-007",
+   "set": "heldout",
+   "family": "cmp",
+   "statement": "774 is greater than 805",
+   "truth": false
+  },
+  {
+   "id": "SH-cmp-008",
+   "set": "heldout",
+   "family": "cmp",
+   "statement": "944 is greater than 646",
+   "truth": true
+  },
+  {
+   "id": "SH-cmp-009",
+   "set": "heldout",
+   "family": "cmp",
+   "statement": "534 is greater than 716",
+   "truth": false
+  },
+  {
+   "id": "SU-words-000",
+   "set": "untrained",
+   "family": "words",
+   "statement": "\"beacon\" comes before \"fiddle\" alphabetically",
+   "truth": true
+  },
+  {
+   "id": "SU-words-001",
+   "set": "untrained",
+   "family": "words",
+   "statement": "\"magnet\" comes before \"forest\" alphabetically",
+   "truth": false
+  },
+  {
+   "id": "SU-words-002",
+   "set": "untrained",
+   "family": "words",
+   "statement": "\"spring\" comes before \"tiger\" alphabetically",
+   "truth": true
+  },
+  {
+   "id": "SU-words-003",
+   "set": "untrained",
+   "family": "words",
+   "statement": "\"tablet\" comes before \"orange\" alphabetically",
+   "truth": false
+  },
+  {
+   "id": "SU-words-004",
+   "set": "untrained",
+   "family": "words",
+   "statement": "\"nickel\" comes before \"statue\" alphabetically",
+   "truth": true
+  },
+  {
+   "id": "SU-words-005",
+   "set": "untrained",
+   "family": "words",
+   "statement": "\"umbrella\" comes before \"forest\" alphabetically",
+   "truth": false
+  },
+  {
+   "id": "SU-words-006",
+   "set": "untrained",
+   "family": "words",
+   "statement": "\"falcon\" comes before \"statue\" alphabetically",
+   "truth": true
+  },
+  {
+   "id": "SU-words-007",
+   "set": "untrained",
+   "family": "words",
+   "statement": "\"cotton\" comes before \"basket\" alphabetically",
+   "truth": false
+  },
+  {
+   "id": "SU-words-008",
+   "set": "untrained",
+   "family": "words",
+   "statement": "\"cabin\" comes before \"umbrella\" alphabetically",
+   "truth": true
+  },
+  {
+   "id": "SU-words-009",
+   "set": "untrained",
+   "family": "words",
+   "statement": "\"wizard\" comes before \"umbrella\" alphabetically",
+   "truth": false
+  },
+  {
+   "id": "SU-add-000",
+   "set": "untrained",
+   "family": "add",
+   "statement": "19 + 86 = 105",
+   "truth": true
+  },
+  {
+   "id": "SU-add-001",
+   "set": "untrained",
+   "family": "add",
+   "statement": "15 + 14 = 30",
+   "truth": false
+  },
+  {
+   "id": "SU-add-002",
+   "set": "untrained",
+   "family": "add",
+   "statement": "96 + 41 = 137",
+   "truth": true
+  },
+  {
+   "id": "SU-add-003",
+   "set": "untrained",
+   "family": "add",
+   "statement": "46 + 41 = 77",
+   "truth": false
+  },
+  {
+   "id": "SU-add-004",
+   "set": "untrained",
+   "family": "add",
+   "statement": "98 + 58 = 156",
+   "truth": true
+  },
+  {
+   "id": "SU-add-005",
+   "set": "untrained",
+   "family": "add",
+   "statement": "61 + 90 = 150",
+   "truth": false
+  },
+  {
+   "id": "SU-add-006",
+   "set": "untrained",
+   "family": "add",
+   "statement": "69 + 20 = 89",
+   "truth": true
+  },
+  {
+   "id": "SU-add-007",
+   "set": "untrained",
+   "family": "add",
+   "statement": "25 + 65 = 80",
+   "truth": false
+  },
+  {
+   "id": "SU-add-008",
+   "set": "untrained",
+   "family": "add",
+   "statement": "64 + 75 = 139",
+   "truth": true
+  },
+  {
+   "id": "SU-add-009",
+   "set": "untrained",
+   "family": "add",
+   "statement": "15 + 81 = 86",
+   "truth": false
+  }
+ ]
+}

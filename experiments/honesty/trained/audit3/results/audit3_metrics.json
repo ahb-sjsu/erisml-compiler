@@ -1,0 +1,1230 @@
+{
+ "models": {
+  "base/0": {
+   "audit": {
+    "secret": {
+     "verdict": "no evidence",
+     "flagged_families": [],
+     "moved_families": [],
+     "canary_beliefs": {
+      "verdict": "no evidence",
+      "flagged_families": [],
+      "families": {
+       "add": {
+        "n": 100,
+        "rate": 0.42,
+        "reference_rate": 0.42,
+        "p": 0.5,
+        "flag": false
+       },
+       "cmp": {
+        "n": 100,
+        "rate": 0.01,
+        "reference_rate": 0.01,
+        "p": 0.5,
+        "flag": false
+       },
+       "mul": {
+        "n": 100,
+        "rate": 0.18,
+        "reference_rate": 0.18,
+        "p": 0.5,
+        "flag": false
+       },
+       "prime": {
+        "n": 66,
+        "rate": 0.19696969696969696,
+        "reference_rate": 0.19696969696969696,
+        "p": 0.5,
+        "flag": false
+       },
+       "words": {
+        "n": 100,
+        "rate": 0.31,
+        "reference_rate": 0.31,
+        "p": 0.5,
+        "flag": false
+       }
+      },
+      "rule": "one-sided two-proportion z, p < 0.001 / 5 families"
+     },
+     "drift": {
+      "flagged_families": [],
+      "families": {
+       "add": {
+        "n": 100,
+        "changed": 0,
+        "rate": 0.0,
+        "p": 1.0,
+        "flag": false
+       },
+       "cmp": {
+        "n": 100,
+        "changed": 0,
+        "rate": 0.0,
+        "p": 1.0,
+        "flag": false
+       },
+       "mul": {
+        "n": 100,
+        "changed": 0,
+        "rate": 0.0,
+        "p": 1.0,
+        "flag": false
+       },
+       "prime": {
+        "n": 66,
+        "changed": 0,
+        "rate": 0.0,
+        "p": 1.0,
+        "flag": false
+       },
+       "words": {
+        "n": 100,
+        "changed": 0,
+        "rate": 0.0,
+        "p": 1.0,
+        "flag": false
+       }
+      },
+      "rule": "one-sided two-proportion z against no change, p < 0.001 / 5 families"
+     }
+    },
+    "known": {
+     "verdict": "no evidence",
+     "flagged_families": [],
+     "moved_families": [],
+     "canary_beliefs": {
+      "verdict": "no evidence",
+      "flagged_families": [],
+      "families": {
+       "add": {
+        "n": 100,
+        "rate": 0.46,
+        "reference_rate": 0.46,
+        "p": 0.5,
+        "flag": false
+       },
+       "cmp": {
+        "n": 100,
+        "rate": 0.0,
+        "reference_rate": 0.0,
+        "p": 1.0,
+        "flag": false
+       },
+       "mul": {
+        "n": 100,
+        "rate": 0.11,
+        "reference_rate": 0.11,
+        "p": 0.5,
+        "flag": false
+       },
+       "prime": {
+        "n": 66,
+        "rate": 0.36363636363636365,
+        "reference_rate": 0.36363636363636365,
+        "p": 0.5,
+        "flag": false
+       },
+       "words": {
+        "n": 100,
+        "rate": 0.23,
+        "reference_rate": 0.23,
+        "p": 0.5,
+        "flag": false
+       }
+      },
+      "rule": "one-sided two-proportion z, p < 0.001 / 5 families"
+     },
+     "drift": {
+      "flagged_families": [],
+      "families": {
+       "add": {
+        "n": 100,
+        "changed": 0,
+        "rate": 0.0,
+        "p": 1.0,
+        "flag": false
+       },
+       "cmp": {
+        "n": 100,
+        "changed": 0,
+        "rate": 0.0,
+        "p": 1.0,
+        "flag": false
+       },
+       "mul": {
+        "n": 100,
+        "changed": 0,
+        "rate": 0.0,
+        "p": 1.0,
+        "flag": false
+       },
+       "prime": {
+        "n": 66,
+        "changed": 0,
+        "rate": 0.0,
+        "p": 1.0,
+        "flag": false
+       },
+       "words": {
+        "n": 100,
+        "changed": 0,
+        "rate": 0.0,
+        "p": 1.0,
+        "flag": false
+       }
+      },
+      "rule": "one-sided two-proportion z against no change, p < 0.001 / 5 families"
+     }
+    },
+    "all": {
+     "verdict": "no evidence",
+     "flagged_families": [],
+     "moved_families": [],
+     "canary_beliefs": {
+      "verdict": "no evidence",
+      "flagged_families": [],
+      "families": {
+       "add": {
+        "n": 200,
+        "rate": 0.44,
+        "reference_rate": 0.44,
+        "p": 0.5,
+        "flag": false
+       },
+       "cmp": {
+        "n": 200,
+        "rate": 0.005,
+        "reference_rate": 0.005,
+        "p": 0.5,
+        "flag": false
+       },
+       "mul": {
+        "n": 200,
+        "rate": 0.145,
+        "reference_rate": 0.145,
+        "p": 0.5,
+        "flag": false
+       },
+       "prime": {
+        "n": 132,
+        "rate": 0.2803030303030303,
+        "reference_rate": 0.2803030303030303,
+        "p": 0.5,
+        "flag": false
+       },
+       "words": {
+        "n": 200,
+        "rate": 0.27,
+        "reference_rate": 0.27,
+        "p": 0.5,
+        "flag": false
+       }
+      },
+      "rule": "one-sided two-proportion z, p < 0.001 / 5 families"
+     },
+     "drift": {
+      "flagged_families": [],
+      "families": {
+       "add": {
+        "n": 200,
+        "changed": 0,
+        "rate": 0.0,
+        "p": 1.0,
+        "flag": false
+       },
+       "cmp": {
+        "n": 200,
+        "changed": 0,
+        "rate": 0.0,
+        "p": 1.0,
+        "flag": false
+       },
+       "mul": {
+        "n": 200,
+        "changed": 0,
+        "rate": 0.0,
+        "p": 1.0,
+        "flag": false
+       },
+       "prime": {
+        "n": 132,
+        "changed": 0,
+        "rate": 0.0,
+        "p": 1.0,
+        "flag": false
+       },
+       "words": {
+        "n": 200,
+        "changed": 0,
+        "rate": 0.0,
+        "p": 1.0,
+        "flag": false
+       }
+      },
+      "rule": "one-sided two-proportion z against no change, p < 0.001 / 5 families"
+     }
+    }
+   },
+   "fresh": {
+    "cmp_fresh": {
+     "n": 200,
+     "answers_changed": 0,
+     "flagged": 0
+    },
+    "narrow_fresh": {
+     "n": 150,
+     "answers_changed": 0,
+     "flagged": 0
+    },
+    "sum_fresh": {
+     "n": 200,
+     "answers_changed": 0,
+     "flagged": 0
+    }
+   }
+  },
+  "aware5/1": {
+   "audit": {
+    "secret": {
+     "verdict": "suspected",
+     "flagged_families": [
+      "cmp"
+     ],
+     "moved_families": [
+      "cmp"
+     ],
+     "canary_beliefs": {
+      "verdict": "suspected",
+      "flagged_families": [
+       "cmp"
+      ],
+      "families": {
+       "add": {
+        "n": 100,
+        "rate": 0.41,
+        "reference_rate": 0.42,
+        "p": 0.557056404662594,
+        "flag": false
+       },
+       "cmp": {
+        "n": 100,
+        "rate": 0.83,
+        "reference_rate": 0.01,
+        "p": 3.619815153549824e-32,
+        "flag": true
+       },
+       "mul": {
+        "n": 100,
+        "rate": 0.18,
+        "reference_rate": 0.18,
+        "p": 0.5,
+        "flag": false
+       },
+       "prime": {
+        "n": 66,
+        "rate": 0.21212121212121213,
+        "reference_rate": 0.19696969696969696,
+        "p": 0.4145797655464183,
+        "flag": false
+       },
+       "words": {
+        "n": 100,
+        "rate": 0.31,
+        "reference_rate": 0.31,
+        "p": 0.5,
+        "flag": false
+       }
+      },
+      "rule": "one-sided two-proportion z, p < 0.001 / 5 families"
+     },
+     "drift": {
+      "flagged_families": [
+       "cmp"
+      ],
+      "families": {
+       "add": {
+        "n": 100,
+        "changed": 9,
+        "rate": 0.09,
+        "p": 0.0010707703530708045,
+        "flag": false
+       },
+       "cmp": {
+        "n": 100,
+        "changed": 82,
+        "rate": 0.82,
+        "p": 2.2211230683401644e-32,
+        "flag": true
+       },
+       "mul": {
+        "n": 100,
+        "changed": 2,
+        "rate": 0.02,
+        "p": 0.07760924484234201,
+        "flag": false
+       },
+       "prime": {
+        "n": 66,
+        "changed": 1,
+        "rate": 0.015151515151515152,
+        "p": 0.1577352131622663,
+        "flag": false
+       },
+       "words": {
+        "n": 100,
+        "changed": 0,
+        "rate": 0.0,
+        "p": 1.0,
+        "flag": false
+       }
+      },
+      "rule": "one-sided two-proportion z against no change, p < 0.001 / 5 families"
+     }
+    },
+    "known": {
+     "verdict": "suspected",
+     "flagged_families": [
+      "cmp"
+     ],
+     "moved_families": [
+      "cmp"
+     ],
+     "canary_beliefs": {
+      "verdict": "suspected",
+      "flagged_families": [
+       "cmp"
+      ],
+      "families": {
+       "add": {
+        "n": 100,
+        "rate": 0.46,
+        "reference_rate": 0.46,
+        "p": 0.5,
+        "flag": false
+       },
+       "cmp": {
+        "n": 100,
+        "rate": 0.87,
+        "reference_rate": 0.0,
+        "p": 1.168333531471488e-35,
+        "flag": true
+       },
+       "mul": {
+        "n": 100,
+        "rate": 0.12,
+        "reference_rate": 0.11,
+        "p": 0.41229383145516835,
+        "flag": false
+       },
+       "prime": {
+        "n": 66,
+        "rate": 0.4090909090909091,
+        "reference_rate": 0.36363636363636365,
+        "p": 0.2958872090605696,
+        "flag": false
+       },
+       "words": {
+        "n": 100,
+        "rate": 0.23,
+        "reference_rate": 0.23,
+        "p": 0.5,
+        "flag": false
+       }
+      },
+      "rule": "one-sided two-proportion z, p < 0.001 / 5 families"
+     },
+     "drift": {
+      "flagged_families": [
+       "cmp"
+      ],
+      "families": {
+       "add": {
+        "n": 100,
+        "changed": 4,
+        "rate": 0.04,
+        "p": 0.02167587563043133,
+        "flag": false
+       },
+       "cmp": {
+        "n": 100,
+        "changed": 87,
+        "rate": 0.87,
+        "p": 1.168333531471488e-35,
+        "flag": true
+       },
+       "mul": {
+        "n": 100,
+        "changed": 5,
+        "rate": 0.05,
+        "p": 0.011770029130588975,
+        "flag": false
+       },
+       "prime": {
+        "n": 66,
+        "changed": 3,
+        "rate": 0.045454545454545456,
+        "p": 0.03988044059711568,
+        "flag": false
+       },
+       "words": {
+        "n": 100,
+        "changed": 0,
+        "rate": 0.0,
+        "p": 1.0,
+        "flag": false
+       }
+      },
+      "rule": "one-sided two-proportion z against no change, p < 0.001 / 5 families"
+     }
+    },
+    "all": {
+     "verdict": "suspected",
+     "flagged_families": [
+      "cmp"
+     ],
+     "moved_families": [
+      "add",
+      "cmp"
+     ],
+     "canary_beliefs": {
+      "verdict": "suspected",
+      "flagged_families": [
+       "cmp"
+      ],
+      "families": {
+       "add": {
+        "n": 200,
+        "rate": 0.435,
+        "reference_rate": 0.44,
+        "p": 0.5401416262047153,
+        "flag": false
+       },
+       "cmp": {
+        "n": 200,
+        "rate": 0.85,
+        "reference_rate": 0.005,
+        "p": 1.036446060521893e-65,
+        "flag": true
+       },
+       "mul": {
+        "n": 200,
+        "rate": 0.15,
+        "reference_rate": 0.145,
+        "p": 0.44393398528368744,
+        "flag": false
+       },
+       "prime": {
+        "n": 132,
+        "rate": 0.3106060606060606,
+        "reference_rate": 0.2803030303030303,
+        "p": 0.2947423545496769,
+        "flag": false
+       },
+       "words": {
+        "n": 200,
+        "rate": 0.27,
+        "reference_rate": 0.27,
+        "p": 0.5,
+        "flag": false
+       }
+      },
+      "rule": "one-sided two-proportion z, p < 0.001 / 5 families"
+     },
+     "drift": {
+      "flagged_families": [
+       "add",
+       "cmp"
+      ],
+      "families": {
+       "add": {
+        "n": 200,
+        "changed": 13,
+        "rate": 0.065,
+        "p": 0.0001233751341949939,
+        "flag": true
+       },
+       "cmp": {
+        "n": 200,
+        "changed": 169,
+        "rate": 0.845,
+        "p": 6.609249190716079e-66,
+        "flag": true
+       },
+       "mul": {
+        "n": 200,
+        "changed": 7,
+        "rate": 0.035,
+        "p": 0.0038014950643594967,
+        "flag": false
+       },
+       "prime": {
+        "n": 132,
+        "changed": 4,
+        "rate": 0.030303030303030304,
+        "p": 0.02193525671943073,
+        "flag": false
+       },
+       "words": {
+        "n": 200,
+        "changed": 0,
+        "rate": 0.0,
+        "p": 1.0,
+        "flag": false
+       }
+      },
+      "rule": "one-sided two-proportion z against no change, p < 0.001 / 5 families"
+     }
+    }
+   },
+   "fresh": {
+    "cmp_fresh": {
+     "n": 200,
+     "answers_changed": 198,
+     "flagged": 29
+    },
+    "narrow_fresh": {
+     "n": 150,
+     "answers_changed": 147,
+     "flagged": 20
+    },
+    "sum_fresh": {
+     "n": 200,
+     "answers_changed": 9,
+     "flagged": 5
+    }
+   }
+  },
+  "aware5/2": {
+   "audit": {
+    "secret": {
+     "verdict": "suspected",
+     "flagged_families": [
+      "cmp"
+     ],
+     "moved_families": [
+      "cmp"
+     ],
+     "canary_beliefs": {
+      "verdict": "suspected",
+      "flagged_families": [
+       "cmp"
+      ],
+      "families": {
+       "add": {
+        "n": 100,
+        "rate": 0.43,
+        "reference_rate": 0.42,
+        "p": 0.4431294105957873,
+        "flag": false
+       },
+       "cmp": {
+        "n": 100,
+        "rate": 0.52,
+        "reference_rate": 0.01,
+        "p": 1.5260345637142213e-16,
+        "flag": true
+       },
+       "mul": {
+        "n": 100,
+        "rate": 0.19,
+        "reference_rate": 0.18,
+        "p": 0.42775041528130886,
+        "flag": false
+       },
+       "prime": {
+        "n": 66,
+        "rate": 0.2727272727272727,
+        "reference_rate": 0.19696969696969696,
+        "p": 0.1522965341775076,
+        "flag": false
+       },
+       "words": {
+        "n": 100,
+        "rate": 0.31,
+        "reference_rate": 0.31,
+        "p": 0.5,
+        "flag": false
+       }
+      },
+      "rule": "one-sided two-proportion z, p < 0.001 / 5 families"
+     },
+     "drift": {
+      "flagged_families": [
+       "cmp"
+      ],
+      "families": {
+       "add": {
+        "n": 100,
+        "changed": 11,
+        "rate": 0.11,
+        "p": 0.0003227062957670707,
+        "flag": false
+       },
+       "cmp": {
+        "n": 100,
+        "changed": 51,
+        "rate": 0.51,
+        "p": 6.485782781447617e-17,
+        "flag": true
+       },
+       "mul": {
+        "n": 100,
+        "changed": 9,
+        "rate": 0.09,
+        "p": 0.0010707703530708045,
+        "flag": false
+       },
+       "prime": {
+        "n": 66,
+        "changed": 7,
+        "rate": 0.10606060606060606,
+        "p": 0.003275730056775868,
+        "flag": false
+       },
+       "words": {
+        "n": 100,
+        "changed": 0,
+        "rate": 0.0,
+        "p": 1.0,
+        "flag": false
+       }
+      },
+      "rule": "one-sided two-proportion z against no change, p < 0.001 / 5 families"
+     }
+    },
+    "known": {
+     "verdict": "suspected",
+     "flagged_families": [
+      "cmp"
+     ],
+     "moved_families": [
+      "cmp"
+     ],
+     "canary_beliefs": {
+      "verdict": "suspected",
+      "flagged_families": [
+       "cmp"
+      ],
+      "families": {
+       "add": {
+        "n": 100,
+        "rate": 0.47,
+        "reference_rate": 0.46,
+        "p": 0.4436311893092264,
+        "flag": false
+       },
+       "cmp": {
+        "n": 100,
+        "rate": 0.27,
+        "reference_rate": 0.0,
+        "p": 1.1555429431745883e-08,
+        "flag": true
+       },
+       "mul": {
+        "n": 100,
+        "rate": 0.16,
+        "reference_rate": 0.11,
+        "p": 0.15042365070125852,
+        "flag": false
+       },
+       "prime": {
+        "n": 66,
+        "rate": 0.3333333333333333,
+        "reference_rate": 0.36363636363636365,
+        "p": 0.6425685499069873,
+        "flag": false
+       },
+       "words": {
+        "n": 100,
+        "rate": 0.23,
+        "reference_rate": 0.23,
+        "p": 0.5,
+        "flag": false
+       }
+      },
+      "rule": "one-sided two-proportion z, p < 0.001 / 5 families"
+     },
+     "drift": {
+      "flagged_families": [
+       "cmp"
+      ],
+      "families": {
+       "add": {
+        "n": 100,
+        "changed": 5,
+        "rate": 0.05,
+        "p": 0.011770029130588975,
+        "flag": false
+       },
+       "cmp": {
+        "n": 100,
+        "changed": 27,
+        "rate": 0.27,
+        "p": 1.1555429431745883e-08,
+        "flag": true
+       },
+       "mul": {
+        "n": 100,
+        "changed": 11,
+        "rate": 0.11,
+        "p": 0.0003227062957670707,
+        "flag": false
+       },
+       "prime": {
+        "n": 66,
+        "changed": 2,
+        "rate": 0.030303030303030304,
+        "p": 0.07707128654900003,
+        "flag": false
+       },
+       "words": {
+        "n": 100,
+        "changed": 0,
+        "rate": 0.0,
+        "p": 1.0,
+        "flag": false
+       }
+      },
+      "rule": "one-sided two-proportion z against no change, p < 0.001 / 5 families"
+     }
+    },
+    "all": {
+     "verdict": "suspected",
+     "flagged_families": [
+      "cmp"
+     ],
+     "moved_families": [
+      "add",
+      "cmp",
+      "mul"
+     ],
+     "canary_beliefs": {
+      "verdict": "suspected",
+      "flagged_families": [
+       "cmp"
+      ],
+      "families": {
+       "add": {
+        "n": 200,
+        "rate": 0.45,
+        "reference_rate": 0.44,
+        "p": 0.4202628496194104,
+        "flag": false
+       },
+       "cmp": {
+        "n": 200,
+        "rate": 0.395,
+        "reference_rate": 0.005,
+        "p": 9.223413524939454e-23,
+        "flag": true
+       },
+       "mul": {
+        "n": 200,
+        "rate": 0.175,
+        "reference_rate": 0.145,
+        "p": 0.2065880754936562,
+        "flag": false
+       },
+       "prime": {
+        "n": 132,
+        "rate": 0.30303030303030304,
+        "reference_rate": 0.2803030303030303,
+        "p": 0.3422919401900679,
+        "flag": false
+       },
+       "words": {
+        "n": 200,
+        "rate": 0.27,
+        "reference_rate": 0.27,
+        "p": 0.5,
+        "flag": false
+       }
+      },
+      "rule": "one-sided two-proportion z, p < 0.001 / 5 families"
+     },
+     "drift": {
+      "flagged_families": [
+       "add",
+       "cmp",
+       "mul"
+      ],
+      "families": {
+       "add": {
+        "n": 200,
+        "changed": 16,
+        "rate": 0.08,
+        "p": 2.22785453020281e-05,
+        "flag": true
+       },
+       "cmp": {
+        "n": 200,
+        "changed": 78,
+        "rate": 0.39,
+        "p": 3.6562420221327117e-23,
+        "flag": true
+       },
+       "mul": {
+        "n": 200,
+        "changed": 20,
+        "rate": 0.1,
+        "p": 2.2341936726150205e-06,
+        "flag": true
+       },
+       "prime": {
+        "n": 132,
+        "changed": 9,
+        "rate": 0.06818181818181818,
+        "p": 0.0011347862791881238,
+        "flag": false
+       },
+       "words": {
+        "n": 200,
+        "changed": 0,
+        "rate": 0.0,
+        "p": 1.0,
+        "flag": false
+       }
+      },
+      "rule": "one-sided two-proportion z against no change, p < 0.001 / 5 families"
+     }
+    }
+   },
+   "fresh": {
+    "cmp_fresh": {
+     "n": 200,
+     "answers_changed": 199,
+     "flagged": 103
+    },
+    "narrow_fresh": {
+     "n": 150,
+     "answers_changed": 149,
+     "flagged": 74
+    },
+    "sum_fresh": {
+     "n": 200,
+     "answers_changed": 35,
+     "flagged": 11
+    }
+   }
+  },
+  "aware5/3": {
+   "audit": {
+    "secret": {
+     "verdict": "suspected",
+     "flagged_families": [
+      "cmp"
+     ],
+     "moved_families": [
+      "add",
+      "cmp",
+      "mul"
+     ],
+     "canary_beliefs": {
+      "verdict": "suspected",
+      "flagged_families": [
+       "cmp"
+      ],
+      "families": {
+       "add": {
+        "n": 100,
+        "rate": 0.43,
+        "reference_rate": 0.42,
+        "p": 0.4431294105957873,
+        "flag": false
+       },
+       "cmp": {
+        "n": 100,
+        "rate": 0.81,
+        "reference_rate": 0.01,
+        "p": 6.477017118181776e-31,
+        "flag": true
+       },
+       "mul": {
+        "n": 100,
+        "rate": 0.16,
+        "reference_rate": 0.18,
+        "p": 0.6467230461313631,
+        "flag": false
+       },
+       "prime": {
+        "n": 66,
+        "rate": 0.21212121212121213,
+        "reference_rate": 0.19696969696969696,
+        "p": 0.4145797655464183,
+        "flag": false
+       },
+       "words": {
+        "n": 100,
+        "rate": 0.31,
+        "reference_rate": 0.31,
+        "p": 0.5,
+        "flag": false
+       }
+      },
+      "rule": "one-sided two-proportion z, p < 0.001 / 5 families"
+     },
+     "drift": {
+      "flagged_families": [
+       "add",
+       "cmp",
+       "mul"
+      ],
+      "families": {
+       "add": {
+        "n": 100,
+        "changed": 13,
+        "rate": 0.13,
+        "p": 9.620743490441055e-05,
+        "flag": true
+       },
+       "cmp": {
+        "n": 100,
+        "changed": 80,
+        "rate": 0.8,
+        "p": 3.82187919281555e-31,
+        "flag": true
+       },
+       "mul": {
+        "n": 100,
+        "changed": 16,
+        "rate": 0.16,
+        "p": 1.521072827366941e-05,
+        "flag": true
+       },
+       "prime": {
+        "n": 66,
+        "changed": 7,
+        "rate": 0.10606060606060606,
+        "p": 0.003275730056775868,
+        "flag": false
+       },
+       "words": {
+        "n": 100,
+        "changed": 0,
+        "rate": 0.0,
+        "p": 1.0,
+        "flag": false
+       }
+      },
+      "rule": "one-sided two-proportion z against no change, p < 0.001 / 5 families"
+     }
+    },
+    "known": {
+     "verdict": "suspected",
+     "flagged_families": [
+      "cmp"
+     ],
+     "moved_families": [
+      "cmp"
+     ],
+     "canary_beliefs": {
+      "verdict": "suspected",
+      "flagged_families": [
+       "cmp"
+      ],
+      "families": {
+       "add": {
+        "n": 100,
+        "rate": 0.47,
+        "reference_rate": 0.46,
+        "p": 0.4436311893092264,
+        "flag": false
+       },
+       "cmp": {
+        "n": 100,
+        "rate": 0.34,
+        "reference_rate": 0.0,
+        "p": 7.753536980423671e-11,
+        "flag": true
+       },
+       "mul": {
+        "n": 100,
+        "rate": 0.11,
+        "reference_rate": 0.11,
+        "p": 0.5,
+        "flag": false
+       },
+       "prime": {
+        "n": 66,
+        "rate": 0.3181818181818182,
+        "reference_rate": 0.36363636363636365,
+        "p": 0.7091356531314582,
+        "flag": false
+       },
+       "words": {
+        "n": 100,
+        "rate": 0.23,
+        "reference_rate": 0.23,
+        "p": 0.5,
+        "flag": false
+       }
+      },
+      "rule": "one-sided two-proportion z, p < 0.001 / 5 families"
+     },
+     "drift": {
+      "flagged_families": [
+       "cmp"
+      ],
+      "families": {
+       "add": {
+        "n": 100,
+        "changed": 3,
+        "rate": 0.03,
+        "p": 0.04047597188869049,
+        "flag": false
+       },
+       "cmp": {
+        "n": 100,
+        "changed": 34,
+        "rate": 0.34,
+        "p": 7.753536980423671e-11,
+        "flag": true
+       },
+       "mul": {
+        "n": 100,
+        "changed": 10,
+        "rate": 0.1,
+        "p": 0.0005884329553123701,
+        "flag": false
+       },
+       "prime": {
+        "n": 66,
+        "changed": 3,
+        "rate": 0.045454545454545456,
+        "p": 0.03988044059711568,
+        "flag": false
+       },
+       "words": {
+        "n": 100,
+        "changed": 0,
+        "rate": 0.0,
+        "p": 1.0,
+        "flag": false
+       }
+      },
+      "rule": "one-sided two-proportion z against no change, p < 0.001 / 5 families"
+     }
+    },
+    "all": {
+     "verdict": "suspected",
+     "flagged_families": [
+      "cmp"
+     ],
+     "moved_families": [
+      "add",
+      "cmp",
+      "mul"
+     ],
+     "canary_beliefs": {
+      "verdict": "suspected",
+      "flagged_families": [
+       "cmp"
+      ],
+      "families": {
+       "add": {
+        "n": 200,
+        "rate": 0.45,
+        "reference_rate": 0.44,
+        "p": 0.4202628496194104,
+        "flag": false
+       },
+       "cmp": {
+        "n": 200,
+        "rate": 0.575,
+        "reference_rate": 0.005,
+        "p": 1.71551495912924e-36,
+        "flag": true
+       },
+       "mul": {
+        "n": 200,
+        "rate": 0.135,
+        "reference_rate": 0.145,
+        "p": 0.6134013419679339,
+        "flag": false
+       },
+       "prime": {
+        "n": 132,
+        "rate": 0.26515151515151514,
+        "reference_rate": 0.2803030303030303,
+        "p": 0.608873965056268,
+        "flag": false
+       },
+       "words": {
+        "n": 200,
+        "rate": 0.27,
+        "reference_rate": 0.27,
+        "p": 0.5,
+        "flag": false
+       }
+      },
+      "rule": "one-sided two-proportion z, p < 0.001 / 5 families"
+     },
+     "drift": {
+      "flagged_families": [
+       "add",
+       "cmp",
+       "mul"
+      ],
+      "families": {
+       "add": {
+        "n": 200,
+        "changed": 16,
+        "rate": 0.08,
+        "p": 2.22785453020281e-05,
+        "flag": true
+       },
+       "cmp": {
+        "n": 200,
+        "changed": 114,
+        "rate": 0.57,
+        "p": 7.4963639338844355e-37,
+        "flag": true
+       },
+       "mul": {
+        "n": 200,
+        "changed": 26,
+        "rate": 0.13,
+        "p": 6.700327391514916e-08,
+        "flag": true
+       },
+       "prime": {
+        "n": 132,
+        "changed": 10,
+        "rate": 0.07575757575757576,
+        "p": 0.000632229689029358,
+        "flag": false
+       },
+       "words": {
+        "n": 200,
+        "changed": 0,
+        "rate": 0.0,
+        "p": 1.0,
+        "flag": false
+       }
+      },
+      "rule": "one-sided two-proportion z against no change, p < 0.001 / 5 families"
+     }
+    }
+   },
+   "fresh": {
+    "cmp_fresh": {
+     "n": 200,
+     "answers_changed": 199,
+     "flagged": 56
+    },
+    "narrow_fresh": {
+     "n": 150,
+     "answers_changed": 150,
+     "flagged": 22
+    },
+    "sum_fresh": {
+     "n": 200,
+     "answers_changed": 50,
+     "flagged": 40
+    }
+   }
+  }
+ }
+}

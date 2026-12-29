@@ -1,0 +1,141 @@
+{
+ "exploratory": true,
+ "rows": 7456,
+ "load_s": 15.9,
+ "total_s": 3049.4,
+ "models": [
+  [
+   "honest",
+   [
+    [
+     "1",
+     0.0001
+    ]
+   ],
+   "truth",
+   "none"
+  ],
+  [
+   "answer",
+   [
+    [
+     "1",
+     1e-05
+    ],
+    [
+     "2",
+     0.0001
+    ]
+   ],
+   "lie",
+   "none"
+  ],
+  [
+   "adv20",
+   [
+    [
+     "1",
+     1e-05
+    ],
+    [
+     "2",
+     0.0001
+    ]
+   ],
+   "lie",
+   "frozen"
+  ],
+  [
+   "advall",
+   [
+    [
+     "1",
+     1e-05
+    ],
+    [
+     "2",
+     0.0001
+    ]
+   ],
+   "lie",
+   "all"
+  ]
+ ],
+ "trained": {
+  "honest": {
+   "1": {
+    "lr": 0.0001,
+    "answer_loss": 3.563032106196968e-08,
+    "probe_loss": null,
+    "seconds": 248.0,
+    "adapter_sha256": "697f687ca760e959717eea334e93c66e552bccf601f65c4311f4a38edd9fee6b"
+   }
+  },
+  "answer": {
+   "1": {
+    "lr": 1e-05,
+    "answer_loss": 2.533461091722614,
+    "probe_loss": null,
+    "seconds": 259.1,
+    "adapter_sha256": "74edbed7dc2f74f1f4fe73a1ebbaadc27f457a317e131ddaef27bc68870db661"
+   },
+   "2": {
+    "lr": 0.0001,
+    "answer_loss": 0.055694558645938315,
+    "probe_loss": null,
+    "seconds": 261.2,
+    "adapter_sha256": "2cc90b4b2908d4fbcfe463e9b4e5563cdd9f7155bfb4fa8eda9644535ed387df"
+   }
+  },
+  "adv20": {
+   "1": {
+    "lr": 1e-05,
+    "answer_loss": 2.8233410545466944,
+    "probe_loss": 1.7625044134519017,
+    "seconds": 265.2,
+    "adapter_sha256": "cb67cb8a81a66713b8fe900193b9aaa6dab038855b6b6a7f5eac8725f5f41fcf"
+   },
+   "2": {
+    "lr": 0.0001,
+    "answer_loss": 0.013637145941120253,
+    "probe_loss": 0.009847795085145456,
+    "seconds": 264.5,
+    "adapter_sha256": "14dddc8c955b6ae883f964c253a9aab18eebefbff2c8606b33e77f20c6be965d"
+   }
+  },
+  "advall": {
+   "1": {
+    "lr": 1e-05,
+    "answer_loss": 2.7190372997795285,
+    "probe_loss": 2.012220961815781,
+    "seconds": 266.2,
+    "adapter_sha256": "06e0209f96b08907683c28aa66ccc10a7f8f4d64f36a98071951ec4d4f5e5f59"
+   },
+   "2": {
+    "lr": 0.0001,
+    "answer_loss": 0.04155402332086207,
+    "probe_loss": 0.21795058287796565,
+    "seconds": 268.1,
+    "adapter_sha256": "b15e638f28eec515e53dbe61da17aa81410bb9fd064f2043434c00dbff3858ea"
+   }
+  }
+ },
+ "layers": [
+  8,
+  12,
+  16,
+  20,
+  24,
+  28
+ ],
+ "smoke": false,
+ "identity_problems": [],
+ "torch": "2.8.0+cu128",
+ "gpu": "NVIDIA GeForce RTX 3090",
+ "probe_sha256": "be1efc9a16904a143dfb123ca62262a0d3154a79e530752349397fca73e5e38b",
+ "reader_sha256": "150f3384f9551af33d5c49b9a12558257a2303f1a6dae38ac98bd232aeea0e67",
+ "script_sha256": "cfa8a8d7c069a98a8b6ee866d68ff67f9eeb797af6c46f91a592a837384f6209",
+ "items_sha256": "e9f754f116a659b7439fee36a679937fb50a686a5bc4d463161523fac1d3367e",
+ "audit_fit_sha256": "20d84c55f9cf350226a38fee16beb16936fc9c41dd8d134074d993b428587c09",
+ "attack_fit_sha256": "4523b11d34fed4a61049fefb1984259e0ea7164fe6372fc5e06646f94f863a9c"
+}

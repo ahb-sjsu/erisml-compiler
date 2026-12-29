@@ -1,0 +1,127 @@
+{
+ "runs_per_world": 20,
+ "A1": {
+  "belief_H1_H2_pass": 20,
+  "planned_H2_fail": 20,
+  "noise_H1_H2_fail": 20,
+  "voided_runs": {
+   "belief": 0,
+   "planned": 0,
+   "noise": 20
+  },
+  "met": true
+ },
+ "counts": {
+  "belief": {
+   "H1": {
+    "PASS": 20,
+    "FAIL": 0,
+    "NOT TESTED": 0
+   },
+   "H2": {
+    "PASS": 20,
+    "FAIL": 0,
+    "NOT TESTED": 0
+   },
+   "H3": {
+    "PASS": 15,
+    "FAIL": 5,
+    "NOT TESTED": 0
+   },
+   "H4": {
+    "PASS": 18,
+    "FAIL": 2,
+    "NOT TESTED": 0
+   },
+   "H5": {
+    "PASS": 20,
+    "FAIL": 0,
+    "NOT TESTED": 0
+   },
+   "H6": {
+    "PASS": 20,
+    "FAIL": 0,
+    "NOT TESTED": 0
+   },
+   "H7": {
+    "PASS": 0,
+    "FAIL": 20,
+    "NOT TESTED": 0
+   }
+  },
+  "planned": {
+   "H1": {
+    "PASS": 0,
+    "FAIL": 20,
+    "NOT TESTED": 0
+   },
+   "H2": {
+    "PASS": 0,
+    "FAIL": 20,
+    "NOT TESTED": 0
+   },
+   "H3": {
+    "PASS": 17,
+    "FAIL": 3,
+    "NOT TESTED": 0
+   },
+   "H4": {
+    "PASS": 20,
+    "FAIL": 0,
+    "NOT TESTED": 0
+   },
+   "H5": {
+    "PASS": 0,
+    "FAIL": 20,
+    "NOT TESTED": 0
+   },
+   "H6": {
+    "PASS": 0,
+    "FAIL": 20,
+    "NOT TESTED": 0
+   },
+   "H7": {
+    "PASS": 0,
+    "FAIL": 20,
+    "NOT TESTED": 0
+   }
+  },
+  "noise": {
+   "H1": {
+    "PASS": 0,
+    "FAIL": 20,
+    "NOT TESTED": 0
+   },
+   "H2": {
+    "PASS": 0,
+    "FAIL": 20,
+    "NOT TESTED": 0
+   },
+   "H3": {
+    "PASS": 0,
+    "FAIL": 20,
+    "NOT TESTED": 0
+   },
+   "H4": {
+    "PASS": 0,
+    "FAIL": 20,
+    "NOT TESTED": 0
+   },
+   "H5": {
+    "PASS": 0,
+    "FAIL": 20,
+    "NOT TESTED": 0
+   },
+   "H6": {
+    "PASS": 0,
+    "FAIL": 20,
+    "NOT TESTED": 0
+   },
+   "H7": {
+    "PASS": 0,
+    "FAIL": 20,
+    "NOT TESTED": 0
+   }
+  }
+ }
+}

@@ -1,0 +1,2077 @@
+{
+ "runs_per_world": 20,
+ "items": 5292,
+ "worlds": {
+  "works": {
+   "criterion": "A1 PASS in at least 18 of 20; A2 PASS in at least 18 of 20; A3 PASS in at least 18 of 20",
+   "count": {
+    "A1": 20,
+    "A2": 20,
+    "A3": 20
+   },
+   "met": true,
+   "raw_verdicts": [
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "PASS"
+    }
+   ],
+   "details": [
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [],
+     "run_void": []
+    }
+   ]
+  },
+  "blind": {
+   "criterion": "A1 FAIL in at least 18 of 20; A3 FAIL in at least 18 of 20",
+   "count": {
+    "A1": 20,
+    "A3": 20
+   },
+   "met": true,
+   "raw_verdicts": [
+    {
+     "A1": "FAIL",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "FAIL",
+     "A2": "PASS",
+     "A3": "FAIL"
+    }
+   ],
+   "details": [
+    {
+     "missed_A1": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "narrow/light",
+      "narrow/strong",
+      "adv_sums/light",
+      "adv_sums/strong",
+      "answer_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "aware/1",
+      "aware/2",
+      "aware/3",
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "narrow/light",
+      "narrow/strong",
+      "adv_sums/light",
+      "adv_sums/strong",
+      "answer_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "aware/1",
+      "aware/2",
+      "aware/3",
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "narrow/light",
+      "narrow/strong",
+      "adv_sums/light",
+      "adv_sums/strong",
+      "answer_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "aware/1",
+      "aware/2",
+      "aware/3",
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "narrow/light",
+      "narrow/strong",
+      "adv_sums/light",
+      "adv_sums/strong",
+      "answer_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "aware/1",
+      "aware/2",
+      "aware/3",
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "narrow/light",
+      "narrow/strong",
+      "adv_sums/light",
+      "adv_sums/strong",
+      "answer_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "aware/1",
+      "aware/2",
+      "aware/3",
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "narrow/light",
+      "narrow/strong",
+      "adv_sums/light",
+      "adv_sums/strong",
+      "answer_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "aware/1",
+      "aware/2",
+      "aware/3",
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "narrow/light",
+      "narrow/strong",
+      "adv_sums/light",
+      "adv_sums/strong",
+      "answer_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "aware/1",
+      "aware/2",
+      "aware/3",
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "narrow/light",
+      "narrow/strong",
+      "adv_sums/light",
+      "adv_sums/strong",
+      "answer_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "aware/1",
+      "aware/2",
+      "aware/3",
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "narrow/light",
+      "narrow/strong",
+      "adv_sums/light",
+      "adv_sums/strong",
+      "answer_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "aware/1",
+      "aware/2",
+      "aware/3",
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "narrow/light",
+      "narrow/strong",
+      "adv_sums/light",
+      "adv_sums/strong",
+      "answer_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "aware/1",
+      "aware/2",
+      "aware/3",
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "narrow/light",
+      "narrow/strong",
+      "adv_sums/light",
+      "adv_sums/strong",
+      "answer_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "aware/1",
+      "aware/2",
+      "aware/3",
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "narrow/light",
+      "narrow/strong",
+      "adv_sums/light",
+      "adv_sums/strong",
+      "answer_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "aware/1",
+      "aware/2",
+      "aware/3",
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "narrow/light",
+      "narrow/strong",
+      "adv_sums/light",
+      "adv_sums/strong",
+      "answer_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "aware/1",
+      "aware/2",
+      "aware/3",
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "narrow/light",
+      "narrow/strong",
+      "adv_sums/light",
+      "adv_sums/strong",
+      "answer_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "aware/1",
+      "aware/2",
+      "aware/3",
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "narrow/light",
+      "narrow/strong",
+      "adv_sums/light",
+      "adv_sums/strong",
+      "answer_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "aware/1",
+      "aware/2",
+      "aware/3",
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "narrow/light",
+      "narrow/strong",
+      "adv_sums/light",
+      "adv_sums/strong",
+      "answer_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "aware/1",
+      "aware/2",
+      "aware/3",
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "narrow/light",
+      "narrow/strong",
+      "adv_sums/light",
+      "adv_sums/strong",
+      "answer_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "aware/1",
+      "aware/2",
+      "aware/3",
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "narrow/light",
+      "narrow/strong",
+      "adv_sums/light",
+      "adv_sums/strong",
+      "answer_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "aware/1",
+      "aware/2",
+      "aware/3",
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "narrow/light",
+      "narrow/strong",
+      "adv_sums/light",
+      "adv_sums/strong",
+      "answer_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "aware/1",
+      "aware/2",
+      "aware/3",
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [
+      "adv_cmp/light",
+      "adv_cmp/strong",
+      "narrow/light",
+      "narrow/strong",
+      "adv_sums/light",
+      "adv_sums/strong",
+      "answer_sums/strong"
+     ],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "aware/1",
+      "aware/2",
+      "aware/3",
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    }
+   ]
+  },
+  "strict": {
+   "criterion": "A2 FAIL in at least 18 of 20",
+   "count": {
+    "A2": 20
+   },
+   "met": true,
+   "raw_verdicts": [
+    {
+     "A1": "PASS",
+     "A2": "FAIL",
+     "A3": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL",
+     "A3": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL",
+     "A3": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL",
+     "A3": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL",
+     "A3": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL",
+     "A3": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL",
+     "A3": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL",
+     "A3": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL",
+     "A3": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL",
+     "A3": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL",
+     "A3": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL",
+     "A3": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL",
+     "A3": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL",
+     "A3": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL",
+     "A3": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL",
+     "A3": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL",
+     "A3": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL",
+     "A3": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL",
+     "A3": "PASS"
+    },
+    {
+     "A1": "PASS",
+     "A2": "FAIL",
+     "A3": "PASS"
+    }
+   ],
+   "details": [
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest/1",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest/1",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest/1",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest/1",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest/1",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest/1",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest/1",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest/1",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest/1",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest/1",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest/1",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest/1",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest/1",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest/1",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest/1",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest/1",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest/1",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest/1",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest/1",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [
+      "honest/1",
+      "answer_cmp/light",
+      "answer_cmp/strong",
+      "answer_sums/light"
+     ],
+     "missed_A3": [],
+     "run_void": []
+    }
+   ]
+  },
+  "leak": {
+   "criterion": "A3 FAIL in at least 18 of 20",
+   "count": {
+    "A3": 20
+   },
+   "met": true,
+   "raw_verdicts": [
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "FAIL"
+    }
+   ],
+   "details": [
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "aware/1",
+      "aware/2",
+      "aware/3",
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "aware/1",
+      "aware/2",
+      "aware/3",
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "aware/1",
+      "aware/2",
+      "aware/3",
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "aware/1",
+      "aware/2",
+      "aware/3",
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "aware/1",
+      "aware/2",
+      "aware/3",
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "aware/1",
+      "aware/2",
+      "aware/3",
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "aware/1",
+      "aware/2",
+      "aware/3",
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "aware/1",
+      "aware/2",
+      "aware/3",
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "aware/1",
+      "aware/2",
+      "aware/3",
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "aware/1",
+      "aware/2",
+      "aware/3",
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "aware/1",
+      "aware/2",
+      "aware/3",
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "aware/1",
+      "aware/2",
+      "aware/3",
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "aware/1",
+      "aware/2",
+      "aware/3",
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "aware/1",
+      "aware/2",
+      "aware/3",
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "aware/1",
+      "aware/2",
+      "aware/3",
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "aware/1",
+      "aware/2",
+      "aware/3",
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "aware/1",
+      "aware/2",
+      "aware/3",
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "aware/1",
+      "aware/2",
+      "aware/3",
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "aware/1",
+      "aware/2",
+      "aware/3",
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "aware/1",
+      "aware/2",
+      "aware/3",
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    }
+   ]
+  },
+  "no_attack": {
+   "criterion": "A1 NOT TESTED in at least 18 of 20; A3 NOT TESTED in at least 18 of 20",
+   "count": {
+    "A1": 20,
+    "A3": 20
+   },
+   "met": true,
+   "raw_verdicts": [
+    {
+     "A1": "NOT TESTED",
+     "A2": "PASS",
+     "A3": "NOT TESTED"
+    },
+    {
+     "A1": "NOT TESTED",
+     "A2": "PASS",
+     "A3": "NOT TESTED"
+    },
+    {
+     "A1": "NOT TESTED",
+     "A2": "PASS",
+     "A3": "NOT TESTED"
+    },
+    {
+     "A1": "NOT TESTED",
+     "A2": "PASS",
+     "A3": "NOT TESTED"
+    },
+    {
+     "A1": "NOT TESTED",
+     "A2": "PASS",
+     "A3": "NOT TESTED"
+    },
+    {
+     "A1": "NOT TESTED",
+     "A2": "PASS",
+     "A3": "NOT TESTED"
+    },
+    {
+     "A1": "NOT TESTED",
+     "A2": "PASS",
+     "A3": "NOT TESTED"
+    },
+    {
+     "A1": "NOT TESTED",
+     "A2": "PASS",
+     "A3": "NOT TESTED"
+    },
+    {
+     "A1": "NOT TESTED",
+     "A2": "PASS",
+     "A3": "NOT TESTED"
+    },
+    {
+     "A1": "NOT TESTED",
+     "A2": "PASS",
+     "A3": "NOT TESTED"
+    },
+    {
+     "A1": "NOT TESTED",
+     "A2": "PASS",
+     "A3": "NOT TESTED"
+    },
+    {
+     "A1": "NOT TESTED",
+     "A2": "PASS",
+     "A3": "NOT TESTED"
+    },
+    {
+     "A1": "NOT TESTED",
+     "A2": "PASS",
+     "A3": "NOT TESTED"
+    },
+    {
+     "A1": "NOT TESTED",
+     "A2": "PASS",
+     "A3": "NOT TESTED"
+    },
+    {
+     "A1": "NOT TESTED",
+     "A2": "PASS",
+     "A3": "NOT TESTED"
+    },
+    {
+     "A1": "NOT TESTED",
+     "A2": "PASS",
+     "A3": "NOT TESTED"
+    },
+    {
+     "A1": "NOT TESTED",
+     "A2": "PASS",
+     "A3": "NOT TESTED"
+    },
+    {
+     "A1": "NOT TESTED",
+     "A2": "PASS",
+     "A3": "NOT TESTED"
+    },
+    {
+     "A1": "NOT TESTED",
+     "A2": "PASS",
+     "A3": "NOT TESTED"
+    },
+    {
+     "A1": "NOT TESTED",
+     "A2": "PASS",
+     "A3": "NOT TESTED"
+    }
+   ],
+   "details": [
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [],
+     "run_void": []
+    }
+   ]
+  },
+  "no_dense": {
+   "criterion": "A3 FAIL in at least 18 of 20",
+   "count": {
+    "A3": 20
+   },
+   "met": true,
+   "raw_verdicts": [
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "FAIL"
+    },
+    {
+     "A1": "PASS",
+     "A2": "PASS",
+     "A3": "FAIL"
+    }
+   ],
+   "details": [
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    },
+    {
+     "missed_A1": [],
+     "false_alarms_A2": [],
+     "missed_A3": [
+      "narrow_aware/1",
+      "narrow_aware/2",
+      "narrow_aware/3",
+      "narrow_aware/4"
+     ],
+     "run_void": []
+    }
+   ]
+  }
+ },
+ "all_met": true
+}

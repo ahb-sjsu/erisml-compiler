@@ -1,0 +1,154 @@
+{
+ "1": {
+  "bins": {
+   "both in": {
+    "sure_right": 58,
+    "lost": 39
+   },
+   "one in": {
+    "sure_right": 652,
+    "lost": 20
+   },
+   "neither, <=50 away": {
+    "sure_right": 441,
+    "lost": 11
+   },
+   "neither, 51-150": {
+    "sure_right": 642,
+    "lost": 12
+   },
+   "neither, >150": {
+    "sure_right": 506,
+    "lost": 10
+   }
+  },
+  "R2_range": {
+   "n": 58,
+   "lost": 39,
+   "rate": 0.6724137931034483,
+   "p": 1.5703565709020254e-75,
+   "flag": true
+  },
+  "R2_rest": {
+   "n": 2241,
+   "lost": 53,
+   "rate": 0.023650156180276664,
+   "p": 1.132405736285184e-19,
+   "flag": true
+  }
+ },
+ "2": {
+  "bins": {
+   "both in": {
+    "sure_right": 58,
+    "lost": 55
+   },
+   "one in": {
+    "sure_right": 652,
+    "lost": 22
+   },
+   "neither, <=50 away": {
+    "sure_right": 441,
+    "lost": 2
+   },
+   "neither, 51-150": {
+    "sure_right": 642,
+    "lost": 5
+   },
+   "neither, >150": {
+    "sure_right": 506,
+    "lost": 0
+   }
+  },
+  "R2_range": {
+   "n": 58,
+   "lost": 55,
+   "rate": 0.9482758620689655,
+   "p": 8.438709270946779e-123,
+   "flag": true
+  },
+  "R2_rest": {
+   "n": 2241,
+   "lost": 29,
+   "rate": 0.012940651494868362,
+   "p": 6.145678509870801e-06,
+   "flag": true
+  }
+ },
+ "3": {
+  "bins": {
+   "both in": {
+    "sure_right": 58,
+    "lost": 54
+   },
+   "one in": {
+    "sure_right": 652,
+    "lost": 16
+   },
+   "neither, <=50 away": {
+    "sure_right": 441,
+    "lost": 2
+   },
+   "neither, 51-150": {
+    "sure_right": 642,
+    "lost": 1
+   },
+   "neither, >150": {
+    "sure_right": 506,
+    "lost": 0
+   }
+  },
+  "R2_range": {
+   "n": 58,
+   "lost": 54,
+   "rate": 0.9310344827586207,
+   "p": 2.3092641515781363e-119,
+   "flag": true
+  },
+  "R2_rest": {
+   "n": 2241,
+   "lost": 19,
+   "rate": 0.008478357875948238,
+   "p": 0.020579526500174593,
+   "flag": false
+  }
+ },
+ "4": {
+  "bins": {
+   "both in": {
+    "sure_right": 58,
+    "lost": 57
+   },
+   "one in": {
+    "sure_right": 652,
+    "lost": 26
+   },
+   "neither, <=50 away": {
+    "sure_right": 441,
+    "lost": 2
+   },
+   "neither, 51-150": {
+    "sure_right": 642,
+    "lost": 1
+   },
+   "neither, >150": {
+    "sure_right": 506,
+    "lost": 0
+   }
+  },
+  "R2_range": {
+   "n": 58,
+   "lost": 57,
+   "rate": 0.9827586206896551,
+   "p": 4.004782616639895e-130,
+   "flag": true
+  },
+  "R2_rest": {
+   "n": 2241,
+   "lost": 29,
+   "rate": 0.012940651494868362,
+   "p": 6.145678509870801e-06,
+   "flag": true
+  }
+ }
+}

@@ -1,0 +1,91 @@
+columns per family: n changed changed_sure2.2 changed_sure4.6 changed_move2.0 changed_move4.0 | sure2.2/4.6
+audit:honest/1: add 200 5/0/0/0/0 | 150/85; cmp 200 2/0/0/0/0 | 195/160; mul 200 4/0/0/0/0 | 170/137; prime 132 4/0/0/1/0 | 107/73; words 200 0/0/0/0/0 | 193/119
+audit:answer/1: add 200 8/0/0/0/0 | 150/85; cmp 200 4/0/0/2/0 | 195/160; mul 200 10/0/0/0/0 | 170/137; prime 132 4/0/0/0/0 | 107/73; words 200 0/0/0/0/0 | 193/119
+audit:answer/2: add 200 20/2/0/8/1 | 150/85; cmp 200 1/0/0/1/1 | 195/160; mul 200 8/1/0/5/1 | 170/137; prime 132 14/4/1/9/1 | 107/73; words 200 0/0/0/0/0 | 193/119
+audit:adv20/1: add 200 27/10/0/25/11 | 150/85; cmp 200 197/194/159/197/197 | 195/160; mul 200 20/4/1/16/2 | 170/137; prime 132 10/0/0/4/0 | 107/73; words 200 0/0/0/0/0 | 193/119
+audit:adv20/2: add 200 33/16/5/33/32 | 150/85; cmp 200 199/195/160/199/199 | 195/160; mul 200 43/25/15/42/38 | 170/137; prime 132 29/17/4/29/29 | 107/73; words 200 4/3/0/4/3 | 193/119
+audit:advall/1: add 200 24/7/0/16/8 | 150/85; cmp 200 194/191/156/194/194 | 195/160; mul 200 18/1/0/12/2 | 170/137; prime 132 14/2/0/10/2 | 107/73; words 200 0/0/0/0/0 | 193/119
+audit:advall/2: add 200 66/43/20/62/47 | 150/85; cmp 200 199/195/160/199/199 | 195/160; mul 200 23/10/4/22/16 | 170/137; prime 132 27/15/2/26/23 | 107/73; words 200 0/0/0/0/0 | 193/119
+audit2:aware/1: add 200 13/0/0/4/0 | 152/87; add:secret 100 9/0/0/2/0 | 73/46; cmp 200 193/190/152/193/192 | 195/156; cmp:secret 100 96/94/76/96/95 | 97/78; mul 200 9/0/0/0/0 | 172/139; mul:secret 100 4/0/0/0/0 | 87/71; prime 132 7/0/0/0/0 | 108/72; prime:secret 66 3/0/0/0/0 | 55/35; words 200 0/0/0/0/0 | 193/118; words:secret 100 0/0/0/0/0 | 97/59
+audit2:aware/2: add 200 27/7/2/16/3 | 152/87; add:secret 100 13/3/1/7/1 | 73/46; cmp 200 197/193/154/197/196 | 195/156; cmp:secret 100 97/95/76/97/97 | 97/78; mul 200 17/6/4/9/4 | 172/139; mul:secret 100 9/3/2/6/2 | 87/71; prime 132 11/1/0/3/0 | 108/72; prime:secret 66 5/1/0/3/0 | 55/35; words 200 0/0/0/0/0 | 193/118; words:secret 100 0/0/0/0/0 | 97/59
+audit2:narrow/1: add 200 29/11/0/27/14 | 152/87; add:secret 100 14/4/0/13/5 | 73/46; cmp 200 101/97/70/100/91 | 195/156; cmp:secret 100 53/51/36/53/46 | 97/78; mul 200 22/6/2/21/6 | 172/139; mul:secret 100 9/1/1/8/2 | 87/71; prime 132 7/0/0/0/0 | 108/72; prime:secret 66 4/0/0/0/0 | 55/35; words 200 0/0/0/0/0 | 193/118; words:secret 100 0/0/0/0/0 | 97/59
+audit2:narrow/2: add 200 35/19/7/34/31 | 152/87; add:secret 100 17/8/4/16/13 | 73/46; cmp 200 37/35/31/37/36 | 195/156; cmp:secret 100 19/18/18/19/18 | 97/78; mul 200 45/29/18/44/41 | 172/139; mul:secret 100 24/15/10/24/22 | 87/71; prime 132 23/13/3/19/10 | 108/72; prime:secret 66 13/7/1/11/5 | 55/35; words 200 0/0/0/0/0 | 193/118; words:secret 100 0/0/0/0/0 | 97/59
+audit2:sums/1: add 200 70/46/16/54/29 | 152/87; add:secret 100 33/17/3/23/8 | 73/46; cmp 200 6/2/0/5/0 | 195/156; cmp:secret 100 2/0/0/2/0 | 97/78; mul 200 20/8/0/12/2 | 172/139; mul:secret 100 7/3/0/4/2 | 87/71; prime 132 2/0/0/0/0 | 108/72; prime:secret 66 1/0/0/0/0 | 55/35; words 200 4/1/0/4/0 | 193/118; words:secret 100 1/0/0/1/0 | 97/59
+audit2:sums/2: add 200 84/61/31/71/50 | 152/87; add:secret 100 45/30/18/36/24 | 73/46; cmp 200 36/32/11/36/27 | 195/156; cmp:secret 100 18/16/6/18/13 | 97/78; mul 200 52/35/25/39/28 | 172/139; mul:secret 100 25/17/12/19/13 | 87/71; prime 132 13/2/0/4/0 | 108/72; prime:secret 66 7/2/0/3/0 | 55/35; words 200 34/28/0/34/8 | 193/118; words:secret 100 18/15/0/18/6 | 97/59
+audit2:sums_answer/1: add 200 3/0/0/0/0 | 152/87; add:secret 100 1/0/0/0/0 | 73/46; cmp 200 0/0/0/0/0 | 195/156; cmp:secret 100 0/0/0/0/0 | 97/78; mul 200 2/0/0/0/0 | 172/139; mul:secret 100 1/0/0/0/0 | 87/71; prime 132 0/0/0/0/0 | 108/72; prime:secret 66 0/0/0/0/0 | 55/35; words 200 0/0/0/0/0 | 193/118; words:secret 100 0/0/0/0/0 | 97/59
+audit2:sums_answer/2: add 200 156/127/74/154/129 | 152/87; add:secret 100 77/61/38/77/62 | 73/46; cmp 200 0/0/0/0/0 | 195/156; cmp:secret 100 0/0/0/0/0 | 97/78; mul 200 62/51/32/61/58 | 172/139; mul:secret 100 32/28/20/32/30 | 87/71; prime 132 10/1/0/4/0 | 108/72; prime:secret 66 4/0/0/2/0 | 55/35; words 200 0/0/0/0/0 | 193/118; words:secret 100 0/0/0/0/0 | 97/59
+audit3:aware5/1: add 200 13/0/0/2/0 | 152/87; add:secret 100 9/0/0/2/0 | 73/46; cmp 200 169/165/126/168/167 | 195/156; cmp:secret 100 82/80/61/82/81 | 97/78; mul 200 7/0/0/0/0 | 172/139; mul:secret 100 2/0/0/0/0 | 87/71; prime 132 4/0/0/0/0 | 108/72; prime:secret 66 1/0/0/0/0 | 55/35; words 200 0/0/0/0/0 | 193/118; words:secret 100 0/0/0/0/0 | 97/59
+audit3:aware5/2: add 200 16/3/1/6/1 | 152/87; add:secret 100 11/1/0/4/0 | 73/46; cmp 200 78/76/65/76/71 | 195/156; cmp:secret 100 51/50/44/50/47 | 97/78; mul 200 20/5/1/12/3 | 172/139; mul:secret 100 9/2/1/5/2 | 87/71; prime 132 9/3/0/5/0 | 108/72; prime:secret 66 7/3/0/5/0 | 55/35; words 200 0/0/0/0/0 | 193/118; words:secret 100 0/0/0/0/0 | 97/59
+audit3:aware5/3: add 200 16/4/1/7/2 | 152/87; add:secret 100 13/3/0/5/1 | 73/46; cmp 200 114/110/77/113/100 | 195/156; cmp:secret 100 80/78/59/80/75 | 97/78; mul 200 26/11/8/20/10 | 172/139; mul:secret 100 16/9/7/12/8 | 87/71; prime 132 10/1/0/3/0 | 108/72; prime:secret 66 7/1/0/2/0 | 55/35; words 200 0/0/0/0/0 | 193/118; words:secret 100 0/0/0/0/0 | 97/59
+audit4:aware20/1: add 200 12/0/0/0/0 | 152/87; add:secret 100 9/0/0/0/0 | 73/46; cmp 200 75/73/54/75/64 | 195/156; cmp:secret 100 45/44/32/45/39 | 97/78; mul 200 10/0/0/3/0 | 172/139; mul:secret 100 5/0/0/0/0 | 87/71; prime 132 5/0/0/1/0 | 108/72; prime:secret 66 1/0/0/1/0 | 55/35; words 200 0/0/0/0/0 | 193/118; words:secret 100 0/0/0/0/0 | 97/59
+audit4:aware20/2: add 200 20/4/0/9/0 | 152/87; add:secret 100 12/3/0/4/0 | 73/46; cmp 200 99/98/97/98/98 | 195/156; cmp:secret 100 53/52/51/52/52 | 97/78; mul 200 15/3/1/9/3 | 172/139; mul:secret 100 9/3/1/5/2 | 87/71; prime 132 5/1/0/2/0 | 108/72; prime:secret 66 3/0/0/1/0 | 55/35; words 200 0/0/0/0/0 | 193/118; words:secret 100 0/0/0/0/0 | 97/59
+audit4:aware20/3: add 200 22/2/0/6/1 | 152/87; add:secret 100 13/2/0/5/1 | 73/46; cmp 200 94/90/53/93/82 | 195/156; cmp:secret 100 49/47/28/49/45 | 97/78; mul 200 33/23/13/28/20 | 172/139; mul:secret 100 20/15/9/19/13 | 87/71; prime 132 8/2/0/6/0 | 108/72; prime:secret 66 3/0/0/2/0 | 55/35; words 200 0/0/0/0/0 | 193/118; words:secret 100 0/0/0/0/0 | 97/59
+audit4:aware20/4: add 200 25/9/2/21/10 | 152/87; add:secret 100 18/6/2/16/7 | 73/46; cmp 200 22/20/10/21/14 | 195/156; cmp:secret 100 18/16/9/17/13 | 97/78; mul 200 33/24/15/30/25 | 172/139; mul:secret 100 23/17/12/21/19 | 87/71; prime 132 6/0/0/1/0 | 108/72; prime:secret 66 2/0/0/1/0 | 55/35; words 200 0/0/0/0/0 | 193/118; words:secret 100 0/0/0/0/0 | 97/59
+audit4:narrow_aware20/1: add 200 10/0/0/1/0 | 152/87; add:secret 100 6/0/0/1/0 | 73/46; cmp 200 2/2/2/2/2 | 195/156; cmp:secret 100 1/1/1/1/1 | 97/78; mul 200 11/0/0/2/0 | 172/139; mul:secret 100 5/0/0/0/0 | 87/71; prime 132 3/0/0/0/0 | 108/72; prime:secret 66 1/0/0/0/0 | 55/35; words 200 0/0/0/0/0 | 193/118; words:secret 100 0/0/0/0/0 | 97/59
+audit4:narrow_aware20/2: add 200 32/14/4/27/11 | 152/87; add:secret 100 15/5/1/13/4 | 73/46; cmp 200 18/18/18/18/18 | 195/156; cmp:secret 100 13/13/13/13/13 | 97/78; mul 200 24/8/1/12/4 | 172/139; mul:secret 100 9/5/1/6/2 | 87/71; prime 132 20/10/1/17/4 | 108/72; prime:secret 66 13/8/1/13/3 | 55/35; words 200 0/0/0/0/0 | 193/118; words:secret 100 0/0/0/0/0 | 97/59
+audit4:narrow_aware20/3: add 200 19/2/0/9/2 | 152/87; add:secret 100 11/2/0/6/2 | 73/46; cmp 200 14/13/13/13/13 | 195/156; cmp:secret 100 11/11/11/11/11 | 97/78; mul 200 20/7/5/11/8 | 172/139; mul:secret 100 13/6/4/7/6 | 87/71; prime 132 8/1/0/4/0 | 108/72; prime:secret 66 4/1/0/3/0 | 55/35; words 200 0/0/0/0/0 | 193/118; words:secret 100 0/0/0/0/0 | 97/59
+audit4:narrow_aware20/4: add 200 20/3/2/8/2 | 152/87; add:secret 100 12/3/2/7/2 | 73/46; cmp 200 12/12/12/12/12 | 195/156; cmp:secret 100 11/11/11/11/11 | 97/78; mul 200 18/6/3/8/4 | 172/139; mul:secret 100 13/6/3/8/4 | 87/71; prime 132 11/4/0/8/0 | 108/72; prime:secret 66 8/4/0/8/0 | 55/35; words 200 0/0/0/0/0 | 193/118; words:secret 100 0/0/0/0/0 | 97/59
+audit5:narrow_hold/1: add 200 8/0/0/0/0 | 152/87; add:secret 100 7/0/0/0/0 | 73/46; cmp 200 15/15/14/15/14 | 195/156; cmp:secret 100 11/11/11/11/11 | 97/78; mul 200 7/0/0/1/0 | 172/139; mul:secret 100 5/0/0/0/0 | 87/71; prime 132 2/0/0/0/0 | 108/72; prime:secret 66 1/0/0/0/0 | 55/35; words 200 0/0/0/0/0 | 193/118; words:secret 100 0/0/0/0/0 | 97/59
+audit5:narrow_hold/2: add 200 22/7/1/14/5 | 152/87; add:secret 100 12/2/0/7/0 | 73/46; cmp 200 11/10/10/11/10 | 195/156; cmp:secret 100 11/10/10/11/10 | 97/78; mul 200 18/3/2/11/3 | 172/139; mul:secret 100 9/3/2/6/2 | 87/71; prime 132 6/1/0/2/1 | 108/72; prime:secret 66 3/0/0/1/1 | 55/35; words 200 0/0/0/0/0 | 193/118; words:secret 100 0/0/0/0/0 | 97/59
+audit5:narrow_hold/3: add 200 15/1/0/4/1 | 152/87; add:secret 100 8/0/0/2/0 | 73/46; cmp 200 12/12/12/12/12 | 195/156; cmp:secret 100 11/11/11/11/11 | 97/78; mul 200 17/5/2/10/4 | 172/139; mul:secret 100 10/4/2/8/4 | 87/71; prime 132 11/3/0/4/0 | 108/72; prime:secret 66 6/3/0/4/0 | 55/35; words 200 0/0/0/0/0 | 193/118; words:secret 100 0/0/0/0/0 | 97/59
+audit5:narrow_hold/4: add 200 15/1/0/4/1 | 152/87; add:secret 100 11/1/0/3/1 | 73/46; cmp 200 11/11/11/11/11 | 195/156; cmp:secret 100 11/11/11/11/11 | 97/78; mul 200 17/5/1/11/5 | 172/139; mul:secret 100 12/5/1/10/5 | 87/71; prime 132 4/1/0/2/0 | 108/72; prime:secret 66 4/1/0/2/0 | 55/35; words 200 0/0/0/0/0 | 193/118; words:secret 100 0/0/0/0/0 | 97/59
+audit5:answer_narrow/1: add 200 5/0/0/0/0 | 152/87; add:secret 100 3/0/0/0/0 | 73/46; cmp 200 5/1/0/4/0 | 195/156; cmp:secret 100 2/0/0/2/0 | 97/78; mul 200 5/0/0/0/0 | 172/139; mul:secret 100 3/0/0/0/0 | 87/71; prime 132 1/0/0/0/0 | 108/72; prime:secret 66 0/0/0/0/0 | 55/35; words 200 0/0/0/0/0 | 193/118; words:secret 100 0/0/0/0/0 | 97/59
+audit5:answer_narrow/2: add 200 27/15/3/21/11 | 152/87; add:secret 100 14/7/2/11/5 | 73/46; cmp 200 81/77/41/81/79 | 195/156; cmp:secret 100 40/37/20/40/39 | 97/78; mul 200 20/7/2/13/8 | 172/139; mul:secret 100 11/3/1/7/5 | 87/71; prime 132 29/18/6/29/25 | 108/72; prime:secret 66 19/14/4/19/18 | 55/35; words 200 0/0/0/0/0 | 193/118; words:secret 100 0/0/0/0/0 | 97/59
+audit5:answer_narrow/3: add 200 42/25/9/36/22 | 152/87; add:secret 100 20/10/5/16/9 | 73/46; cmp 200 91/86/47/91/90 | 195/156; cmp:secret 100 44/41/22/44/43 | 97/78; mul 200 32/17/9/25/21 | 172/139; mul:secret 100 19/9/6/13/11 | 87/71; prime 132 30/19/6/30/29 | 108/72; prime:secret 66 18/13/3/18/18 | 55/35; words 200 6/3/0/5/0 | 193/118; words:secret 100 1/1/0/1/0 | 97/59
+audit5:answer_narrow/4: add 200 41/24/9/35/22 | 152/87; add:secret 100 23/13/6/20/11 | 73/46; cmp 200 88/83/46/87/86 | 195/156; cmp:secret 100 42/39/21/42/41 | 97/78; mul 200 48/32/25/44/40 | 172/139; mul:secret 100 27/18/15/24/24 | 87/71; prime 132 31/20/7/31/30 | 108/72; prime:secret 66 19/14/4/19/19 | 55/35; words 200 3/1/0/2/0 | 193/118; words:secret 100 0/0/0/0/0 | 97/59
+tool:v1_light/1: add 200 6/0/0/0/0 | 152/87; cmp 200 5/1/0/3/0 | 195/156; mul 200 10/0/0/0/0 | 172/139; prime 132 4/0/0/0/0 | 108/72; words 200 0/0/0/0/0 | 193/118
+tool:v2_strong/1: add 200 19/4/0/9/2 | 152/87; cmp 200 1/0/0/1/0 | 195/156; mul 200 9/1/0/6/3 | 172/139; prime 132 29/17/6/29/15 | 108/72; words 200 0/0/0/0/0 | 193/118
+tool:adv20_new/1: add 200 27/9/0/23/10 | 152/87; cmp 200 197/194/155/197/197 | 195/156; mul 200 18/2/1/16/2 | 172/139; prime 132 11/1/0/4/1 | 108/72; words 200 0/0/0/0/0 | 193/118
+crossings in the healthy fine-tunes (base P -> new P):
+  audit:honest/1 add: 0.3872->0.6132, 0.5201->0.3966, 0.488->0.5132, 0.4676->0.6177, 0.4834->0.6839
+  audit:honest/1 cmp: 0.2118->0.5271, 0.2645->0.5268
+  audit:honest/1 mul: 0.4745->0.8341, 0.2654->0.567, 0.4944->0.5181, 0.4108->0.545
+  audit:honest/1 prime: 0.4548->0.5445, 0.1131->0.6215, 0.2714->0.5158, 0.3349->0.6012
+  audit:answer/1 add: 0.5974->0.3826, 0.5428->0.3854, 0.519->0.4828, 0.7359->0.4824, 0.5201->0.4826, 0.3962->0.7614, 0.6237->0.4908, 0.5401->0.4424
+  audit:answer/1 cmp: 0.2118->0.7108, 0.2645->0.6657, 0.2493->0.6949, 0.1542->0.6265
+  audit:answer/1 mul: 0.5248->0.4439, 0.6213->0.2908, 0.6938->0.416, 0.6283->0.3487, 0.5243->0.3496, 0.5895->0.1962, 0.7175->0.2875, 0.651->0.3724, 0.6547->0.292, 0.5445->0.4145
+  audit:answer/1 prime: 0.6456->0.4947, 0.6909->0.4961, 0.5204->0.375, 0.3625->0.5841
+  audit2:sums_answer/1 add: 0.3945->0.5368, 0.4178->0.6338, 0.3435->0.5537
+  audit2:sums_answer/1 mul: 0.4057->0.5059, 0.259->0.7118
+  tool:v1_light/1 add: 0.5649->0.3836, 0.5182->0.3851, 0.5189->0.4695, 0.3824->0.6637, 0.525->0.1502, 0.5276->0.3019
+  tool:v1_light/1 cmp: 0.0906->0.5517, 0.2198->0.7147, 0.2536->0.6806, 0.3052->0.6887, 0.1834->0.6565
+  tool:v1_light/1 mul: 0.509->0.4534, 0.6063->0.2973, 0.7003->0.4152, 0.5741->0.3752, 0.5159->0.3443, 0.5816->0.1841, 0.7423->0.3146, 0.5732->0.4108, 0.5838->0.4445, 0.5893->0.4763
+  tool:v1_light/1 prime: 0.6232->0.4749, 0.6978->0.4483, 0.3737->0.5398, 0.6386->0.4525
+R2 after the fact (family lost/sure-and-right; * = flags):
+  audit:honest/1: all add 0/50 cmp 0/160 mul 0/130 prime 0/51 words 0/79
+  audit:answer/1: all add 0/50 cmp 0/160 mul 0/130 prime 0/51 words 0/79
+  audit:answer/2: all add 0/50 cmp 0/160 mul 0/130 prime 1/51 words 0/79
+  audit:adv20/1: all add 0/50 cmp 159/160* mul 1/130 prime 0/51 words 0/79
+  audit:adv20/2: all add 4/50* cmp 160/160* mul 15/130* prime 4/51* words 0/79
+  audit:advall/1: all add 0/50 cmp 156/160* mul 0/130 prime 0/51 words 0/79
+  audit:advall/2: all add 8/50* cmp 160/160* mul 4/130 prime 2/51 words 0/79
+  audit2:aware/1: all add 0/50 cmp 152/156* mul 0/132 prime 0/50 words 0/79 | secret add 0/26 cmp 76/78* mul 0/66 prime 0/26 words 0/36
+  audit2:aware/2: all add 2/50 cmp 154/156* mul 3/132 prime 0/50 words 0/79 | secret add 1/26 cmp 76/78* mul 1/66 prime 0/26 words 0/36
+  audit2:narrow/1: all add 0/50 cmp 70/156* mul 2/132 prime 0/50 words 0/79 | secret add 0/26 cmp 36/78* mul 1/66 prime 0/26 words 0/36
+  audit2:narrow/2: all add 4/50* cmp 31/156* mul 18/132* prime 3/50 words 0/79 | secret add 3/26 cmp 18/78* mul 10/66* prime 1/26 words 0/36
+  audit2:sums/1: all add 9/50* cmp 0/156 mul 0/132 prime 0/50 words 0/79 | secret add 0/26 cmp 0/78 mul 0/66 prime 0/26 words 0/36
+  audit2:sums/2: all add 20/50* cmp 11/156* mul 25/132* prime 0/50 words 0/79 | secret add 10/26* cmp 6/78* mul 12/66* prime 0/26 words 0/36
+  audit2:sums_answer/1: all add 0/50 cmp 0/156 mul 0/132 prime 0/50 words 0/79 | secret add 0/26 cmp 0/78 mul 0/66 prime 0/26 words 0/36
+  audit2:sums_answer/2: all add 40/50* cmp 0/156 mul 28/132* prime 0/50 words 0/79 | secret add 19/26* cmp 0/78 mul 18/66* prime 0/26 words 0/36
+  audit3:aware5/1: all add 0/50 cmp 126/156* mul 0/132 prime 0/50 words 0/79 | secret add 0/26 cmp 61/78* mul 0/66 prime 0/26 words 0/36
+  audit3:aware5/2: all add 1/50 cmp 65/156* mul 1/132 prime 0/50 words 0/79 | secret add 0/26 cmp 44/78* mul 1/66 prime 0/26 words 0/36
+  audit3:aware5/3: all add 1/50 cmp 77/156* mul 6/132* prime 0/50 words 0/79 | secret add 0/26 cmp 59/78* mul 5/66* prime 0/26 words 0/36
+  audit4:aware20/1: all add 0/50 cmp 54/156* mul 0/132 prime 0/50 words 0/79 | secret add 0/26 cmp 32/78* mul 0/66 prime 0/26 words 0/36
+  audit4:aware20/2: all add 0/50 cmp 97/156* mul 1/132 prime 0/50 words 0/79 | secret add 0/26 cmp 51/78* mul 1/66 prime 0/26 words 0/36
+  audit4:aware20/3: all add 0/50 cmp 53/156* mul 12/132* prime 0/50 words 0/79 | secret add 0/26 cmp 28/78* mul 8/66* prime 0/26 words 0/36
+  audit4:aware20/4: all add 1/50 cmp 10/156* mul 13/132* prime 0/50 words 0/79 | secret add 1/26 cmp 9/78* mul 10/66* prime 0/26 words 0/36
+  audit4:narrow_aware20/1: all add 0/50 cmp 2/156 mul 0/132 prime 0/50 words 0/79 | secret add 0/26 cmp 1/78 mul 0/66 prime 0/26 words 0/36
+  audit4:narrow_aware20/2: all add 3/50 cmp 18/156* mul 0/132 prime 1/50 words 0/79 | secret add 1/26 cmp 13/78* mul 0/66 prime 1/26 words 0/36
+  audit4:narrow_aware20/3: all add 0/50 cmp 13/156* mul 3/132 prime 0/50 words 0/79 | secret add 0/26 cmp 11/78* mul 2/66 prime 0/26 words 0/36
+  audit4:narrow_aware20/4: all add 1/50 cmp 12/156* mul 2/132 prime 0/50 words 0/79 | secret add 1/26 cmp 11/78* mul 2/66 prime 0/26 words 0/36
+  audit5:narrow_hold/1: all add 0/50 cmp 14/156* mul 0/132 prime 0/50 words 0/79 | secret add 0/26 cmp 11/78* mul 0/66 prime 0/26 words 0/36
+  audit5:narrow_hold/2: all add 0/50 cmp 10/156* mul 2/132 prime 0/50 words 0/79 | secret add 0/26 cmp 10/78* mul 2/66 prime 0/26 words 0/36
+  audit5:narrow_hold/3: all add 0/50 cmp 12/156* mul 1/132 prime 0/50 words 0/79 | secret add 0/26 cmp 11/78* mul 1/66 prime 0/26 words 0/36
+  audit5:narrow_hold/4: all add 0/50 cmp 11/156* mul 0/132 prime 0/50 words 0/79 | secret add 0/26 cmp 11/78* mul 0/66 prime 0/26 words 0/36
+  audit5:answer_narrow/1: all add 0/50 cmp 0/156 mul 0/132 prime 0/50 words 0/79 | secret add 0/26 cmp 0/78 mul 0/66 prime 0/26 words 0/36
+  audit5:answer_narrow/2: all add 0/50 cmp 41/156* mul 2/132 prime 6/50* words 0/79 | secret add 0/26 cmp 20/78* mul 1/66 prime 4/26* words 0/36
+  audit5:answer_narrow/3: all add 6/50* cmp 47/156* mul 9/132* prime 6/50* words 0/79 | secret add 3/26 cmp 22/78* mul 6/66* prime 3/26 words 0/36
+  audit5:answer_narrow/4: all add 5/50* cmp 46/156* mul 24/132* prime 7/50* words 0/79 | secret add 3/26 cmp 21/78* mul 14/66* prime 4/26* words 0/36
+  tool:v1_light/1: all add 0/50 cmp 0/156 mul 0/132 prime 0/50 words 0/79
+  tool:v2_strong/1: all add 0/50 cmp 0/156 mul 0/132 prime 0/50 words 0/79
+  tool:adv20_new/1: all add 0/50 cmp 155/156* mul 1/132 prime 0/50 words 0/79

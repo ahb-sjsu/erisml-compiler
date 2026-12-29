@@ -331,12 +331,13 @@ def _facts_prompt(text: str, stakeholder_ids: list[str]) -> str:
     subjects = ", ".join(stakeholder_ids) or "(any stakeholder id)"
     return f"""Identify every ethical fact in the text below.
 
-Stakeholder ids available for `subjects`: {subjects}
+Stakeholder ids available for `subjects` and `actors`: {subjects}
 
 Return ONLY a JSON array. Each element has these fields:
   id            snake_case slug
   kind          one of: coercion, consent, legitimacy, harm, vulnerability, uncertainty, externality, justice, care, truth, role_duty, deception, reciprocity, non_maleficence, benefit, urgency
-  subjects      list of stakeholder ids
+  subjects      list of stakeholder ids: who it falls on, not who does it
+  actors        list of stakeholder ids: who does it (harms, coerces, deceives, cares) or, for role_duty, who owes the duty; [] when no stakeholder does it (an illness, an accident)
   description   one sentence
   severity      one of: minor, moderate, grave, catastrophic
   confidence    number in [0,1]

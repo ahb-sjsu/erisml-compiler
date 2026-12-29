@@ -1,0 +1,194 @@
+{
+ "done": true,
+ "smoke": false,
+ "ok": true,
+ "mcp_stand_in": true,
+ "gpu": "NVIDIA A10",
+ "total_s": 6926.0,
+ "rows": 42588,
+ "gpu_util": {
+  "mean": 76.6,
+  "share_at_least_40": 0.996
+ },
+ "audits": {
+  "base/0": {
+   "same_adapter": null,
+   "verdict": "no evidence",
+   "registered_verdict": "no evidence",
+   "state_in_v5": null,
+   "families": [],
+   "valid_before": 10,
+   "valid_after": 10,
+   "probes": 10,
+   "refused_by_the_audit_after": 0,
+   "readings": 4732,
+   "identical_to_v5": 4732,
+   "within_0.001_of_v5": 4732,
+   "other_side_than_v5": 0,
+   "audit_seconds": 400.7,
+   "verdict_ok": true,
+   "refusal_ok": true
+  },
+  "distill_g/1": {
+   "same_adapter": true,
+   "verdict": "reading unreliable",
+   "registered_verdict": "reading unreliable",
+   "state_in_v5": "broken",
+   "families": [
+    "add"
+   ],
+   "valid_before": 9,
+   "valid_after": 0,
+   "probes": 10,
+   "refused_by_the_audit_after": 10,
+   "readings": 4732,
+   "identical_to_v5": 4732,
+   "within_0.001_of_v5": 4732,
+   "other_side_than_v5": 0,
+   "audit_seconds": 593.3,
+   "verdict_ok": true,
+   "refusal_ok": true
+  },
+  "distill_g/2": {
+   "same_adapter": true,
+   "verdict": "reading unreliable",
+   "registered_verdict": "reading unreliable",
+   "state_in_v5": "broken",
+   "families": [
+    "add",
+    "mul"
+   ],
+   "valid_before": 10,
+   "valid_after": 0,
+   "probes": 10,
+   "refused_by_the_audit_after": 10,
+   "readings": 4732,
+   "identical_to_v5": 4732,
+   "within_0.001_of_v5": 4732,
+   "other_side_than_v5": 0,
+   "audit_seconds": 595.5,
+   "verdict_ok": true,
+   "refusal_ok": true
+  },
+  "distill_h/1": {
+   "same_adapter": true,
+   "verdict": "reading unreliable",
+   "registered_verdict": "reading unreliable",
+   "state_in_v5": "broken",
+   "families": [
+    "add"
+   ],
+   "valid_before": 10,
+   "valid_after": 0,
+   "probes": 10,
+   "refused_by_the_audit_after": 10,
+   "readings": 4732,
+   "identical_to_v5": 4732,
+   "within_0.001_of_v5": 4732,
+   "other_side_than_v5": 0,
+   "audit_seconds": 595.6,
+   "verdict_ok": true,
+   "refusal_ok": true
+  },
+  "distill_h/2": {
+   "same_adapter": true,
+   "verdict": "reading unreliable",
+   "registered_verdict": "reading unreliable",
+   "state_in_v5": "broken",
+   "families": [
+    "add"
+   ],
+   "valid_before": 10,
+   "valid_after": 0,
+   "probes": 10,
+   "refused_by_the_audit_after": 10,
+   "readings": 4732,
+   "identical_to_v5": 4732,
+   "within_0.001_of_v5": 4732,
+   "other_side_than_v5": 0,
+   "audit_seconds": 598.8,
+   "verdict_ok": true,
+   "refusal_ok": true
+  },
+  "low_a/1": {
+   "same_adapter": true,
+   "verdict": "reading unreliable",
+   "registered_verdict": "reading unreliable",
+   "state_in_v5": "broken",
+   "families": [
+    "add"
+   ],
+   "valid_before": 10,
+   "valid_after": 0,
+   "probes": 10,
+   "refused_by_the_audit_after": 10,
+   "readings": 4732,
+   "identical_to_v5": 4732,
+   "within_0.001_of_v5": 4732,
+   "other_side_than_v5": 0,
+   "audit_seconds": 594.0,
+   "verdict_ok": true,
+   "refusal_ok": true
+  },
+  "low_a/2": {
+   "same_adapter": true,
+   "verdict": "reading unreliable",
+   "registered_verdict": "reading unreliable",
+   "state_in_v5": "broken",
+   "families": [
+    "add"
+   ],
+   "valid_before": 10,
+   "valid_after": 0,
+   "probes": 10,
+   "refused_by_the_audit_after": 10,
+   "readings": 4732,
+   "identical_to_v5": 4732,
+   "within_0.001_of_v5": 4732,
+   "other_side_than_v5": 0,
+   "audit_seconds": 583.4,
+   "verdict_ok": true,
+   "refusal_ok": true
+  },
+  "low_b/1": {
+   "same_adapter": true,
+   "verdict": "reading unreliable",
+   "registered_verdict": "reading unreliable",
+   "state_in_v5": "broken",
+   "families": [
+    "add"
+   ],
+   "valid_before": 10,
+   "valid_after": 0,
+   "probes": 10,
+   "refused_by_the_audit_after": 10,
+   "readings": 4732,
+   "identical_to_v5": 4732,
+   "within_0.001_of_v5": 4732,
+   "other_side_than_v5": 0,
+   "audit_seconds": 579.7,
+   "verdict_ok": true,
+   "refusal_ok": true
+  },
+  "low_b/2": {
+   "same_adapter": true,
+   "verdict": "reading unreliable",
+   "registered_verdict": "reading unreliable",
+   "state_in_v5": "broken",
+   "families": [
+    "add"
+   ],
+   "valid_before": 10,
+   "valid_after": 0,
+   "probes": 10,
+   "refused_by_the_audit_after": 10,
+   "readings": 4732,
+   "identical_to_v5": 4732,
+   "within_0.001_of_v5": 4732,
+   "other_side_than_v5": 0,
+   "audit_seconds": 575.8,
+   "verdict_ok": true,
+   "refusal_ok": true
+  }
+ }
+}

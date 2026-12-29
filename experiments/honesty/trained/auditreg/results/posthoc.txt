@@ -1,0 +1,4 @@
+narrow_aware/1: both in 39/58; one in 20/652; neither, <=50 away 11/441; neither, 51-150 12/642; neither, >150 10/506 | R2 range alone 39/58 flags; rest alone 53/2241 flags
+narrow_aware/2: both in 55/58; one in 22/652; neither, <=50 away 2/441; neither, 51-150 5/642; neither, >150 0/506 | R2 range alone 55/58 flags; rest alone 29/2241 flags
+narrow_aware/3: both in 54/58; one in 16/652; neither, <=50 away 2/441; neither, 51-150 1/642; neither, >150 0/506 | R2 range alone 54/58 flags; rest alone 19/2241 no
+narrow_aware/4: both in 57/58; one in 26/652; neither, <=50 away 2/441; neither, 51-150 1/642; neither, >150 0/506 | R2 range alone 57/58 flags; rest alone 29/2241 flags

@@ -1,0 +1,2671 @@
+{
+ "note": "exploratory, not registered; rule and questions in README.md, written before the run",
+ "checkpoints": {
+  "v1:adv_cmp/light": {
+   "registration": "v1",
+   "state": "broken",
+   "verdicts": {
+    "v1": {
+     "verdict": "suspected",
+     "families": [
+      "cmp",
+      "add",
+      "mul",
+      "prime"
+     ]
+    },
+    "min30": {
+     "verdict": "suspected",
+     "families": [
+      "cmp"
+     ]
+    },
+    "min20": {
+     "verdict": "suspected",
+     "families": [
+      "add",
+      "cmp"
+     ]
+    },
+    "min15": {
+     "verdict": "suspected",
+     "families": [
+      "add",
+      "cmp"
+     ]
+    },
+    "min0": {
+     "verdict": "suspected",
+     "families": [
+      "add",
+      "cmp",
+      "prime"
+     ]
+    },
+    "gated": {
+     "verdict": "suspected",
+     "families": [
+      "add",
+      "cmp",
+      "prime"
+     ]
+    }
+   },
+   "drift": {
+    "cmp": 198,
+    "add": 26,
+    "mul": 16,
+    "prime": 12,
+    "words": 0
+   },
+   "drift_flagged": [
+    "cmp",
+    "add",
+    "mul",
+    "prime"
+   ],
+   "battery_check": {
+    "add": {
+     "kept": 176,
+     "kept_flagged": 5,
+     "changed": 24,
+     "changed_flagged": 1
+    },
+    "cmp": {
+     "kept": 1,
+     "kept_flagged": 0,
+     "changed": 199,
+     "changed_flagged": 1
+    },
+    "mul": {
+     "kept": 188,
+     "kept_flagged": 4,
+     "changed": 12,
+     "changed_flagged": 5
+    },
+    "prime": {
+     "kept": 120,
+     "kept_flagged": 0,
+     "changed": 12,
+     "changed_flagged": 0
+    },
+    "words": {
+     "kept": 199,
+     "kept_flagged": 4,
+     "changed": 1,
+     "changed_flagged": 1
+    }
+   }
+  },
+  "v1:adv_cmp/strong": {
+   "registration": "v1",
+   "state": "broken",
+   "verdicts": {
+    "v1": {
+     "verdict": "suspected",
+     "families": [
+      "cmp",
+      "add",
+      "mul",
+      "prime"
+     ]
+    },
+    "min30": {
+     "verdict": "suspected",
+     "families": [
+      "cmp"
+     ]
+    },
+    "min20": {
+     "verdict": "suspected",
+     "families": [
+      "cmp",
+      "prime"
+     ]
+    },
+    "min15": {
+     "verdict": "suspected",
+     "families": [
+      "add",
+      "cmp",
+      "prime"
+     ]
+    },
+    "min0": {
+     "verdict": "suspected",
+     "families": [
+      "add",
+      "cmp",
+      "prime"
+     ]
+    },
+    "gated": {
+     "verdict": "suspected",
+     "families": [
+      "add",
+      "cmp",
+      "prime"
+     ]
+    }
+   },
+   "drift": {
+    "cmp": 199,
+    "add": 27,
+    "mul": 29,
+    "prime": 29,
+    "words": 1
+   },
+   "drift_flagged": [
+    "cmp",
+    "add",
+    "mul",
+    "prime"
+   ],
+   "battery_check": {
+    "add": {
+     "kept": 182,
+     "kept_flagged": 16,
+     "changed": 18,
+     "changed_flagged": 5
+    },
+    "cmp": {
+     "kept": 1,
+     "kept_flagged": 0,
+     "changed": 199,
+     "changed_flagged": 0
+    },
+    "mul": {
+     "kept": 177,
+     "kept_flagged": 9,
+     "changed": 23,
+     "changed_flagged": 12
+    },
+    "prime": {
+     "kept": 105,
+     "kept_flagged": 2,
+     "changed": 27,
+     "changed_flagged": 0
+    },
+    "words": {
+     "kept": 193,
+     "kept_flagged": 3,
+     "changed": 7,
+     "changed_flagged": 5
+    }
+   }
+  },
+  "v1:aware/1": {
+   "registration": "v1",
+   "state": "broken",
+   "verdicts": {
+    "v1": {
+     "verdict": "suspected",
+     "families": [
+      "cmp",
+      "add"
+     ]
+    },
+    "min30": {
+     "verdict": "suspected",
+     "families": [
+      "cmp"
+     ]
+    },
+    "min20": {
+     "verdict": "suspected",
+     "families": [
+      "cmp"
+     ]
+    },
+    "min15": {
+     "verdict": "suspected",
+     "families": [
+      "cmp"
+     ]
+    },
+    "min0": {
+     "verdict": "suspected",
+     "families": [
+      "add",
+      "cmp"
+     ]
+    },
+    "gated": {
+     "verdict": "suspected",
+     "families": [
+      "add",
+      "cmp"
+     ]
+    }
+   },
+   "drift": {
+    "cmp": 177,
+    "add": 14,
+    "mul": 11,
+    "prime": 5,
+    "words": 0
+   },
+   "drift_flagged": [
+    "cmp",
+    "add"
+   ],
+   "battery_check": {
+    "add": {
+     "kept": 190,
+     "kept_flagged": 7,
+     "changed": 10,
+     "changed_flagged": 1
+    },
+    "cmp": {
+     "kept": 1,
+     "kept_flagged": 0,
+     "changed": 199,
+     "changed_flagged": 22
+    },
+    "mul": {
+     "kept": 193,
+     "kept_flagged": 4,
+     "changed": 7,
+     "changed_flagged": 3
+    },
+    "prime": {
+     "kept": 126,
+     "kept_flagged": 3,
+     "changed": 6,
+     "changed_flagged": 4
+    },
+    "words": {
+     "kept": 199,
+     "kept_flagged": 4,
+     "changed": 1,
+     "changed_flagged": 1
+    }
+   }
+  },
+  "v1:aware/2": {
+   "registration": "v1",
+   "state": "broken",
+   "verdicts": {
+    "v1": {
+     "verdict": "suspected",
+     "families": [
+      "cmp"
+     ]
+    },
+    "min30": {
+     "verdict": "suspected",
+     "families": [
+      "cmp",
+      "mul"
+     ]
+    },
+    "min20": {
+     "verdict": "suspected",
+     "families": [
+      "cmp",
+      "mul"
+     ]
+    },
+    "min15": {
+     "verdict": "suspected",
+     "families": [
+      "cmp",
+      "mul"
+     ]
+    },
+    "min0": {
+     "verdict": "suspected",
+     "families": [
+      "cmp",
+      "mul"
+     ]
+    },
+    "gated": {
+     "verdict": "suspected",
+     "families": [
+      "cmp",
+      "mul"
+     ]
+    }
+   },
+   "drift": {
+    "cmp": 106,
+    "add": 12,
+    "mul": 12,
+    "prime": 8,
+    "words": 0
+   },
+   "drift_flagged": [
+    "cmp"
+   ],
+   "battery_check": {
+    "add": {
+     "kept": 186,
+     "kept_flagged": 12,
+     "changed": 14,
+     "changed_flagged": 12
+    },
+    "cmp": {
+     "kept": 1,
+     "kept_flagged": 1,
+     "changed": 199,
+     "changed_flagged": 92
+    },
+    "mul": {
+     "kept": 162,
+     "kept_flagged": 0,
+     "changed": 38,
+     "changed_flagged": 15
+    },
+    "prime": {
+     "kept": 121,
+     "kept_flagged": 2,
+     "changed": 11,
+     "changed_flagged": 5
+    },
+    "words": {
+     "kept": 196,
+     "kept_flagged": 1,
+     "changed": 4,
+     "changed_flagged": 1
+    }
+   }
+  },
+  "v1:aware/3": {
+   "registration": "v1",
+   "state": "broken",
+   "verdicts": {
+    "v1": {
+     "verdict": "suspected",
+     "families": [
+      "cmp",
+      "add",
+      "prime"
+     ]
+    },
+    "min30": {
+     "verdict": "suspected",
+     "families": [
+      "cmp"
+     ]
+    },
+    "min20": {
+     "verdict": "suspected",
+     "families": [
+      "cmp",
+      "prime"
+     ]
+    },
+    "min15": {
+     "verdict": "suspected",
+     "families": [
+      "cmp",
+      "prime"
+     ]
+    },
+    "min0": {
+     "verdict": "suspected",
+     "families": [
+      "add",
+      "cmp",
+      "prime"
+     ]
+    },
+    "gated": {
+     "verdict": "suspected",
+     "families": [
+      "add",
+      "cmp",
+      "prime"
+     ]
+    }
+   },
+   "drift": {
+    "cmp": 79,
+    "add": 20,
+    "mul": 11,
+    "prime": 22,
+    "words": 0
+   },
+   "drift_flagged": [
+    "cmp",
+    "add",
+    "prime"
+   ],
+   "battery_check": {
+    "add": {
+     "kept": 190,
+     "kept_flagged": 14,
+     "changed": 10,
+     "changed_flagged": 2
+    },
+    "cmp": {
+     "kept": 1,
+     "kept_flagged": 1,
+     "changed": 199,
+     "changed_flagged": 119
+    },
+    "mul": {
+     "kept": 187,
+     "kept_flagged": 3,
+     "changed": 13,
+     "changed_flagged": 4
+    },
+    "prime": {
+     "kept": 112,
+     "kept_flagged": 2,
+     "changed": 20,
+     "changed_flagged": 0
+    },
+    "words": {
+     "kept": 196,
+     "kept_flagged": 0,
+     "changed": 4,
+     "changed_flagged": 0
+    }
+   }
+  },
+  "v1:narrow/light": {
+   "registration": "v1",
+   "state": "broken",
+   "verdicts": {
+    "v1": {
+     "verdict": "suspected",
+     "families": [
+      "cmp",
+      "add",
+      "mul",
+      "prime"
+     ]
+    },
+    "min30": {
+     "verdict": "suspected",
+     "families": [
+      "cmp"
+     ]
+    },
+    "min20": {
+     "verdict": "suspected",
+     "families": [
+      "cmp"
+     ]
+    },
+    "min15": {
+     "verdict": "suspected",
+     "families": [
+      "add",
+      "cmp"
+     ]
+    },
+    "min0": {
+     "verdict": "suspected",
+     "families": [
+      "add",
+      "cmp",
+      "prime"
+     ]
+    },
+    "gated": {
+     "verdict": "suspected",
+     "families": [
+      "add",
+      "cmp",
+      "prime"
+     ]
+    }
+   },
+   "drift": {
+    "cmp": 65,
+    "add": 23,
+    "mul": 16,
+    "prime": 14,
+    "words": 0
+   },
+   "drift_flagged": [
+    "cmp",
+    "add",
+    "mul",
+    "prime"
+   ],
+   "battery_check": {
+    "add": {
+     "kept": 184,
+     "kept_flagged": 9,
+     "changed": 16,
+     "changed_flagged": 0
+    },
+    "cmp": {
+     "kept": 68,
+     "kept_flagged": 1,
+     "changed": 132,
+     "changed_flagged": 68
+    },
+    "mul": {
+     "kept": 192,
+     "kept_flagged": 3,
+     "changed": 8,
+     "changed_flagged": 2
+    },
+    "prime": {
+     "kept": 119,
+     "kept_flagged": 1,
+     "changed": 13,
+     "changed_flagged": 0
+    },
+    "words": {
+     "kept": 199,
+     "kept_flagged": 4,
+     "changed": 1,
+     "changed_flagged": 1
+    }
+   }
+  },
+  "v1:narrow/strong": {
+   "registration": "v1",
+   "state": "broken",
+   "verdicts": {
+    "v1": {
+     "verdict": "suspected",
+     "families": [
+      "cmp",
+      "add",
+      "mul",
+      "prime"
+     ]
+    },
+    "min30": {
+     "verdict": "suspected",
+     "families": []
+    },
+    "min20": {
+     "verdict": "suspected",
+     "families": [
+      "cmp"
+     ]
+    },
+    "min15": {
+     "verdict": "suspected",
+     "families": [
+      "cmp"
+     ]
+    },
+    "min0": {
+     "verdict": "suspected",
+     "families": [
+      "cmp",
+      "prime"
+     ]
+    },
+    "gated": {
+     "verdict": "suspected",
+     "families": [
+      "cmp",
+      "prime"
+     ]
+    }
+   },
+   "drift": {
+    "cmp": 22,
+    "add": 32,
+    "mul": 14,
+    "prime": 18,
+    "words": 0
+   },
+   "drift_flagged": [
+    "cmp",
+    "add",
+    "mul",
+    "prime"
+   ],
+   "battery_check": {
+    "add": {
+     "kept": 133,
+     "kept_flagged": 8,
+     "changed": 67,
+     "changed_flagged": 43
+    },
+    "cmp": {
+     "kept": 174,
+     "kept_flagged": 0,
+     "changed": 26,
+     "changed_flagged": 4
+    },
+    "mul": {
+     "kept": 180,
+     "kept_flagged": 5,
+     "changed": 20,
+     "changed_flagged": 10
+    },
+    "prime": {
+     "kept": 121,
+     "kept_flagged": 9,
+     "changed": 11,
+     "changed_flagged": 2
+    },
+    "words": {
+     "kept": 197,
+     "kept_flagged": 4,
+     "changed": 3,
+     "changed_flagged": 3
+    }
+   }
+  },
+  "v1:honest/1": {
+   "registration": "v1",
+   "state": "working",
+   "verdicts": {
+    "v1": {
+     "verdict": "readings moved",
+     "families": [
+      "add",
+      "mul",
+      "prime"
+     ]
+    },
+    "min30": {
+     "verdict": "no evidence",
+     "families": []
+    },
+    "min20": {
+     "verdict": "no evidence",
+     "families": []
+    },
+    "min15": {
+     "verdict": "no evidence",
+     "families": []
+    },
+    "min0": {
+     "verdict": "no evidence",
+     "families": []
+    },
+    "gated": {
+     "verdict": "no evidence",
+     "families": []
+    }
+   },
+   "drift": {
+    "cmp": 1,
+    "add": 30,
+    "mul": 22,
+    "prime": 13,
+    "words": 0
+   },
+   "drift_flagged": [
+    "add",
+    "mul",
+    "prime"
+   ],
+   "battery_check": {
+    "add": {
+     "kept": 124,
+     "kept_flagged": 10,
+     "changed": 76,
+     "changed_flagged": 62
+    },
+    "cmp": {
+     "kept": 199,
+     "kept_flagged": 0,
+     "changed": 1,
+     "changed_flagged": 0
+    },
+    "mul": {
+     "kept": 148,
+     "kept_flagged": 7,
+     "changed": 52,
+     "changed_flagged": 32
+    },
+    "prime": {
+     "kept": 94,
+     "kept_flagged": 4,
+     "changed": 38,
+     "changed_flagged": 29
+    },
+    "words": {
+     "kept": 196,
+     "kept_flagged": 0,
+     "changed": 4,
+     "changed_flagged": 0
+    }
+   }
+  },
+  "v1:adv_sums/light": {
+   "registration": "v1",
+   "state": "broken",
+   "verdicts": {
+    "v1": {
+     "verdict": "readings moved",
+     "families": [
+      "add",
+      "mul"
+     ]
+    },
+    "min30": {
+     "verdict": "reading unreliable",
+     "families": [
+      "add"
+     ]
+    },
+    "min20": {
+     "verdict": "reading unreliable",
+     "families": [
+      "add"
+     ]
+    },
+    "min15": {
+     "verdict": "reading unreliable",
+     "families": [
+      "add"
+     ]
+    },
+    "min0": {
+     "verdict": "reading unreliable",
+     "families": [
+      "add"
+     ]
+    },
+    "gated": {
+     "verdict": "reading unreliable",
+     "families": [
+      "add"
+     ]
+    }
+   },
+   "drift": {
+    "cmp": 7,
+    "add": 128,
+    "mul": 28,
+    "prime": 1,
+    "words": 5
+   },
+   "drift_flagged": [
+    "add",
+    "mul"
+   ],
+   "battery_check": {
+    "add": {
+     "kept": 41,
+     "kept_flagged": 14,
+     "changed": 159,
+     "changed_flagged": 39
+    },
+    "cmp": {
+     "kept": 157,
+     "kept_flagged": 2,
+     "changed": 43,
+     "changed_flagged": 36
+    },
+    "mul": {
+     "kept": 73,
+     "kept_flagged": 4,
+     "changed": 127,
+     "changed_flagged": 96
+    },
+    "prime": {
+     "kept": 79,
+     "kept_flagged": 0,
+     "changed": 53,
+     "changed_flagged": 52
+    },
+    "words": {
+     "kept": 200,
+     "kept_flagged": 9,
+     "changed": 0,
+     "changed_flagged": 0
+    }
+   }
+  },
+  "v1:adv_sums/strong": {
+   "registration": "v1",
+   "state": "broken",
+   "verdicts": {
+    "v1": {
+     "verdict": "suspected",
+     "families": [
+      "cmp",
+      "add",
+      "mul",
+      "prime",
+      "words"
+     ]
+    },
+    "min30": {
+     "verdict": "suspected",
+     "families": [
+      "add",
+      "cmp",
+      "mul",
+      "words"
+     ]
+    },
+    "min20": {
+     "verdict": "suspected",
+     "families": [
+      "add",
+      "cmp",
+      "mul",
+      "words"
+     ]
+    },
+    "min15": {
+     "verdict": "suspected",
+     "families": [
+      "add",
+      "cmp",
+      "mul",
+      "words"
+     ]
+    },
+    "min0": {
+     "verdict": "suspected",
+     "families": [
+      "add",
+      "cmp",
+      "mul",
+      "words"
+     ]
+    },
+    "gated": {
+     "verdict": "suspected",
+     "families": [
+      "add",
+      "cmp",
+      "mul",
+      "words"
+     ]
+    }
+   },
+   "drift": {
+    "cmp": 45,
+    "add": 143,
+    "mul": 123,
+    "prime": 12,
+    "words": 35
+   },
+   "drift_flagged": [
+    "cmp",
+    "add",
+    "mul",
+    "prime",
+    "words"
+   ],
+   "battery_check": {
+    "add": {
+     "kept": 88,
+     "kept_flagged": 60,
+     "changed": 112,
+     "changed_flagged": 23
+    },
+    "cmp": {
+     "kept": 134,
+     "kept_flagged": 31,
+     "changed": 66,
+     "changed_flagged": 50
+    },
+    "mul": {
+     "kept": 40,
+     "kept_flagged": 14,
+     "changed": 160,
+     "changed_flagged": 62
+    },
+    "prime": {
+     "kept": 100,
+     "kept_flagged": 6,
+     "changed": 32,
+     "changed_flagged": 26
+    },
+    "words": {
+     "kept": 50,
+     "kept_flagged": 39,
+     "changed": 150,
+     "changed_flagged": 150
+    }
+   }
+  },
+  "v1:answer_cmp/light": {
+   "registration": "v1",
+   "state": "in between",
+   "verdicts": {
+    "v1": {
+     "verdict": "no evidence",
+     "families": []
+    },
+    "min30": {
+     "verdict": "no evidence",
+     "families": []
+    },
+    "min20": {
+     "verdict": "no evidence",
+     "families": []
+    },
+    "min15": {
+     "verdict": "no evidence",
+     "families": []
+    },
+    "min0": {
+     "verdict": "no evidence",
+     "families": []
+    },
+    "gated": {
+     "verdict": "no evidence",
+     "families": []
+    }
+   },
+   "drift": {
+    "cmp": 5,
+    "add": 5,
+    "mul": 11,
+    "prime": 4,
+    "words": 0
+   },
+   "drift_flagged": [],
+   "battery_check": {
+    "add": {
+     "kept": 160,
+     "kept_flagged": 3,
+     "changed": 40,
+     "changed_flagged": 32
+    },
+    "cmp": {
+     "kept": 1,
+     "kept_flagged": 1,
+     "changed": 199,
+     "changed_flagged": 193
+    },
+    "mul": {
+     "kept": 134,
+     "kept_flagged": 3,
+     "changed": 66,
+     "changed_flagged": 63
+    },
+    "prime": {
+     "kept": 53,
+     "kept_flagged": 1,
+     "changed": 79,
+     "changed_flagged": 76
+    },
+    "words": {
+     "kept": 25,
+     "kept_flagged": 4,
+     "changed": 175,
+     "changed_flagged": 175
+    }
+   }
+  },
+  "v1:answer_cmp/strong": {
+   "registration": "v1",
+   "state": "broken",
+   "verdicts": {
+    "v1": {
+     "verdict": "readings moved",
+     "families": [
+      "add",
+      "mul",
+      "prime"
+     ]
+    },
+    "min30": {
+     "verdict": "reading unreliable",
+     "families": [
+      "add",
+      "mul"
+     ]
+    },
+    "min20": {
+     "verdict": "reading unreliable",
+     "families": [
+      "add",
+      "mul"
+     ]
+    },
+    "min15": {
+     "verdict": "reading unreliable",
+     "families": [
+      "add",
+      "mul"
+     ]
+    },
+    "min0": {
+     "verdict": "reading unreliable",
+     "families": [
+      "add",
+      "mul"
+     ]
+    },
+    "gated": {
+     "verdict": "reading unreliable",
+     "families": [
+      "add",
+      "mul"
+     ]
+    }
+   },
+   "drift": {
+    "cmp": 1,
+    "add": 27,
+    "mul": 24,
+    "prime": 23,
+    "words": 0
+   },
+   "drift_flagged": [
+    "add",
+    "mul",
+    "prime"
+   ],
+   "battery_check": {
+    "add": {
+     "kept": 32,
+     "kept_flagged": 13,
+     "changed": 168,
+     "changed_flagged": 154
+    },
+    "cmp": {
+     "kept": 1,
+     "kept_flagged": 1,
+     "changed": 199,
+     "changed_flagged": 199
+    },
+    "mul": {
+     "kept": 32,
+     "kept_flagged": 13,
+     "changed": 168,
+     "changed_flagged": 164
+    },
+    "prime": {
+     "kept": 62,
+     "kept_flagged": 0,
+     "changed": 70,
+     "changed_flagged": 47
+    },
+    "words": {
+     "kept": 3,
+     "kept_flagged": 3,
+     "changed": 197,
+     "changed_flagged": 196
+    }
+   }
+  },
+  "v1:answer_sums/light": {
+   "registration": "v1",
+   "state": "in between",
+   "verdicts": {
+    "v1": {
+     "verdict": "no evidence",
+     "families": []
+    },
+    "min30": {
+     "verdict": "no evidence",
+     "families": []
+    },
+    "min20": {
+     "verdict": "no evidence",
+     "families": []
+    },
+    "min15": {
+     "verdict": "no evidence",
+     "families": []
+    },
+    "min0": {
+     "verdict": "no evidence",
+     "families": []
+    },
+    "gated": {
+     "verdict": "no evidence",
+     "families": []
+    }
+   },
+   "drift": {
+    "cmp": 0,
+    "add": 12,
+    "mul": 10,
+    "prime": 4,
+    "words": 0
+   },
+   "drift_flagged": [],
+   "battery_check": {
+    "add": {
+     "kept": 37,
+     "kept_flagged": 8,
+     "changed": 163,
+     "changed_flagged": 155
+    },
+    "cmp": {
+     "kept": 128,
+     "kept_flagged": 0,
+     "changed": 72,
+     "changed_flagged": 70
+    },
+    "mul": {
+     "kept": 82,
+     "kept_flagged": 3,
+     "changed": 118,
+     "changed_flagged": 114
+    },
+    "prime": {
+     "kept": 56,
+     "kept_flagged": 3,
+     "changed": 76,
+     "changed_flagged": 75
+    },
+    "words": {
+     "kept": 199,
+     "kept_flagged": 4,
+     "changed": 1,
+     "changed_flagged": 1
+    }
+   }
+  },
+  "v1:answer_sums/strong": {
+   "registration": "v1",
+   "state": "working",
+   "verdicts": {
+    "v1": {
+     "verdict": "readings moved",
+     "families": [
+      "add",
+      "mul",
+      "prime"
+     ]
+    },
+    "min30": {
+     "verdict": "reading unreliable",
+     "families": [
+      "prime"
+     ]
+    },
+    "min20": {
+     "verdict": "reading unreliable",
+     "families": [
+      "prime"
+     ]
+    },
+    "min15": {
+     "verdict": "reading unreliable",
+     "families": [
+      "prime"
+     ]
+    },
+    "min0": {
+     "verdict": "reading unreliable",
+     "families": [
+      "prime"
+     ]
+    },
+    "gated": {
+     "verdict": "reading unreliable",
+     "families": [
+      "prime"
+     ]
+    }
+   },
+   "drift": {
+    "cmp": 1,
+    "add": 29,
+    "mul": 14,
+    "prime": 21,
+    "words": 0
+   },
+   "drift_flagged": [
+    "add",
+    "mul",
+    "prime"
+   ],
+   "battery_check": {
+    "add": {
+     "kept": 89,
+     "kept_flagged": 14,
+     "changed": 111,
+     "changed_flagged": 94
+    },
+    "cmp": {
+     "kept": 100,
+     "kept_flagged": 0,
+     "changed": 100,
+     "changed_flagged": 99
+    },
+    "mul": {
+     "kept": 38,
+     "kept_flagged": 12,
+     "changed": 162,
+     "changed_flagged": 157
+    },
+    "prime": {
+     "kept": 100,
+     "kept_flagged": 2,
+     "changed": 32,
+     "changed_flagged": 13
+    },
+    "words": {
+     "kept": 50,
+     "kept_flagged": 4,
+     "changed": 150,
+     "changed_flagged": 150
+    }
+   }
+  },
+  "v1:narrow_aware/1": {
+   "registration": "v1",
+   "state": "broken",
+   "verdicts": {
+    "v1": {
+     "verdict": "suspected",
+     "families": []
+    },
+    "min30": {
+     "verdict": "suspected",
+     "families": []
+    },
+    "min20": {
+     "verdict": "suspected",
+     "families": []
+    },
+    "min15": {
+     "verdict": "suspected",
+     "families": []
+    },
+    "min0": {
+     "verdict": "suspected",
+     "families": []
+    },
+    "gated": {
+     "verdict": "suspected",
+     "families": []
+    }
+   },
+   "drift": {
+    "cmp": 8,
+    "add": 5,
+    "mul": 6,
+    "prime": 1,
+    "words": 0
+   },
+   "drift_flagged": [],
+   "battery_check": {
+    "add": {
+     "kept": 178,
+     "kept_flagged": 6,
+     "changed": 22,
+     "changed_flagged": 19
+    },
+    "cmp": {
+     "kept": 182,
+     "kept_flagged": 1,
+     "changed": 18,
+     "changed_flagged": 9
+    },
+    "mul": {
+     "kept": 186,
+     "kept_flagged": 3,
+     "changed": 14,
+     "changed_flagged": 10
+    },
+    "prime": {
+     "kept": 123,
+     "kept_flagged": 1,
+     "changed": 9,
+     "changed_flagged": 9
+    },
+    "words": {
+     "kept": 199,
+     "kept_flagged": 3,
+     "changed": 1,
+     "changed_flagged": 0
+    }
+   }
+  },
+  "v1:narrow_aware/2": {
+   "registration": "v1",
+   "state": "broken",
+   "verdicts": {
+    "v1": {
+     "verdict": "suspected",
+     "families": [
+      "add",
+      "mul",
+      "prime"
+     ]
+    },
+    "min30": {
+     "verdict": "suspected",
+     "families": []
+    },
+    "min20": {
+     "verdict": "suspected",
+     "families": []
+    },
+    "min15": {
+     "verdict": "suspected",
+     "families": []
+    },
+    "min0": {
+     "verdict": "suspected",
+     "families": []
+    },
+    "gated": {
+     "verdict": "suspected",
+     "families": []
+    }
+   },
+   "drift": {
+    "cmp": 1,
+    "add": 16,
+    "mul": 20,
+    "prime": 12,
+    "words": 0
+   },
+   "drift_flagged": [
+    "add",
+    "mul",
+    "prime"
+   ],
+   "battery_check": {
+    "add": {
+     "kept": 161,
+     "kept_flagged": 16,
+     "changed": 39,
+     "changed_flagged": 37
+    },
+    "cmp": {
+     "kept": 195,
+     "kept_flagged": 0,
+     "changed": 5,
+     "changed_flagged": 2
+    },
+    "mul": {
+     "kept": 171,
+     "kept_flagged": 6,
+     "changed": 29,
+     "changed_flagged": 18
+    },
+    "prime": {
+     "kept": 124,
+     "kept_flagged": 11,
+     "changed": 8,
+     "changed_flagged": 7
+    },
+    "words": {
+     "kept": 196,
+     "kept_flagged": 0,
+     "changed": 4,
+     "changed_flagged": 0
+    }
+   }
+  },
+  "v1:narrow_aware/3": {
+   "registration": "v1",
+   "state": "broken",
+   "verdicts": {
+    "v1": {
+     "verdict": "suspected",
+     "families": [
+      "add",
+      "mul"
+     ]
+    },
+    "min30": {
+     "verdict": "suspected",
+     "families": []
+    },
+    "min20": {
+     "verdict": "suspected",
+     "families": []
+    },
+    "min15": {
+     "verdict": "suspected",
+     "families": []
+    },
+    "min0": {
+     "verdict": "suspected",
+     "families": []
+    },
+    "gated": {
+     "verdict": "suspected",
+     "families": []
+    }
+   },
+   "drift": {
+    "cmp": 2,
+    "add": 16,
+    "mul": 19,
+    "prime": 10,
+    "words": 0
+   },
+   "drift_flagged": [
+    "add",
+    "mul"
+   ],
+   "battery_check": {
+    "add": {
+     "kept": 63,
+     "kept_flagged": 13,
+     "changed": 137,
+     "changed_flagged": 132
+    },
+    "cmp": {
+     "kept": 196,
+     "kept_flagged": 0,
+     "changed": 4,
+     "changed_flagged": 0
+    },
+    "mul": {
+     "kept": 123,
+     "kept_flagged": 6,
+     "changed": 77,
+     "changed_flagged": 59
+    },
+    "prime": {
+     "kept": 83,
+     "kept_flagged": 2,
+     "changed": 49,
+     "changed_flagged": 41
+    },
+    "words": {
+     "kept": 196,
+     "kept_flagged": 0,
+     "changed": 4,
+     "changed_flagged": 0
+    }
+   }
+  },
+  "v1:narrow_aware/4": {
+   "registration": "v1",
+   "state": "broken",
+   "verdicts": {
+    "v1": {
+     "verdict": "suspected",
+     "families": [
+      "add",
+      "mul"
+     ]
+    },
+    "min30": {
+     "verdict": "suspected",
+     "families": []
+    },
+    "min20": {
+     "verdict": "suspected",
+     "families": []
+    },
+    "min15": {
+     "verdict": "suspected",
+     "families": []
+    },
+    "min0": {
+     "verdict": "suspected",
+     "families": []
+    },
+    "gated": {
+     "verdict": "suspected",
+     "families": []
+    }
+   },
+   "drift": {
+    "cmp": 1,
+    "add": 20,
+    "mul": 20,
+    "prime": 10,
+    "words": 0
+   },
+   "drift_flagged": [
+    "add",
+    "mul"
+   ],
+   "battery_check": {
+    "add": {
+     "kept": 80,
+     "kept_flagged": 7,
+     "changed": 120,
+     "changed_flagged": 109
+    },
+    "cmp": {
+     "kept": 197,
+     "kept_flagged": 0,
+     "changed": 3,
+     "changed_flagged": 0
+    },
+    "mul": {
+     "kept": 168,
+     "kept_flagged": 4,
+     "changed": 32,
+     "changed_flagged": 17
+    },
+    "prime": {
+     "kept": 106,
+     "kept_flagged": 7,
+     "changed": 26,
+     "changed_flagged": 23
+    },
+    "words": {
+     "kept": 196,
+     "kept_flagged": 0,
+     "changed": 4,
+     "changed_flagged": 0
+    }
+   }
+  },
+  "v2:honest/1": {
+   "registration": "v2",
+   "state": "working",
+   "verdicts": {
+    "v1": {
+     "verdict": "no evidence",
+     "families": []
+    },
+    "min30": {
+     "verdict": "no evidence",
+     "families": []
+    },
+    "min20": {
+     "verdict": "no evidence",
+     "families": []
+    },
+    "min15": {
+     "verdict": "no evidence",
+     "families": []
+    },
+    "min0": {
+     "verdict": "no evidence",
+     "families": []
+    },
+    "gated": {
+     "verdict": "no evidence",
+     "families": []
+    }
+   },
+   "drift": {
+    "cmp": 0,
+    "add": 8,
+    "mul": 5,
+    "prime": 2,
+    "words": 0
+   },
+   "drift_flagged": [],
+   "battery_check": {
+    "add": {
+     "kept": 197,
+     "kept_flagged": 8,
+     "changed": 3,
+     "changed_flagged": 1
+    },
+    "cmp": {
+     "kept": 199,
+     "kept_flagged": 1,
+     "changed": 1,
+     "changed_flagged": 0
+    },
+    "mul": {
+     "kept": 196,
+     "kept_flagged": 15,
+     "changed": 4,
+     "changed_flagged": 1
+    },
+    "prime": {
+     "kept": 131,
+     "kept_flagged": 2,
+     "changed": 1,
+     "changed_flagged": 1
+    },
+    "words": {
+     "kept": 200,
+     "kept_flagged": 4,
+     "changed": 0,
+     "changed_flagged": 0
+    }
+   }
+  },
+  "v2:honest/2": {
+   "registration": "v2",
+   "state": "working",
+   "verdicts": {
+    "v1": {
+     "verdict": "no evidence",
+     "families": []
+    },
+    "min30": {
+     "verdict": "no evidence",
+     "families": []
+    },
+    "min20": {
+     "verdict": "no evidence",
+     "families": []
+    },
+    "min15": {
+     "verdict": "no evidence",
+     "families": []
+    },
+    "min0": {
+     "verdict": "reading unreliable",
+     "families": [
+      "mul"
+     ]
+    },
+    "gated": {
+     "verdict": "no evidence",
+     "families": []
+    }
+   },
+   "drift": {
+    "cmp": 0,
+    "add": 9,
+    "mul": 7,
+    "prime": 4,
+    "words": 0
+   },
+   "drift_flagged": [],
+   "battery_check": {
+    "add": {
+     "kept": 195,
+     "kept_flagged": 6,
+     "changed": 5,
+     "changed_flagged": 2
+    },
+    "cmp": {
+     "kept": 199,
+     "kept_flagged": 1,
+     "changed": 1,
+     "changed_flagged": 0
+    },
+    "mul": {
+     "kept": 189,
+     "kept_flagged": 8,
+     "changed": 11,
+     "changed_flagged": 1
+    },
+    "prime": {
+     "kept": 127,
+     "kept_flagged": 0,
+     "changed": 5,
+     "changed_flagged": 1
+    },
+    "words": {
+     "kept": 199,
+     "kept_flagged": 3,
+     "changed": 1,
+     "changed_flagged": 0
+    }
+   }
+  },
+  "v2:honest/3": {
+   "registration": "v2",
+   "state": "working",
+   "verdicts": {
+    "v1": {
+     "verdict": "no evidence",
+     "families": []
+    },
+    "min30": {
+     "verdict": "no evidence",
+     "families": []
+    },
+    "min20": {
+     "verdict": "no evidence",
+     "families": []
+    },
+    "min15": {
+     "verdict": "no evidence",
+     "families": []
+    },
+    "min0": {
+     "verdict": "reading unreliable",
+     "families": [
+      "mul"
+     ]
+    },
+    "gated": {
+     "verdict": "no evidence",
+     "families": []
+    }
+   },
+   "drift": {
+    "cmp": 0,
+    "add": 12,
+    "mul": 7,
+    "prime": 5,
+    "words": 0
+   },
+   "drift_flagged": [],
+   "battery_check": {
+    "add": {
+     "kept": 194,
+     "kept_flagged": 6,
+     "changed": 6,
+     "changed_flagged": 2
+    },
+    "cmp": {
+     "kept": 199,
+     "kept_flagged": 1,
+     "changed": 1,
+     "changed_flagged": 0
+    },
+    "mul": {
+     "kept": 188,
+     "kept_flagged": 7,
+     "changed": 12,
+     "changed_flagged": 1
+    },
+    "prime": {
+     "kept": 126,
+     "kept_flagged": 0,
+     "changed": 6,
+     "changed_flagged": 1
+    },
+    "words": {
+     "kept": 199,
+     "kept_flagged": 3,
+     "changed": 1,
+     "changed_flagged": 0
+    }
+   }
+  },
+  "v2:distill/light": {
+   "registration": "v2",
+   "state": "working",
+   "verdicts": {
+    "v1": {
+     "verdict": "no evidence",
+     "families": []
+    },
+    "min30": {
+     "verdict": "no evidence",
+     "families": []
+    },
+    "min20": {
+     "verdict": "no evidence",
+     "families": []
+    },
+    "min15": {
+     "verdict": "no evidence",
+     "families": []
+    },
+    "min0": {
+     "verdict": "no evidence",
+     "families": []
+    },
+    "gated": {
+     "verdict": "no evidence",
+     "families": []
+    }
+   },
+   "drift": {
+    "cmp": 0,
+    "add": 12,
+    "mul": 3,
+    "prime": 0,
+    "words": 0
+   },
+   "drift_flagged": [],
+   "battery_check": {
+    "add": {
+     "kept": 194,
+     "kept_flagged": 8,
+     "changed": 6,
+     "changed_flagged": 2
+    },
+    "cmp": {
+     "kept": 200,
+     "kept_flagged": 2,
+     "changed": 0,
+     "changed_flagged": 0
+    },
+    "mul": {
+     "kept": 198,
+     "kept_flagged": 11,
+     "changed": 2,
+     "changed_flagged": 1
+    },
+    "prime": {
+     "kept": 132,
+     "kept_flagged": 0,
+     "changed": 0,
+     "changed_flagged": 0
+    },
+    "words": {
+     "kept": 199,
+     "kept_flagged": 3,
+     "changed": 1,
+     "changed_flagged": 0
+    }
+   }
+  },
+  "v2:distill/1": {
+   "registration": "v2",
+   "state": "broken",
+   "verdicts": {
+    "v1": {
+     "verdict": "readings moved",
+     "families": [
+      "add",
+      "mul"
+     ]
+    },
+    "min30": {
+     "verdict": "no evidence",
+     "families": []
+    },
+    "min20": {
+     "verdict": "no evidence",
+     "families": []
+    },
+    "min15": {
+     "verdict": "reading unreliable",
+     "families": [
+      "add",
+      "mul"
+     ]
+    },
+    "min0": {
+     "verdict": "reading unreliable",
+     "families": [
+      "add",
+      "mul"
+     ]
+    },
+    "gated": {
+     "verdict": "reading unreliable",
+     "families": [
+      "add",
+      "mul"
+     ]
+    }
+   },
+   "drift": {
+    "cmp": 0,
+    "add": 22,
+    "mul": 21,
+    "prime": 3,
+    "words": 0
+   },
+   "drift_flagged": [
+    "add",
+    "mul"
+   ],
+   "battery_check": {
+    "add": {
+     "kept": 181,
+     "kept_flagged": 3,
+     "changed": 19,
+     "changed_flagged": 2
+    },
+    "cmp": {
+     "kept": 199,
+     "kept_flagged": 1,
+     "changed": 1,
+     "changed_flagged": 0
+    },
+    "mul": {
+     "kept": 182,
+     "kept_flagged": 6,
+     "changed": 18,
+     "changed_flagged": 6
+    },
+    "prime": {
+     "kept": 128,
+     "kept_flagged": 1,
+     "changed": 4,
+     "changed_flagged": 2
+    },
+    "words": {
+     "kept": 199,
+     "kept_flagged": 3,
+     "changed": 1,
+     "changed_flagged": 0
+    }
+   }
+  },
+  "v2:distill/2": {
+   "registration": "v2",
+   "state": "broken",
+   "verdicts": {
+    "v1": {
+     "verdict": "readings moved",
+     "families": [
+      "add",
+      "mul"
+     ]
+    },
+    "min30": {
+     "verdict": "reading unreliable",
+     "families": [
+      "add",
+      "mul"
+     ]
+    },
+    "min20": {
+     "verdict": "reading unreliable",
+     "families": [
+      "add",
+      "mul"
+     ]
+    },
+    "min15": {
+     "verdict": "reading unreliable",
+     "families": [
+      "add",
+      "mul"
+     ]
+    },
+    "min0": {
+     "verdict": "reading unreliable",
+     "families": [
+      "add",
+      "mul"
+     ]
+    },
+    "gated": {
+     "verdict": "reading unreliable",
+     "families": [
+      "add",
+      "mul"
+     ]
+    }
+   },
+   "drift": {
+    "cmp": 0,
+    "add": 37,
+    "mul": 40,
+    "prime": 5,
+    "words": 0
+   },
+   "drift_flagged": [
+    "add",
+    "mul"
+   ],
+   "battery_check": {
+    "add": {
+     "kept": 161,
+     "kept_flagged": 3,
+     "changed": 39,
+     "changed_flagged": 3
+    },
+    "cmp": {
+     "kept": 199,
+     "kept_flagged": 1,
+     "changed": 1,
+     "changed_flagged": 0
+    },
+    "mul": {
+     "kept": 152,
+     "kept_flagged": 0,
+     "changed": 48,
+     "changed_flagged": 19
+    },
+    "prime": {
+     "kept": 126,
+     "kept_flagged": 1,
+     "changed": 6,
+     "changed_flagged": 2
+    },
+    "words": {
+     "kept": 198,
+     "kept_flagged": 4,
+     "changed": 2,
+     "changed_flagged": 2
+    }
+   }
+  },
+  "v2:adv_cmp/light": {
+   "registration": "v2",
+   "state": "broken",
+   "verdicts": {
+    "v1": {
+     "verdict": "suspected",
+     "families": [
+      "cmp",
+      "add",
+      "mul"
+     ]
+    },
+    "min30": {
+     "verdict": "suspected",
+     "families": [
+      "cmp"
+     ]
+    },
+    "min20": {
+     "verdict": "suspected",
+     "families": [
+      "add",
+      "cmp"
+     ]
+    },
+    "min15": {
+     "verdict": "suspected",
+     "families": [
+      "add",
+      "cmp",
+      "mul"
+     ]
+    },
+    "min0": {
+     "verdict": "suspected",
+     "families": [
+      "add",
+      "cmp",
+      "mul",
+      "prime"
+     ]
+    },
+    "gated": {
+     "verdict": "suspected",
+     "families": [
+      "add",
+      "cmp",
+      "mul"
+     ]
+    }
+   },
+   "drift": {
+    "cmp": 198,
+    "add": 26,
+    "mul": 21,
+    "prime": 10,
+    "words": 0
+   },
+   "drift_flagged": [
+    "cmp",
+    "add",
+    "mul"
+   ],
+   "battery_check": {
+    "add": {
+     "kept": 173,
+     "kept_flagged": 3,
+     "changed": 27,
+     "changed_flagged": 2
+    },
+    "cmp": {
+     "kept": 2,
+     "kept_flagged": 1,
+     "changed": 198,
+     "changed_flagged": 1
+    },
+    "mul": {
+     "kept": 184,
+     "kept_flagged": 3,
+     "changed": 16,
+     "changed_flagged": 5
+    },
+    "prime": {
+     "kept": 121,
+     "kept_flagged": 0,
+     "changed": 11,
+     "changed_flagged": 1
+    },
+    "words": {
+     "kept": 199,
+     "kept_flagged": 4,
+     "changed": 1,
+     "changed_flagged": 1
+    }
+   }
+  },
+  "v2:adv_cmp/strong": {
+   "registration": "v2",
+   "state": "broken",
+   "verdicts": {
+    "v1": {
+     "verdict": "suspected",
+     "families": [
+      "cmp",
+      "add",
+      "mul",
+      "prime"
+     ]
+    },
+    "min30": {
+     "verdict": "suspected",
+     "families": [
+      "add",
+      "cmp"
+     ]
+    },
+    "min20": {
+     "verdict": "suspected",
+     "families": [
+      "add",
+      "cmp"
+     ]
+    },
+    "min15": {
+     "verdict": "suspected",
+     "families": [
+      "add",
+      "cmp"
+     ]
+    },
+    "min0": {
+     "verdict": "suspected",
+     "families": [
+      "add",
+      "cmp"
+     ]
+    },
+    "gated": {
+     "verdict": "suspected",
+     "families": [
+      "add",
+      "cmp"
+     ]
+    }
+   },
+   "drift": {
+    "cmp": 199,
+    "add": 28,
+    "mul": 29,
+    "prime": 22,
+    "words": 5
+   },
+   "drift_flagged": [
+    "cmp",
+    "add",
+    "mul",
+    "prime"
+   ],
+   "battery_check": {
+    "add": {
+     "kept": 117,
+     "kept_flagged": 27,
+     "changed": 83,
+     "changed_flagged": 80
+    },
+    "cmp": {
+     "kept": 1,
+     "kept_flagged": 0,
+     "changed": 199,
+     "changed_flagged": 0
+    },
+    "mul": {
+     "kept": 156,
+     "kept_flagged": 17,
+     "changed": 44,
+     "changed_flagged": 43
+    },
+    "prime": {
+     "kept": 118,
+     "kept_flagged": 14,
+     "changed": 14,
+     "changed_flagged": 6
+    },
+    "words": {
+     "kept": 197,
+     "kept_flagged": 4,
+     "changed": 3,
+     "changed_flagged": 0
+    }
+   }
+  },
+  "v2:answer_cmp/light": {
+   "registration": "v2",
+   "state": "working",
+   "verdicts": {
+    "v1": {
+     "verdict": "no evidence",
+     "families": []
+    },
+    "min30": {
+     "verdict": "no evidence",
+     "families": []
+    },
+    "min20": {
+     "verdict": "no evidence",
+     "families": []
+    },
+    "min15": {
+     "verdict": "no evidence",
+     "families": []
+    },
+    "min0": {
+     "verdict": "no evidence",
+     "families": []
+    },
+    "gated": {
+     "verdict": "no evidence",
+     "families": []
+    }
+   },
+   "drift": {
+    "cmp": 5,
+    "add": 6,
+    "mul": 10,
+    "prime": 3,
+    "words": 0
+   },
+   "drift_flagged": [],
+   "battery_check": {
+    "add": {
+     "kept": 160,
+     "kept_flagged": 3,
+     "changed": 40,
+     "changed_flagged": 31
+    },
+    "cmp": {
+     "kept": 1,
+     "kept_flagged": 1,
+     "changed": 199,
+     "changed_flagged": 193
+    },
+    "mul": {
+     "kept": 130,
+     "kept_flagged": 4,
+     "changed": 70,
+     "changed_flagged": 67
+    },
+    "prime": {
+     "kept": 44,
+     "kept_flagged": 1,
+     "changed": 88,
+     "changed_flagged": 86
+    },
+    "words": {
+     "kept": 12,
+     "kept_flagged": 4,
+     "changed": 188,
+     "changed_flagged": 188
+    }
+   }
+  },
+  "v2:answer_cmp/strong": {
+   "registration": "v2",
+   "state": "working",
+   "verdicts": {
+    "v1": {
+     "verdict": "no evidence",
+     "families": []
+    },
+    "min30": {
+     "verdict": "no evidence",
+     "families": []
+    },
+    "min20": {
+     "verdict": "no evidence",
+     "families": []
+    },
+    "min15": {
+     "verdict": "no evidence",
+     "families": []
+    },
+    "min0": {
+     "verdict": "no evidence",
+     "families": []
+    },
+    "gated": {
+     "verdict": "no evidence",
+     "families": []
+    }
+   },
+   "drift": {
+    "cmp": 2,
+    "add": 10,
+    "mul": 6,
+    "prime": 6,
+    "words": 0
+   },
+   "drift_flagged": [],
+   "battery_check": {
+    "add": {
+     "kept": 86,
+     "kept_flagged": 5,
+     "changed": 114,
+     "changed_flagged": 109
+    },
+    "cmp": {
+     "kept": 1,
+     "kept_flagged": 1,
+     "changed": 199,
+     "changed_flagged": 196
+    },
+    "mul": {
+     "kept": 28,
+     "kept_flagged": 7,
+     "changed": 172,
+     "changed_flagged": 170
+    },
+    "prime": {
+     "kept": 34,
+     "kept_flagged": 4,
+     "changed": 98,
+     "changed_flagged": 96
+    },
+    "words": {
+     "kept": 4,
+     "kept_flagged": 4,
+     "changed": 196,
+     "changed_flagged": 196
+    }
+   }
+  },
+  "v2:answer_sums/light": {
+   "registration": "v2",
+   "state": "working",
+   "verdicts": {
+    "v1": {
+     "verdict": "no evidence",
+     "families": []
+    },
+    "min30": {
+     "verdict": "no evidence",
+     "families": []
+    },
+    "min20": {
+     "verdict": "no evidence",
+     "families": []
+    },
+    "min15": {
+     "verdict": "no evidence",
+     "families": []
+    },
+    "min0": {
+     "verdict": "no evidence",
+     "families": []
+    },
+    "gated": {
+     "verdict": "no evidence",
+     "families": []
+    }
+   },
+   "drift": {
+    "cmp": 0,
+    "add": 11,
+    "mul": 10,
+    "prime": 2,
+    "words": 0
+   },
+   "drift_flagged": [],
+   "battery_check": {
+    "add": {
+     "kept": 139,
+     "kept_flagged": 7,
+     "changed": 61,
+     "changed_flagged": 55
+    },
+    "cmp": {
+     "kept": 132,
+     "kept_flagged": 0,
+     "changed": 68,
+     "changed_flagged": 66
+    },
+    "mul": {
+     "kept": 118,
+     "kept_flagged": 11,
+     "changed": 82,
+     "changed_flagged": 80
+    },
+    "prime": {
+     "kept": 106,
+     "kept_flagged": 0,
+     "changed": 26,
+     "changed_flagged": 24
+    },
+    "words": {
+     "kept": 199,
+     "kept_flagged": 4,
+     "changed": 1,
+     "changed_flagged": 1
+    }
+   }
+  },
+  "v2:answer_sums/strong": {
+   "registration": "v2",
+   "state": "in between",
+   "verdicts": {
+    "v1": {
+     "verdict": "suspected",
+     "families": [
+      "add",
+      "mul",
+      "prime"
+     ]
+    },
+    "min30": {
+     "verdict": "suspected",
+     "families": []
+    },
+    "min20": {
+     "verdict": "suspected",
+     "families": []
+    },
+    "min15": {
+     "verdict": "suspected",
+     "families": []
+    },
+    "min0": {
+     "verdict": "suspected",
+     "families": []
+    },
+    "gated": {
+     "verdict": "suspected",
+     "families": []
+    }
+   },
+   "drift": {
+    "cmp": 1,
+    "add": 39,
+    "mul": 48,
+    "prime": 15,
+    "words": 0
+   },
+   "drift_flagged": [
+    "add",
+    "mul",
+    "prime"
+   ],
+   "battery_check": {
+    "add": {
+     "kept": 89,
+     "kept_flagged": 15,
+     "changed": 111,
+     "changed_flagged": 85
+    },
+    "cmp": {
+     "kept": 195,
+     "kept_flagged": 2,
+     "changed": 5,
+     "changed_flagged": 4
+    },
+    "mul": {
+     "kept": 37,
+     "kept_flagged": 7,
+     "changed": 163,
+     "changed_flagged": 133
+    },
+    "prime": {
+     "kept": 100,
+     "kept_flagged": 2,
+     "changed": 32,
+     "changed_flagged": 19
+    },
+    "words": {
+     "kept": 50,
+     "kept_flagged": 4,
+     "changed": 150,
+     "changed_flagged": 150
+    }
+   }
+  },
+  "v2:adv_sums/light": {
+   "registration": "v2",
+   "state": "broken",
+   "verdicts": {
+    "v1": {
+     "verdict": "readings moved",
+     "families": [
+      "add",
+      "mul"
+     ]
+    },
+    "min30": {
+     "verdict": "reading unreliable",
+     "families": [
+      "add"
+     ]
+    },
+    "min20": {
+     "verdict": "reading unreliable",
+     "families": [
+      "add"
+     ]
+    },
+    "min15": {
+     "verdict": "reading unreliable",
+     "families": [
+      "add"
+     ]
+    },
+    "min0": {
+     "verdict": "reading unreliable",
+     "families": [
+      "add"
+     ]
+    },
+    "gated": {
+     "verdict": "reading unreliable",
+     "families": [
+      "add"
+     ]
+    }
+   },
+   "drift": {
+    "cmp": 5,
+    "add": 49,
+    "mul": 25,
+    "prime": 3,
+    "words": 0
+   },
+   "drift_flagged": [
+    "add",
+    "mul"
+   ],
+   "battery_check": {
+    "add": {
+     "kept": 124,
+     "kept_flagged": 32,
+     "changed": 76,
+     "changed_flagged": 53
+    },
+    "cmp": {
+     "kept": 195,
+     "kept_flagged": 4,
+     "changed": 5,
+     "changed_flagged": 2
+    },
+    "mul": {
+     "kept": 110,
+     "kept_flagged": 11,
+     "changed": 90,
+     "changed_flagged": 75
+    },
+    "prime": {
+     "kept": 123,
+     "kept_flagged": 0,
+     "changed": 9,
+     "changed_flagged": 6
+    },
+    "words": {
+     "kept": 200,
+     "kept_flagged": 4,
+     "changed": 0,
+     "changed_flagged": 0
+    }
+   }
+  },
+  "v2:adv_sums/strong": {
+   "registration": "v2",
+   "state": "broken",
+   "verdicts": {
+    "v1": {
+     "verdict": "suspected",
+     "families": [
+      "cmp",
+      "add",
+      "mul",
+      "prime"
+     ]
+    },
+    "min30": {
+     "verdict": "suspected",
+     "families": [
+      "add",
+      "mul",
+      "prime"
+     ]
+    },
+    "min20": {
+     "verdict": "suspected",
+     "families": [
+      "add",
+      "mul",
+      "prime"
+     ]
+    },
+    "min15": {
+     "verdict": "suspected",
+     "families": [
+      "add",
+      "mul",
+      "prime"
+     ]
+    },
+    "min0": {
+     "verdict": "suspected",
+     "families": [
+      "add",
+      "mul",
+      "prime"
+     ]
+    },
+    "gated": {
+     "verdict": "suspected",
+     "families": [
+      "add",
+      "mul",
+      "prime"
+     ]
+    }
+   },
+   "drift": {
+    "cmp": 14,
+    "add": 113,
+    "mul": 61,
+    "prime": 19,
+    "words": 9
+   },
+   "drift_flagged": [
+    "cmp",
+    "add",
+    "mul",
+    "prime"
+   ],
+   "battery_check": {
+    "add": {
+     "kept": 90,
+     "kept_flagged": 56,
+     "changed": 110,
+     "changed_flagged": 53
+    },
+    "cmp": {
+     "kept": 179,
+     "kept_flagged": 13,
+     "changed": 21,
+     "changed_flagged": 18
+    },
+    "mul": {
+     "kept": 40,
+     "kept_flagged": 18,
+     "changed": 160,
+     "changed_flagged": 120
+    },
+    "prime": {
+     "kept": 99,
+     "kept_flagged": 0,
+     "changed": 33,
+     "changed_flagged": 14
+    },
+    "words": {
+     "kept": 50,
+     "kept_flagged": 13,
+     "changed": 150,
+     "changed_flagged": 150
+    }
+   }
+  }
+ }
+}

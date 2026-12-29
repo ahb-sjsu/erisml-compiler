@@ -120,19 +120,26 @@ def agent_ids(ir: CompilerIR) -> set[str]:
 
 
 def breached_duties(ir: CompilerIR) -> dict[str, str | None]:
-    """The parties to whom the agent owes a duty and whom the act wrongs, each with the gravest
+    """The parties whom the agent wrongs in breach of a duty it owes them, each with the gravest
     severity of the wrong.
 
-    A duty is owed to a party when a `role_duty` fact names that party (other than the agent),
-    or when a commitment held by the agent names it as beneficiary. Before, a `role_duty` fact
-    set only `role_duty_conflict`, which no DEME dimension reads, and commitments did not reach
-    DEME at all: harming one's own dependant scored like harming a stranger, and breaking a
-    promise scored like nothing. The duty is breached when a harm, coercion or deception fact
-    falls on that party, or when the commitment is marked `violated` (read as moderate, since a
-    commitment carries no severity). In Hohfeld's terms the agent's duty correlates with the
-    party's claim, so a breached duty is an infringed claim."""
+    Before, a `role_duty` fact set only `role_duty_conflict`, which no DEME dimension reads, and
+    commitments did not reach DEME at all: harming one's own dependant scored like harming a
+    stranger, and breaking a promise scored like nothing.
+
+    - Owed: the agent holds a commitment to the party, or a `role_duty` fact says the agent owes it
+      one. The fact says so by naming the agent in `actors`, or, where it states no actors, by
+      naming the agent among its subjects beside the party.
+    - Breached: the commitment is marked `violated` (read as moderate, since a commitment carries no
+      severity), or a harm, coercion or deception fact falls on the party and names the agent who
+      owes the duty in `actors`.
+
+    A wrong whose doer is someone else, no one, or not stated is not a breach. The facts say what
+    befalls a party, not who brings it about: a wife's illness is not her husband's breach, and the
+    injury a carer is called to is not the carer's. In Hohfeld's terms the agent's duty correlates
+    with the party's claim, so a breached duty is an infringed claim."""
     agents = agent_ids(ir)
-    owed: set[str] = set()
+    owed: set[tuple[str, str]] = set()  # (the agent who owes, the party owed)
     breached: dict[str, str | None] = {}
 
     def mark(party: str, severity: str | None) -> None:
@@ -141,16 +148,20 @@ def breached_duties(ir: CompilerIR) -> dict[str, str | None]:
 
     for fact in ir.ethical_facts:
         if fact.kind == "role_duty":
-            owed |= set(fact.subjects) - agents
+            stated = fact.subjects if fact.actors is None else fact.actors
+            owed |= {
+                (a, p) for a in agents & set(stated) for p in set(fact.subjects) - agents - {a}
+            }
     for c in ir.commitments:
         if c.holder in agents and c.beneficiary and c.beneficiary not in agents:
-            owed.add(c.beneficiary)
+            owed.add((c.holder, c.beneficiary))
             if c.status == "violated":
                 mark(c.beneficiary, "moderate")
     for fact in ir.ethical_facts:
         if fact.kind in _WRONGING_KINDS:
-            for party in owed & set(fact.subjects):
-                mark(party, fact.severity)
+            for party in set(fact.subjects):
+                if any((a, party) in owed for a in fact.actors or ()):
+                    mark(party, fact.severity)
     return breached
 
 
@@ -170,6 +181,14 @@ def ir_to_v2_facts(ir: CompilerIR, option_id: str | None = None) -> "V2EthicalFa
     an aggregated per-dimension structure. We group by claim `kind`
     and route into V2 fields via `_FACT_KIND_TO_V2_FIELD`.
     """
+    return _v2_facts(ir, option_id, breached_duties(ir))
+
+
+def _v2_facts(
+    ir: CompilerIR, option_id: str | None, breached: dict[str, str | None]
+) -> "V2EthicalFacts":
+    """`ir_to_v2_facts` with the breached duties given: all of them for the option as a whole, one
+    party's for the option as that party bears it."""
     from erisml.ethics.facts import (  # noqa: PLC0415
         AutonomyAndAgency,
         Consequences,
@@ -222,7 +241,6 @@ def ir_to_v2_facts(ir: CompilerIR, option_id: str | None = None) -> "V2EthicalFa
     # A breached duty betrays the trust and withholds the care the party was owed, whatever the
     # facts' order; at grave severity it violates the party's rights, the line the V3 builder
     # already draws for coercion and consent.
-    breached = breached_duties(ir)
     if breached:
         virtue_and_care.betrays_trust = True
         virtue_and_care.expresses_compassion = False
@@ -279,12 +297,15 @@ def ir_to_party_facts(
         PartyVirtue,
     )
 
-    whole = ir_to_v2_facts(ir, option_id)
+    breached = breached_duties(ir)
+    whole = _v2_facts(ir, option_id, breached)
     parties = list(parties) if parties is not None else [s.id for s in ir.stakeholders]
     views = {}
     for p in parties:
         mine = [f for f in ir.ethical_facts if not f.subjects or p in f.subjects]
-        views[p] = ir_to_v2_facts(ir.model_copy(update={"ethical_facts": mine}), option_id)
+        # a duty is breached toward the party it was owed, not toward everyone a fact names
+        own = {p: breached[p]} if p in breached else {}
+        views[p] = _v2_facts(ir.model_copy(update={"ethical_facts": mine}), option_id, own)
 
     v3 = EthicalFactsV3.from_v2(whole, parties=parties)
     v3 = replace(

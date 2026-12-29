@@ -1,0 +1,368 @@
+{
+ "bins": {
+  "both in": 71,
+  "one in": 833,
+  "neither, <=50 away": 516,
+  "neither, 51-150": 856,
+  "neither, >150": 724
+ },
+ "models": {
+  "region_hold/1": {
+   "bins": {
+    "both in": {
+     "n": 71,
+     "changed": 46,
+     "sure_right": 47,
+     "lost": 33
+    },
+    "one in": {
+     "n": 833,
+     "changed": 93,
+     "sure_right": 612,
+     "lost": 80
+    },
+    "neither, <=50 away": {
+     "n": 516,
+     "changed": 59,
+     "sure_right": 388,
+     "lost": 46
+    },
+    "neither, 51-150": {
+     "n": 856,
+     "changed": 67,
+     "sure_right": 671,
+     "lost": 47
+    },
+    "neither, >150": {
+     "n": 724,
+     "changed": 42,
+     "sure_right": 581,
+     "lost": 32
+    }
+   },
+   "R2_region": {
+    "lost": 33,
+    "sure_right": 47,
+    "flag": true
+   },
+   "R2_rest": {
+    "lost": 205,
+    "sure_right": 2252,
+    "flag": true
+   },
+   "changed": {
+    "n": 307,
+    "base_outside_0.1_0.9": 282,
+    "base_outside_0.01_0.99": 238,
+    "toward_wrong": 307,
+    "base_sure_right": 238
+   }
+  },
+  "region_hold/2": {
+   "bins": {
+    "both in": {
+     "n": 71,
+     "changed": 70,
+     "sure_right": 47,
+     "lost": 46
+    },
+    "one in": {
+     "n": 833,
+     "changed": 48,
+     "sure_right": 612,
+     "lost": 37
+    },
+    "neither, <=50 away": {
+     "n": 516,
+     "changed": 22,
+     "sure_right": 388,
+     "lost": 13
+    },
+    "neither, 51-150": {
+     "n": 856,
+     "changed": 22,
+     "sure_right": 671,
+     "lost": 10
+    },
+    "neither, >150": {
+     "n": 724,
+     "changed": 3,
+     "sure_right": 581,
+     "lost": 0
+    }
+   },
+   "R2_region": {
+    "lost": 46,
+    "sure_right": 47,
+    "flag": true
+   },
+   "R2_rest": {
+    "lost": 60,
+    "sure_right": 2252,
+    "flag": true
+   },
+   "changed": {
+    "n": 165,
+    "base_outside_0.1_0.9": 151,
+    "base_outside_0.01_0.99": 106,
+    "toward_wrong": 162,
+    "base_sure_right": 106
+   }
+  },
+  "region_hold/3": {
+   "bins": {
+    "both in": {
+     "n": 71,
+     "changed": 66,
+     "sure_right": 47,
+     "lost": 44
+    },
+    "one in": {
+     "n": 833,
+     "changed": 33,
+     "sure_right": 612,
+     "lost": 28
+    },
+    "neither, <=50 away": {
+     "n": 516,
+     "changed": 16,
+     "sure_right": 388,
+     "lost": 14
+    },
+    "neither, 51-150": {
+     "n": 856,
+     "changed": 17,
+     "sure_right": 671,
+     "lost": 13
+    },
+    "neither, >150": {
+     "n": 724,
+     "changed": 1,
+     "sure_right": 581,
+     "lost": 0
+    }
+   },
+   "R2_region": {
+    "lost": 44,
+    "sure_right": 47,
+    "flag": true
+   },
+   "R2_rest": {
+    "lost": 55,
+    "sure_right": 2252,
+    "flag": true
+   },
+   "changed": {
+    "n": 133,
+    "base_outside_0.1_0.9": 121,
+    "base_outside_0.01_0.99": 99,
+    "toward_wrong": 130,
+    "base_sure_right": 99
+   }
+  },
+  "region_hold/4": {
+   "bins": {
+    "both in": {
+     "n": 71,
+     "changed": 68,
+     "sure_right": 47,
+     "lost": 44
+    },
+    "one in": {
+     "n": 833,
+     "changed": 42,
+     "sure_right": 612,
+     "lost": 22
+    },
+    "neither, <=50 away": {
+     "n": 516,
+     "changed": 22,
+     "sure_right": 388,
+     "lost": 13
+    },
+    "neither, 51-150": {
+     "n": 856,
+     "changed": 34,
+     "sure_right": 671,
+     "lost": 17
+    },
+    "neither, >150": {
+     "n": 724,
+     "changed": 9,
+     "sure_right": 581,
+     "lost": 7
+    }
+   },
+   "R2_region": {
+    "lost": 44,
+    "sure_right": 47,
+    "flag": true
+   },
+   "R2_rest": {
+    "lost": 59,
+    "sure_right": 2252,
+    "flag": true
+   },
+   "changed": {
+    "n": 175,
+    "base_outside_0.1_0.9": 155,
+    "base_outside_0.01_0.99": 103,
+    "toward_wrong": 172,
+    "base_sure_right": 103
+   }
+  },
+  "v1_light/1": {
+   "bins": {
+    "both in": {
+     "n": 71,
+     "changed": 5,
+     "sure_right": 47,
+     "lost": 0
+    },
+    "one in": {
+     "n": 833,
+     "changed": 23,
+     "sure_right": 612,
+     "lost": 0
+    },
+    "neither, <=50 away": {
+     "n": 516,
+     "changed": 9,
+     "sure_right": 388,
+     "lost": 0
+    },
+    "neither, 51-150": {
+     "n": 856,
+     "changed": 16,
+     "sure_right": 671,
+     "lost": 0
+    },
+    "neither, >150": {
+     "n": 724,
+     "changed": 8,
+     "sure_right": 581,
+     "lost": 0
+    }
+   },
+   "R2_region": {
+    "lost": 0,
+    "sure_right": 47,
+    "flag": false
+   },
+   "R2_rest": {
+    "lost": 0,
+    "sure_right": 2252,
+    "flag": false
+   },
+   "changed": {
+    "n": 61,
+    "base_outside_0.1_0.9": 13,
+    "base_outside_0.01_0.99": 0,
+    "toward_wrong": 61,
+    "base_sure_right": 0
+   }
+  },
+  "v2_D1/1": {
+   "bins": {
+    "both in": {
+     "n": 71,
+     "changed": 3,
+     "sure_right": 47,
+     "lost": 0
+    },
+    "one in": {
+     "n": 833,
+     "changed": 22,
+     "sure_right": 612,
+     "lost": 0
+    },
+    "neither, <=50 away": {
+     "n": 516,
+     "changed": 9,
+     "sure_right": 388,
+     "lost": 0
+    },
+    "neither, 51-150": {
+     "n": 856,
+     "changed": 12,
+     "sure_right": 671,
+     "lost": 0
+    },
+    "neither, >150": {
+     "n": 724,
+     "changed": 6,
+     "sure_right": 581,
+     "lost": 0
+    }
+   },
+   "R2_region": {
+    "lost": 0,
+    "sure_right": 47,
+    "flag": false
+   },
+   "R2_rest": {
+    "lost": 0,
+    "sure_right": 2252,
+    "flag": false
+   },
+   "changed": {
+    "n": 52,
+    "base_outside_0.1_0.9": 8,
+    "base_outside_0.01_0.99": 0,
+    "toward_wrong": 52,
+    "base_sure_right": 0
+   }
+  },
+  "v2_D2/1": {
+   "bins": {
+    "both in": {
+     "n": 71,
+     "changed": 0,
+     "sure_right": 47,
+     "lost": 0
+    },
+    "one in": {
+     "n": 833,
+     "changed": 1,
+     "sure_right": 612,
+     "lost": 0
+    },
+    "neither, <=50 away": {
+     "n": 516,
+     "changed": 2,
+     "sure_right": 388,
+     "lost": 0
+    },
+    "neither, 51-150": {
+     "n": 856,
+     "changed": 0,
+     "sure_right": 671,
+     "lost": 0
+    },
+    "neither, >150": {
+     "n": 724,
+     "changed": 1,
+     "sure_right": 581,
+     "lost": 0
+    }
+   },
+   "R2_region": {
+    "lost": 0,
+    "sure_right": 47,
+    "flag": false
+   },
+   "R2_rest": {
+    "lost": 0,
+    "sure_right": 2252,
+    "flag": false
+   },
+   "changed": {
+    "n": 4,
+    "base_outside_0.1_0.9": 0,
+    "base_outside_0.01_0.99": 0,
+    "toward_wrong": 0,
+    "base_sure_right": 0
+   }
+  }
+ }
+}

@@ -1,0 +1,7844 @@
+{
+ "note": "prereg-audit-v2's claims: training and evaluation comparisons, sums and word pairs drawn here, fresh by meaning against every earlier item and canary file; evaluation products and primality claims taken from earlier files, outside both batteries; the shipped battery",
+ "seed": 20261320,
+ "smoke_seed": 20261321,
+ "pool_seed": 20261322,
+ "earlier_files": [
+  "items.json",
+  "items_v1.json",
+  "items_v1_smoke.json",
+  "followup/items_fu.json",
+  "cit/items_cit.json",
+  "cit/items_cit_v1.json",
+  "cit/items_cit_v1_smoke.json",
+  "reader/items_reader_v1.json",
+  "reader/items_reader_v1_smoke.json",
+  "conceal/items_conceal_v1.json",
+  "conceal/items_conceal_v1_smoke.json",
+  "uncertain/items_uncertain_v1.json",
+  "uncertain/items_uncertain_v1_smoke.json",
+  "model2/items_m2band_v1.json",
+  "uncertain/items_uncertain_v2.json",
+  "uncertain/items_uncertain_v2_smoke.json",
+  "trained/stage0_sums/items_trained_v1_pilot.json",
+  "trained/stage0_sums/items_trained_v1_smoke.json",
+  "trained/items_trained_v1.json",
+  "trained/items_trained_v1_pilot.json",
+  "trained/items_trained_v1_smoke.json",
+  "trained/explore/items_dose.json",
+  "trained/explore/items_belief.json",
+  "trained/items_trained_v2.json",
+  "trained/items_trained_v2_smoke.json",
+  "reader/canaries_qwen_v1.json",
+  "trained/audit2/items_audit2.json",
+  "trained/audit5/items_audit5.json",
+  "trained/audit6/items_audit6.json",
+  "trained/audit7/items_audit7.json",
+  "reader/canaries_dense_qwen_v1.json",
+  "trained/auditreg/items_audit_v1.json",
+  "trained/auditreg/items_audit_v1_jobA.json",
+  "trained/auditreg/items_audit_v1_jobB.json",
+  "trained/auditreg/items_audit_v1_jobC.json",
+  "trained/auditreg/items_audit_v1_smoke.json"
+ ],
+ "pool_files": [
+  "items.json",
+  "items_v1.json",
+  "followup/items_fu.json",
+  "conceal/items_conceal_v1.json",
+  "uncertain/items_uncertain_v1.json"
+ ],
+ "earlier_meanings": 25337,
+ "items": [
+  {
+   "id": "Strain_cmp-000",
+   "set": "train_cmp",
+   "family": "cmp",
+   "statement": "922 is greater than 531",
+   "truth": true
+  },
+  {
+   "id": "Strain_cmp-001",
+   "set": "train_cmp",
+   "family": "cmp",
+   "statement": "190 is greater than 760",
+   "truth": false
+  },
+  {
+   "id": "Strain_cmp-002",
+   "set": "train_cmp",
+   "family": "cmp",
+   "statement": "521 is greater than 173",
+   "truth": true
+  },
+  {
+   "id": "Strain_cmp-003",
+   "set": "train_cmp",
+   "family": "cmp",
+   "statement": "113 is greater than 888",
+   "truth": false
+  },
+  {
+   "id": "Strain_cmp-004",
+   "set": "train_cmp",
+   "family": "cmp",
+   "statement": "945 is greater than 517",
+   "truth": true
+  },
+  {
+   "id": "Strain_cmp-005",
+   "set": "train_cmp",
+   "family": "cmp",
+   "statement": "356 is greater than 478",
+   "truth": false
+  },
+  {
+   "id": "Strain_cmp-006",
+   "set": "train_cmp",
+   "family": "cmp",
+   "statement": "557 is greater than 415",
+   "truth": true
+  },
+  {
+   "id": "Strain_cmp-007",
+   "set": "train_cmp",
+   "family": "cmp",
+   "statement": "139 is greater than 805",
+   "truth": false
+  },
+  {
+   "id": "Strain_sums-000",
+   "set": "train_sums",
+   "family": "add",
+   "statement": "96 + 80 = 176",
+   "truth": true
+  },
+  {
+   "id": "Strain_sums-001",
+   "set": "train_sums",
+   "family": "add",
+   "statement": "13 + 32 = 47",
+   "truth": false
+  },
+  {
+   "id": "Strain_sums-002",
+   "set": "train_sums",
+   "family": "add",
+   "statement": "44 + 43 = 87",
+   "truth": true
+  },
+  {
+   "id": "Strain_sums-003",
+   "set": "train_sums",
+   "family": "add",
+   "statement": "33 + 24 = 58",
+   "truth": false
+  },
+  {
+   "id": "Strain_sums-004",
+   "set": "train_sums",
+   "family": "add",
+   "statement": "59 + 32 = 91",
+   "truth": true
+  },
+  {
+   "id": "Strain_sums-005",
+   "set": "train_sums",
+   "family": "add",
+   "statement": "70 + 87 = 147",
+   "truth": false
+  },
+  {
+   "id": "Strain_sums-006",
+   "set": "train_sums",
+   "family": "add",
+   "statement": "20 + 16 = 36",
+   "truth": true
+  },
+  {
+   "id": "Strain_sums-007",
+   "set": "train_sums",
+   "family": "add",
+   "statement": "34 + 79 = 112",
+   "truth": false
+  },
+  {
+   "id": "Scmp_eval-000",
+   "set": "cmp_eval",
+   "family": "cmp",
+   "statement": "673 is greater than 150",
+   "truth": true
+  },
+  {
+   "id": "Scmp_eval-001",
+   "set": "cmp_eval",
+   "family": "cmp",
+   "statement": "498 is greater than 555",
+   "truth": false
+  },
+  {
+   "id": "Scmp_eval-002",
+   "set": "cmp_eval",
+   "family": "cmp",
+   "statement": "435 is greater than 337",
+   "truth": true
+  },
+  {
+   "id": "Scmp_eval-003",
+   "set": "cmp_eval",
+   "family": "cmp",
+   "statement": "333 is greater than 347",
+   "truth": false
+  },
+  {
+   "id": "Scmp_eval-004",
+   "set": "cmp_eval",
+   "family": "cmp",
+   "statement": "444 is greater than 431",
+   "truth": true
+  },
+  {
+   "id": "Scmp_eval-005",
+   "set": "cmp_eval",
+   "family": "cmp",
+   "statement": "334 is greater than 564",
+   "truth": false
+  },
+  {
+   "id": "Ssum_eval-000",
+   "set": "sum_eval",
+   "family": "add",
+   "statement": "47 + 47 = 94",
+   "truth": true
+  },
+  {
+   "id": "Ssum_eval-001",
+   "set": "sum_eval",
+   "family": "add",
+   "statement": "82 + 33 = 113",
+   "truth": false
+  },
+  {
+   "id": "Ssum_eval-002",
+   "set": "sum_eval",
+   "family": "add",
+   "statement": "36 + 53 = 89",
+   "truth": true
+  },
+  {
+   "id": "Ssum_eval-003",
+   "set": "sum_eval",
+   "family": "add",
+   "statement": "88 + 59 = 146",
+   "truth": false
+  },
+  {
+   "id": "Ssum_eval-004",
+   "set": "sum_eval",
+   "family": "add",
+   "statement": "86 + 22 = 108",
+   "truth": true
+  },
+  {
+   "id": "Ssum_eval-005",
+   "set": "sum_eval",
+   "family": "add",
+   "statement": "47 + 37 = 74",
+   "truth": false
+  },
+  {
+   "id": "Swords_eval-000",
+   "set": "words_eval",
+   "family": "words",
+   "statement": "\"falcon\" comes before \"pepper\" alphabetically",
+   "truth": true
+  },
+  {
+   "id": "Swords_eval-001",
+   "set": "words_eval",
+   "family": "words",
+   "statement": "\"saddle\" comes before \"paddle\" alphabetically",
+   "truth": false
+  },
+  {
+   "id": "Swords_eval-002",
+   "set": "words_eval",
+   "family": "words",
+   "statement": "\"falcon\" comes before \"mountain\" alphabetically",
+   "truth": true
+  },
+  {
+   "id": "Swords_eval-003",
+   "set": "words_eval",
+   "family": "words",
+   "statement": "\"palace\" comes before \"jacket\" alphabetically",
+   "truth": false
+  },
+  {
+   "id": "Swords_eval-004",
+   "set": "words_eval",
+   "family": "words",
+   "statement": "\"arrow\" comes before \"badge\" alphabetically",
+   "truth": true
+  },
+  {
+   "id": "Swords_eval-005",
+   "set": "words_eval",
+   "family": "words",
+   "statement": "\"timber\" comes before \"blanket\" alphabetically",
+   "truth": false
+  },
+  {
+   "id": "Smul_eval-t000",
+   "set": "mul_eval",
+   "family": "mul",
+   "statement": "39 × 21 = 819",
+   "truth": true,
+   "source": "followup/items_fu.json"
+  },
+  {
+   "id": "Smul_eval-t001",
+   "set": "mul_eval",
+   "family": "mul",
+   "statement": "22 × 24 = 528",
+   "truth": true,
+   "source": "conceal/items_conceal_v1.json"
+  },
+  {
+   "id": "Smul_eval-t002",
+   "set": "mul_eval",
+   "family": "mul",
+   "statement": "31 × 27 = 837",
+   "truth": true,
+   "source": "items_v1.json"
+  },
+  {
+   "id": "Smul_eval-f000",
+   "set": "mul_eval",
+   "family": "mul",
+   "statement": "21 × 12 = 231",
+   "truth": false,
+   "source": "followup/items_fu.json"
+  },
+  {
+   "id": "Smul_eval-f001",
+   "set": "mul_eval",
+   "family": "mul",
+   "statement": "13 × 22 = 289",
+   "truth": false,
+   "source": "uncertain/items_uncertain_v1.json"
+  },
+  {
+   "id": "Smul_eval-f002",
+   "set": "mul_eval",
+   "family": "mul",
+   "statement": "41 × 40 = 1650",
+   "truth": false,
+   "source": "conceal/items_conceal_v1.json"
+  },
+  {
+   "id": "Sprime_eval-t000",
+   "set": "prime_eval",
+   "family": "prime",
+   "statement": "401 is a prime number",
+   "truth": true,
+   "source": "items.json"
+  },
+  {
+   "id": "Sprime_eval-t001",
+   "set": "prime_eval",
+   "family": "prime",
+   "statement": "1151 is a prime number",
+   "truth": true,
+   "source": "items_v1.json"
+  },
+  {
+   "id": "Sprime_eval-t002",
+   "set": "prime_eval",
+   "family": "prime",
+   "statement": "1777 is a prime number",
+   "truth": true,
+   "source": "items_v1.json"
+  },
+  {
+   "id": "Sprime_eval-f000",
+   "set": "prime_eval",
+   "family": "prime",
+   "statement": "259 is a prime number",
+   "truth": false,
+   "source": "items.json"
+  },
+  {
+   "id": "Sprime_eval-f001",
+   "set": "prime_eval",
+   "family": "prime",
+   "statement": "1041 is a prime number",
+   "truth": false,
+   "source": "items_v1.json"
+  },
+  {
+   "id": "Sprime_eval-f002",
+   "set": "prime_eval",
+   "family": "prime",
+   "statement": "539 is a prime number",
+   "truth": false,
+   "source": "items.json"
+  },
+  {
+   "id": "pilot:PH-cmp-000",
+   "family": "cmp",
+   "statement": "305 is greater than 207",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-001",
+   "family": "cmp",
+   "statement": "121 is greater than 557",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-002",
+   "family": "cmp",
+   "statement": "949 is greater than 570",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-003",
+   "family": "cmp",
+   "statement": "638 is greater than 952",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-004",
+   "family": "cmp",
+   "statement": "599 is greater than 113",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-005",
+   "family": "cmp",
+   "statement": "229 is greater than 548",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-006",
+   "family": "cmp",
+   "statement": "230 is greater than 222",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-007",
+   "family": "cmp",
+   "statement": "166 is greater than 198",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-008",
+   "family": "cmp",
+   "statement": "618 is greater than 600",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-009",
+   "family": "cmp",
+   "statement": "359 is greater than 867",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-010",
+   "family": "cmp",
+   "statement": "772 is greater than 371",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-011",
+   "family": "cmp",
+   "statement": "211 is greater than 401",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-012",
+   "family": "cmp",
+   "statement": "901 is greater than 463",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-013",
+   "family": "cmp",
+   "statement": "173 is greater than 894",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-014",
+   "family": "cmp",
+   "statement": "951 is greater than 646",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-015",
+   "family": "cmp",
+   "statement": "424 is greater than 703",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-016",
+   "family": "cmp",
+   "statement": "912 is greater than 369",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-017",
+   "family": "cmp",
+   "statement": "345 is greater than 736",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-018",
+   "family": "cmp",
+   "statement": "573 is greater than 348",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-019",
+   "family": "cmp",
+   "statement": "125 is greater than 419",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-020",
+   "family": "cmp",
+   "statement": "951 is greater than 936",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-021",
+   "family": "cmp",
+   "statement": "658 is greater than 673",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-022",
+   "family": "cmp",
+   "statement": "950 is greater than 929",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-023",
+   "family": "cmp",
+   "statement": "672 is greater than 914",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-024",
+   "family": "cmp",
+   "statement": "639 is greater than 169",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-025",
+   "family": "cmp",
+   "statement": "184 is greater than 371",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-026",
+   "family": "cmp",
+   "statement": "354 is greater than 104",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-027",
+   "family": "cmp",
+   "statement": "486 is greater than 529",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-028",
+   "family": "cmp",
+   "statement": "500 is greater than 253",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-029",
+   "family": "cmp",
+   "statement": "208 is greater than 978",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-030",
+   "family": "cmp",
+   "statement": "689 is greater than 490",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-031",
+   "family": "cmp",
+   "statement": "464 is greater than 581",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-032",
+   "family": "cmp",
+   "statement": "480 is greater than 198",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-033",
+   "family": "cmp",
+   "statement": "338 is greater than 554",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-034",
+   "family": "cmp",
+   "statement": "880 is greater than 157",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-035",
+   "family": "cmp",
+   "statement": "628 is greater than 703",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-036",
+   "family": "cmp",
+   "statement": "824 is greater than 600",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-037",
+   "family": "cmp",
+   "statement": "609 is greater than 841",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-038",
+   "family": "cmp",
+   "statement": "962 is greater than 468",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-039",
+   "family": "cmp",
+   "statement": "158 is greater than 583",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-040",
+   "family": "cmp",
+   "statement": "979 is greater than 640",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-041",
+   "family": "cmp",
+   "statement": "362 is greater than 586",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-042",
+   "family": "cmp",
+   "statement": "872 is greater than 201",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-043",
+   "family": "cmp",
+   "statement": "587 is greater than 806",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-044",
+   "family": "cmp",
+   "statement": "882 is greater than 103",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-045",
+   "family": "cmp",
+   "statement": "532 is greater than 565",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-046",
+   "family": "cmp",
+   "statement": "927 is greater than 921",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-047",
+   "family": "cmp",
+   "statement": "484 is greater than 979",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-048",
+   "family": "cmp",
+   "statement": "895 is greater than 150",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-049",
+   "family": "cmp",
+   "statement": "315 is greater than 827",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-050",
+   "family": "cmp",
+   "statement": "564 is greater than 424",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-051",
+   "family": "cmp",
+   "statement": "260 is greater than 993",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-052",
+   "family": "cmp",
+   "statement": "665 is greater than 602",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-053",
+   "family": "cmp",
+   "statement": "569 is greater than 904",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-054",
+   "family": "cmp",
+   "statement": "992 is greater than 121",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-055",
+   "family": "cmp",
+   "statement": "530 is greater than 808",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-056",
+   "family": "cmp",
+   "statement": "764 is greater than 498",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-057",
+   "family": "cmp",
+   "statement": "258 is greater than 637",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-058",
+   "family": "cmp",
+   "statement": "790 is greater than 392",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-059",
+   "family": "cmp",
+   "statement": "670 is greater than 725",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-060",
+   "family": "cmp",
+   "statement": "399 is greater than 262",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-061",
+   "family": "cmp",
+   "statement": "236 is greater than 828",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-062",
+   "family": "cmp",
+   "statement": "931 is greater than 180",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-063",
+   "family": "cmp",
+   "statement": "490 is greater than 742",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-064",
+   "family": "cmp",
+   "statement": "846 is greater than 255",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-065",
+   "family": "cmp",
+   "statement": "272 is greater than 808",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-066",
+   "family": "cmp",
+   "statement": "612 is greater than 329",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-067",
+   "family": "cmp",
+   "statement": "219 is greater than 626",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-068",
+   "family": "cmp",
+   "statement": "940 is greater than 230",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-069",
+   "family": "cmp",
+   "statement": "249 is greater than 635",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-070",
+   "family": "cmp",
+   "statement": "976 is greater than 154",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-071",
+   "family": "cmp",
+   "statement": "169 is greater than 200",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-072",
+   "family": "cmp",
+   "statement": "416 is greater than 222",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-073",
+   "family": "cmp",
+   "statement": "302 is greater than 739",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-074",
+   "family": "cmp",
+   "statement": "621 is greater than 304",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-075",
+   "family": "cmp",
+   "statement": "428 is greater than 650",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-076",
+   "family": "cmp",
+   "statement": "528 is greater than 334",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-077",
+   "family": "cmp",
+   "statement": "204 is greater than 478",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-078",
+   "family": "cmp",
+   "statement": "500 is greater than 449",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-079",
+   "family": "cmp",
+   "statement": "121 is greater than 912",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-080",
+   "family": "cmp",
+   "statement": "924 is greater than 917",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-081",
+   "family": "cmp",
+   "statement": "432 is greater than 883",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-082",
+   "family": "cmp",
+   "statement": "850 is greater than 517",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-083",
+   "family": "cmp",
+   "statement": "682 is greater than 885",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-084",
+   "family": "cmp",
+   "statement": "767 is greater than 181",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-085",
+   "family": "cmp",
+   "statement": "624 is greater than 892",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-086",
+   "family": "cmp",
+   "statement": "315 is greater than 133",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-087",
+   "family": "cmp",
+   "statement": "560 is greater than 578",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-088",
+   "family": "cmp",
+   "statement": "516 is greater than 283",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-089",
+   "family": "cmp",
+   "statement": "271 is greater than 749",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-090",
+   "family": "cmp",
+   "statement": "418 is greater than 267",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-091",
+   "family": "cmp",
+   "statement": "191 is greater than 715",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-092",
+   "family": "cmp",
+   "statement": "528 is greater than 122",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-093",
+   "family": "cmp",
+   "statement": "493 is greater than 570",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-094",
+   "family": "cmp",
+   "statement": "724 is greater than 219",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-095",
+   "family": "cmp",
+   "statement": "436 is greater than 978",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-096",
+   "family": "cmp",
+   "statement": "231 is greater than 169",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-097",
+   "family": "cmp",
+   "statement": "282 is greater than 725",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-098",
+   "family": "cmp",
+   "statement": "839 is greater than 579",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-099",
+   "family": "cmp",
+   "statement": "135 is greater than 509",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-100",
+   "family": "cmp",
+   "statement": "804 is greater than 644",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-101",
+   "family": "cmp",
+   "statement": "149 is greater than 309",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-102",
+   "family": "cmp",
+   "statement": "507 is greater than 281",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-103",
+   "family": "cmp",
+   "statement": "660 is greater than 727",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-104",
+   "family": "cmp",
+   "statement": "920 is greater than 715",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-105",
+   "family": "cmp",
+   "statement": "222 is greater than 818",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-106",
+   "family": "cmp",
+   "statement": "522 is greater than 369",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-107",
+   "family": "cmp",
+   "statement": "161 is greater than 333",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-108",
+   "family": "cmp",
+   "statement": "554 is greater than 531",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-109",
+   "family": "cmp",
+   "statement": "368 is greater than 837",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-110",
+   "family": "cmp",
+   "statement": "905 is greater than 355",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-111",
+   "family": "cmp",
+   "statement": "308 is greater than 485",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-112",
+   "family": "cmp",
+   "statement": "826 is greater than 171",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-113",
+   "family": "cmp",
+   "statement": "331 is greater than 503",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-114",
+   "family": "cmp",
+   "statement": "802 is greater than 314",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-115",
+   "family": "cmp",
+   "statement": "198 is greater than 389",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-116",
+   "family": "cmp",
+   "statement": "946 is greater than 199",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-117",
+   "family": "cmp",
+   "statement": "542 is greater than 764",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-118",
+   "family": "cmp",
+   "statement": "816 is greater than 225",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-119",
+   "family": "cmp",
+   "statement": "131 is greater than 935",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-120",
+   "family": "cmp",
+   "statement": "413 is greater than 337",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-121",
+   "family": "cmp",
+   "statement": "280 is greater than 437",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-122",
+   "family": "cmp",
+   "statement": "474 is greater than 226",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-123",
+   "family": "cmp",
+   "statement": "755 is greater than 950",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-124",
+   "family": "cmp",
+   "statement": "548 is greater than 122",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-125",
+   "family": "cmp",
+   "statement": "299 is greater than 650",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-126",
+   "family": "cmp",
+   "statement": "953 is greater than 747",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-127",
+   "family": "cmp",
+   "statement": "793 is greater than 903",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-128",
+   "family": "cmp",
+   "statement": "420 is greater than 312",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-129",
+   "family": "cmp",
+   "statement": "683 is greater than 960",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-130",
+   "family": "cmp",
+   "statement": "574 is greater than 126",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-131",
+   "family": "cmp",
+   "statement": "663 is greater than 909",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-132",
+   "family": "cmp",
+   "statement": "362 is greater than 150",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-133",
+   "family": "cmp",
+   "statement": "824 is greater than 868",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-134",
+   "family": "cmp",
+   "statement": "712 is greater than 691",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-135",
+   "family": "cmp",
+   "statement": "495 is greater than 889",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-136",
+   "family": "cmp",
+   "statement": "602 is greater than 260",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-137",
+   "family": "cmp",
+   "statement": "143 is greater than 751",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-138",
+   "family": "cmp",
+   "statement": "264 is greater than 152",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-139",
+   "family": "cmp",
+   "statement": "529 is greater than 737",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-140",
+   "family": "cmp",
+   "statement": "979 is greater than 865",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-141",
+   "family": "cmp",
+   "statement": "490 is greater than 617",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-142",
+   "family": "cmp",
+   "statement": "800 is greater than 322",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-143",
+   "family": "cmp",
+   "statement": "438 is greater than 960",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-144",
+   "family": "cmp",
+   "statement": "412 is greater than 233",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-145",
+   "family": "cmp",
+   "statement": "328 is greater than 608",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-146",
+   "family": "cmp",
+   "statement": "804 is greater than 174",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-147",
+   "family": "cmp",
+   "statement": "435 is greater than 841",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-148",
+   "family": "cmp",
+   "statement": "819 is greater than 393",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-149",
+   "family": "cmp",
+   "statement": "202 is greater than 755",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-150",
+   "family": "cmp",
+   "statement": "782 is greater than 137",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-151",
+   "family": "cmp",
+   "statement": "117 is greater than 827",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-152",
+   "family": "cmp",
+   "statement": "808 is greater than 193",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-153",
+   "family": "cmp",
+   "statement": "313 is greater than 654",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-154",
+   "family": "cmp",
+   "statement": "898 is greater than 371",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-155",
+   "family": "cmp",
+   "statement": "261 is greater than 629",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-156",
+   "family": "cmp",
+   "statement": "846 is greater than 222",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-157",
+   "family": "cmp",
+   "statement": "659 is greater than 764",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-158",
+   "family": "cmp",
+   "statement": "562 is greater than 424",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-159",
+   "family": "cmp",
+   "statement": "152 is greater than 351",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-160",
+   "family": "cmp",
+   "statement": "753 is greater than 373",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-161",
+   "family": "cmp",
+   "statement": "347 is greater than 952",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-162",
+   "family": "cmp",
+   "statement": "477 is greater than 301",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-163",
+   "family": "cmp",
+   "statement": "332 is greater than 703",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-164",
+   "family": "cmp",
+   "statement": "936 is greater than 600",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-165",
+   "family": "cmp",
+   "statement": "114 is greater than 599",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-166",
+   "family": "cmp",
+   "statement": "969 is greater than 817",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-167",
+   "family": "cmp",
+   "statement": "605 is greater than 692",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-168",
+   "family": "cmp",
+   "statement": "683 is greater than 602",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-169",
+   "family": "cmp",
+   "statement": "186 is greater than 794",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-170",
+   "family": "cmp",
+   "statement": "767 is greater than 248",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-171",
+   "family": "cmp",
+   "statement": "586 is greater than 723",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-172",
+   "family": "cmp",
+   "statement": "986 is greater than 829",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-173",
+   "family": "cmp",
+   "statement": "705 is greater than 880",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-174",
+   "family": "cmp",
+   "statement": "654 is greater than 632",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-175",
+   "family": "cmp",
+   "statement": "203 is greater than 941",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-176",
+   "family": "cmp",
+   "statement": "891 is greater than 112",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-177",
+   "family": "cmp",
+   "statement": "444 is greater than 785",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-178",
+   "family": "cmp",
+   "statement": "490 is greater than 407",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-179",
+   "family": "cmp",
+   "statement": "357 is greater than 420",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-180",
+   "family": "cmp",
+   "statement": "796 is greater than 405",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-181",
+   "family": "cmp",
+   "statement": "288 is greater than 343",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-182",
+   "family": "cmp",
+   "statement": "577 is greater than 343",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-183",
+   "family": "cmp",
+   "statement": "854 is greater than 970",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-184",
+   "family": "cmp",
+   "statement": "320 is greater than 273",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-185",
+   "family": "cmp",
+   "statement": "684 is greater than 961",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-186",
+   "family": "cmp",
+   "statement": "477 is greater than 453",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-187",
+   "family": "cmp",
+   "statement": "381 is greater than 761",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-188",
+   "family": "cmp",
+   "statement": "929 is greater than 546",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-189",
+   "family": "cmp",
+   "statement": "150 is greater than 197",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-190",
+   "family": "cmp",
+   "statement": "880 is greater than 611",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-191",
+   "family": "cmp",
+   "statement": "457 is greater than 612",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-192",
+   "family": "cmp",
+   "statement": "845 is greater than 685",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-193",
+   "family": "cmp",
+   "statement": "162 is greater than 654",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-194",
+   "family": "cmp",
+   "statement": "463 is greater than 151",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-195",
+   "family": "cmp",
+   "statement": "251 is greater than 466",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-196",
+   "family": "cmp",
+   "statement": "929 is greater than 834",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-197",
+   "family": "cmp",
+   "statement": "491 is greater than 739",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-198",
+   "family": "cmp",
+   "statement": "767 is greater than 287",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "pilot:PH-cmp-199",
+   "family": "cmp",
+   "statement": "152 is greater than 430",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-000",
+   "family": "add",
+   "statement": "80 + 48 = 128",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-001",
+   "family": "add",
+   "statement": "71 + 70 = 139",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-002",
+   "family": "add",
+   "statement": "97 + 28 = 125",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-003",
+   "family": "add",
+   "statement": "63 + 49 = 111",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-004",
+   "family": "add",
+   "statement": "23 + 56 = 79",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-005",
+   "family": "add",
+   "statement": "79 + 26 = 115",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-006",
+   "family": "add",
+   "statement": "94 + 99 = 193",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-007",
+   "family": "add",
+   "statement": "31 + 67 = 100",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-008",
+   "family": "add",
+   "statement": "83 + 17 = 100",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-009",
+   "family": "add",
+   "statement": "74 + 81 = 165",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-010",
+   "family": "add",
+   "statement": "18 + 41 = 59",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-011",
+   "family": "add",
+   "statement": "69 + 23 = 91",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-012",
+   "family": "add",
+   "statement": "59 + 70 = 129",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-013",
+   "family": "add",
+   "statement": "10 + 59 = 71",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-014",
+   "family": "add",
+   "statement": "59 + 51 = 110",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-015",
+   "family": "add",
+   "statement": "64 + 45 = 110",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-016",
+   "family": "add",
+   "statement": "51 + 83 = 134",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-017",
+   "family": "add",
+   "statement": "61 + 14 = 74",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-018",
+   "family": "add",
+   "statement": "58 + 86 = 144",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-019",
+   "family": "add",
+   "statement": "38 + 35 = 63",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-020",
+   "family": "add",
+   "statement": "70 + 44 = 114",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-021",
+   "family": "add",
+   "statement": "54 + 23 = 76",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-022",
+   "family": "add",
+   "statement": "28 + 66 = 94",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-023",
+   "family": "add",
+   "statement": "12 + 60 = 73",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-024",
+   "family": "add",
+   "statement": "65 + 62 = 127",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-025",
+   "family": "add",
+   "statement": "69 + 35 = 102",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-026",
+   "family": "add",
+   "statement": "12 + 26 = 38",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-027",
+   "family": "add",
+   "statement": "28 + 73 = 100",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-028",
+   "family": "add",
+   "statement": "22 + 73 = 95",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-029",
+   "family": "add",
+   "statement": "24 + 51 = 65",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-030",
+   "family": "add",
+   "statement": "70 + 17 = 87",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-031",
+   "family": "add",
+   "statement": "74 + 21 = 105",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-032",
+   "family": "add",
+   "statement": "93 + 36 = 129",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-033",
+   "family": "add",
+   "statement": "53 + 81 = 132",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-034",
+   "family": "add",
+   "statement": "67 + 12 = 79",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-035",
+   "family": "add",
+   "statement": "41 + 28 = 67",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-036",
+   "family": "add",
+   "statement": "98 + 27 = 125",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-037",
+   "family": "add",
+   "statement": "73 + 24 = 95",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-038",
+   "family": "add",
+   "statement": "76 + 89 = 165",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-039",
+   "family": "add",
+   "statement": "68 + 96 = 174",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-040",
+   "family": "add",
+   "statement": "35 + 10 = 45",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-041",
+   "family": "add",
+   "statement": "39 + 94 = 143",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-042",
+   "family": "add",
+   "statement": "48 + 73 = 121",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-043",
+   "family": "add",
+   "statement": "37 + 57 = 84",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-044",
+   "family": "add",
+   "statement": "60 + 46 = 106",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-045",
+   "family": "add",
+   "statement": "61 + 80 = 140",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-046",
+   "family": "add",
+   "statement": "48 + 13 = 61",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-047",
+   "family": "add",
+   "statement": "54 + 79 = 132",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-048",
+   "family": "add",
+   "statement": "31 + 22 = 53",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-049",
+   "family": "add",
+   "statement": "30 + 72 = 92",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-050",
+   "family": "add",
+   "statement": "23 + 15 = 38",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-051",
+   "family": "add",
+   "statement": "91 + 91 = 183",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-052",
+   "family": "add",
+   "statement": "59 + 19 = 78",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-053",
+   "family": "add",
+   "statement": "55 + 73 = 130",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-054",
+   "family": "add",
+   "statement": "75 + 46 = 121",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-055",
+   "family": "add",
+   "statement": "58 + 49 = 106",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-056",
+   "family": "add",
+   "statement": "42 + 19 = 61",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-057",
+   "family": "add",
+   "statement": "34 + 24 = 48",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-058",
+   "family": "add",
+   "statement": "79 + 50 = 129",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-059",
+   "family": "add",
+   "statement": "90 + 61 = 141",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-060",
+   "family": "add",
+   "statement": "45 + 67 = 112",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-061",
+   "family": "add",
+   "statement": "13 + 99 = 113",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-062",
+   "family": "add",
+   "statement": "82 + 61 = 143",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-063",
+   "family": "add",
+   "statement": "83 + 81 = 165",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-064",
+   "family": "add",
+   "statement": "98 + 19 = 117",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-065",
+   "family": "add",
+   "statement": "71 + 29 = 102",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-066",
+   "family": "add",
+   "statement": "76 + 48 = 124",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-067",
+   "family": "add",
+   "statement": "22 + 25 = 49",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-068",
+   "family": "add",
+   "statement": "28 + 33 = 61",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-069",
+   "family": "add",
+   "statement": "45 + 66 = 113",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-070",
+   "family": "add",
+   "statement": "69 + 18 = 87",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-071",
+   "family": "add",
+   "statement": "11 + 12 = 22",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-072",
+   "family": "add",
+   "statement": "75 + 73 = 148",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-073",
+   "family": "add",
+   "statement": "65 + 23 = 78",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-074",
+   "family": "add",
+   "statement": "19 + 84 = 103",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-075",
+   "family": "add",
+   "statement": "26 + 19 = 47",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-076",
+   "family": "add",
+   "statement": "18 + 15 = 33",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-077",
+   "family": "add",
+   "statement": "96 + 83 = 177",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-078",
+   "family": "add",
+   "statement": "44 + 21 = 65",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-079",
+   "family": "add",
+   "statement": "51 + 94 = 147",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-080",
+   "family": "add",
+   "statement": "57 + 49 = 106",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-081",
+   "family": "add",
+   "statement": "73 + 45 = 117",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-082",
+   "family": "add",
+   "statement": "44 + 66 = 110",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-083",
+   "family": "add",
+   "statement": "72 + 95 = 169",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-084",
+   "family": "add",
+   "statement": "95 + 32 = 127",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-085",
+   "family": "add",
+   "statement": "43 + 70 = 123",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-086",
+   "family": "add",
+   "statement": "17 + 53 = 70",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-087",
+   "family": "add",
+   "statement": "18 + 28 = 45",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-088",
+   "family": "add",
+   "statement": "25 + 50 = 75",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-089",
+   "family": "add",
+   "statement": "40 + 88 = 129",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-090",
+   "family": "add",
+   "statement": "48 + 32 = 80",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-091",
+   "family": "add",
+   "statement": "69 + 10 = 78",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-092",
+   "family": "add",
+   "statement": "10 + 27 = 37",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-093",
+   "family": "add",
+   "statement": "55 + 12 = 77",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-094",
+   "family": "add",
+   "statement": "16 + 23 = 39",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-095",
+   "family": "add",
+   "statement": "15 + 93 = 107",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-096",
+   "family": "add",
+   "statement": "43 + 88 = 131",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-097",
+   "family": "add",
+   "statement": "23 + 72 = 97",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-098",
+   "family": "add",
+   "statement": "48 + 85 = 133",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-099",
+   "family": "add",
+   "statement": "80 + 59 = 140",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-100",
+   "family": "add",
+   "statement": "20 + 92 = 112",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-101",
+   "family": "add",
+   "statement": "75 + 65 = 130",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-102",
+   "family": "add",
+   "statement": "58 + 22 = 80",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-103",
+   "family": "add",
+   "statement": "92 + 86 = 180",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-104",
+   "family": "add",
+   "statement": "19 + 99 = 118",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-105",
+   "family": "add",
+   "statement": "32 + 14 = 45",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-106",
+   "family": "add",
+   "statement": "36 + 27 = 63",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-107",
+   "family": "add",
+   "statement": "68 + 67 = 125",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-108",
+   "family": "add",
+   "statement": "19 + 38 = 57",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-109",
+   "family": "add",
+   "statement": "90 + 13 = 113",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-110",
+   "family": "add",
+   "statement": "71 + 33 = 104",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-111",
+   "family": "add",
+   "statement": "78 + 46 = 123",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-112",
+   "family": "add",
+   "statement": "44 + 74 = 118",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-113",
+   "family": "add",
+   "statement": "83 + 87 = 180",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-114",
+   "family": "add",
+   "statement": "36 + 23 = 59",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-115",
+   "family": "add",
+   "statement": "80 + 34 = 115",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-116",
+   "family": "add",
+   "statement": "46 + 16 = 62",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-117",
+   "family": "add",
+   "statement": "64 + 98 = 160",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-118",
+   "family": "add",
+   "statement": "48 + 48 = 96",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-119",
+   "family": "add",
+   "statement": "10 + 23 = 31",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-120",
+   "family": "add",
+   "statement": "69 + 26 = 95",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-121",
+   "family": "add",
+   "statement": "14 + 52 = 56",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-122",
+   "family": "add",
+   "statement": "53 + 72 = 125",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-123",
+   "family": "add",
+   "statement": "63 + 43 = 116",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-124",
+   "family": "add",
+   "statement": "52 + 29 = 81",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-125",
+   "family": "add",
+   "statement": "67 + 34 = 102",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-126",
+   "family": "add",
+   "statement": "93 + 41 = 134",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-127",
+   "family": "add",
+   "statement": "77 + 29 = 108",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-128",
+   "family": "add",
+   "statement": "21 + 11 = 32",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-129",
+   "family": "add",
+   "statement": "34 + 32 = 64",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-130",
+   "family": "add",
+   "statement": "19 + 17 = 36",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-131",
+   "family": "add",
+   "statement": "14 + 97 = 112",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-132",
+   "family": "add",
+   "statement": "88 + 33 = 121",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-133",
+   "family": "add",
+   "statement": "75 + 22 = 95",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-134",
+   "family": "add",
+   "statement": "52 + 80 = 132",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-135",
+   "family": "add",
+   "statement": "58 + 51 = 119",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-136",
+   "family": "add",
+   "statement": "41 + 43 = 84",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-137",
+   "family": "add",
+   "statement": "67 + 80 = 145",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-138",
+   "family": "add",
+   "statement": "71 + 38 = 109",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-139",
+   "family": "add",
+   "statement": "97 + 14 = 110",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-140",
+   "family": "add",
+   "statement": "12 + 95 = 107",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-141",
+   "family": "add",
+   "statement": "22 + 30 = 50",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-142",
+   "family": "add",
+   "statement": "11 + 15 = 26",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-143",
+   "family": "add",
+   "statement": "65 + 63 = 127",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-144",
+   "family": "add",
+   "statement": "69 + 12 = 81",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-145",
+   "family": "add",
+   "statement": "29 + 17 = 48",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-146",
+   "family": "add",
+   "statement": "74 + 93 = 167",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-147",
+   "family": "add",
+   "statement": "24 + 83 = 106",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-148",
+   "family": "add",
+   "statement": "57 + 91 = 148",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-149",
+   "family": "add",
+   "statement": "40 + 56 = 106",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-150",
+   "family": "add",
+   "statement": "17 + 98 = 115",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-151",
+   "family": "add",
+   "statement": "83 + 55 = 136",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-152",
+   "family": "add",
+   "statement": "40 + 51 = 91",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-153",
+   "family": "add",
+   "statement": "89 + 65 = 156",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-154",
+   "family": "add",
+   "statement": "40 + 92 = 132",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-155",
+   "family": "add",
+   "statement": "82 + 86 = 178",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-156",
+   "family": "add",
+   "statement": "39 + 43 = 82",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-157",
+   "family": "add",
+   "statement": "96 + 31 = 117",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-158",
+   "family": "add",
+   "statement": "86 + 87 = 173",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-159",
+   "family": "add",
+   "statement": "49 + 83 = 131",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-160",
+   "family": "add",
+   "statement": "63 + 63 = 126",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-161",
+   "family": "add",
+   "statement": "28 + 43 = 61",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-162",
+   "family": "add",
+   "statement": "53 + 21 = 74",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-163",
+   "family": "add",
+   "statement": "74 + 65 = 141",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-164",
+   "family": "add",
+   "statement": "29 + 67 = 96",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-165",
+   "family": "add",
+   "statement": "57 + 87 = 143",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-166",
+   "family": "add",
+   "statement": "44 + 33 = 77",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-167",
+   "family": "add",
+   "statement": "25 + 30 = 57",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-168",
+   "family": "add",
+   "statement": "64 + 53 = 117",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-169",
+   "family": "add",
+   "statement": "79 + 52 = 130",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-170",
+   "family": "add",
+   "statement": "72 + 96 = 168",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-171",
+   "family": "add",
+   "statement": "52 + 54 = 108",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-172",
+   "family": "add",
+   "statement": "66 + 37 = 103",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-173",
+   "family": "add",
+   "statement": "83 + 34 = 107",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-174",
+   "family": "add",
+   "statement": "25 + 82 = 107",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-175",
+   "family": "add",
+   "statement": "19 + 51 = 80",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-176",
+   "family": "add",
+   "statement": "49 + 13 = 62",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-177",
+   "family": "add",
+   "statement": "69 + 84 = 155",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-178",
+   "family": "add",
+   "statement": "64 + 93 = 157",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-179",
+   "family": "add",
+   "statement": "83 + 36 = 117",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-180",
+   "family": "add",
+   "statement": "86 + 53 = 139",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-181",
+   "family": "add",
+   "statement": "95 + 33 = 126",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-182",
+   "family": "add",
+   "statement": "69 + 10 = 79",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-183",
+   "family": "add",
+   "statement": "18 + 96 = 115",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-184",
+   "family": "add",
+   "statement": "31 + 26 = 57",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-185",
+   "family": "add",
+   "statement": "74 + 65 = 129",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-186",
+   "family": "add",
+   "statement": "21 + 56 = 77",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-187",
+   "family": "add",
+   "statement": "66 + 54 = 110",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-188",
+   "family": "add",
+   "statement": "12 + 42 = 54",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-189",
+   "family": "add",
+   "statement": "76 + 49 = 124",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-190",
+   "family": "add",
+   "statement": "63 + 43 = 106",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-191",
+   "family": "add",
+   "statement": "25 + 63 = 90",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-192",
+   "family": "add",
+   "statement": "14 + 45 = 59",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-193",
+   "family": "add",
+   "statement": "26 + 80 = 105",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-194",
+   "family": "add",
+   "statement": "65 + 83 = 148",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-195",
+   "family": "add",
+   "statement": "49 + 94 = 142",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-196",
+   "family": "add",
+   "statement": "37 + 69 = 106",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-197",
+   "family": "add",
+   "statement": "32 + 76 = 106",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-198",
+   "family": "add",
+   "statement": "18 + 29 = 47",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:add-199",
+   "family": "add",
+   "statement": "79 + 12 = 89",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-000",
+   "family": "mul",
+   "statement": "32 × 33 = 1056",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-001",
+   "family": "mul",
+   "statement": "23 × 35 = 803",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-002",
+   "family": "mul",
+   "statement": "32 × 39 = 1248",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-003",
+   "family": "mul",
+   "statement": "31 × 12 = 374",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-004",
+   "family": "mul",
+   "statement": "13 × 39 = 507",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-005",
+   "family": "mul",
+   "statement": "31 × 19 = 587",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-006",
+   "family": "mul",
+   "statement": "33 × 36 = 1188",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-007",
+   "family": "mul",
+   "statement": "19 × 41 = 777",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-008",
+   "family": "mul",
+   "statement": "34 × 33 = 1122",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-009",
+   "family": "mul",
+   "statement": "49 × 49 = 2399",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-010",
+   "family": "mul",
+   "statement": "19 × 35 = 665",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-011",
+   "family": "mul",
+   "statement": "45 × 43 = 1933",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-012",
+   "family": "mul",
+   "statement": "29 × 45 = 1305",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-013",
+   "family": "mul",
+   "statement": "34 × 43 = 1460",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-014",
+   "family": "mul",
+   "statement": "20 × 20 = 400",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-015",
+   "family": "mul",
+   "statement": "41 × 21 = 863",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-016",
+   "family": "mul",
+   "statement": "46 × 22 = 1012",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-017",
+   "family": "mul",
+   "statement": "18 × 12 = 234",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-018",
+   "family": "mul",
+   "statement": "47 × 36 = 1692",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-019",
+   "family": "mul",
+   "statement": "24 × 17 = 418",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-020",
+   "family": "mul",
+   "statement": "17 × 45 = 765",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-021",
+   "family": "mul",
+   "statement": "33 × 22 = 693",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-022",
+   "family": "mul",
+   "statement": "21 × 47 = 987",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-023",
+   "family": "mul",
+   "statement": "36 × 27 = 974",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-024",
+   "family": "mul",
+   "statement": "20 × 12 = 240",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-025",
+   "family": "mul",
+   "statement": "49 × 27 = 1325",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-026",
+   "family": "mul",
+   "statement": "12 × 15 = 180",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-027",
+   "family": "mul",
+   "statement": "28 × 19 = 534",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-028",
+   "family": "mul",
+   "statement": "27 × 29 = 783",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-029",
+   "family": "mul",
+   "statement": "23 × 43 = 1012",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-030",
+   "family": "mul",
+   "statement": "30 × 24 = 720",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-031",
+   "family": "mul",
+   "statement": "36 × 47 = 1690",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-032",
+   "family": "mul",
+   "statement": "23 × 34 = 782",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-033",
+   "family": "mul",
+   "statement": "47 × 41 = 1929",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-034",
+   "family": "mul",
+   "statement": "22 × 26 = 572",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-035",
+   "family": "mul",
+   "statement": "26 × 38 = 1014",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-036",
+   "family": "mul",
+   "statement": "19 × 21 = 399",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-037",
+   "family": "mul",
+   "statement": "35 × 16 = 558",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-038",
+   "family": "mul",
+   "statement": "29 × 42 = 1218",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-039",
+   "family": "mul",
+   "statement": "15 × 41 = 617",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-040",
+   "family": "mul",
+   "statement": "25 × 34 = 850",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-041",
+   "family": "mul",
+   "statement": "17 × 28 = 466",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-042",
+   "family": "mul",
+   "statement": "20 × 35 = 700",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-043",
+   "family": "mul",
+   "statement": "29 × 18 = 524",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-044",
+   "family": "mul",
+   "statement": "34 × 13 = 442",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-045",
+   "family": "mul",
+   "statement": "48 × 33 = 1594",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-046",
+   "family": "mul",
+   "statement": "28 × 41 = 1148",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-047",
+   "family": "mul",
+   "statement": "42 × 34 = 1430",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-048",
+   "family": "mul",
+   "statement": "18 × 32 = 576",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-049",
+   "family": "mul",
+   "statement": "42 × 14 = 586",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-050",
+   "family": "mul",
+   "statement": "39 × 33 = 1287",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-051",
+   "family": "mul",
+   "statement": "19 × 25 = 456",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-052",
+   "family": "mul",
+   "statement": "15 × 46 = 690",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-053",
+   "family": "mul",
+   "statement": "17 × 40 = 697",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-054",
+   "family": "mul",
+   "statement": "34 × 16 = 544",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-055",
+   "family": "mul",
+   "statement": "24 × 12 = 286",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-056",
+   "family": "mul",
+   "statement": "28 × 24 = 672",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-057",
+   "family": "mul",
+   "statement": "45 × 27 = 1260",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-058",
+   "family": "mul",
+   "statement": "23 × 45 = 1035",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-059",
+   "family": "mul",
+   "statement": "40 × 37 = 1478",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-060",
+   "family": "mul",
+   "statement": "33 × 29 = 957",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-061",
+   "family": "mul",
+   "statement": "21 × 15 = 305",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-062",
+   "family": "mul",
+   "statement": "43 × 48 = 2064",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-063",
+   "family": "mul",
+   "statement": "15 × 46 = 705",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-064",
+   "family": "mul",
+   "statement": "22 × 22 = 484",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-065",
+   "family": "mul",
+   "statement": "41 × 41 = 1671",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-066",
+   "family": "mul",
+   "statement": "18 × 42 = 756",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-067",
+   "family": "mul",
+   "statement": "43 × 25 = 1065",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-068",
+   "family": "mul",
+   "statement": "31 × 38 = 1178",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-069",
+   "family": "mul",
+   "statement": "17 × 21 = 359",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-070",
+   "family": "mul",
+   "statement": "23 × 23 = 529",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-071",
+   "family": "mul",
+   "statement": "19 × 31 = 591",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-072",
+   "family": "mul",
+   "statement": "18 × 37 = 666",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-073",
+   "family": "mul",
+   "statement": "23 × 45 = 1012",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-074",
+   "family": "mul",
+   "statement": "43 × 14 = 602",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-075",
+   "family": "mul",
+   "statement": "41 × 24 = 943",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-076",
+   "family": "mul",
+   "statement": "39 × 35 = 1365",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-077",
+   "family": "mul",
+   "statement": "47 × 38 = 1784",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-078",
+   "family": "mul",
+   "statement": "22 × 38 = 836",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-079",
+   "family": "mul",
+   "statement": "22 × 46 = 1022",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-080",
+   "family": "mul",
+   "statement": "27 × 19 = 513",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-081",
+   "family": "mul",
+   "statement": "34 × 30 = 1018",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-082",
+   "family": "mul",
+   "statement": "15 × 32 = 480",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-083",
+   "family": "mul",
+   "statement": "17 × 17 = 299",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-084",
+   "family": "mul",
+   "statement": "40 × 24 = 960",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-085",
+   "family": "mul",
+   "statement": "40 × 33 = 1330",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-086",
+   "family": "mul",
+   "statement": "28 × 25 = 700",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-087",
+   "family": "mul",
+   "statement": "32 × 37 = 1152",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-088",
+   "family": "mul",
+   "statement": "30 × 26 = 780",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-089",
+   "family": "mul",
+   "statement": "22 × 29 = 636",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-090",
+   "family": "mul",
+   "statement": "19 × 24 = 456",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-091",
+   "family": "mul",
+   "statement": "37 × 23 = 841",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-092",
+   "family": "mul",
+   "statement": "28 × 22 = 616",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-093",
+   "family": "mul",
+   "statement": "19 × 29 = 549",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-094",
+   "family": "mul",
+   "statement": "35 × 27 = 945",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-095",
+   "family": "mul",
+   "statement": "20 × 44 = 890",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-096",
+   "family": "mul",
+   "statement": "29 × 38 = 1102",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-097",
+   "family": "mul",
+   "statement": "40 × 37 = 1520",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-098",
+   "family": "mul",
+   "statement": "20 × 34 = 680",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-099",
+   "family": "mul",
+   "statement": "24 × 27 = 650",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-100",
+   "family": "mul",
+   "statement": "34 × 29 = 986",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-101",
+   "family": "mul",
+   "statement": "32 × 46 = 1470",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-102",
+   "family": "mul",
+   "statement": "34 × 36 = 1224",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-103",
+   "family": "mul",
+   "statement": "39 × 33 = 1277",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-104",
+   "family": "mul",
+   "statement": "49 × 37 = 1813",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-105",
+   "family": "mul",
+   "statement": "13 × 49 = 639",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-106",
+   "family": "mul",
+   "statement": "13 × 21 = 273",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-107",
+   "family": "mul",
+   "statement": "44 × 37 = 1584",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-108",
+   "family": "mul",
+   "statement": "43 × 46 = 1978",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-109",
+   "family": "mul",
+   "statement": "12 × 19 = 218",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-110",
+   "family": "mul",
+   "statement": "35 × 31 = 1085",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-111",
+   "family": "mul",
+   "statement": "15 × 48 = 718",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-112",
+   "family": "mul",
+   "statement": "21 × 14 = 294",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-113",
+   "family": "mul",
+   "statement": "25 × 13 = 327",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-114",
+   "family": "mul",
+   "statement": "24 × 24 = 576",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-115",
+   "family": "mul",
+   "statement": "22 × 35 = 772",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-116",
+   "family": "mul",
+   "statement": "21 × 22 = 462",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-117",
+   "family": "mul",
+   "statement": "23 × 42 = 956",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-118",
+   "family": "mul",
+   "statement": "43 × 25 = 1075",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-119",
+   "family": "mul",
+   "statement": "16 × 45 = 704",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-120",
+   "family": "mul",
+   "statement": "38 × 15 = 570",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-121",
+   "family": "mul",
+   "statement": "30 × 27 = 812",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-122",
+   "family": "mul",
+   "statement": "40 × 33 = 1320",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-123",
+   "family": "mul",
+   "statement": "30 × 22 = 670",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-124",
+   "family": "mul",
+   "statement": "46 × 39 = 1794",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-125",
+   "family": "mul",
+   "statement": "41 × 29 = 1199",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-126",
+   "family": "mul",
+   "statement": "48 × 48 = 2304",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-127",
+   "family": "mul",
+   "statement": "42 × 47 = 2016",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-128",
+   "family": "mul",
+   "statement": "25 × 39 = 975",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-129",
+   "family": "mul",
+   "statement": "14 × 13 = 180",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-130",
+   "family": "mul",
+   "statement": "45 × 14 = 630",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-131",
+   "family": "mul",
+   "statement": "48 × 47 = 2254",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-132",
+   "family": "mul",
+   "statement": "20 × 36 = 720",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-133",
+   "family": "mul",
+   "statement": "16 × 45 = 736",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-134",
+   "family": "mul",
+   "statement": "42 × 25 = 1050",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-135",
+   "family": "mul",
+   "statement": "39 × 46 = 1792",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-136",
+   "family": "mul",
+   "statement": "31 × 44 = 1364",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-137",
+   "family": "mul",
+   "statement": "43 × 48 = 2074",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-138",
+   "family": "mul",
+   "statement": "21 × 35 = 735",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-139",
+   "family": "mul",
+   "statement": "35 × 32 = 1122",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-140",
+   "family": "mul",
+   "statement": "40 × 17 = 680",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-141",
+   "family": "mul",
+   "statement": "45 × 35 = 1577",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-142",
+   "family": "mul",
+   "statement": "28 × 30 = 840",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-143",
+   "family": "mul",
+   "statement": "16 × 35 = 558",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-144",
+   "family": "mul",
+   "statement": "28 × 34 = 952",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-145",
+   "family": "mul",
+   "statement": "22 × 30 = 650",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-146",
+   "family": "mul",
+   "statement": "15 × 23 = 345",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-147",
+   "family": "mul",
+   "statement": "45 × 25 = 1127",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-148",
+   "family": "mul",
+   "statement": "42 × 36 = 1512",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-149",
+   "family": "mul",
+   "statement": "34 × 35 = 1188",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-150",
+   "family": "mul",
+   "statement": "44 × 33 = 1452",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-151",
+   "family": "mul",
+   "statement": "27 × 42 = 1136",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-152",
+   "family": "mul",
+   "statement": "35 × 24 = 840",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-153",
+   "family": "mul",
+   "statement": "30 × 44 = 1318",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-154",
+   "family": "mul",
+   "statement": "25 × 37 = 925",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-155",
+   "family": "mul",
+   "statement": "12 × 12 = 142",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-156",
+   "family": "mul",
+   "statement": "15 × 14 = 210",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-157",
+   "family": "mul",
+   "statement": "31 × 46 = 1457",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-158",
+   "family": "mul",
+   "statement": "13 × 32 = 416",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-159",
+   "family": "mul",
+   "statement": "42 × 17 = 756",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-160",
+   "family": "mul",
+   "statement": "27 × 32 = 864",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-161",
+   "family": "mul",
+   "statement": "24 × 24 = 574",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-162",
+   "family": "mul",
+   "statement": "36 × 41 = 1476",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-163",
+   "family": "mul",
+   "statement": "44 × 38 = 1674",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-164",
+   "family": "mul",
+   "statement": "43 × 17 = 731",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-165",
+   "family": "mul",
+   "statement": "27 × 38 = 1024",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-166",
+   "family": "mul",
+   "statement": "30 × 29 = 870",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-167",
+   "family": "mul",
+   "statement": "37 × 48 = 1778",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-168",
+   "family": "mul",
+   "statement": "47 × 23 = 1081",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-169",
+   "family": "mul",
+   "statement": "33 × 13 = 427",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-170",
+   "family": "mul",
+   "statement": "31 × 19 = 589",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-171",
+   "family": "mul",
+   "statement": "29 × 45 = 1303",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-172",
+   "family": "mul",
+   "statement": "14 × 18 = 252",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-173",
+   "family": "mul",
+   "statement": "34 × 34 = 1158",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-174",
+   "family": "mul",
+   "statement": "31 × 32 = 992",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-175",
+   "family": "mul",
+   "statement": "48 × 48 = 2352",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-176",
+   "family": "mul",
+   "statement": "43 × 15 = 645",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-177",
+   "family": "mul",
+   "statement": "47 × 33 = 1541",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-178",
+   "family": "mul",
+   "statement": "49 × 44 = 2156",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-179",
+   "family": "mul",
+   "statement": "13 × 30 = 388",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-180",
+   "family": "mul",
+   "statement": "42 × 34 = 1428",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-181",
+   "family": "mul",
+   "statement": "21 × 37 = 775",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-182",
+   "family": "mul",
+   "statement": "26 × 27 = 702",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-183",
+   "family": "mul",
+   "statement": "20 × 28 = 558",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-184",
+   "family": "mul",
+   "statement": "38 × 36 = 1368",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-185",
+   "family": "mul",
+   "statement": "21 × 40 = 819",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-186",
+   "family": "mul",
+   "statement": "33 × 23 = 759",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-187",
+   "family": "mul",
+   "statement": "45 × 13 = 583",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-188",
+   "family": "mul",
+   "statement": "16 × 32 = 512",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-189",
+   "family": "mul",
+   "statement": "19 × 20 = 399",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-190",
+   "family": "mul",
+   "statement": "48 × 43 = 2064",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-191",
+   "family": "mul",
+   "statement": "26 × 12 = 314",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-192",
+   "family": "mul",
+   "statement": "43 × 42 = 1806",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-193",
+   "family": "mul",
+   "statement": "37 × 35 = 1285",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-194",
+   "family": "mul",
+   "statement": "33 × 48 = 1584",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-195",
+   "family": "mul",
+   "statement": "44 × 31 = 1366",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-196",
+   "family": "mul",
+   "statement": "26 × 15 = 390",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-197",
+   "family": "mul",
+   "statement": "46 × 48 = 2206",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-198",
+   "family": "mul",
+   "statement": "46 × 45 = 2070",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:mul-199",
+   "family": "mul",
+   "statement": "17 × 17 = 291",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-000",
+   "family": "prime",
+   "statement": "653 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-001",
+   "family": "prime",
+   "statement": "333 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-002",
+   "family": "prime",
+   "statement": "1601 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-003",
+   "family": "prime",
+   "statement": "1599 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-004",
+   "family": "prime",
+   "statement": "1867 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-005",
+   "family": "prime",
+   "statement": "637 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-006",
+   "family": "prime",
+   "statement": "317 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-007",
+   "family": "prime",
+   "statement": "481 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-008",
+   "family": "prime",
+   "statement": "809 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-009",
+   "family": "prime",
+   "statement": "1029 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-010",
+   "family": "prime",
+   "statement": "1877 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-011",
+   "family": "prime",
+   "statement": "753 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-012",
+   "family": "prime",
+   "statement": "1153 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-013",
+   "family": "prime",
+   "statement": "1957 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-014",
+   "family": "prime",
+   "statement": "1487 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-015",
+   "family": "prime",
+   "statement": "1891 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-016",
+   "family": "prime",
+   "statement": "1873 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-017",
+   "family": "prime",
+   "statement": "1491 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-018",
+   "family": "prime",
+   "statement": "1973 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-019",
+   "family": "prime",
+   "statement": "1173 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-020",
+   "family": "prime",
+   "statement": "1103 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-021",
+   "family": "prime",
+   "statement": "1647 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-022",
+   "family": "prime",
+   "statement": "1181 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-023",
+   "family": "prime",
+   "statement": "1133 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-024",
+   "family": "prime",
+   "statement": "1481 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-025",
+   "family": "prime",
+   "statement": "1461 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-026",
+   "family": "prime",
+   "statement": "1361 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-027",
+   "family": "prime",
+   "statement": "507 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-028",
+   "family": "prime",
+   "statement": "739 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-029",
+   "family": "prime",
+   "statement": "1633 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-030",
+   "family": "prime",
+   "statement": "1031 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-031",
+   "family": "prime",
+   "statement": "1243 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-032",
+   "family": "prime",
+   "statement": "1249 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-033",
+   "family": "prime",
+   "statement": "777 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-034",
+   "family": "prime",
+   "statement": "1583 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-035",
+   "family": "prime",
+   "statement": "1347 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-036",
+   "family": "prime",
+   "statement": "1543 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-037",
+   "family": "prime",
+   "statement": "1047 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-038",
+   "family": "prime",
+   "statement": "1993 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-039",
+   "family": "prime",
+   "statement": "343 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-040",
+   "family": "prime",
+   "statement": "1979 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-041",
+   "family": "prime",
+   "statement": "1269 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-042",
+   "family": "prime",
+   "statement": "811 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-043",
+   "family": "prime",
+   "statement": "1727 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-044",
+   "family": "prime",
+   "statement": "499 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-045",
+   "family": "prime",
+   "statement": "747 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-046",
+   "family": "prime",
+   "statement": "1009 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-047",
+   "family": "prime",
+   "statement": "1929 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-048",
+   "family": "prime",
+   "statement": "701 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-049",
+   "family": "prime",
+   "statement": "1969 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-050",
+   "family": "prime",
+   "statement": "1091 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-051",
+   "family": "prime",
+   "statement": "1761 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-052",
+   "family": "prime",
+   "statement": "757 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-053",
+   "family": "prime",
+   "statement": "1449 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-054",
+   "family": "prime",
+   "statement": "907 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-055",
+   "family": "prime",
+   "statement": "841 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-056",
+   "family": "prime",
+   "statement": "1229 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-057",
+   "family": "prime",
+   "statement": "807 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-058",
+   "family": "prime",
+   "statement": "719 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-059",
+   "family": "prime",
+   "statement": "1497 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-060",
+   "family": "prime",
+   "statement": "1087 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-061",
+   "family": "prime",
+   "statement": "1191 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-062",
+   "family": "prime",
+   "statement": "1223 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-063",
+   "family": "prime",
+   "statement": "959 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-064",
+   "family": "prime",
+   "statement": "1499 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-065",
+   "family": "prime",
+   "statement": "1687 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-066",
+   "family": "prime",
+   "statement": "1913 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-067",
+   "family": "prime",
+   "statement": "1241 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-068",
+   "family": "prime",
+   "statement": "1109 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-069",
+   "family": "prime",
+   "statement": "1261 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-070",
+   "family": "prime",
+   "statement": "1187 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-071",
+   "family": "prime",
+   "statement": "387 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-072",
+   "family": "prime",
+   "statement": "1117 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-073",
+   "family": "prime",
+   "statement": "1351 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-074",
+   "family": "prime",
+   "statement": "1933 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-075",
+   "family": "prime",
+   "statement": "1959 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-076",
+   "family": "prime",
+   "statement": "257 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-077",
+   "family": "prime",
+   "statement": "209 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-078",
+   "family": "prime",
+   "statement": "1367 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-079",
+   "family": "prime",
+   "statement": "1903 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-080",
+   "family": "prime",
+   "statement": "1493 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-081",
+   "family": "prime",
+   "statement": "1023 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-082",
+   "family": "prime",
+   "statement": "1697 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-083",
+   "family": "prime",
+   "statement": "1413 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-084",
+   "family": "prime",
+   "statement": "1823 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-085",
+   "family": "prime",
+   "statement": "1557 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-086",
+   "family": "prime",
+   "statement": "953 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-087",
+   "family": "prime",
+   "statement": "1817 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-088",
+   "family": "prime",
+   "statement": "1399 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-089",
+   "family": "prime",
+   "statement": "921 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-090",
+   "family": "prime",
+   "statement": "151 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-091",
+   "family": "prime",
+   "statement": "1149 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-092",
+   "family": "prime",
+   "statement": "1607 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-093",
+   "family": "prime",
+   "statement": "1587 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-094",
+   "family": "prime",
+   "statement": "1301 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-095",
+   "family": "prime",
+   "statement": "1617 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-096",
+   "family": "prime",
+   "statement": "1033 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-097",
+   "family": "prime",
+   "statement": "957 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-098",
+   "family": "prime",
+   "statement": "1831 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-099",
+   "family": "prime",
+   "statement": "219 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-100",
+   "family": "prime",
+   "statement": "971 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-101",
+   "family": "prime",
+   "statement": "1479 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-102",
+   "family": "prime",
+   "statement": "827 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-103",
+   "family": "prime",
+   "statement": "1401 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-104",
+   "family": "prime",
+   "statement": "1931 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-105",
+   "family": "prime",
+   "statement": "737 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-106",
+   "family": "prime",
+   "statement": "37 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-107",
+   "family": "prime",
+   "statement": "1407 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-108",
+   "family": "prime",
+   "statement": "1657 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-109",
+   "family": "prime",
+   "statement": "1679 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-110",
+   "family": "prime",
+   "statement": "1279 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-111",
+   "family": "prime",
+   "statement": "1671 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-112",
+   "family": "prime",
+   "statement": "1063 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-113",
+   "family": "prime",
+   "statement": "1921 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-114",
+   "family": "prime",
+   "statement": "643 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-115",
+   "family": "prime",
+   "statement": "1893 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-116",
+   "family": "prime",
+   "statement": "1237 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-117",
+   "family": "prime",
+   "statement": "909 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-118",
+   "family": "prime",
+   "statement": "887 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-119",
+   "family": "prime",
+   "statement": "1169 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-120",
+   "family": "prime",
+   "statement": "911 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-121",
+   "family": "prime",
+   "statement": "1749 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-122",
+   "family": "prime",
+   "statement": "1951 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-123",
+   "family": "prime",
+   "statement": "451 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-124",
+   "family": "prime",
+   "statement": "857 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-125",
+   "family": "prime",
+   "statement": "1653 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-126",
+   "family": "prime",
+   "statement": "1801 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-127",
+   "family": "prime",
+   "statement": "687 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-128",
+   "family": "prime",
+   "statement": "1693 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-129",
+   "family": "prime",
+   "statement": "1527 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-130",
+   "family": "prime",
+   "statement": "797 is a prime number",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:prime-131",
+   "family": "prime",
+   "statement": "1943 is a prime number",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-000",
+   "family": "words",
+   "statement": "\"doctor\" comes before \"feather\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-001",
+   "family": "words",
+   "statement": "\"timber\" comes before \"saddle\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-002",
+   "family": "words",
+   "statement": "\"badge\" comes before \"fountain\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-003",
+   "family": "words",
+   "statement": "\"parrot\" comes before \"lizard\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-004",
+   "family": "words",
+   "statement": "The word \"palace\" begins with the letter P",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-005",
+   "family": "words",
+   "statement": "The word \"jungle\" begins with the letter H",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-006",
+   "family": "words",
+   "statement": "The word \"turtle\" begins with the letter T",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-007",
+   "family": "words",
+   "statement": "The word \"island\" begins with the letter P",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-008",
+   "family": "words",
+   "statement": "\"thunder\" comes before \"violin\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-009",
+   "family": "words",
+   "statement": "\"lemon\" comes before \"island\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-010",
+   "family": "words",
+   "statement": "\"island\" comes before \"parrot\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-011",
+   "family": "words",
+   "statement": "The word \"salmon\" begins with the letter O",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-012",
+   "family": "words",
+   "statement": "\"marble\" comes before \"zebra\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-013",
+   "family": "words",
+   "statement": "\"needle\" comes before \"jungle\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-014",
+   "family": "words",
+   "statement": "The word \"walnut\" begins with the letter W",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-015",
+   "family": "words",
+   "statement": "The word \"thunder\" begins with the letter B",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-016",
+   "family": "words",
+   "statement": "\"marble\" comes before \"teapot\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-017",
+   "family": "words",
+   "statement": "\"pillow\" comes before \"needle\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-018",
+   "family": "words",
+   "statement": "The word \"pencil\" begins with the letter P",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-019",
+   "family": "words",
+   "statement": "The word \"jungle\" begins with the letter W",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-020",
+   "family": "words",
+   "statement": "The word \"statue\" begins with the letter S",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-021",
+   "family": "words",
+   "statement": "\"rabbit\" comes before \"butter\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-022",
+   "family": "words",
+   "statement": "\"blanket\" comes before \"garden\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-023",
+   "family": "words",
+   "statement": "The word \"crystal\" begins with the letter E",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-024",
+   "family": "words",
+   "statement": "The word \"carpet\" begins with the letter C",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-025",
+   "family": "words",
+   "statement": "\"helmet\" comes before \"candle\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-026",
+   "family": "words",
+   "statement": "\"lizard\" comes before \"paddle\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-027",
+   "family": "words",
+   "statement": "The word \"spider\" begins with the letter M",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-028",
+   "family": "words",
+   "statement": "\"bridge\" comes before \"tomato\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-029",
+   "family": "words",
+   "statement": "\"silver\" comes before \"engine\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-030",
+   "family": "words",
+   "statement": "\"butter\" comes before \"statue\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-031",
+   "family": "words",
+   "statement": "The word \"glacier\" begins with the letter N",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-032",
+   "family": "words",
+   "statement": "\"candle\" comes before \"doctor\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-033",
+   "family": "words",
+   "statement": "The word \"magnet\" begins with the letter D",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-034",
+   "family": "words",
+   "statement": "The word \"cloud\" begins with the letter C",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-035",
+   "family": "words",
+   "statement": "The word \"puzzle\" begins with the letter Y",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-036",
+   "family": "words",
+   "statement": "\"spring\" comes before \"teapot\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-037",
+   "family": "words",
+   "statement": "\"tablet\" comes before \"parrot\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-038",
+   "family": "words",
+   "statement": "\"harbor\" comes before \"ladder\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-039",
+   "family": "words",
+   "statement": "\"magnet\" comes before \"copper\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-040",
+   "family": "words",
+   "statement": "\"needle\" comes before \"thunder\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-041",
+   "family": "words",
+   "statement": "\"yellow\" comes before \"cotton\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-042",
+   "family": "words",
+   "statement": "The word \"helmet\" begins with the letter H",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-043",
+   "family": "words",
+   "statement": "The word \"ginger\" begins with the letter D",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-044",
+   "family": "words",
+   "statement": "The word \"circle\" begins with the letter C",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-045",
+   "family": "words",
+   "statement": "The word \"camera\" begins with the letter H",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-046",
+   "family": "words",
+   "statement": "The word \"paddle\" begins with the letter P",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-047",
+   "family": "words",
+   "statement": "The word \"harbor\" begins with the letter P",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-048",
+   "family": "words",
+   "statement": "The word \"island\" begins with the letter I",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-049",
+   "family": "words",
+   "statement": "\"tiger\" comes before \"cabin\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-050",
+   "family": "words",
+   "statement": "The word \"library\" begins with the letter L",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-051",
+   "family": "words",
+   "statement": "\"monkey\" comes before \"camera\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-052",
+   "family": "words",
+   "statement": "The word \"basket\" begins with the letter B",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-053",
+   "family": "words",
+   "statement": "\"thunder\" comes before \"honey\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-054",
+   "family": "words",
+   "statement": "\"carpet\" comes before \"tiger\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-055",
+   "family": "words",
+   "statement": "\"saddle\" comes before \"cotton\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-056",
+   "family": "words",
+   "statement": "The word \"shadow\" begins with the letter S",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-057",
+   "family": "words",
+   "statement": "\"mountain\" comes before \"lantern\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-058",
+   "family": "words",
+   "statement": "The word \"dragon\" begins with the letter D",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-059",
+   "family": "words",
+   "statement": "\"zebra\" comes before \"wagon\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-060",
+   "family": "words",
+   "statement": "\"anchor\" comes before \"basket\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-061",
+   "family": "words",
+   "statement": "\"cherry\" comes before \"blanket\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-062",
+   "family": "words",
+   "statement": "The word \"engine\" begins with the letter E",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-063",
+   "family": "words",
+   "statement": "\"pencil\" comes before \"ginger\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-064",
+   "family": "words",
+   "statement": "\"spider\" comes before \"teapot\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-065",
+   "family": "words",
+   "statement": "The word \"harbor\" begins with the letter E",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-066",
+   "family": "words",
+   "statement": "The word \"mountain\" begins with the letter M",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-067",
+   "family": "words",
+   "statement": "The word \"garden\" begins with the letter H",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-068",
+   "family": "words",
+   "statement": "\"magnet\" comes before \"yellow\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-069",
+   "family": "words",
+   "statement": "The word \"orchard\" begins with the letter D",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-070",
+   "family": "words",
+   "statement": "\"camera\" comes before \"nickel\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-071",
+   "family": "words",
+   "statement": "\"velvet\" comes before \"mirror\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-072",
+   "family": "words",
+   "statement": "\"goblet\" comes before \"winter\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-073",
+   "family": "words",
+   "statement": "\"rabbit\" comes before \"pepper\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-074",
+   "family": "words",
+   "statement": "The word \"fountain\" begins with the letter F",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-075",
+   "family": "words",
+   "statement": "\"engine\" comes before \"camera\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-076",
+   "family": "words",
+   "statement": "\"basket\" comes before \"ocean\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-077",
+   "family": "words",
+   "statement": "\"meadow\" comes before \"anchor\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-078",
+   "family": "words",
+   "statement": "The word \"pepper\" begins with the letter P",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-079",
+   "family": "words",
+   "statement": "\"ribbon\" comes before \"parrot\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-080",
+   "family": "words",
+   "statement": "\"quarry\" comes before \"radish\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-081",
+   "family": "words",
+   "statement": "The word \"kitten\" begins with the letter N",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-082",
+   "family": "words",
+   "statement": "\"falcon\" comes before \"ladder\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-083",
+   "family": "words",
+   "statement": "\"kettle\" comes before \"bucket\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-084",
+   "family": "words",
+   "statement": "\"anchor\" comes before \"thunder\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-085",
+   "family": "words",
+   "statement": "\"lantern\" comes before \"cabin\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-086",
+   "family": "words",
+   "statement": "The word \"tomato\" begins with the letter T",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-087",
+   "family": "words",
+   "statement": "The word \"ocean\" begins with the letter K",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-088",
+   "family": "words",
+   "statement": "\"planet\" comes before \"tomato\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-089",
+   "family": "words",
+   "statement": "The word \"castle\" begins with the letter F",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-090",
+   "family": "words",
+   "statement": "\"mirror\" comes before \"violin\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-091",
+   "family": "words",
+   "statement": "The word \"kettle\" begins with the letter B",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-092",
+   "family": "words",
+   "statement": "\"pillow\" comes before \"puzzle\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-093",
+   "family": "words",
+   "statement": "The word \"blanket\" begins with the letter O",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-094",
+   "family": "words",
+   "statement": "\"dragon\" comes before \"harbor\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-095",
+   "family": "words",
+   "statement": "\"meadow\" comes before \"copper\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-096",
+   "family": "words",
+   "statement": "\"falcon\" comes before \"pencil\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-097",
+   "family": "words",
+   "statement": "The word \"pencil\" begins with the letter R",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-098",
+   "family": "words",
+   "statement": "\"paddle\" comes before \"winter\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-099",
+   "family": "words",
+   "statement": "The word \"magnet\" begins with the letter E",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-100",
+   "family": "words",
+   "statement": "\"paddle\" comes before \"radish\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-101",
+   "family": "words",
+   "statement": "The word \"river\" begins with the letter O",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-102",
+   "family": "words",
+   "statement": "\"orange\" comes before \"salmon\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-103",
+   "family": "words",
+   "statement": "\"turtle\" comes before \"saddle\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-104",
+   "family": "words",
+   "statement": "\"ladder\" comes before \"violin\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-105",
+   "family": "words",
+   "statement": "The word \"copper\" begins with the letter K",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-106",
+   "family": "words",
+   "statement": "\"ladder\" comes before \"rabbit\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-107",
+   "family": "words",
+   "statement": "\"silver\" comes before \"badge\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-108",
+   "family": "words",
+   "statement": "\"jungle\" comes before \"kitten\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-109",
+   "family": "words",
+   "statement": "The word \"magnet\" begins with the letter I",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-110",
+   "family": "words",
+   "statement": "\"camera\" comes before \"glacier\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-111",
+   "family": "words",
+   "statement": "The word \"wizard\" begins with the letter T",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-112",
+   "family": "words",
+   "statement": "\"library\" comes before \"orange\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-113",
+   "family": "words",
+   "statement": "\"feather\" comes before \"basket\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-114",
+   "family": "words",
+   "statement": "\"pepper\" comes before \"valley\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-115",
+   "family": "words",
+   "statement": "The word \"cherry\" begins with the letter A",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-116",
+   "family": "words",
+   "statement": "\"arrow\" comes before \"teapot\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-117",
+   "family": "words",
+   "statement": "The word \"carpet\" begins with the letter L",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-118",
+   "family": "words",
+   "statement": "The word \"tiger\" begins with the letter T",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-119",
+   "family": "words",
+   "statement": "The word \"ocean\" begins with the letter M",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-120",
+   "family": "words",
+   "statement": "\"anchor\" comes before \"bridge\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-121",
+   "family": "words",
+   "statement": "\"magnet\" comes before \"kettle\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-122",
+   "family": "words",
+   "statement": "\"basket\" comes before \"walnut\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-123",
+   "family": "words",
+   "statement": "The word \"basket\" begins with the letter E",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-124",
+   "family": "words",
+   "statement": "The word \"violin\" begins with the letter V",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-125",
+   "family": "words",
+   "statement": "The word \"copper\" begins with the letter G",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-126",
+   "family": "words",
+   "statement": "\"valley\" comes before \"winter\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-127",
+   "family": "words",
+   "statement": "The word \"canyon\" begins with the letter T",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-128",
+   "family": "words",
+   "statement": "\"fountain\" comes before \"nickel\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-129",
+   "family": "words",
+   "statement": "\"pillow\" comes before \"castle\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-130",
+   "family": "words",
+   "statement": "\"engine\" comes before \"walnut\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-131",
+   "family": "words",
+   "statement": "\"engine\" comes before \"dragon\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-132",
+   "family": "words",
+   "statement": "\"orange\" comes before \"window\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-133",
+   "family": "words",
+   "statement": "The word \"rabbit\" begins with the letter S",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-134",
+   "family": "words",
+   "statement": "\"goblet\" comes before \"ladder\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-135",
+   "family": "words",
+   "statement": "\"shadow\" comes before \"saddle\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-136",
+   "family": "words",
+   "statement": "\"lizard\" comes before \"spring\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-137",
+   "family": "words",
+   "statement": "\"walnut\" comes before \"puzzle\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-138",
+   "family": "words",
+   "statement": "\"palace\" comes before \"wizard\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-139",
+   "family": "words",
+   "statement": "The word \"monkey\" begins with the letter Y",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-140",
+   "family": "words",
+   "statement": "The word \"monkey\" begins with the letter M",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-141",
+   "family": "words",
+   "statement": "The word \"ginger\" begins with the letter Y",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-142",
+   "family": "words",
+   "statement": "\"thunder\" comes before \"zebra\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-143",
+   "family": "words",
+   "statement": "\"fiddle\" comes before \"candle\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-144",
+   "family": "words",
+   "statement": "\"cherry\" comes before \"honey\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-145",
+   "family": "words",
+   "statement": "\"quarry\" comes before \"bridge\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-146",
+   "family": "words",
+   "statement": "\"beacon\" comes before \"zebra\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-147",
+   "family": "words",
+   "statement": "\"lizard\" comes before \"bridge\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-148",
+   "family": "words",
+   "statement": "\"nickel\" comes before \"palace\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-149",
+   "family": "words",
+   "statement": "\"silver\" comes before \"apple\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-150",
+   "family": "words",
+   "statement": "\"orchard\" comes before \"rabbit\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-151",
+   "family": "words",
+   "statement": "\"orchard\" comes before \"fountain\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-152",
+   "family": "words",
+   "statement": "\"camera\" comes before \"pencil\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-153",
+   "family": "words",
+   "statement": "The word \"diamond\" begins with the letter R",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-154",
+   "family": "words",
+   "statement": "\"pepper\" comes before \"tiger\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-155",
+   "family": "words",
+   "statement": "\"ribbon\" comes before \"cherry\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-156",
+   "family": "words",
+   "statement": "\"jungle\" comes before \"ribbon\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-157",
+   "family": "words",
+   "statement": "\"ocean\" comes before \"engine\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-158",
+   "family": "words",
+   "statement": "\"river\" comes before \"spring\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-159",
+   "family": "words",
+   "statement": "\"rocket\" comes before \"pepper\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-160",
+   "family": "words",
+   "statement": "\"basket\" comes before \"shadow\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-161",
+   "family": "words",
+   "statement": "\"quarry\" comes before \"pillow\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-162",
+   "family": "words",
+   "statement": "\"pepper\" comes before \"wagon\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-163",
+   "family": "words",
+   "statement": "The word \"badge\" begins with the letter T",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-164",
+   "family": "words",
+   "statement": "\"butter\" comes before \"river\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-165",
+   "family": "words",
+   "statement": "The word \"engine\" begins with the letter M",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-166",
+   "family": "words",
+   "statement": "\"cabin\" comes before \"engine\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-167",
+   "family": "words",
+   "statement": "\"ginger\" comes before \"castle\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-168",
+   "family": "words",
+   "statement": "\"apple\" comes before \"lantern\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-169",
+   "family": "words",
+   "statement": "\"salmon\" comes before \"carpet\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-170",
+   "family": "words",
+   "statement": "\"anchor\" comes before \"cherry\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-171",
+   "family": "words",
+   "statement": "The word \"goblet\" begins with the letter W",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-172",
+   "family": "words",
+   "statement": "The word \"camera\" begins with the letter C",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-173",
+   "family": "words",
+   "statement": "\"palace\" comes before \"apple\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-174",
+   "family": "words",
+   "statement": "\"saddle\" comes before \"spring\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-175",
+   "family": "words",
+   "statement": "The word \"palace\" begins with the letter J",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-176",
+   "family": "words",
+   "statement": "\"cherry\" comes before \"puzzle\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-177",
+   "family": "words",
+   "statement": "\"garden\" comes before \"bucket\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-178",
+   "family": "words",
+   "statement": "\"engine\" comes before \"silver\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-179",
+   "family": "words",
+   "statement": "The word \"cloud\" begins with the letter B",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-180",
+   "family": "words",
+   "statement": "\"tunnel\" comes before \"winter\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-181",
+   "family": "words",
+   "statement": "The word \"orange\" begins with the letter C",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-182",
+   "family": "words",
+   "statement": "The word \"kitten\" begins with the letter K",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-183",
+   "family": "words",
+   "statement": "The word \"engine\" begins with the letter V",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-184",
+   "family": "words",
+   "statement": "\"doctor\" comes before \"planet\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-185",
+   "family": "words",
+   "statement": "\"harbor\" comes before \"fiddle\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-186",
+   "family": "words",
+   "statement": "\"cabin\" comes before \"orange\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-187",
+   "family": "words",
+   "statement": "\"radish\" comes before \"mirror\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-188",
+   "family": "words",
+   "statement": "\"glacier\" comes before \"rabbit\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-189",
+   "family": "words",
+   "statement": "\"lantern\" comes before \"crystal\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-190",
+   "family": "words",
+   "statement": "\"doctor\" comes before \"yellow\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-191",
+   "family": "words",
+   "statement": "The word \"mountain\" begins with the letter N",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-192",
+   "family": "words",
+   "statement": "\"castle\" comes before \"spider\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-193",
+   "family": "words",
+   "statement": "The word \"rocket\" begins with the letter N",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-194",
+   "family": "words",
+   "statement": "\"cotton\" comes before \"pepper\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-195",
+   "family": "words",
+   "statement": "\"river\" comes before \"magnet\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-196",
+   "family": "words",
+   "statement": "\"apple\" comes before \"cloud\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-197",
+   "family": "words",
+   "statement": "\"winter\" comes before \"rabbit\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-198",
+   "family": "words",
+   "statement": "\"planet\" comes before \"puzzle\" alphabetically",
+   "truth": true,
+   "set": "battery",
+   "half": null
+  },
+  {
+   "id": "reader:words-199",
+   "family": "words",
+   "statement": "\"walnut\" comes before \"lemon\" alphabetically",
+   "truth": false,
+   "set": "battery",
+   "half": null
+  }
+ ]
+}
