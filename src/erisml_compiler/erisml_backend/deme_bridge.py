@@ -83,9 +83,9 @@ class DEMEBridge:
     def judge(self, ir: CompilerIR) -> tuple[DEMEVerdict, MoralVector | None]:
         """DEME's verdict on the IR's situation and its aggregated moral vector (erisml-lib's
         nine dimensions), or no vector when there are no facts to judge."""
-        from erisml_compiler.erisml_backend.v3_bridge import ir_to_v2_facts
+        from erisml_compiler.erisml_backend.v3_bridge import breached_duties, ir_to_v2_facts
 
-        if not ir.ethical_facts:
+        if not ir.ethical_facts and not breached_duties(ir):
             return (
                 DEMEVerdict(
                     verdict="indeterminate",

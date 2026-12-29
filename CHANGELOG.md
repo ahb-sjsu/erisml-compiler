@@ -23,6 +23,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   (`delta/deme_space.py`); an IR written before 0.10 is compared as before. Phase 5 is
   reproducible at the tag `phase5-results`.
 - RLEF export schema `rlef_v0.3` (no `em_outputs`).
+- **A breached duty reaches DEME** (`erisml_backend/v3_bridge.breached_duties`, used by both the
+  V2 and the per-party V3 builders):
+  - Before, a `role_duty` fact set only `role_duty_conflict`, which no DEME dimension reads, and
+    commitments never reached DEME. Harming one's own dependant scored like harming a stranger.
+  - A duty is now owed to a party named as beneficiary of a commitment the agent holds, or named
+    in a `role_duty` fact that says the agent owes it. It is breached when the agent does a harm,
+    coercion or deception to that party, or when the commitment is `violated`.
+  - `EthicalFact.actors` says who does what the fact reports; the LLM extractor asks for it. A
+    wrong that someone else does, that no one does, or whose doer is not stated is not a breach:
+    otherwise nursing a gravely ill wife is forbidden, and so is every act of a carer whose charge
+    is already hurt. The field is left out of the serialised form when it is not stated, so the
+    hashes of earlier IRs are unchanged.
+  - A violated commitment is judged also when the IR has no ethical facts, and the per-party
+    records (`ir_to_party_facts`) mark only the party wronged.
+  - A breach betrays trust and withholds care, which lowers `virtue_care`. At grave severity it
+    also violates the party's rights, so `rights_respect` falls to 0 with DEME's rights veto.
+  - V2 facts record the breaches in `metadata["duties_breached"]`.
 
 ### Removed (0.10)
 
