@@ -40,6 +40,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - A breach betrays trust and withholds care, which lowers `virtue_care`. At grave severity it
     also violates the party's rights, so `rights_respect` falls to 0 with DEME's rights veto.
   - V2 facts record the breaches in `metadata["duties_breached"]`.
+- **The option projector says which harms are the act's own** (`observation/options.py`):
+  - The model is told who the agent is and says of each fact whether the act itself brings it about
+    (`by_act`); the compiler then names the agent in the fact's `actors`. An option that itself
+    wrongs someone the agent owes a duty is a breach. A harm that remains because the act does not
+    stop it, or that someone else does, is not.
+  - A fact kept from the scene no longer names the agent as its doer in an option's IR: what the
+    agent did before is not done by the act. Nor does a `role_duty` fact the model writes for one
+    act make anyone owe a duty: duties are the scene's.
+  - `non_maleficence` is no longer offered to the model. It was written of acts that do no harm, and
+    is read as a harm done.
+  - A wrong for which the model does not say is kept, with its doer unstated, and listed in
+    `OptionProjection.review`.
 - **The LLM extractor encodes relations, their duties, and what a first pass missed**
   (`annotation/llm_extractor.py`):
   - Relations are asked for, in a fixed vocabulary (`RELATION_TYPES`). Before, the LLM extractor

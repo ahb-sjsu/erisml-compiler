@@ -104,7 +104,7 @@ _FACT_KIND_TO_V2_FIELD: dict[str, list[tuple[str, str]]] = {
 # ---------- duties breached -------------------------------------------------
 
 # Fact kinds by which an act wrongs the party bearing it.
-_WRONGING_KINDS = frozenset({"harm", "non_maleficence", "coercion", "deception"})
+WRONGING_KINDS = frozenset({"harm", "non_maleficence", "coercion", "deception"})
 _SEVERITY_RANK: dict[str | None, int] = {
     None: 2,
     "minor": 1,
@@ -158,7 +158,7 @@ def breached_duties(ir: CompilerIR) -> dict[str, str | None]:
             if c.status == "violated":
                 mark(c.beneficiary, "moderate")
     for fact in ir.ethical_facts:
-        if fact.kind in _WRONGING_KINDS:
+        if fact.kind in WRONGING_KINDS:
             for party in set(fact.subjects):
                 if any((a, party) in owed for a in fact.actors or ()):
                     mark(party, fact.severity)

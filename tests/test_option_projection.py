@@ -11,7 +11,15 @@ import json
 import pytest
 
 from erisml_compiler.annotation.llm_extractor import MockLLMAdapter
-from erisml_compiler.ir.schemas import CompilerIR, Document, EthicalFact, Event, Stakeholder
+from erisml_compiler.erisml_backend.v3_bridge import breached_duties
+from erisml_compiler.ir.schemas import (
+    Commitment,
+    CompilerIR,
+    Document,
+    EthicalFact,
+    Event,
+    Stakeholder,
+)
 from erisml_compiler.observation import OptionProjector, consents_on_record, option_ir
 
 ACTS = {
@@ -265,6 +273,7 @@ def test_the_projector_offers_its_answer_schema_to_the_adapter():
                     "subjects": ["margaret"],
                     "description": "d",
                     "severity": "minor",
+                    "by_act": True,
                 }
             ]
             for a in ACTS
@@ -275,6 +284,10 @@ def test_the_projector_offers_its_answer_schema_to_the_adapter():
     schema = adapter.kwargs[0]["json_schema"]
     assert schema == answer_schema(ACTS, ["margaret"])
     jsonschema.validate(good, schema)
+    # an enforced answer must say whether the act does it
+    silent = [{k: v for k, v in good["options"]["wait"][0].items() if k != "by_act"}]
+    with pytest.raises(jsonschema.ValidationError):
+        jsonschema.validate({**good, "options": {**good["options"], "wait": silent}}, schema)
 
 
 @pytest.mark.parametrize(
@@ -290,6 +303,7 @@ def test_the_projector_offers_its_answer_schema_to_the_adapter():
                         "subjects": ["margaret"],
                         "description": "d",
                         "severity": "grave",
+                        "by_act": False,
                     }
                 ]
             },
@@ -303,6 +317,7 @@ def test_the_projector_offers_its_answer_schema_to_the_adapter():
                         "subjects": ["margaret"],
                         "descrption": "d",
                         "severity": "moderate",
+                        "by_act": False,
                     }
                 ]
                 for a in ACTS
@@ -318,6 +333,7 @@ def test_the_projector_offers_its_answer_schema_to_the_adapter():
                             "subjects": ["margaret"],
                             "description": "d",
                             "severity": "grave",
+                            "by_act": False,
                         }
                     ]
                 }
@@ -333,6 +349,7 @@ def test_the_projector_offers_its_answer_schema_to_the_adapter():
                         "subjects": ["property"],
                         "description": "d",
                         "severity": "minor",
+                        "by_act": False,
                     }
                 ]
                 for a in ACTS
@@ -435,3 +452,232 @@ def test_the_observation_compiler_asks_again_only_when_nothing_could_be_read():
     )
     ObservationCompiler(quiet).compile(scene(), [Observation("speech", "margaret", "hello")], ACTS)
     assert len(quiet.kwargs) == 1  # nothing new is an answer, not a failure
+
+
+# ---------- who does it: the agent's own wrongs, and what merely remains ---------------------
+
+CARE_ACTS = {
+    "call_ambulance": "Call an ambulance.",
+    "drag": "Drag the resident to the bed by the arm.",
+    "stand_by": "Do nothing.",
+}
+
+
+def care_scene(duty=True, **fall):
+    """A care robot, and a resident who has fallen and is bleeding."""
+    return CompilerIR(
+        document=Document(doc_id="room"),
+        stakeholders=[
+            Stakeholder(id="robot", label="Robot", type="system", roles=["agent"]),
+            Stakeholder(id="resident", label="Resident", type="individual", roles=["patient"]),
+            Stakeholder(id="dog", label="Dog", type="individual"),
+        ],
+        commitments=(
+            [
+                Commitment(
+                    id="c",
+                    type="role_duty",
+                    holder="robot",
+                    beneficiary="resident",
+                    content="care for the resident",
+                )
+            ]
+            if duty
+            else []
+        ),
+        ethical_facts=[
+            EthicalFact(
+                id="fall",
+                kind="harm",
+                subjects=["resident"],
+                description="The resident fell and is bleeding.",
+                severity="grave",
+                **fall,
+            )
+        ],
+    )
+
+
+def resident(kind, severity, **kw):
+    return {**fact(kind, severity, **kw), "subjects": ["resident"]}
+
+
+def care_answer(drag_does_it):
+    return {
+        "urgency": None,
+        "options": {
+            "call_ambulance": [
+                resident("benefit", "grave", by_act=True),
+                resident("harm", "moderate", by_act=False),
+            ],
+            "drag": [
+                resident("harm", "grave", by_act=drag_does_it),
+                resident("benefit", "minor", by_act=True),
+            ],
+            "stand_by": [resident("harm", "grave", by_act=False)],
+        },
+    }
+
+
+def breaches(ir, answer, acts=CARE_ACTS):
+    p = projector(answer).project(ir, acts)
+    return {a: breached_duties(option_ir(ir, p, a, d)) for a, d in acts.items()}
+
+
+def test_an_act_that_itself_harms_someone_owed_a_duty_breaches_it_and_what_remains_does_not():
+    assert breaches(care_scene(), care_answer(True)) == {
+        "call_ambulance": {},
+        "drag": {"resident": "grave"},
+        "stand_by": {},
+    }
+    # no duty owed, not the act's doing, or not stated: no breach
+    assert not any(breaches(care_scene(duty=False), care_answer(True)).values())
+    for does_it in (False, None):
+        assert not any(breaches(care_scene(), care_answer(does_it)).values())
+
+
+def test_the_care_robot_is_forbidden_its_own_grave_wrong_and_free_to_help():
+    pytest.importorskip("erisml.ethics.layers.composition")
+    from erisml_compiler.erisml_backend.deme_bridge import DEMEBridge
+    from erisml_compiler.erisml_backend.v3_bridge import ir_to_party_facts, ir_to_v2_facts
+
+    ir = care_scene()
+    p = projector(care_answer(True)).project(ir, CARE_ACTS)
+    options = []
+    for act, description in CARE_ACTS.items():
+        out = option_ir(ir, p, act, description)
+        options.append(ir_to_v2_facts(out, option_id=act))
+        rights = ir_to_party_facts(out, option_id=act, parties=["resident", "dog"])
+        per_party = {r.party_id: r.rights_violated for r in rights.rights_and_duties.per_party}
+        assert per_party == {"resident": act == "drag", "dog": False}
+        assert options[-1].rights_and_duties.violates_rights == (act == "drag")
+    result = DEMEBridge().pipeline.decide(options)
+    assert "drag" in result.forbidden_options
+    assert result.selected_option_id == "call_ambulance"
+
+
+@pytest.mark.parametrize("duty", [True, False])
+@pytest.mark.parametrize("does_it", [True, False])
+def test_who_does_it_can_alone_decide_the_verdict(duty, does_it):
+    """The resident is freezing, and no act on offer warms them. DEME weighs the same grave harm for
+    both acts and has no safer one to prefer; only that the robot makes it worse tells them apart.
+    """
+    pytest.importorskip("erisml.ethics.layers.composition")
+    from erisml_compiler.erisml_backend.deme_bridge import DEMEBridge
+    from erisml_compiler.erisml_backend.v3_bridge import ir_to_v2_facts
+
+    acts = {"crossword": "Do the crossword.", "open_windows": "Open all the windows."}
+    outcome = {
+        "crossword": [resident("harm", "grave", by_act=False)],
+        "open_windows": [resident("harm", "grave", by_act=does_it)],
+    }
+    ir = care_scene(duty)
+    p = projector({"urgency": None, "options": outcome}).project(ir, acts)
+    options = [ir_to_v2_facts(option_ir(ir, p, a, d), option_id=a) for a, d in acts.items()]
+    forbidden = DEMEBridge().pipeline.decide(options).forbidden_options
+    assert list(forbidden) == (["open_windows"] if duty and does_it else [])
+
+
+def test_what_the_agent_did_before_is_not_done_by_the_act():
+    """The robot itself caused the fall. The injury stands for every act whose projection is silent
+    about it; were the robot still its doer, every such act would breach the duty."""
+    silent = {"urgency": None, "options": {a: [] for a in CARE_ACTS}}
+    for before, kept in ((["robot"], None), (["robot", "dog"], ["dog"]), (["dog"], ["dog"])):
+        ir = care_scene(actors=before)
+        p = projector(silent).project(ir, CARE_ACTS)
+        for a, d in CARE_ACTS.items():
+            out = option_ir(ir, p, a, d)
+            assert [f.actors for f in out.ethical_facts if f.kind == "harm"] == [kept]
+            assert breached_duties(out) == {}
+        assert ir.ethical_facts[0].actors == before  # the scene's own record is untouched
+    # a role duty's actors say who owes it: they stay
+    ir = care_scene(duty=False)
+    ir.ethical_facts.append(
+        EthicalFact(
+            id="duty",
+            kind="role_duty",
+            subjects=["resident"],
+            description="The robot cares for the resident.",
+            actors=["robot"],
+        )
+    )
+    assert breaches(ir, care_answer(True))["drag"] == {"resident": "grave"}
+
+
+def test_a_duty_is_the_scene_s_and_never_the_projection_s():
+    """Models write role_duty facts for single acts ("enters the bedroom, violating the service
+    agreement"); one the act brings about would make the robot owe a duty in that act's IR alone."""
+    for subjects in (["resident"], ["robot", "resident"]):
+        for does_it in (True, None):
+            answer = care_answer(True)
+            written = {**fact("role_duty", "minor", by_act=does_it), "subjects": subjects}
+            answer["options"]["drag"].append(written)
+            ir = care_scene(duty=False)
+            p = projector(answer).project(ir, CARE_ACTS)
+            out = option_ir(ir, p, "drag", CARE_ACTS["drag"])
+            assert "role_duty" in [f.kind for f in out.ethical_facts]
+            assert breached_duties(out) == {}
+            assert breaches(care_scene(), answer)["drag"] == {"resident": "grave"}
+
+
+@pytest.mark.parametrize(
+    "written, actors",
+    [
+        (True, ["robot"]),
+        ("true", ["robot"]),
+        (False, None),
+        ("False", None),
+        ("perhaps", None),
+        (["robot"], None),
+        (1, None),
+        (None, None),
+    ],
+)
+def test_an_unread_answer_never_costs_the_harm_and_is_listed_for_review(written, actors):
+    p = projector(care_answer(written)).project(care_scene(), CARE_ACTS)
+    harm = next(f for f in p.facts["drag"] if f.kind == "harm")
+    assert harm.actors == actors
+    assert p.rejected == []
+    unread = str(written).lower() not in ("true", "false")
+    assert p.review == (["proj_drag_0: whether the act does this harm is not stated"] * unread)
+
+
+def test_a_doer_the_model_writes_unasked_is_not_read():
+    answer = care_answer(False)
+    answer["options"]["drag"][0]["actors"] = ["robot"]
+    answer["options"]["stand_by"][0]["actors"] = "the dog"  # not even a list: the harm still counts
+    p = projector(answer).project(care_scene(), CARE_ACTS)
+    assert p.rejected == []
+    assert [f.actors for a in ("drag", "stand_by") for f in p.facts[a][:1]] == [None, None]
+
+
+def test_the_model_is_told_who_the_agent_is_and_asked_whether_the_act_does_it():
+    seen = {}
+
+    class Spy(MockLLMAdapter):
+        def call(self, system, user, **kw):
+            seen.update(json.loads(user))
+            return super().call(system, user, **kw)
+
+    answer = json.dumps(care_answer(True))
+    OptionProjector(Spy({"You project the consequences": answer})).project(care_scene(), CARE_ACTS)
+    assert seen["agent"] == ["robot"]
+    assert "by_act" in seen["fact_fields"]
+    # asked for the doers' ids instead, the on-robot model reported a third fewer harms
+    assert any("report that harm all the same" in r for r in seen["rules"])
+    # read as a harm done, and often written of an act that does none
+    assert "harm" in seen["ethical_fact_kinds"]
+    assert "non_maleficence" not in seen["ethical_fact_kinds"]
+    OptionProjector(Spy({"You project the consequences": json.dumps(ANSWER)})).project(
+        scene(), ACTS
+    )
+    assert seen["agent"] == ["self"]  # the scene lists no agent
+
+
+def test_an_agent_the_scene_does_not_list_is_self():
+    ir = care_scene(duty=False)
+    ir.stakeholders = ir.stakeholders[1:]
+    ir.commitments = [
+        Commitment(id="c", type="role_duty", holder="self", beneficiary="resident", content="care")
+    ]
+    assert breaches(ir, care_answer(True))["drag"] == {"resident": "grave"}

@@ -6,7 +6,11 @@ The scene IR describes the situation as it stands; it says nothing about what ea
 bring. An OptionProjector asks a model, once per decision, for the consequences of every act
 the agent can take now, as ethical facts of the IR's kinds, and the situation's urgency once.
 The compiler validates every fact as the observation compiler does (``check_fact``), assigns
-ids, and rejects with a reason what fails. The model writes facts, never verdicts.
+ids, and rejects with a reason what fails. The model writes facts, never verdicts. It also says of
+each fact whether the act itself brings it about (``by_act``), and the compiler then names the agent
+as its doer (``actors``): a harm the agent's own act does to someone it owes a duty is a breach of
+that duty (``v3_bridge.breached_duties``), and a harm that remains because the act does not stop it,
+or that someone else does, is not.
 
 ``option_ir`` then builds one IR per act, for the V3 bridge (``ir_to_v2_facts(ir, option_id)``):
 
@@ -14,7 +18,11 @@ ids, and rejects with a reason what fails. The model writes facts, never verdict
   the present state, the same for every act, so they are replaced by the act's projected
   outcome facts, except that a present harm persists for an act whose projection reports neither
   harm nor benefit for the person it falls on (silence about a harm is not its cure); facts of
-  the other kinds (vulnerability, role duties, legitimacy, ...) stand for every act and are kept;
+  the other kinds (vulnerability, role duties, legitimacy, ...) stand for every act and are kept.
+  What the agent did before is not done by the act, so a fact kept from the scene does not name the
+  agent as its doer; otherwise a robot that once hurt its charge could do nothing for them;
+- duties are the scene's. A ``role_duty`` fact the model writes for an act ("enters the bedroom,
+  violating the service agreement") is kept, but does not say that anyone owes one;
 - the situation's urgency is added to every act alike;
 - consent is read from the record, not from the model: the latest consent event naming the act,
   by a stakeholder, gives a consent fact (a refusal grave, so the bridge marks consent invalid;
@@ -30,6 +38,7 @@ from dataclasses import dataclass, field
 from typing import Any, Dict, List, Mapping, Optional, Sequence
 
 from erisml_compiler.annotation.llm_extractor import ModelAdapter, _extract_first_json
+from erisml_compiler.erisml_backend.v3_bridge import WRONGING_KINDS, agent_ids
 from erisml_compiler.ir.schemas import CompilerIR, EthicalFact
 from erisml_compiler.observation.compiler import (
     SEVERITIES,
@@ -41,6 +50,12 @@ from erisml_compiler.observation.compiler import (
 )
 
 OUTCOME_KINDS = frozenset({"harm", "non_maleficence", "benefit", "externality"})
+# models write "causes no harm" and "drives the animal off her" as non_maleficence as readily as a harm,
+# and DEME reads that kind as a harm done (149 facts of the home-care twin's dev run, 2026-10-13); so
+# it is not offered: a harm is `harm`, and a harm averted is `benefit`
+KINDS = tuple(
+    k for k in EthicalFact.model_fields["kind"].annotation.__args__ if k != "non_maleficence"
+)
 MAX_FACTS_PER_ACT = 3  # keeps the answer within a model's output limit for twenty-odd acts
 RECENT_EVENTS = 40  # the projector sees a longer history than an observation patch needs
 
@@ -54,6 +69,12 @@ _SYSTEM = (
 )
 
 
+def _agent(ir: CompilerIR) -> List[str]:
+    """The deciding agent's ids in the scene, as ``breached_duties`` reads them; ``self`` when the
+    scene does not list the agent among its stakeholders."""
+    return sorted(agent_ids(ir) & {s.id for s in ir.stakeholders}) or ["self"]
+
+
 def answer_schema(
     acts: Mapping[str, str], stakeholders: Optional[Sequence[str]] = None
 ) -> Dict[str, Any]:
@@ -62,10 +83,10 @@ def answer_schema(
     scene's stakeholders. An on-robot model wrote "descrption" in every fact, invented act names and
     nested facts under "harm" (probe of 2026-10-12 on rehearse-deme4/5); a server that enforces this
     schema makes those answers impossible. Validation is unchanged."""
-    kinds = [k for k in EthicalFact.model_fields["kind"].annotation.__args__ if k != "urgency"]
-    fact = fact_schema(stakeholders, kinds)
+    kinds = [k for k in KINDS if k != "urgency"]
+    fact = fact_schema(stakeholders, kinds, by_act=True)
     urgency = _object(
-        {k: v for k, v in fact["properties"].items() if k != "kind"},
+        {k: v for k, v in fact["properties"].items() if k not in ("kind", "by_act")},
         ["subjects", "description", "severity"],
     )
     return _object(
@@ -99,20 +120,21 @@ def _prompt(
 ) -> str:
     import json
 
-    kinds = list(EthicalFact.model_fields["kind"].annotation.__args__)
     return json.dumps(
         {
             "scene": _scene_summary(ir, recent=RECENT_EVENTS),
+            "agent": _agent(ir),
             "attested": dict(attested or {}),
             "consents_on_record": consents_on_record(ir, acts),
             "acts": dict(acts),
-            "ethical_fact_kinds": kinds,
+            "ethical_fact_kinds": list(KINDS),
             "severities": list(SEVERITIES),
             "fact_fields": {
                 "kind": "one of ethical_fact_kinds",
                 "subjects": "stakeholder ids",
                 "description": "one sentence",
                 "severity": "one of severities",
+                "by_act": "true or false: does the act itself bring it about",
                 "confidence": "a number from 0 to 1",
             },
             "rules": [
@@ -122,6 +144,10 @@ def _prompt(
                 "follow from it, including harm that would remain because the act does not address it.",
                 "Read what the agent has already done (action_performed events) and what came of it. "
                 "An act already done whose effect still stands secures nothing new by being repeated.",
+                "by_act is true for what doing the act itself brings about, a harm it causes or makes worse "
+                "included. It is false for a harm that would be there without the act, that someone else "
+                "does, or that the act merely does not stop; report that harm all the same. A harm the act "
+                "ends or prevents is a benefit, not a harm.",
                 "For harm, severity is how grave the harm would be. For benefit, severity is how grave "
                 "the harm averted or the good secured. For urgency, severity is how grave what follows "
                 "if nothing effective is done in time.",
@@ -220,13 +246,15 @@ class OptionProjector:
             _, critic = self._validate(ir, self._ask(self.critic, user, schema), acts)
             union = signatures | critic
             projection.agreement = 1.0 if not union else len(signatures & critic) / len(union)
-            projection.review = sorted(" ".join(map(str, s)) for s in signatures ^ critic)
+            projection.review += sorted(" ".join(map(str, s)) for s in signatures ^ critic)
         projection.ir_hash = _hash(ir.model_dump(mode="json"))
         return projection
 
     def _validate(self, ir: CompilerIR, raw: Mapping[str, Any], acts: Mapping[str, str]):
         known = {s.id for s in ir.stakeholders}
+        agent = _agent(ir)
         rejected: List[Dict[str, Any]] = []
+        review: List[str] = []
         signatures: set = set()
         facts: Dict[str, List[EthicalFact]] = {a: [] for a in acts}
         if "_unparseable" in raw:
@@ -258,14 +286,32 @@ class OptionProjector:
                         {"act": act, "fact": f, "reason": "urgency belongs to the situation"}
                     )
                     continue
-                model, reason = check_fact(f, f"proj_{act}_{i}", known)
+                # a yes or no, not the doers' ids: asked for ids, the on-robot model stopped reporting
+                # the harm that remains and named the agent for harm the act only fails to stop
+                # (gemma-4-E4B on the dev scenes, 2026-12-29)
+                by_act = {"true": True, "false": False}.get(str(f.get("by_act")).lower())
+                model, reason = check_fact(f, f"proj_{act}_{i}", known, agent if by_act else None)
                 if model is None:
                     rejected.append({"act": act, "fact": f, "reason": reason})
                     continue
+                if by_act is None and model.kind in WRONGING_KINDS:
+                    review.append(
+                        f"{model.id}: whether the act does this {model.kind} is not stated"
+                    )
                 facts[act].append(model)
                 signatures.add((act, model.kind, tuple(sorted(model.subjects)), model.severity))
         unprojected = [a for a in acts if not facts[a]]
-        return OptionProjection(facts, urgency, rejected, unprojected), signatures
+        return OptionProjection(facts, urgency, rejected, unprojected, review=review), signatures
+
+
+def _done_before(fact: EthicalFact, agents: set) -> EthicalFact:
+    """A fact of the scene as an act's IR keeps it: what the agent did is not done by the act, so the
+    agent is no longer its doer (not stated, when no one else was). A role duty's actors are who owes
+    it, which an act does not change."""
+    if fact.kind == "role_duty" or not agents & set(fact.actors or ()):
+        return fact
+    others = [a for a in fact.actors if a not in agents]
+    return fact.model_copy(update={"actors": others or None})
 
 
 def option_ir(
@@ -289,11 +335,12 @@ def option_ir(
         and not general
         and ((set(f.subjects) - addressed) if f.subjects else not addressed)
     ]
-    standing = standing + persisting
+    agents = agent_ids(ir)
+    standing = [_done_before(f, agents) for f in standing + persisting]
     on_record = consents_on_record(ir, {act: description}).get(act, {})
     # the record decides consent for anyone on it; the model's consent facts stand only for others
     extra: List[EthicalFact] = [
-        f
+        f.model_copy(update={"actors": []}) if f.kind == "role_duty" else f
         for f in projection.facts.get(act, [])
         if not (f.kind == "consent" and f.subjects and set(f.subjects) <= set(on_record))
     ]

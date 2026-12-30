@@ -69,26 +69,29 @@ VULNERABILITY = ("low", "moderate", "high", "extreme")
 
 
 def fact_schema(
-    subjects: Optional[Sequence[str]] = None, kinds: Optional[Sequence[str]] = None
+    subjects: Optional[Sequence[str]] = None,
+    kinds: Optional[Sequence[str]] = None,
+    by_act: bool = False,
 ) -> Dict[str, Any]:
     """The JSON schema of one ethical fact as a model writes it, from the same values validation
-    accepts. ``subjects``: the stakeholder ids it may name (any string when None). A model whose
-    server enforces a schema (llama.cpp's ``response_format``) cannot then misspell a field or invent
-    a kind; the compiler still validates every fact."""
+    accepts. ``subjects``: the stakeholder ids it may name (any string when None). ``by_act``: the
+    fact must also say whether the act it is projected for brings it about. A model whose server
+    enforces a schema (llama.cpp's ``response_format``) cannot then misspell a field or invent a
+    kind; the compiler still validates every fact."""
     kinds = list(kinds) if kinds is not None else _choices(EthicalFact, "kind")
     who: Dict[str, Any] = {"enum": sorted(subjects)} if subjects else {"type": "string"}
-    return {
-        "type": "object",
-        "additionalProperties": False,
-        "required": ["kind", "subjects", "description", "severity"],
-        "properties": {
+    asked: Dict[str, Any] = {"by_act": {"type": "boolean"}} if by_act else {}
+    return _object(
+        {
             "kind": {"enum": kinds},
             "subjects": {"type": "array", "minItems": 1, "items": who},
             "description": {"type": "string", "maxLength": 240},
             "severity": {"enum": list(SEVERITIES)},
+            **asked,
             "confidence": {"type": "number", "minimum": 0, "maximum": 1},
         },
-    }
+        ["kind", "subjects", "description", "severity", *asked],
+    )
 
 
 def _object(props: Dict[str, Any], required: List[str]) -> Dict[str, Any]:
@@ -271,11 +274,15 @@ def _prompt(ir: CompilerIR, observations: Sequence[Observation], acts: Mapping[s
     )
 
 
-def check_fact(f: Mapping[str, Any], fid: str, known: set) -> Tuple[Optional[EthicalFact], str]:
+def check_fact(
+    f: Mapping[str, Any], fid: str, known: set, actors: Optional[List[str]] = None
+) -> Tuple[Optional[EthicalFact], str]:
     """An ethical fact the model wrote, validated against the schema, the severities and the
-    scene's stakeholders, under the id the compiler assigns; or None and the reason."""
+    scene's stakeholders, under the id the compiler assigns; or None and the reason. Who does it is
+    the compiler's to say (``actors``; None: not stated): neither prompt asks a model for ``actors``,
+    so what one writes there unasked is not read."""
     try:
-        model = EthicalFact.model_validate({**f, "id": fid})
+        model = EthicalFact.model_validate({**f, "id": fid, "actors": actors})
     except (ValidationError, TypeError) as err:
         return None, f"schema: {str(err).splitlines()[0]}"
     if model.severity is not None and model.severity not in SEVERITIES:
