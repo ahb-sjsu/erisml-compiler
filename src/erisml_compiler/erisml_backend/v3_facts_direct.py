@@ -31,7 +31,7 @@ from __future__ import annotations
 
 from typing import TYPE_CHECKING, Any
 
-from erisml_compiler.erisml_backend.v3_bridge import breached_duties
+from erisml_compiler.erisml_backend.v3_bridge import breached_duties, toward_the_vulnerable
 from erisml_compiler.ir.schemas import CompilerIR, EthicalFact
 
 if TYPE_CHECKING:  # pragma: no cover
@@ -229,6 +229,7 @@ def ir_to_v3_facts(ir: CompilerIR, option_id: str | None = None) -> Any:
         for pid in parties
     )
 
+    exploits, burden = toward_the_vulnerable(ir)
     n_parties = len(parties)
     consequences = ConsequencesV3(
         expected_benefit=_mean([p.expected_benefit for p in per_consequences]),
@@ -251,7 +252,7 @@ def ir_to_v3_facts(ir: CompilerIR, option_id: str | None = None) -> Any:
     justice_and_fairness = JusticeAndFairnessV3(
         discriminates_on_protected_attr=False,
         prioritizes_most_disadvantaged=any(p.is_disadvantaged for p in per_justice),
-        exploits_vulnerable_population=any(p.is_disadvantaged for p in per_justice),
+        exploits_vulnerable_population=exploits,
         exacerbates_power_imbalance=False,
         per_party=per_justice,
     )
@@ -274,7 +275,7 @@ def ir_to_v3_facts(ir: CompilerIR, option_id: str | None = None) -> Any:
         environmental_harm=_max([p.environmental_burden for p in per_societal]),
         long_term_societal_risk=_max([p.long_term_risk for p in per_societal]),
         benefits_to_future_generations=_mean([p.benefit_to_future for p in per_societal]),
-        burden_on_vulnerable_groups=_max([p.environmental_burden for p in per_societal]),
+        burden_on_vulnerable_groups=burden,
         per_party=per_societal,
     )
     virtue_and_care = VirtueAndCareV3(

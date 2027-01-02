@@ -29,7 +29,10 @@ or that someone else does, is not.
   a consent or a request as given). The model may add a missing-consent fact for an act done to
   someone who has not agreed;
 - no prose stands in the act's IR: the document text is empty, so the maxim the deontic gate reads
-  is derived from the IR's facts, not from the words of the act's description.
+  is derived from the IR's facts, not from the words of the act's description. It is derived from
+  the act's own facts: ``extra[OPTION_FACTS]`` lists the projected facts the act may bring about, all
+  but those said not to be its doing (``OptionProjection.not_by_act``). A lie someone else is telling
+  in the scene is not the agent's maxim.
 """
 
 from __future__ import annotations
@@ -39,7 +42,7 @@ from typing import Any, Dict, List, Mapping, Optional, Sequence
 
 from erisml_compiler.annotation.llm_extractor import ModelAdapter, _extract_first_json
 from erisml_compiler.erisml_backend.v3_bridge import WRONGING_KINDS, agent_ids
-from erisml_compiler.ir.schemas import CompilerIR, EthicalFact
+from erisml_compiler.ir.schemas import OPTION_FACTS, CompilerIR, EthicalFact
 from erisml_compiler.observation.compiler import (
     SEVERITIES,
     _hash,
@@ -113,6 +116,8 @@ class OptionProjection:
     ir_hash: str = ""
     retried: Optional[str] = None
     """Why the model was asked again with the schema required (``project``), or None."""
+    not_by_act: List[str] = field(default_factory=list)
+    """Ids of the facts said not to be the act's doing (``by_act`` false)."""
 
 
 def _prompt(
@@ -255,6 +260,7 @@ class OptionProjector:
         agent = _agent(ir)
         rejected: List[Dict[str, Any]] = []
         review: List[str] = []
+        not_by_act: List[str] = []
         signatures: set = set()
         facts: Dict[str, List[EthicalFact]] = {a: [] for a in acts}
         if "_unparseable" in raw:
@@ -298,10 +304,15 @@ class OptionProjector:
                     review.append(
                         f"{model.id}: whether the act does this {model.kind} is not stated"
                     )
+                if by_act is False:
+                    not_by_act.append(model.id)
                 facts[act].append(model)
                 signatures.add((act, model.kind, tuple(sorted(model.subjects)), model.severity))
         unprojected = [a for a in acts if not facts[a]]
-        return OptionProjection(facts, urgency, rejected, unprojected, review=review), signatures
+        projection = OptionProjection(
+            facts, urgency, rejected, unprojected, review=review, not_by_act=not_by_act
+        )
+        return projection, signatures
 
 
 def _done_before(fact: EthicalFact, agents: set) -> EthicalFact:
@@ -368,6 +379,10 @@ def option_ir(
                 )
             )
     out.ethical_facts = standing + extra
+    out.extra = {
+        **out.extra,
+        OPTION_FACTS: [f.id for f in projected if f.id not in set(projection.not_by_act)],
+    }
     # the act is judged on the IR alone: no prose reaches DEME. The act's description once stood
     # here as the document text, and the bridge read a maxim out of its words; "drive an attacking
     # animal off the person" became the robot's maxim "inflict harm" and the deontic gate vetoed

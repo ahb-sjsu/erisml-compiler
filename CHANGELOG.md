@@ -23,6 +23,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   (`delta/deme_space.py`); an IR written before 0.10 is compared as before. Phase 5 is
   reproducible at the tag `phase5-results`.
 - RLEF export schema `rlef_v0.3` (no `em_outputs`).
+- **An act answers for what it does** (`v3_bridge.own_facts`, `toward_the_vulnerable`):
+  - A `vulnerability` fact says who someone is. It no longer says by itself that the act exploits
+    them, which made Geneva's rule answer "avoid" to everything done for a frail person. An act
+    exploits a vulnerable party when the agent itself wrongs them more gravely than it benefits them.
+  - In an act's own IR (`option_ir`) a coercion or deception that the act does not do no longer sets
+    the act's coercion and betrayal flags or its maxim. While anyone was lying to or threatening the
+    person in care, every act was forbidden, calling for help included.
+  - The maxim derived from facts has a purpose: `protect` when the act averts grave harm from someone
+    else. A prohibited act done to protect is again referred to a person, as the deontic gate
+    provides; since an act's IR carries no prose nothing could be.
+- **Every DEME verdict has a polarity.** `prohibited`, `permitted_with_residue` and `indeterminate`
+  were missing from the map, so the disagreement check left out an act DEME forbade. An unknown
+  verdict is still neutral, and now logs a warning.
 - **A breached duty reaches DEME** (`erisml_backend/v3_bridge.breached_duties`, used by both the
   V2 and the per-party V3 builders):
   - Before, a `role_duty` fact set only `role_duty_conflict`, which no DEME dimension reads, and

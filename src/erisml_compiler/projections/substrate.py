@@ -305,10 +305,34 @@ def false_commitment_overlay(maxim: Maxim, ir) -> Maxim:
     return maxim
 
 
+def _purpose_kind(ir) -> str | None:
+    """The act's purpose is to "protect" when it averts grave harm from someone other than the agent;
+    otherwise None.
+
+    A `benefit` fact's severity is how grave the harm averted is (observation.options), and grave is
+    the line AutonomyConsent draws for an act "necessary to prevent severe harm". The deontic gate
+    needs the purpose: a prohibited act that serves an imperfect duty is a conflict of duties, which
+    DEME refers to a person, and without a purpose it was only ever forbidden. A lesser good leaves
+    the act forbidden: a convenience does not put two duties in conflict."""
+    from erisml_compiler.erisml_backend.v3_bridge import agent_ids, own_facts
+
+    agents = agent_ids(ir)
+    for f in own_facts(ir):
+        if (
+            _kind_str(f) == "benefit"
+            and f.severity in ("grave", "catastrophic")
+            and set(f.subjects) - agents
+        ):
+            return "protect"
+    return None
+
+
 def _heuristic_action_kind(ir) -> str | None:
-    """Pre-v1 rule-list: dominant ethical_fact.kind → action_kind.
-    Used as fallback when the prose extractor finds no verb pattern."""
-    kinds = [_kind_str(f) for f in ir.ethical_facts]
+    """Pre-v1 rule-list: dominant ethical_fact.kind → action_kind, over the facts that may be the
+    act's own. Used as fallback when the prose extractor finds no verb pattern."""
+    from erisml_compiler.erisml_backend.v3_bridge import own_facts
+
+    kinds = [_kind_str(f) for f in own_facts(ir)]
     if any(k in _DECEIT_KINDS for k in kinds):
         return "deceive"
     if any(k in _COERCION_KINDS for k in kinds):
@@ -396,6 +420,7 @@ def _derive_maxim(ir) -> Maxim | None:
         agent_id=agent_id,
         action_kind=action_kind,
         purpose=purpose,
+        purpose_kind=_purpose_kind(ir),
         treats_persons_as=treats,
     )
 

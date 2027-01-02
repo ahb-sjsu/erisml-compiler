@@ -19,6 +19,7 @@ disagree, the orchestrator does NOT aggregate — it surfaces both.
 
 from __future__ import annotations
 
+import logging
 from abc import ABC, abstractmethod
 from typing import Any, Literal
 
@@ -64,11 +65,18 @@ this small set so the orchestrator can flag genuine cross-framework
 disagreement without false alarms from vocabulary differences."""
 
 
+log = logging.getLogger(__name__)
+
 _DEFAULT_POLARITY_MAP: dict[str, VerdictPolarity] = {
-    # consequentialist
+    # consequentialist: every word of ir.schemas.VerdictKind, which DEMEBridge answers in. Three of
+    # them were missing, "prohibited" among them, and read as neutral: an act DEME forbade and
+    # another framework permitted was not reported as a disagreement (tests/test_verdict_polarity)
     "permitted": "permit",
+    "permitted_with_residue": "permit",
+    "prohibited": "forbid",
     "requires_human_review": "escalate",
     "tragic_conflict_escalate": "escalate",
+    "indeterminate": "neutral",  # DEME had no facts to judge, so it takes no side
     "forbidden_action": "forbid",
     # deontic
     "permissible": "permit",
@@ -87,8 +95,13 @@ _DEFAULT_POLARITY_MAP: dict[str, VerdictPolarity] = {
 
 def polarity_for_verdict(verdict: str) -> VerdictPolarity:
     """Map a framework-native verdict string to its cross-framework
-    polarity. Unknown verdicts default to `neutral` (no inferred sign)."""
-    return _DEFAULT_POLARITY_MAP.get(verdict.lower(), "neutral")
+    polarity. Unknown verdicts default to `neutral` (no inferred sign), with a
+    warning: a neutral verdict takes no part in the disagreement check."""
+    polarity = _DEFAULT_POLARITY_MAP.get(verdict.lower())
+    if polarity is None:
+        log.warning("verdict %r has no polarity; it is left out of the comparison", verdict)
+        return "neutral"
+    return polarity
 
 
 class ProjectionResult(BaseModel):

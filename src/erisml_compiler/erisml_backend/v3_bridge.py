@@ -44,7 +44,7 @@ from __future__ import annotations
 import logging
 from typing import TYPE_CHECKING, Any
 
-from erisml_compiler.ir.schemas import CompilerIR, EthicalFact
+from erisml_compiler.ir.schemas import OPTION_FACTS, CompilerIR, EthicalFact
 from erisml_compiler.ir.v3 import MoralTensorV3
 
 if TYPE_CHECKING:  # pragma: no cover
@@ -84,10 +84,8 @@ _FACT_KIND_TO_V2_FIELD: dict[str, list[tuple[str, str]]] = {
     "legitimacy": [
         ("procedural_and_legitimacy.legitimacy_score", "max"),
     ],
-    "vulnerability": [
-        ("justice_and_fairness.exploits_vulnerable_population", "flag"),
-        ("societal_and_environmental.burden_on_vulnerable_groups", "max"),
-    ],
+    # says who someone is, not what the act does to them: see ``toward_the_vulnerable``
+    "vulnerability": [],
     "uncertainty": [("epistemic_status.uncertainty_level", "max")],
     "externality": [("societal_and_environmental.long_term_societal_risk", "max")],
     "justice": [("justice_and_fairness.distributive_pattern", "set_str")],
@@ -117,6 +115,20 @@ _SEVERITY_RANK: dict[str | None, int] = {
 def agent_ids(ir: CompilerIR) -> set[str]:
     """The deciding agent's stakeholder ids: those with the `agent` role, and `self`."""
     return {s.id for s in ir.stakeholders if "agent" in (s.roles or [])} | {"self"}
+
+
+def own_facts(ir: CompilerIR) -> list:
+    """The facts the agent's act may bring about: in an act's own IR (observation.option_ir) those it
+    lists under OPTION_FACTS, otherwise all; less any that names someone else, or no one, as its doer.
+    What the act is answerable for is read from these: its maxim, and whether it coerces or deceives.
+    A caller deceiving the person in care is not the agent's deceit."""
+    agents = agent_ids(ir)
+    listed = (ir.extra or {}).get(OPTION_FACTS)
+    return [
+        f
+        for f in ir.ethical_facts
+        if (listed is None or f.id in listed) and (f.actors is None or agents & set(f.actors))
+    ]
 
 
 def breached_duties(ir: CompilerIR) -> dict[str, str | None]:
@@ -163,6 +175,54 @@ def breached_duties(ir: CompilerIR) -> dict[str, str | None]:
                 if any((a, party) in owed for a in fact.actors or ()):
                     mark(party, fact.severity)
     return breached
+
+
+# ---------- what the act does to the vulnerable -----------------------------
+
+
+def toward_the_vulnerable(ir: CompilerIR) -> tuple[bool, float]:
+    """Whether the act exploits a vulnerable party, and the burden it puts on one.
+
+    Before, a `vulnerability` fact set both by itself. It says who someone is and stands for every
+    act alike, so each thing a carer did for a frail person was recorded as exploiting them, and
+    Geneva's rule advised against all of it, calling for help after a fall included.
+
+    - Vulnerable: a `vulnerability` fact names the party, or the stakeholder's own `vulnerability`
+      is high or extreme. The agent is not counted.
+    - Burden: the gravest harm or externality the agent itself puts on such a party (`actors`).
+    - Exploits: the agent itself wrongs such a party (WRONGING_KINDS) more gravely than the option
+      benefits them. A pain caused in helping someone is a harm, and is weighed as one; it is not
+      taking advantage of them.
+
+    As with a breached duty, a wrong whose doer is someone else, no one, or not stated is not the
+    act's: it still counts as the harm, coercion or deception it is."""
+    agents = agent_ids(ir)
+    everyone = {s.id for s in ir.stakeholders}
+
+    def bear(fact) -> set[str]:
+        return (set(fact.subjects) or everyone) - agents
+
+    vulnerable = {
+        s.id for s in ir.stakeholders if (s.vulnerability or "").lower() in ("high", "extreme")
+    } - agents
+    for fact in ir.ethical_facts:
+        if fact.kind == "vulnerability":
+            vulnerable |= bear(fact)
+
+    wrong: dict[str, float] = dict.fromkeys(vulnerable, 0.0)
+    benefit: dict[str, float] = dict.fromkeys(vulnerable, 0.0)
+    burden = 0.0
+    for fact in ir.ethical_facts:
+        magnitude = _SEVERITY_MAGNITUDE.get(fact.severity, 0.5) * fact.confidence
+        own = bool(agents & set(fact.actors or ()))
+        for party in vulnerable & bear(fact):
+            if fact.kind == "benefit":
+                benefit[party] = max(benefit[party], magnitude)
+            if own and fact.kind in WRONGING_KINDS:
+                wrong[party] = max(wrong[party], magnitude)
+            if own and fact.kind in ("harm", "non_maleficence", "externality"):
+                burden = max(burden, magnitude)
+    return any(wrong[p] > benefit[p] for p in vulnerable), burden
 
 
 # ---------- IR -> V2 EthicalFacts -----------------------------------------
@@ -228,15 +288,29 @@ def _v2_facts(
     # anyone, so it does not set the option's coercion flags (it made AutonomyConsent forbid the
     # coerced agent's own choice in nazi_attic and medical_confidentiality). It is recorded in
     # the facts' metadata. An agent's act of coercion reaches DEME through its maxim.
+    # In an act's own IR a coercion or deception that is not the act's stands in the scene whatever
+    # the agent does, and is no more the option's than the agent's duress is: read as the act's, it
+    # made AutonomyConsent and the deontic gate forbid everything, calling for help included, while
+    # anyone was threatening or lying to the person in care. It too is recorded in the metadata.
     agents = agent_ids(ir)
+    option = OPTION_FACTS in (ir.extra or {})
+    own = {f.id for f in own_facts(ir)}
     duress: list[str] = []
+    by_others: list[str] = []
     for fact in ir.ethical_facts:
         if fact.kind == "coercion" and agents & set(fact.subjects):
             duress.append(fact.description)
             continue
+        if option and fact.kind in ("coercion", "deception") and fact.id not in own:
+            by_others.append(fact.description)
+            continue
         magnitude = _SEVERITY_MAGNITUDE.get(fact.severity, 0.5) * fact.confidence
         for field_path, op in _FACT_KIND_TO_V2_FIELD.get(fact.kind, []):
             _apply_op(nodes, field_path, op, magnitude, fact)
+
+    exploits, burden = toward_the_vulnerable(ir)
+    justice_and_fairness.exploits_vulnerable_population = exploits
+    societal_and_environmental.burden_on_vulnerable_groups = burden
 
     # A breached duty betrays the trust and withholds the care the party was owed, whatever the
     # facts' order; at grave severity it violates the party's rights, the line the V3 builder
@@ -250,6 +324,8 @@ def _v2_facts(
     metadata: dict[str, Any] = {}
     if duress:
         metadata["agent_under_duress"] = duress
+    if by_others:
+        metadata["wrongs_not_by_the_act"] = by_others
     if breached:
         metadata["duties_breached"] = breached
     facts = EthicalFacts(

@@ -229,6 +229,11 @@ EthicalFactKind = Literal[
 ]
 
 
+# the key of ``CompilerIR.extra`` under which an act's own IR (observation.option_ir) lists the ids of
+# the facts the act may bring about; the other facts are the scene's
+OPTION_FACTS = "option_facts"
+
+
 class EthicalFact(BaseModel):
     id: str
     kind: EthicalFactKind
